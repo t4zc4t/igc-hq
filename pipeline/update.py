@@ -455,8 +455,18 @@ def main():
     for s in squads:
         o = orgs.setdefault(s["org"], {"slug": s["org"], "teams": []})
         o["teams"].append({k: v for k, v in s.items() if k not in ("org", "family")})
+    with open(os.path.join(os.path.dirname(__file__), "groups.json"), encoding="utf-8") as f:
+        leads = set(json.load(f).get("lead", []))
     for o in orgs.values():
         o["teams"] = dedupe(o["teams"])
+        if o["slug"] in leads:
+            # one squad per title under the brand; old parent squads only show where nothing replaced them
+            best = {}
+            for t in o["teams"]:
+                score = (not t.get("disbanded"), bool(t.get("page")), len(t.get("roster", [])))
+                if t["game"] not in best or score > best[t["game"]][0]:
+                    best[t["game"]] = (score, t)
+            o["teams"] = [t for _, t in best.values()]
     for child, info in joint_of.items():
         owners = [x for x in info["owners"] if x in orgs]
         for x in owners:
@@ -504,7 +514,8 @@ def main():
 
 
 def merges(squads, keys_by_game):
-    """Sister squads (Liquipedia's team tabs, groups.json) fold into one org; joint brands sit under their first owner."""
+    """Sister squads (Liquipedia's team tabs, groups.json) fold into one org; joint brands sit under their first owner,
+    unless groups.json lists the brand as the lead (RNTX replaced Revenant and XSpark)."""
     with open(os.path.join(os.path.dirname(__file__), "groups.json"), encoding="utf-8") as f:
         groups = json.load(f)
     parent = {}
@@ -546,8 +557,9 @@ def merges(squads, keys_by_game):
     for members in sets.values():
         if len(members) < 2:
             continue
-        owners = [o for c in joint_of.values() for o in c["owners"][:1]]
-        best = next((x for x in members if x in owners), None) or \
+        # a brand that replaced its parents (RNTX over Revenant and XSpark) leads, then joint owners
+        owners = groups.get("lead", []) + [o for c in joint_of.values() for o in c["owners"][:1]]
+        best = next((x for x in owners if x in members), None) or \
             max(members, key=lambda x: (len(titles[x]), -len(x)))
         for x in members:
             if x != best:
