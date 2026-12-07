@@ -22,6 +22,10 @@ Liquipedia content is licensed under [CC BY-SA 3.0](https://creativecommons.org/
 
 **Orgs.** Every wiki has a `Category:Indian Teams` list. Each team page's infobox gives the name, start year, disbanded date and socials. Teams with the same name across wikis are merged into one org (GodLike Esports on BGMI, Valorant, CODM and so on). The name is cut down to its core ("GodLike Esports" → `godlike`) and `pipeline/aliases.json` joins brands that go by different names (Team SouL → S8UL). `pipeline/short.json` holds the tags people use, like TAG for Team Aryan.
 
+**One org, many squads.** Sister squads are folded into their parent: Liquipedia's own team tabs link squads that share the parent's name (Global Esports Academy and Phoenix under Global Esports), and `pipeline/groups.json` holds the rest by hand. Joint brands are listed under every owner without repeating the org: RNTX (Revenant XSpark) belongs to Revenant Esports and XSpark, Orangutan x Elite to Orangutan and Team Elite. Collab names with an "x" never chain two orgs into one. Within an org there's one squad per title and name, the active page with a roster wins.
+
+**Team colours.** Each org's colour is the strongest hue in its logo (Pillow, 12 hue buckets, grey and dark pixels ignored). It tints the org's head, its match rows, table rows and chart bars.
+
 **Rosters.** Liquipedia fills its rosters at render time, so they can't be read from page text. Instead the pipeline reads every transfer row of this year and last year (one call per wiki). A player's latest move decides where they are now, and each team's roster is everyone whose last move went there.
 
 **Teams without a page.** Many Indian BGMI and Free Fire teams (RNTX, Epigrotive Gaming, Quantum Sparks) have no Liquipedia page, so they aren't in the category. A team with no page counts as Indian when its current roster has at least two Indian-flagged players and no flagged player from anywhere else.
@@ -40,13 +44,15 @@ Liquipedia content is licensed under [CC BY-SA 3.0](https://creativecommons.org/
 
 **Events.** Each wiki's `Liquipedia:Tournaments` list, with country, tier and USD prize pool read from each tournament's infobox. An event counts as Indian when it's hosted in India or has India in its name.
 
+**Pages search engines can read.** `pipeline/pages.py` writes a real page for every org (`/team/<slug>/`) and every tournament we copy (`/event/<id>/`) with the name, squads, rosters, recent finishes or standings already in the html, plus a description and structured data (SportsOrganization, SportsEvent). All of them go in `sitemap.xml`. The update workflow rebuilds them after each data run.
+
 ## Running it
 
 ```
 python pipeline/update.py              # everything, about 30 minutes
 python pipeline/update.py --quick      # skip matches (no 30s renders)
 python pipeline/update.py bgmi valorant  # only these titles, the rest is kept
-python pipeline/pages.py               # rebuild the html pages
+python pipeline/pages.py               # rebuild the html pages, team and event pages included
 python -m unittest discover -s tests
 ```
 

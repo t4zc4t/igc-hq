@@ -1,0 +1,30 @@
+{
+ "merge": {
+  "global-academy": "global",
+  "global-phoenix": "global",
+  "orangutan-elite": "orangutan",
+  "orangutan-x": "orangutan",
+  "s8ul-elite": "s8ul",
+  "k9-indian": "k9",
+  "clutza-meliora": "clutza",
+  "rising-gc": "rising",
+  "tsg-pros": "tsg-army",
+  "tsm-entity": "tsm"
+ },
+ "joint": {
+  "revenant-xspark": {
+   "owners": [
+    "revenant",
+    "xspark"
+   ],
+   "tag": "RNTX"
+  },
+  "orangutan-x-elite": {
+   "owners": [
+    "orangutan",
+    "elite"
+   ],
+   "tag": ""
+  }
+ }
+}

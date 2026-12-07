@@ -62,6 +62,11 @@ def teams(t, aliases):
         for k in ("website", "twitter", "instagram", "youtube", "discord"):
             if b.get(k):
                 links[k] = b[k]
+        family = []
+        for tabs in wiki.templates(texts.get(page, ""), "Tabs static"):
+            for k, v in tabs.items():
+                if k.startswith("name"):
+                    family += re.findall(r"\{\{\s*[Tt]eam\s*\|\s*([^}|]+)", v) + re.findall(r"\[\[([^\]|]+)", v)
         logo = re.sub(r"<!--.*?(-->|$)", "", b.get("image") or "", flags=re.S).strip()
         dark = re.sub(r"<!--.*?(-->|$)", "", b.get("imagedark") or "", flags=re.S).strip()
         if slug(name, {}) == "india":
@@ -74,6 +79,7 @@ def teams(t, aliases):
             "created": first_date(b.get("created")),
             "disbanded": first_date(b.get("disbanded")),
             "links": links,
+            "family": sorted({wiki.key(f) for f in family} - {wiki.key(page), wiki.key(name)}),
             "logo_src": logo,
             "dark_src": dark if dark != logo else "",
         })
@@ -86,17 +92,30 @@ LOGOS = os.path.join(ROOT, "site", "assets", "logos")
 
 
 def logos(orgs):
-    """One small logo per org, kept once downloaded (dark-theme copy when there is one)."""
+    """One small logo per org from its main squad, re-fetched when that squad's logo file changes."""
     os.makedirs(LOGOS, exist_ok=True)
+    seen_path = os.path.join(LOGOS, "sources.json")
+    try:
+        with open(seen_path, encoding="utf-8") as f:
+            seen = json.load(f)
+    except (OSError, ValueError):
+        seen = {}
     want = {}
     for o in orgs.values():
-        team = next((s for s in o["teams"] if s.get("logo_src")), None)
-        if not team:
+        # main squad: carries the org's own name, still active, earliest title
+        teams = [s for s in o["teams"] if s.get("logo_src")]
+        if not teams:
             continue
-        for kind, src in (("", team["logo_src"]), ("-dark", team.get("dark_src", ""))):
-            if src:
-                want[o["slug"] + kind] = src.replace("_", " ")
-    missing = {k: v for k, v in want.items() if not os.path.exists(os.path.join(LOGOS, k + ".png"))}
+        team = min(teams, key=lambda s: (bool(s.get("disbanded")), s["name"] != o["name"], len(s["name"])))
+        want[o["slug"]] = team["logo_src"].replace("_", " ")
+        if team.get("dark_src"):
+            want[o["slug"] + "-dark"] = team["dark_src"].replace("_", " ")
+        else:
+            old = os.path.join(LOGOS, o["slug"] + "-dark.png")
+            if os.path.exists(old):
+                os.remove(old)
+            seen.pop(o["slug"] + "-dark", None)
+    missing = {k: v for k, v in want.items() if seen.get(k) != v or not os.path.exists(os.path.join(LOGOS, k + ".png"))}
     urls = lp.image_urls(missing.values(), 128) if missing else {}
     for k, src in missing.items():
         url = urls.get(src) or urls.get(src[:1].upper() + src[1:])
@@ -104,15 +123,50 @@ def logos(orgs):
             continue
         try:
             lp.download(url, os.path.join(LOGOS, k + ".png"))
+            seen[k] = src
             log("logo", k)
         except Exception as e:  # a missing logo isn't worth failing the run
             log("no logo", k, e)
+    with open(seen_path, "w", encoding="utf-8", newline="\n") as f:
+        json.dump(seen, f, indent=1, sort_keys=True)
     for o in orgs.values():
         for kind, field in (("", "logo"), ("-dark", "logo_dark")):
             if os.path.exists(os.path.join(LOGOS, o["slug"] + kind + ".png")):
                 o[field] = "/assets/logos/{}{}.png".format(o["slug"], kind)
         if o.get("logo") and not o.get("logo_dark") and dark_logo(os.path.join(LOGOS, o["slug"] + ".png")):
             o["logo_plate"] = True  # a dark logo vanishes on the dark theme, give it a light plate
+        if o.get("logo"):
+            c = main_colour(os.path.join(LOGOS, o["slug"] + ".png"))
+            if c:
+                o["color"] = c
+
+
+def main_colour(path):
+    """The logo's strongest colour, used to tint the team across the site."""
+    import colorsys
+    from PIL import Image
+    try:
+        im = Image.open(path).convert("RGBA").resize((48, 48))
+    except OSError:
+        return ""
+    px = im.tobytes()
+    buckets = {}
+    for i in range(0, len(px), 4):
+        r, g, b, a = px[i:i + 4]
+        if a < 160:
+            continue
+        h, s, v = colorsys.rgb_to_hsv(r / 255, g / 255, b / 255)
+        if s < 0.35 or v < 0.3:
+            continue
+        k = int(h * 12) % 12
+        n, rs, gs, bs = buckets.get(k, (0, 0, 0, 0))
+        buckets[k] = (n + 1, rs + r, gs + g, bs + b)
+    if not buckets:
+        return ""
+    n, r, g, b = max(buckets.values())
+    if n < 20:
+        return ""
+    return "#{:02X}{:02X}{:02X}".format(r // n, g // n, b // n)
 
 
 def dark_logo(path):
@@ -371,10 +425,35 @@ def main():
             all_matches += [m for m in old_matches if m["game"] == t["id"]]
         log("  teams", len(found))
 
+    remap, joint_of = merges(squads, keys_by_game)
+    for s in squads:
+        if s["org"] in joint_of or s.get("joint_of") in joint_of:
+            child = s["org"] if s["org"] in joint_of else s["joint_of"]
+            s["joint"] = joint_of[child].get("tag") or joint_of[child]["name"]
+            s["joint_of"] = child
+    m = lambda s: remap.get(s, s) if s else s
+    for s in squads:
+        s["org"] = m(s["org"])
+    for k in keys_by_game.values():
+        for key in k:
+            k[key] = m(k[key])
+    for r in all_transfers + all_rows:
+        r["from_org"], r["to_org"] = m(r.get("from_org", "")), m(r.get("to_org", ""))
+    for x in all_matches:
+        for t in x["teams"]:
+            t["org"] = m(t.get("org", ""))
+
     orgs = {}
     for s in squads:
         o = orgs.setdefault(s["org"], {"slug": s["org"], "teams": []})
-        o["teams"].append({k: v for k, v in s.items() if k != "org"})
+        o["teams"].append({k: v for k, v in s.items() if k not in ("org", "family")})
+    for o in orgs.values():
+        o["teams"] = dedupe(o["teams"])
+    for child, info in joint_of.items():
+        owners = [x for x in info["owners"] if x in orgs]
+        for x in owners:
+            orgs[x].setdefault("joint", []).append({"name": info["name"], "tag": info.get("tag", ""),
+                                                   "with": [y for y in owners if y != x], "home": owners[0]})
     with open(os.path.join(os.path.dirname(__file__), "short.json"), encoding="utf-8") as f:
         short = json.load(f)
     order = [t["id"] for t in TITLES]
@@ -410,6 +489,70 @@ def main():
         stats(orgs, all_rows, today)
 
 
+def merges(squads, keys_by_game):
+    """Sister squads (Liquipedia's team tabs, groups.json) fold into one org; joint brands sit under their first owner."""
+    with open(os.path.join(os.path.dirname(__file__), "groups.json"), encoding="utf-8") as f:
+        groups = json.load(f)
+    parent = {}
+
+    def find(s):
+        while parent.get(s, s) != s:
+            s = parent[s]
+        return s
+
+    def join(a, b):
+        ra, rb = find(a), find(b)
+        if ra != rb:
+            parent[rb] = ra
+
+    for child, p in groups.get("merge", {}).items():
+        join(p, child)
+    for s in squads:
+        keys = keys_by_game.get(s["game"], {})
+        for fam in s.get("family", []):
+            other = keys.get(fam)
+            # only sister squads that carry the parent's name ("global-academy" under "global");
+            # collabs like "Orangutan x Elite" would chain unrelated orgs together
+            if other and other != s["org"] and (other.startswith(s["org"] + "-") or s["org"].startswith(other + "-")) \
+                    and "-x-" not in other and "-x-" not in s["org"]:
+                join(s["org"], other)
+    joint_of = {}
+    for child, info in groups.get("joint", {}).items():
+        names = [s["name"] for s in squads if s["org"] == child or s.get("joint_of") == child]
+        joint_of[child] = dict(info, name=min(names, key=len) if names else child)
+        join(info["owners"][0], child)
+    # the member playing the most titles names the group
+    titles = {}
+    for s in squads:
+        titles.setdefault(s["org"], set()).add(s["game"])
+    sets = {}
+    for slug in titles:
+        sets.setdefault(find(slug), []).append(slug)
+    remap = {}
+    for members in sets.values():
+        if len(members) < 2:
+            continue
+        owners = [o for c in joint_of.values() for o in c["owners"][:1]]
+        best = next((x for x in members if x in owners), None) or \
+            max(members, key=lambda x: (len(titles[x]), -len(x)))
+        for x in members:
+            if x != best:
+                remap[x] = best
+    return remap, joint_of
+
+
+def dedupe(teams):
+    """One squad per title and name: the live one with a roster beats an old page."""
+    keep = {}
+    for t in teams:
+        k = (t["game"], t.get("joint") or re.sub(r"[^a-z0-9]", "", t["name"].lower().replace("esports", "")))
+        old = keep.get(k)
+        score = (not t.get("disbanded"), len(t.get("roster", [])), bool(t.get("page")))
+        if old is None or score > old[0]:
+            keep[k] = (score, t)
+    return [t for _, t in keep.values()]
+
+
 def players(orgs, rows):
     """Everyone on an Indian roster now, with their moves from our transfer logs."""
     out = {}
@@ -437,26 +580,27 @@ def players(orgs, rows):
 
 
 def stats(orgs, rows, today):
-    """Numbers behind the charts."""
+    """Numbers behind the charts, kept per month so the page can filter by period."""
     months = []
     d = today.replace(day=1)
-    for _ in range(12):
+    for _ in range(24):
         months.append(d.strftime("%Y-%m"))
         d = (d - dt.timedelta(days=1)).replace(day=1)
     months.reverse()
-    by_month = {m: {} for m in months}
+    first = months[0]
+    by_month = {mo: {} for mo in months}
     flow = {}
-    half = (today - dt.timedelta(days=182)).isoformat()
     for r in rows:
-        m = r["date"][:7]
-        if m in by_month:
-            by_month[m][r["game"]] = by_month[m].get(r["game"], 0) + len(r["players"])
-        if r["date"] >= half:
-            for side, kind in (("to_org", "in"), ("from_org", "out")):
-                if r[side] and r[side] != r[("from_org" if side == "to_org" else "to_org")]:
-                    f = flow.setdefault(r[side], {"in": 0, "out": 0})
-                    f[kind] += len(r["players"])
-    year = (today - dt.timedelta(days=365)).isoformat()
+        mo = r["date"][:7]
+        if mo < first:
+            continue
+        if mo in by_month:
+            by_month[mo][r["game"]] = by_month[mo].get(r["game"], 0) + len(r["players"])
+        for side, idx in (("to_org", 0), ("from_org", 1)):
+            other = r["from_org"] if side == "to_org" else r["to_org"]
+            if r[side] and r[side] != other:
+                cell = flow.setdefault(r[side], {}).setdefault(r["game"], {}).setdefault(mo, [0, 0])
+                cell[idx] += len(r["players"])
     prize, podiums = {}, {}
     for o in orgs.values():
         for s in o["teams"]:
@@ -464,15 +608,17 @@ def stats(orgs, rows, today):
                 continue
             doc = deep.load(os.path.join(deep.TEAMDIR, deep.fid(s["game"], s["page"]) + ".json"), {})
             for res in doc.get("results", []):
-                if res["date"] < year:
+                mo = res["date"][:7]
+                if mo < first:
                     continue
                 usd = re.sub(r"[^0-9.]", "", res.get("prize", "").split("₹")[0])
                 if usd:
-                    prize.setdefault(o["slug"], {}).setdefault(s["game"], 0)
-                    prize[o["slug"]][s["game"]] += float(usd)
+                    g = prize.setdefault(o["slug"], {}).setdefault(s["game"], {})
+                    g[mo] = round(g.get(mo, 0) + float(usd), 2)
                 place = re.match(r"(\d+)", res.get("place", ""))
                 if place and int(place.group(1)) <= 3:
-                    podiums[o["slug"]] = podiums.get(o["slug"], 0) + 1
+                    g = podiums.setdefault(o["slug"], {}).setdefault(s["game"], {})
+                    g[mo] = g.get(mo, 0) + 1
     save("stats.json", {"months": months, "moves_by_month": by_month, "flow": flow,
                         "prize": prize, "podiums": podiums})
 

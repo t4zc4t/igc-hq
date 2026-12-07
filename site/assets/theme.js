@@ -2,8 +2,8 @@
 (function () {
   const KEY = 'igc-theme';
   const THEMES = [
-    { id: 'dark', name: 'Dark', color: '#0F1012' },
-    { id: 'light', name: 'Light', color: '#F2F3F5' },
+    { id: 'dark', name: 'Dark', color: '#15132B' },
+    { id: 'light', name: 'Light', color: '#F3F1FA' },
   ];
   let saved = null;
   try { saved = localStorage.getItem(KEY); } catch (e) { /* storage blocked */ }

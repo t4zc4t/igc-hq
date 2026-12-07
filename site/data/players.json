@@ -1604,7 +1604,7 @@
     "NoNx Esports",
     "nonx",
     "Revenant Xspark",
-    "revenant-xspark",
+    "revenant",
     "Analyst"
    ],
    [
@@ -2476,7 +2476,7 @@
     "Wyld Fangs",
     "wyld-fangs",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     "Coach"
    ]
   ],
@@ -2628,7 +2628,7 @@
    [
     "2025-11-23",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     "",
     "",
     ""
@@ -2638,7 +2638,7 @@
     "Wyld Fangs",
     "wyld-fangs",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ],
    [
@@ -2908,7 +2908,7 @@
    [
     "2025-10-23",
     "rntx",
-    "revenant-xspark",
+    "",
     "victores sumus",
     "victores-sumus",
     ""
@@ -2918,7 +2918,7 @@
     "Vasista Esports",
     "vasista",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ],
    [
@@ -3204,7 +3204,7 @@
    [
     "2025-11-23",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     "Wyld Fangs",
     "wyld-fangs",
     ""
@@ -3214,7 +3214,7 @@
     "",
     "",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ],
    [
@@ -3277,7 +3277,7 @@
  {
   "game": "bgmi",
   "id": "GyroGOD",
-  "joined": "2026-09-14",
+  "joined": "2026-11-02",
   "moves": [
    [
     "2026-09-14",
@@ -3304,9 +3304,9 @@
     ""
    ]
   ],
-  "org": "4ends",
+  "org": "mysterious-4",
   "role": "",
-  "team": "4Ends Esports"
+  "team": "MYSTERIOUS 4"
  },
  {
   "game": "bgmi",
@@ -3370,7 +3370,7 @@
     "",
     "",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     "Content Creator"
    ]
   ],
@@ -4062,7 +4062,7 @@
    [
     "2026-04-02",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     "",
     "",
     ""
@@ -4072,7 +4072,7 @@
     "",
     "",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ],
    [
@@ -4146,7 +4146,7 @@
    [
     "2025-04-11",
     "revenant xspark",
-    "revenant-xspark",
+    "revenant",
     "",
     "",
     ""
@@ -5409,7 +5409,7 @@
     "",
     "",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     "Content Creator"
    ],
    [
@@ -5795,7 +5795,7 @@
     "",
     "",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     "Content Creator"
    ],
    [
@@ -5855,7 +5855,7 @@
     "",
     "",
     "Revenant Xspark",
-    "revenant-xspark",
+    "revenant",
     ""
    ],
    [
@@ -5869,7 +5869,7 @@
    [
     "2025-08-15",
     "rntx",
-    "revenant-xspark",
+    "",
     "",
     "",
     ""
@@ -5879,11 +5879,11 @@
     "gods reign",
     "gods-reign",
     "rntx",
-    "revenant-xspark",
+    "",
     ""
    ]
   ],
-  "org": "revenant-xspark",
+  "org": "revenant",
   "role": "",
   "team": "Revenant XSpark"
  },
@@ -6311,7 +6311,7 @@
    [
     "2025-08-15",
     "rntx",
-    "revenant-xspark",
+    "",
     "",
     "",
     ""
@@ -6463,11 +6463,11 @@
     "",
     "",
     "Revenant Xspark",
-    "revenant-xspark",
+    "revenant",
     ""
    ]
   ],
-  "org": "revenant-xspark",
+  "org": "revenant",
   "role": "",
   "team": "Revenant XSpark"
  },
@@ -6615,7 +6615,7 @@
     "",
     "",
     "rntx",
-    "revenant-xspark",
+    "",
     ""
    ],
    [
@@ -6627,9 +6627,9 @@
     ""
    ]
   ],
-  "org": "revenant-xspark",
+  "org": "revenant",
   "role": "",
-  "team": "RNTX"
+  "team": "Revenant XSpark"
  },
  {
   "game": "bgmi",
@@ -6915,7 +6915,7 @@
    [
     "2026-10-24",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     "",
     "",
     ""
@@ -6925,7 +6925,7 @@
     "",
     "",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ],
    [
@@ -7081,7 +7081,7 @@
    [
     "2026-04-02",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     "",
     "",
     ""
@@ -7091,7 +7091,7 @@
     "",
     "",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ],
    [
@@ -7306,7 +7306,7 @@
  {
   "game": "bgmi",
   "id": "Rapido",
-  "joined": "2026-04-19",
+  "joined": "2026-11-02",
   "moves": [
    [
     "2026-04-19",
@@ -7341,9 +7341,9 @@
     ""
    ]
   ],
-  "org": "4tr",
+  "org": "mysterious-4",
   "role": "",
-  "team": "4TR Official"
+  "team": "MYSTERIOUS 4"
  },
  {
   "game": "bgmi",
@@ -7671,7 +7671,7 @@
    [
     "2025-08-15",
     "rntx",
-    "revenant-xspark",
+    "",
     "",
     "",
     ""
@@ -7681,7 +7681,7 @@
     "",
     "",
     "revenant xspark",
-    "revenant-xspark",
+    "revenant",
     ""
    ],
    [
@@ -7897,7 +7897,7 @@
    [
     "2025-09-17",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     "Wyld Fangs",
     "wyld-fangs",
     ""
@@ -7907,7 +7907,7 @@
     "Wyld Fangs",
     "wyld-fangs",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ]
   ],
@@ -7923,7 +7923,7 @@
    [
     "2026-04-25",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     "",
     "",
     ""
@@ -8067,7 +8067,7 @@
    [
     "2025-08-15",
     "rntx",
-    "revenant-xspark",
+    "",
     "",
     "",
     ""
@@ -8493,7 +8493,7 @@
     "Wyld Fangs",
     "wyld-fangs",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ]
   ],
@@ -8601,7 +8601,7 @@
     "",
     "",
     "rntx",
-    "revenant-xspark",
+    "",
     ""
    ],
    [
@@ -8639,15 +8639,15 @@
    [
     "2025-08-15",
     "rntx",
-    "revenant-xspark",
+    "",
     "",
     "",
     ""
    ]
   ],
-  "org": "revenant-xspark",
+  "org": "revenant",
   "role": "",
-  "team": "RNTX"
+  "team": "Revenant XSpark"
  },
  {
   "game": "bgmi",
@@ -9427,20 +9427,20 @@
  {
   "game": "bgmi",
   "id": "Spero",
-  "joined": "2025-04-17",
+  "joined": "",
   "moves": [
    [
     "2025-04-17",
     "",
     "",
     "rntx",
-    "revenant-xspark",
+    "",
     "Content Creator"
    ]
   ],
-  "org": "revenant-xspark",
-  "role": "Content Creator",
-  "team": "RNTX"
+  "org": "",
+  "role": "",
+  "team": ""
  },
  {
   "game": "bgmi",
@@ -9534,7 +9534,7 @@
    [
     "2025-07-21",
     "rntx",
-    "revenant-xspark",
+    "",
     "carpe diem",
     "carpe-diem",
     ""
@@ -9544,13 +9544,13 @@
     "",
     "",
     "rntx",
-    "revenant-xspark",
+    "",
     ""
    ],
    [
     "2025-05-07",
     "rntx",
-    "revenant-xspark",
+    "",
     "",
     "",
     ""
@@ -9790,7 +9790,7 @@
    [
     "2026-10-24",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     "",
     "",
     ""
@@ -9800,7 +9800,7 @@
     "",
     "",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ]
   ],
@@ -10258,11 +10258,11 @@
     "Wyld Fangs",
     "wyld-fangs",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ]
   ],
-  "org": "revenant-xspark",
+  "org": "revenant",
   "role": "",
   "team": "Revenant XSpark"
  },
@@ -11885,9 +11885,9 @@
    [
     "2026-02-12",
     "Revenant Xspark",
-    "revenant-xspark",
+    "revenant",
     "Revenant Xspark",
-    "revenant-xspark",
+    "revenant",
     "Inactive"
    ],
    [
@@ -11895,11 +11895,11 @@
     "Coco Loco",
     "",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ]
   ],
-  "org": "revenant-xspark",
+  "org": "revenant",
   "role": "Inactive",
   "team": "Revenant XSpark"
  },
@@ -11949,11 +11949,11 @@
     "Coco Loco",
     "",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ]
   ],
-  "org": "revenant-xspark",
+  "org": "revenant",
   "role": "",
   "team": "Revenant XSpark"
  },
@@ -11967,11 +11967,11 @@
     "",
     "",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     "Coach"
    ]
   ],
-  "org": "revenant-xspark",
+  "org": "revenant",
   "role": "Coach",
   "team": "Revenant XSpark"
  },
@@ -12105,7 +12105,7 @@
     "",
     "",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ],
    [
@@ -12125,7 +12125,7 @@
     ""
    ]
   ],
-  "org": "revenant-xspark",
+  "org": "revenant",
   "role": "",
   "team": "Revenant XSpark"
  },
@@ -12139,13 +12139,13 @@
     "",
     "",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ],
    [
     "2026-02-12",
     "Revenant Xspark",
-    "revenant-xspark",
+    "revenant",
     "",
     "",
     ""
@@ -12155,11 +12155,11 @@
     "Coco Loco",
     "",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ]
   ],
-  "org": "revenant-xspark",
+  "org": "revenant",
   "role": "",
   "team": "Revenant XSpark"
  },
@@ -12241,7 +12241,7 @@
    [
     "2025-06-05",
     "S8UL Esports",
-    "s8ul",
+    "",
     "XLR8",
     "xlr8",
     "Coach"
@@ -12565,7 +12565,7 @@
    [
     "2025-06-05",
     "S8UL Esports",
-    "s8ul",
+    "",
     "XLR8",
     "xlr8",
     ""
@@ -12575,7 +12575,7 @@
     "",
     "",
     "S8UL Esports",
-    "s8ul",
+    "",
     ""
    ],
    [
@@ -12671,7 +12671,7 @@
     "",
     "",
     "S8UL Esports",
-    "s8ul",
+    "",
     ""
    ]
   ],
@@ -12700,20 +12700,20 @@
  {
   "game": "codm",
   "id": "Learn",
-  "joined": "2025-07-14",
+  "joined": "",
   "moves": [
    [
     "2025-07-14",
     "GodLike",
-    "godlike",
+    "",
     "GodLike",
-    "godlike",
+    "",
     "Coach"
    ]
   ],
-  "org": "godlike",
-  "role": "Coach",
-  "team": "GodLike Esports"
+  "org": "",
+  "role": "",
+  "team": ""
  },
  {
   "game": "codm",
@@ -12877,9 +12877,9 @@
    [
     "2025-02-28",
     "godlike",
-    "godlike",
+    "",
     "S8UL Esports",
-    "s8ul",
+    "",
     ""
    ]
   ],
@@ -13211,7 +13211,7 @@
     "",
     "",
     "S8UL Esports",
-    "s8ul",
+    "",
     ""
    ],
    [
@@ -13326,20 +13326,20 @@
  {
   "game": "codm",
   "id": "Tanishka",
-  "joined": "2025-02-28",
+  "joined": "",
   "moves": [
    [
     "2025-02-28",
     "",
     "",
     "S8UL Esports",
-    "s8ul",
+    "",
     "Manager"
    ]
   ],
-  "org": "s8ul",
-  "role": "Manager",
-  "team": "S8UL"
+  "org": "",
+  "role": "",
+  "team": ""
  },
  {
   "game": "codm",
@@ -13375,9 +13375,9 @@
    [
     "2025-02-28",
     "godlike",
-    "godlike",
+    "",
     "S8UL Esports",
-    "s8ul",
+    "",
     ""
    ]
   ],
@@ -14362,7 +14362,7 @@
    [
     "2026-01-19",
     "S8UL Elite",
-    "s8ul-elite",
+    "s8ul",
     "",
     "",
     ""
@@ -14372,7 +14372,7 @@
     "team elite",
     "elite",
     "S8UL Elite",
-    "s8ul-elite",
+    "s8ul",
     ""
    ]
   ],
@@ -14440,7 +14440,7 @@
    [
     "2026-05-02",
     "K9 Esports (Indian Team)",
-    "k9-indian",
+    "k9",
     "",
     "",
     ""
@@ -14450,7 +14450,7 @@
     "assassins army",
     "",
     "k9 esports (indian team)",
-    "k9-indian",
+    "k9",
     ""
    ],
    [
@@ -14590,7 +14590,7 @@
     "Team Elite",
     "elite",
     "Orangutan Elite",
-    "orangutan-elite",
+    "orangutan",
     ""
    ],
    [
@@ -14782,7 +14782,7 @@
     "Cruel Esports (Indian Team)",
     "",
     "4 ENDS",
-    "4ends",
+    "4-ends",
     ""
    ],
    [
@@ -14794,7 +14794,7 @@
     ""
    ]
   ],
-  "org": "4ends",
+  "org": "4-ends",
   "role": "",
   "team": "4 ENDS"
  },
@@ -14894,11 +14894,11 @@
     "FX Elite",
     "",
     "4 ENDS",
-    "4ends",
+    "4-ends",
     ""
    ]
   ],
-  "org": "4ends",
+  "org": "4-ends",
   "role": "",
   "team": "4 ENDS"
  },
@@ -14910,7 +14910,7 @@
    [
     "2026-10-30",
     "TSG Pros",
-    "tsg-pros",
+    "tsg-army",
     "GodLike Esports",
     "godlike",
     ""
@@ -14920,7 +14920,7 @@
     "",
     "",
     "tsg pros",
-    "tsg-pros",
+    "tsg-army",
     ""
    ],
    [
@@ -14992,7 +14992,7 @@
    [
     "2026-01-19",
     "S8UL Elite",
-    "s8ul-elite",
+    "s8ul",
     "",
     "",
     ""
@@ -15002,7 +15002,7 @@
     "team elite",
     "elite",
     "S8UL Elite",
-    "s8ul-elite",
+    "s8ul",
     ""
    ]
   ],
@@ -15046,7 +15046,7 @@
     "Head Hunters",
     "head-hunters",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ],
    [
@@ -15106,11 +15106,11 @@
     "Cruel Esports (Indian Team)",
     "",
     "4 ENDS",
-    "4ends",
+    "4-ends",
     ""
    ]
   ],
-  "org": "4ends",
+  "org": "4-ends",
   "role": "",
   "team": "4 ENDS"
  },
@@ -15238,11 +15238,11 @@
     "FX Elite",
     "",
     "4 ENDS",
-    "4ends",
+    "4-ends",
     ""
    ]
   ],
-  "org": "4ends",
+  "org": "4-ends",
   "role": "",
   "team": "4 ENDS"
  },
@@ -15282,7 +15282,7 @@
     "",
     "",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ],
    [
@@ -15314,7 +15314,7 @@
     "NG Pros",
     "ng-pros",
     "Total Gaming",
-    "total",
+    "",
     ""
    ],
    [
@@ -15326,7 +15326,7 @@
     ""
    ]
   ],
-  "org": "revenant-xspark",
+  "org": "revenant",
   "role": "",
   "team": "Revenant XSpark"
  },
@@ -15392,11 +15392,11 @@
     "Cruel Esports (Indian Team)",
     "",
     "4 ENDS",
-    "4ends",
+    "4-ends",
     ""
    ]
   ],
-  "org": "4ends",
+  "org": "4-ends",
   "role": "",
   "team": "4 ENDS"
  },
@@ -15454,13 +15454,13 @@
     "Head Hunters",
     "head-hunters",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ],
    [
     "2026-02-02",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     "Head Hunters",
     "head-hunters",
     ""
@@ -15470,7 +15470,7 @@
     "team hind",
     "hind",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ]
   ],
@@ -15486,7 +15486,7 @@
    [
     "2026-10-30",
     "TSG Pros",
-    "tsg-pros",
+    "tsg-army",
     "GodLike Esports",
     "godlike",
     ""
@@ -15496,7 +15496,7 @@
     "Retired Pros",
     "",
     "tsg pros",
-    "tsg-pros",
+    "tsg-army",
     ""
    ]
   ],
@@ -15618,11 +15618,11 @@
     "",
     "",
     "4 ENDS",
-    "4ends",
+    "4-ends",
     "Coach"
    ]
   ],
-  "org": "4ends",
+  "org": "4-ends",
   "role": "Coach",
   "team": "4 ENDS"
  },
@@ -15636,7 +15636,7 @@
     "Team Elite",
     "elite",
     "Orangutan Elite",
-    "orangutan-elite",
+    "orangutan",
     ""
    ],
    [
@@ -15672,7 +15672,7 @@
     ""
    ]
   ],
-  "org": "orangutan-elite",
+  "org": "orangutan",
   "role": "",
   "team": "Orangutan Elite"
  },
@@ -15704,11 +15704,11 @@
     "FX Elite",
     "",
     "4 ENDS",
-    "4ends",
+    "4-ends",
     ""
    ]
   ],
-  "org": "4ends",
+  "org": "4-ends",
   "role": "",
   "team": "4 ENDS"
  },
@@ -15722,7 +15722,7 @@
     "assassins army",
     "",
     "k9 esports (indian team)",
-    "k9-indian",
+    "k9",
     ""
    ],
    [
@@ -15734,7 +15734,7 @@
     ""
    ]
   ],
-  "org": "k9-indian",
+  "org": "k9",
   "role": "",
   "team": "K9 Esports (Indian Team)"
  },
@@ -15764,7 +15764,7 @@
     "the mafia's",
     "the-mafias",
     "total gaming",
-    "total",
+    "",
     ""
    ]
   ],
@@ -16056,7 +16056,7 @@
    [
     "2025-08-22",
     "Total Gaming",
-    "total",
+    "",
     "",
     "",
     ""
@@ -16066,7 +16066,7 @@
     "",
     "",
     "Total Gaming",
-    "total",
+    "",
     ""
    ]
   ],
@@ -16111,20 +16111,20 @@
  {
   "game": "freefire",
   "id": "FozyAjay",
-  "joined": "2025-03-06",
+  "joined": "",
   "moves": [
    [
     "2025-03-06",
     "the mafia's",
     "the-mafias",
     "total gaming",
-    "total",
+    "",
     ""
    ]
   ],
-  "org": "total",
+  "org": "",
   "role": "",
-  "team": "Total Gaming"
+  "team": ""
  },
  {
   "game": "freefire",
@@ -16190,11 +16190,11 @@
     "",
     "",
     "4 ENDS",
-    "4ends",
+    "4-ends",
     "Manager"
    ]
   ],
-  "org": "4ends",
+  "org": "4-ends",
   "role": "Manager",
   "team": "4 ENDS"
  },
@@ -16292,7 +16292,7 @@
    [
     "2026-05-20",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     "NG Pros",
     "ng-pros",
     ""
@@ -16302,7 +16302,7 @@
     "Olympians (Indian team)",
     "olympians-indian",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ],
    [
@@ -16486,7 +16486,7 @@
    [
     "2026-01-19",
     "S8UL Elite",
-    "s8ul-elite",
+    "s8ul",
     "",
     "",
     ""
@@ -16496,7 +16496,7 @@
     "team elite",
     "elite",
     "S8UL Elite",
-    "s8ul-elite",
+    "s8ul",
     ""
    ]
   ],
@@ -16598,7 +16598,7 @@
    [
     "2026-05-02",
     "K9 Esports (Indian Team)",
-    "k9-indian",
+    "k9",
     "",
     "",
     ""
@@ -16608,7 +16608,7 @@
     "assassins army",
     "",
     "k9 esports (indian team)",
-    "k9-indian",
+    "k9",
     ""
    ],
    [
@@ -16670,11 +16670,11 @@
     "Team Evolution",
     "",
     "Orangutan x Elite",
-    "orangutan-x-elite",
+    "orangutan",
     "Coach"
    ]
   ],
-  "org": "orangutan-x-elite",
+  "org": "orangutan",
   "role": "Coach",
   "team": "Orangutan x Elite"
  },
@@ -16728,7 +16728,7 @@
    [
     "2025-06-08",
     "Total Gaming",
-    "total",
+    "",
     "",
     "",
     ""
@@ -16738,7 +16738,7 @@
     "the mafia's",
     "the-mafias",
     "total gaming",
-    "total",
+    "",
     ""
    ]
   ],
@@ -16972,7 +16972,7 @@
     "Team Elite",
     "elite",
     "Orangutan Elite",
-    "orangutan-elite",
+    "orangutan",
     ""
    ],
    [
@@ -17008,7 +17008,7 @@
     ""
    ]
   ],
-  "org": "orangutan-elite",
+  "org": "orangutan",
   "role": "",
   "team": "Orangutan Elite"
  },
@@ -17106,7 +17106,7 @@
    [
     "2026-02-02",
     "Revenant Xspark",
-    "revenant-xspark",
+    "revenant",
     "Team Hind",
     "hind",
     ""
@@ -17116,7 +17116,7 @@
     "team hind",
     "hind",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ]
   ],
@@ -17720,7 +17720,7 @@
    [
     "2026-02-02",
     "Revenant Xspark",
-    "revenant-xspark",
+    "revenant",
     "Team Hind",
     "hind",
     ""
@@ -17730,7 +17730,7 @@
     "team hind",
     "hind",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ]
   ],
@@ -17808,31 +17808,31 @@
     "",
     "",
     "4 ENDS",
-    "4ends",
+    "4-ends",
     "Analyst"
    ]
   ],
-  "org": "4ends",
+  "org": "4-ends",
   "role": "Analyst",
   "team": "4 ENDS"
  },
  {
   "game": "freefire",
   "id": "Mafia",
-  "joined": "2025-03-06",
+  "joined": "",
   "moves": [
    [
     "2025-03-06",
     "the mafia's",
     "the-mafias",
     "total gaming",
-    "total",
+    "",
     ""
    ]
   ],
-  "org": "total",
+  "org": "",
   "role": "",
-  "team": "Total Gaming"
+  "team": ""
  },
  {
   "game": "freefire",
@@ -17852,7 +17852,7 @@
     "the mafia's",
     "the-mafias",
     "total gaming",
-    "total",
+    "",
     ""
    ]
   ],
@@ -18230,11 +18230,11 @@
     "team elite",
     "elite",
     "S8UL Elite",
-    "s8ul-elite",
+    "s8ul",
     ""
    ]
   ],
-  "org": "s8ul-elite",
+  "org": "s8ul",
   "role": "",
   "team": "S8UL Elite"
  },
@@ -18444,11 +18444,11 @@
     "",
     "",
     "Clutza Meliora",
-    "clutza-meliora",
+    "clutza",
     ""
    ]
   ],
-  "org": "clutza-meliora",
+  "org": "clutza",
   "role": "",
   "team": "Clutza Meliora"
  },
@@ -18578,7 +18578,7 @@
     "Team Elite",
     "elite",
     "Orangutan Elite",
-    "orangutan-elite",
+    "orangutan",
     ""
    ],
    [
@@ -18586,19 +18586,19 @@
     "team elite",
     "elite",
     "S8UL Elite",
-    "s8ul-elite",
+    "s8ul",
     ""
    ],
    [
     "2025-10-10",
     "Orangutan Elite",
-    "orangutan-elite",
+    "orangutan",
     "",
     "",
     ""
    ]
   ],
-  "org": "orangutan-elite",
+  "org": "orangutan",
   "role": "",
   "team": "Orangutan Elite"
  },
@@ -18766,11 +18766,11 @@
     "Cruel Esports (Indian Team)",
     "",
     "4 ENDS",
-    "4ends",
+    "4-ends",
     ""
    ]
   ],
-  "org": "4ends",
+  "org": "4-ends",
   "role": "",
   "team": "4 ENDS"
  },
@@ -19082,11 +19082,11 @@
     "FX Elite",
     "",
     "4 ENDS",
-    "4ends",
+    "4-ends",
     ""
    ]
   ],
-  "org": "4ends",
+  "org": "4-ends",
   "role": "",
   "team": "4 ENDS"
  },
@@ -19426,7 +19426,7 @@
    [
     "2026-05-03",
     "S8UL Elite",
-    "s8ul-elite",
+    "s8ul",
     "",
     "",
     ""
@@ -19436,7 +19436,7 @@
     "Reckoning Esports",
     "reckoning",
     "S8UL Elite",
-    "s8ul-elite",
+    "s8ul",
     ""
    ],
    [
@@ -19462,7 +19462,7 @@
     "Head Hunters",
     "head-hunters",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ],
    [
@@ -19492,7 +19492,7 @@
    [
     "2025-08-22",
     "Total Gaming",
-    "total",
+    "",
     "",
     "",
     ""
@@ -19502,11 +19502,11 @@
     "",
     "",
     "Total Gaming",
-    "total",
+    "",
     ""
    ]
   ],
-  "org": "revenant-xspark",
+  "org": "revenant",
   "role": "",
   "team": "Revenant XSpark"
  },
@@ -19724,7 +19724,7 @@
    [
     "2026-02-02",
     "Revenant Xspark",
-    "revenant-xspark",
+    "revenant",
     "Team Hind",
     "hind",
     ""
@@ -19734,7 +19734,7 @@
     "team hind",
     "hind",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ]
   ],
@@ -19846,7 +19846,7 @@
     "Retired Pros",
     "",
     "tsg pros",
-    "tsg-pros",
+    "tsg-army",
     ""
    ]
   ],
@@ -20116,7 +20116,7 @@
     "",
     "",
     "Total Gaming",
-    "total",
+    "",
     ""
    ],
    [
@@ -20510,11 +20510,11 @@
     "",
     "",
     "Clutza Meliora",
-    "clutza-meliora",
+    "clutza",
     ""
    ]
   ],
-  "org": "clutza-meliora",
+  "org": "clutza",
   "role": "",
   "team": "Clutza Meliora"
  },
@@ -20528,7 +20528,7 @@
     "Reckoning Esports",
     "reckoning",
     "S8UL Elite",
-    "s8ul-elite",
+    "s8ul",
     ""
    ],
    [
@@ -20540,7 +20540,7 @@
     ""
    ]
   ],
-  "org": "s8ul-elite",
+  "org": "s8ul",
   "role": "",
   "team": "S8UL Elite"
  },
@@ -20578,7 +20578,7 @@
    [
     "2026-10-30",
     "TSG Pros",
-    "tsg-pros",
+    "tsg-army",
     "GodLike Esports",
     "godlike",
     ""
@@ -20588,7 +20588,7 @@
     "Retired Pros",
     "",
     "tsg pros",
-    "tsg-pros",
+    "tsg-army",
     ""
    ],
    [
@@ -20658,7 +20658,7 @@
     "Team Elite",
     "elite",
     "Orangutan Elite",
-    "orangutan-elite",
+    "orangutan",
     ""
    ],
    [
@@ -20694,7 +20694,7 @@
     ""
    ]
   ],
-  "org": "orangutan-elite",
+  "org": "orangutan",
   "role": "",
   "team": "Orangutan Elite"
  },
@@ -20820,7 +20820,7 @@
    [
     "2026-10-30",
     "TSG Pros",
-    "tsg-pros",
+    "tsg-army",
     "GodLike Esports",
     "godlike",
     ""
@@ -20830,7 +20830,7 @@
     "Retired Pros",
     "",
     "tsg pros",
-    "tsg-pros",
+    "tsg-army",
     ""
    ],
    [
@@ -20908,11 +20908,11 @@
     "FX Elite",
     "",
     "4 ENDS",
-    "4ends",
+    "4-ends",
     ""
    ]
   ],
-  "org": "4ends",
+  "org": "4-ends",
   "role": "",
   "team": "4 ENDS"
  },
@@ -21262,11 +21262,11 @@
     "Cruel Esports (Indian Team)",
     "",
     "4 ENDS",
-    "4ends",
+    "4-ends",
     ""
    ]
   ],
-  "org": "4ends",
+  "org": "4-ends",
   "role": "",
   "team": "4 ENDS"
  },
@@ -21306,7 +21306,7 @@
     "Head Hunters",
     "head-hunters",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ],
    [
@@ -21358,7 +21358,7 @@
     ""
    ]
   ],
-  "org": "revenant-xspark",
+  "org": "revenant",
   "role": "",
   "team": "Revenant XSpark"
  },
@@ -21440,7 +21440,7 @@
    [
     "2026-05-24",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     "",
     "",
     ""
@@ -21450,7 +21450,7 @@
     "Head Hunters",
     "head-hunters",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     "Coach"
    ],
    [
@@ -21622,7 +21622,7 @@
    [
     "2026-02-02",
     "Revenant Xspark",
-    "revenant-xspark",
+    "revenant",
     "Team Hind",
     "hind",
     ""
@@ -21632,7 +21632,7 @@
     "team hind",
     "hind",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ]
   ],
@@ -21650,13 +21650,13 @@
     "",
     "",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ],
    [
     "2026-05-24",
     "S8UL Elite",
-    "s8ul-elite",
+    "s8ul",
     "Total Gaming eSports",
     "total",
     ""
@@ -21666,7 +21666,7 @@
     "Reckoning Esports",
     "reckoning",
     "S8UL Elite",
-    "s8ul-elite",
+    "s8ul",
     ""
    ],
    [
@@ -21678,7 +21678,7 @@
     ""
    ]
   ],
-  "org": "revenant-xspark",
+  "org": "revenant",
   "role": "",
   "team": "Revenant XSpark"
  },
@@ -21700,7 +21700,7 @@
     "Head Hunters",
     "head-hunters",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ],
    [
@@ -21740,7 +21740,7 @@
    [
     "2026-08-25",
     "K9 Esports (Indian Team)",
-    "k9-indian",
+    "k9",
     "Nebula Esports",
     "nebula",
     "Analyst"
@@ -21750,7 +21750,7 @@
     "Genesis Esports (Indian Team)",
     "",
     "K9 Esports (Indian Team)",
-    "k9-indian",
+    "k9",
     "Analyst"
    ]
   ],
@@ -22032,11 +22032,11 @@
     "assassins army",
     "",
     "k9 esports (indian team)",
-    "k9-indian",
+    "k9",
     ""
    ]
   ],
-  "org": "k9-indian",
+  "org": "k9",
   "role": "",
   "team": "K9 Esports (Indian Team)"
  },
@@ -22074,7 +22074,7 @@
    [
     "2026-05-02",
     "K9 Esports (Indian Team)",
-    "k9-indian",
+    "k9",
     "",
     "",
     ""
@@ -22084,7 +22084,7 @@
     "assassins army",
     "",
     "k9 esports (indian team)",
-    "k9-indian",
+    "k9",
     ""
    ]
   ],
@@ -22126,7 +22126,7 @@
    [
     "2026-03-20",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     "Victores Sumus",
     "victores-sumus",
     ""
@@ -22136,7 +22136,7 @@
     "",
     "",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ]
   ],
@@ -22198,11 +22198,11 @@
     "Evil",
     "",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ]
   ],
-  "org": "revenant-xspark",
+  "org": "revenant",
   "role": "",
   "team": "Revenant XSpark"
  },
@@ -22358,7 +22358,7 @@
     "GodLike Esports",
     "godlike",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ],
    [
@@ -22378,7 +22378,7 @@
     ""
    ]
   ],
-  "org": "revenant-xspark",
+  "org": "revenant",
   "role": "",
   "team": "Revenant XSpark"
  },
@@ -22656,7 +22656,7 @@
     "True Rippers Esports",
     "true-rippers",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ],
    [
@@ -22668,7 +22668,7 @@
     ""
    ]
   ],
-  "org": "revenant-xspark",
+  "org": "revenant",
   "role": "",
   "team": "Revenant XSpark"
  },
@@ -23067,7 +23067,7 @@
    [
     "2026-11-23",
     "Revenant Xspark",
-    "revenant-xspark",
+    "revenant",
     "Team Apex Gaming",
     "apex",
     ""
@@ -23087,11 +23087,11 @@
     "",
     "",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ]
   ],
-  "org": "revenant-xspark",
+  "org": "revenant",
   "role": "",
   "team": "Revenant XSpark"
  },
@@ -23105,7 +23105,7 @@
     "True Rippers Esports",
     "true-rippers",
     "Revenant Xspark",
-    "revenant-xspark",
+    "revenant",
     ""
    ],
    [
@@ -23125,7 +23125,7 @@
     ""
    ]
   ],
-  "org": "revenant-xspark",
+  "org": "revenant",
   "role": "",
   "team": "Revenant XSpark"
  },
@@ -23157,7 +23157,7 @@
     "True Rippers Esports",
     "true-rippers",
     "Revenant Xspark",
-    "revenant-xspark",
+    "revenant",
     ""
    ],
    [
@@ -23177,7 +23177,7 @@
     ""
    ]
   ],
-  "org": "revenant-xspark",
+  "org": "revenant",
   "role": "",
   "team": "Revenant XSpark"
  },
@@ -23313,7 +23313,7 @@
    [
     "2026-11-26",
     "Revenant Xspark",
-    "revenant-xspark",
+    "revenant",
     "Shadow Esports (Indian team)",
     "shadow-indian",
     ""
@@ -23321,9 +23321,9 @@
    [
     "2026-09-22",
     "Revenant Xspark",
-    "revenant-xspark",
+    "revenant",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     "inactive"
    ],
    [
@@ -23331,7 +23331,7 @@
     "",
     "",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ]
   ],
@@ -23619,7 +23619,7 @@
    [
     "2026-03-27",
     "Revenant Xspark",
-    "revenant-xspark",
+    "revenant",
     "Crux Requiem",
     "",
     ""
@@ -23629,7 +23629,7 @@
     "",
     "",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ]
   ],
@@ -23813,11 +23813,11 @@
     "",
     "",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ]
   ],
-  "org": "revenant-xspark",
+  "org": "revenant",
   "role": "",
   "team": "Revenant XSpark"
  },
@@ -24003,7 +24003,7 @@
    [
     "2026-11-23",
     "Revenant Xspark",
-    "revenant-xspark",
+    "revenant",
     "Team Apex Gaming",
     "apex",
     ""
@@ -24013,7 +24013,7 @@
     "Trained to Kill",
     "",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ]
   ],
@@ -24706,11 +24706,11 @@
     "S8UL Esports",
     "s8ul",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ]
   ],
-  "org": "revenant-xspark",
+  "org": "revenant",
   "role": "",
   "team": "Revenant XSpark"
  },
@@ -24848,7 +24848,7 @@
    [
     "2026-02-24",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     "",
     "",
     ""
@@ -24904,11 +24904,11 @@
     "Global Esports",
     "global",
     "revenant xspark",
-    "revenant-xspark",
+    "revenant",
     ""
    ]
   ],
-  "org": "revenant-xspark",
+  "org": "revenant",
   "role": "",
   "team": "Revenant XSpark"
  },
@@ -25134,7 +25134,7 @@
    [
     "2026-02-24",
     "True Rippers Esports",
-    "true-rippers",
+    "",
     "S8UL Esports",
     "s8ul",
     ""
@@ -25438,7 +25438,7 @@
    [
     "2026-02-24",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     "S8UL Esports",
     "s8ul",
     ""
@@ -25448,7 +25448,7 @@
     "gods reign",
     "gods-reign",
     "revenant xspark",
-    "revenant-xspark",
+    "revenant",
     ""
    ]
   ],
@@ -25549,20 +25549,20 @@
  {
   "game": "unite",
   "id": "Qing",
-  "joined": "2026-04-24",
+  "joined": "",
   "moves": [
    [
     "2026-04-24",
     "",
     "",
     "S8ul",
-    "s8ul",
+    "",
     ""
    ]
   ],
-  "org": "s8ul",
+  "org": "",
   "role": "",
-  "team": "S8ul"
+  "team": ""
  },
  {
   "game": "unite",
@@ -25585,14 +25585,14 @@
  {
   "game": "unite",
   "id": "Reapy",
-  "joined": "2025-03-10",
+  "joined": "",
   "moves": [
    [
     "2025-03-10",
     "",
     "",
     "s8ul",
-    "s8ul",
+    "",
     "coach"
    ],
    [
@@ -25604,9 +25604,9 @@
     ""
    ]
   ],
-  "org": "s8ul",
-  "role": "coach",
-  "team": "S8ul"
+  "org": "",
+  "role": "",
+  "team": ""
  },
  {
   "game": "unite",
@@ -25654,11 +25654,11 @@
     "S8UL Esports",
     "s8ul",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ]
   ],
-  "org": "revenant-xspark",
+  "org": "revenant",
   "role": "",
   "team": "Revenant XSpark"
  },
@@ -25893,7 +25893,7 @@
    [
     "2025-11-20",
     "revenant xspark",
-    "revenant-xspark",
+    "revenant",
     "godlike esports",
     "godlike",
     ""
@@ -26175,7 +26175,7 @@
    [
     "2025-07-05",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     "",
     "",
     ""
@@ -26185,7 +26185,7 @@
     "RIVAL",
     "rival",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ]
   ],
@@ -26227,7 +26227,7 @@
    [
     "2025-07-16",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     "",
     "",
     ""
@@ -26237,7 +26237,7 @@
     "RIVAL",
     "rival",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ]
   ],
@@ -26255,7 +26255,7 @@
     "SIGN Stellar",
     "",
     "Rising Esports GC",
-    "rising-gc",
+    "rising",
     ""
    ],
    [
@@ -26275,7 +26275,7 @@
     ""
    ]
   ],
-  "org": "rising-gc",
+  "org": "rising",
   "role": "",
   "team": "Rising Esports GC"
  },
@@ -26405,7 +26405,7 @@
     "",
     "",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ],
    [
@@ -26417,7 +26417,7 @@
     ""
    ]
   ],
-  "org": "revenant-xspark",
+  "org": "revenant",
   "role": "",
   "team": "Revenant XSpark"
  },
@@ -26447,7 +26447,7 @@
    [
     "2026-03-30",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     "Clutch Core Esports",
     "",
     ""
@@ -26455,9 +26455,9 @@
    [
     "2025-07-16",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     "Inactive"
    ],
    [
@@ -26465,7 +26465,7 @@
     "RIVAL",
     "rival",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ]
   ],
@@ -26585,7 +26585,7 @@
    [
     "2025-06-13",
     "Global Esports Academy",
-    "global-academy",
+    "global",
     "",
     "",
     ""
@@ -26595,7 +26595,7 @@
     "",
     "",
     "Global Esports Academy",
-    "global-academy",
+    "global",
     ""
    ]
   ],
@@ -26689,7 +26689,7 @@
    [
     "2025-07-16",
     "Global Esports Academy",
-    "global-academy",
+    "global",
     "",
     "",
     ""
@@ -26699,7 +26699,7 @@
     "",
     "",
     "Global Esports Academy",
-    "global-academy",
+    "global",
     ""
    ],
    [
@@ -26795,7 +26795,7 @@
     "",
     "",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     "Coach"
    ],
    [
@@ -26815,7 +26815,7 @@
     "Coach"
    ]
   ],
-  "org": "revenant-xspark",
+  "org": "revenant",
   "role": "Coach",
   "team": "Revenant XSpark"
  },
@@ -26855,7 +26855,7 @@
     "",
     "",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ],
    [
@@ -26891,7 +26891,7 @@
     ""
    ]
   ],
-  "org": "revenant-xspark",
+  "org": "revenant",
   "role": "",
   "team": "Revenant XSpark"
  },
@@ -26931,7 +26931,7 @@
     "",
     "",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ],
    [
@@ -26959,7 +26959,7 @@
     ""
    ]
   ],
-  "org": "revenant-xspark",
+  "org": "revenant",
   "role": "",
   "team": "Revenant XSpark"
  },
@@ -27123,11 +27123,11 @@
     "SIGN Stellar",
     "",
     "Rising Esports GC",
-    "rising-gc",
+    "rising",
     ""
    ]
   ],
-  "org": "rising-gc",
+  "org": "rising",
   "role": "",
   "team": "Rising Esports GC"
  },
@@ -27165,7 +27165,7 @@
    [
     "2025-07-16",
     "Global Esports Academy",
-    "global-academy",
+    "global",
     "",
     "",
     ""
@@ -27175,7 +27175,7 @@
     "",
     "",
     "Global Esports Academy",
-    "global-academy",
+    "global",
     ""
    ]
   ],
@@ -27199,7 +27199,7 @@
    [
     "2025-07-16",
     "Global Esports Academy",
-    "global-academy",
+    "global",
     "",
     "",
     ""
@@ -27209,7 +27209,7 @@
     "",
     "",
     "Global Esports Academy",
-    "global-academy",
+    "global",
     ""
    ],
    [
@@ -27289,11 +27289,11 @@
     "",
     "",
     "Rising Esports GC",
-    "rising-gc",
+    "rising",
     "Coach"
    ]
   ],
-  "org": "rising-gc",
+  "org": "rising",
   "role": "Coach",
   "team": "Rising Esports GC"
  },
@@ -27341,11 +27341,11 @@
     "",
     "",
     "Rising Esports GC",
-    "rising-gc",
+    "rising",
     ""
    ]
   ],
-  "org": "rising-gc",
+  "org": "rising",
   "role": "",
   "team": "Rising Esports GC"
  },
@@ -27393,7 +27393,7 @@
    [
     "2025-04-04",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     "",
     "",
     ""
@@ -27403,7 +27403,7 @@
     "",
     "",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ]
   ],
@@ -27421,7 +27421,7 @@
     "",
     "",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ],
    [
@@ -27457,7 +27457,7 @@
     ""
    ]
   ],
-  "org": "revenant-xspark",
+  "org": "revenant",
   "role": "",
   "team": "Revenant XSpark"
  },
@@ -27485,7 +27485,7 @@
    [
     "2025-06-13",
     "Global Esports Academy",
-    "global-academy",
+    "global",
     "",
     "",
     ""
@@ -27495,7 +27495,7 @@
     "",
     "",
     "Global Esports Academy",
-    "global-academy",
+    "global",
     ""
    ]
   ],
@@ -27575,7 +27575,7 @@
     "SIGN Stellar",
     "",
     "Rising Esports GC",
-    "rising-gc",
+    "rising",
     ""
    ],
    [
@@ -27603,7 +27603,7 @@
     ""
    ]
   ],
-  "org": "rising-gc",
+  "org": "rising",
   "role": "",
   "team": "Rising Esports GC"
  },
@@ -27679,11 +27679,11 @@
     "",
     "",
     "Rising Esports GC",
-    "rising-gc",
+    "rising",
     "Manager"
    ]
   ],
-  "org": "rising-gc",
+  "org": "rising",
   "role": "Manager",
   "team": "Rising Esports GC"
  },
@@ -27905,7 +27905,7 @@
    [
     "2025-07-16",
     "Global Esports Academy",
-    "global-academy",
+    "global",
     "",
     "",
     ""
@@ -27915,7 +27915,7 @@
     "",
     "",
     "Global Esports Academy",
-    "global-academy",
+    "global",
     ""
    ]
   ],
@@ -27985,7 +27985,7 @@
    [
     "2025-07-16",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     "",
     "",
     ""
@@ -27995,7 +27995,7 @@
     "RIVAL",
     "rival",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ]
   ],
@@ -28101,11 +28101,11 @@
     "SIGN Stellar",
     "",
     "Rising Esports GC",
-    "rising-gc",
+    "rising",
     ""
    ]
   ],
-  "org": "rising-gc",
+  "org": "rising",
   "role": "",
   "team": "Rising Esports GC"
  },
@@ -28463,7 +28463,7 @@
    [
     "2025-06-10",
     "Global Esports Academy",
-    "global-academy",
+    "global",
     "",
     "",
     ""
@@ -28473,7 +28473,7 @@
     "",
     "",
     "Global Esports Academy",
-    "global-academy",
+    "global",
     ""
    ]
   ],
@@ -28639,7 +28639,7 @@
    [
     "2026-11-12",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     "",
     "",
     ""
@@ -28649,7 +28649,7 @@
     "",
     "",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ],
    [
@@ -28769,7 +28769,7 @@
     "SIGN Stellar",
     "",
     "Rising Esports GC",
-    "rising-gc",
+    "rising",
     ""
    ],
    [
@@ -28797,7 +28797,7 @@
     ""
    ]
   ],
-  "org": "rising-gc",
+  "org": "rising",
   "role": "",
   "team": "Rising Esports GC"
  },
@@ -28863,13 +28863,13 @@
     "",
     "",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ],
    [
     "2025-07-16",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     "",
     "",
     ""
@@ -28879,7 +28879,7 @@
     "",
     "",
     "Revenant XSpark",
-    "revenant-xspark",
+    "revenant",
     ""
    ],
    [
@@ -28891,7 +28891,7 @@
     ""
    ]
   ],
-  "org": "revenant-xspark",
+  "org": "revenant",
   "role": "",
   "team": "Revenant XSpark"
  },
@@ -29081,11 +29081,11 @@
     "",
     "",
     "Rising Esports GC",
-    "rising-gc",
+    "rising",
     "Analyst"
    ]
   ],
-  "org": "rising-gc",
+  "org": "rising",
   "role": "Analyst",
   "team": "Rising Esports GC"
  },
@@ -29113,7 +29113,7 @@
    [
     "2025-07-16",
     "Global Esports Academy",
-    "global-academy",
+    "global",
     "",
     "",
     ""
@@ -29123,7 +29123,7 @@
     "",
     "",
     "Global Esports Academy",
-    "global-academy",
+    "global",
     ""
    ]
   ],

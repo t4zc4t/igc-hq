@@ -6,12 +6,14 @@ export const PALETTE = ['#E5323F', '#43C6C9', '#F2C14E', '#8B7CF6', '#3DD68C', '
 
 // horizontal bars, one per item
 export function hbar(items, fmt = v => v, max) {
-  const W = 560, row = 26, labelW = 150, top = 6;
+  const W = 560, row = 26, top = 6;
+  const labelW = Math.min(190, Math.max(70, 10 + 7.2 * Math.max(...items.map(i => String(i.label || '').length))));
+  const room = 40 + 7 * Math.max(...items.map(i => (String(fmt(i.value)) + ' ' + (i.note || '')).length));
   const top1 = max || Math.max(1, ...items.map(i => i.value));
   const H = top + items.length * row + 4;
   const bars = items.map((it, i) => {
     const y = top + i * row;
-    const w = Math.max(2, (W - labelW - 70) * it.value / top1);
+    const w = Math.max(2, (W - labelW - room) * it.value / top1);
     const label = it.href ? `<a href="${esc(it.href)}"><text class="lbl" x="${labelW - 8}" y="${y + 15}" text-anchor="end">${esc(it.label)}</text></a>`
       : `<text class="lbl" x="${labelW - 8}" y="${y + 15}" text-anchor="end">${esc(it.label)}</text>`;
     return `${label}<rect x="${labelW}" y="${y + 4}" width="${w}" height="15" rx="3" fill="${it.color || 'var(--red)'}"/>
@@ -45,9 +47,11 @@ export function stacked(labels, series) {
 
 // two-sided bars around a middle line (out on the left, in on the right)
 export function diverging(items, aName, bName) {
-  const W = 560, row = 26, mid = 340, labelW = 120, top = 20;
+  const W = 560, row = 26, top = 20;
+  const labelW = Math.min(170, Math.max(70, 10 + 7.2 * Math.max(...items.map(i => String(i.label).length))));
+  const mid = labelW + (W - labelW) / 2;
   const max = Math.max(1, ...items.flatMap(i => [i.a, i.b]));
-  const span = (W - mid - 30);
+  const span = (W - mid - 34);
   const H = top + items.length * row + 4;
   const head = `<text x="${mid - 6}" y="12" text-anchor="end">${esc(aName)}</text><text x="${mid + 6}" y="12">${esc(bName)}</text>`;
   const bars = items.map((it, i) => {

@@ -1,15 +1,18 @@
-"""Write the site's html pages from one shell, so the header, rail and footer stay in sync."""
+"""Write the site's html: the app pages, plus one real page per team and per event so search engines can read them."""
+import html
 import json
 import os
+import shutil
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, "site")
+DATA = os.path.join(SITE, "data")
 BASE = "https://igc-hq.pages.dev"
 NAME = "IGC HQ"
-DESC = "Indian esports hub: live matches, tournament standings, teams, players and transfers across BGMI, Valorant, CODM and more."
+DESC = "Indian esports in one place: live matches, tournament standings, teams, players and transfers across BGMI, Valorant, CODM and more."
 
-NAV = [("/matches", "Matches"), ("/schedule", "Schedule"), ("/tournaments", "Tournaments"), ("/orgs", "Teams"),
-       ("/players", "Players"), ("/transfers", "Transfers"), ("/stats", "Stats"), ("/compare", "Compare")]
+NAV = [("/matches", "Matches"), ("/tournaments", "Tournaments"), ("/orgs", "Teams"), ("/players", "Players"),
+       ("/transfers", "Transfers"), ("/stats", "Stats"), ("/compare", "Compare")]
 
 SHELL = """<!doctype html>
 <html lang="en">
@@ -18,11 +21,11 @@ SHELL = """<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
 <meta name="description" content="{desc}">
-<meta name="theme-color" content="#0F1012">
+<meta name="theme-color" content="#15132B">
 <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Doto:wght@700;900&family=Hind:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css">
 <script src="/assets/theme.js"></script>
 <link rel="canonical" href="{url}">
@@ -30,30 +33,26 @@ SHELL = """<!doctype html>
 <meta property="og:site_name" content="{name}">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
-<meta property="og:url" content="{url}">
+<meta property="og:url" content="{url}">{image}
 <script type="application/ld+json">{ld}</script>
 </head>
-<body data-page="{page}">
+<body data-page="{page}"{attrs}>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <div class="top-in">
-    <a class="brand" href="/"><img src="/assets/icon.svg" alt="" width="28" height="28"><span>IGC<b>HQ</b></span></a>
+    <a class="brand" href="/"><img src="/assets/icon.svg" alt="" width="30" height="30"><span>IGC HQ</span></a>
     <nav aria-label="Main">
 {nav}
     </nav>
   </div>
 </header>
-<div class="ticker" data-ticker aria-label="Live and next matches"></div>
-<div class="layout">
-  <aside class="rail" data-rail aria-label="Matches"></aside>
-  <main id="main" tabindex="-1">
+<main id="main" tabindex="-1">
 {body}
-  </main>
-</div>
+</main>
 <footer>
   <div class="foot-in">
-    <span>Independent, non-commercial fan project. Not linked to any team, publisher or Liquipedia.</span>
-    <span>Data and logos via <a href="https://liquipedia.net" rel="noopener" target="_blank">Liquipedia</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener" target="_blank">CC BY-SA 3.0</a></span>
+    <p>An independent fan project, not linked to any team, publisher or Liquipedia.</p>
+    <p>Data and logos from <a href="https://liquipedia.net" rel="noopener" target="_blank">Liquipedia</a>, shared under <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener" target="_blank">CC BY-SA 3.0</a>.</p>
   </div>
 </footer>
 <script type="module" src="/assets/app.js"></script>
@@ -61,92 +60,171 @@ SHELL = """<!doctype html>
 </html>
 """
 
-
-def head(title, sub="", extra=""):
-    return ('    <div class="page-head"><div><h1>{}</h1>{}</div>{}</div>\n'
-            .format(title, '<p class="sub">{}</p>'.format(sub) if sub else "", extra))
+e = html.escape
 
 
-def box(title, inner, link="", cls=""):
-    more = '<a class="more" href="{}">{}</a>'.format(*link) if link else ""
-    return ('    <section class="box{}">\n      <div class="box-head"><h2>{}</h2>{}</div>\n{}    </section>\n'
-            .format(" " + cls if cls else "", title, more, inner))
+def head(title, sub=""):
+    return '  <div class="wrap page-head"><h1>{}</h1>{}</div>\n'.format(title, '<p>{}</p>'.format(sub) if sub else "")
 
 
-GAMES = '      <div class="chips" data-games role="group" aria-label="Game"></div>\n'
+GAMES = '    <div class="chips" data-games role="group" aria-label="Game"></div>\n'
+
+
+def wrap(inner):
+    return '  <div class="wrap stack">\n' + inner + '  </div>\n'
+
 
 PAGES = {
-    "index": ("Indian esports hub",
-              '    <div data-feature></div>\n'
-              + '    <div class="grid-2">\n'
-              + box("Tournaments now", '      <div class="list" data-list="t-now"></div>\n', ("/tournaments", "All"))
-              + box("Latest transfers", '      <div class="list" data-list="moves"></div>\n', ("/transfers", "All"))
-              + '    </div>\n'
-              + box("Recent results", '      <div class="list cards" data-list="results"></div>\n', ("/matches?v=done", "All"))
-              + box("Top Indian orgs", '      <div class="org-grid" data-list="orgs"></div>\n', ("/orgs", "All teams"))),
-    "matches": ("Matches", head("Matches", "Every match of an Indian team, all tiers")
-                + '    <div class="bar">\n' + GAMES
-                + '      <div class="seg" data-seg="v"><button data-v="next" class="on">Upcoming</button><button data-v="done">Results</button></div>\n    </div>\n'
-                + '    <div class="list cards" data-list="matches"></div>\n'),
-    "schedule": ("Schedule", head("Schedule", "Day by day, in IST")
-                 + '    <div class="bar">\n' + GAMES + '    </div>\n'
-                 + '    <div class="days" data-list="days"></div>\n'),
-    "tournaments": ("Tournaments", head("Tournaments", "Standings, brackets and prize pools, kept on our site")
-                    + '    <div class="bar">\n' + GAMES
-                    + '      <div class="seg" data-seg="s"><button data-s="ongoing" class="on">Ongoing</button><button data-s="upcoming">Upcoming</button><button data-s="completed">Recent</button></div>\n    </div>\n'
-                    + '    <div class="t-grid" data-list="tournaments"></div>\n'
-                    + box("More events", '      <div class="list" data-list="events"></div>\n', cls="quiet")),
-    "tournament": ("Tournament", '    <div data-t-head></div>\n    <div class="tabs" data-tabs></div>\n    <div data-t-body></div>\n'),
-    "orgs": ("Teams", head("Teams", "Indian orgs across every title")
-             + '    <div class="bar">\n' + GAMES
-             + '      <input class="search" type="search" placeholder="Search team or tag" aria-label="Search teams" data-search>\n    </div>\n'
-             + '    <div class="org-grid" data-list="orgs-all"></div>\n'
-             + '    <label class="check"><input type="checkbox" data-gone> Show disbanded</label>\n'),
-    "org": ("Team", '    <div data-o-head></div>\n    <div class="tabs" data-tabs></div>\n    <div data-o-body></div>\n'),
-    "players": ("Players", head("Players", "Indian rosters and player moves")
-                + '    <div class="bar">\n' + GAMES
-                + '      <input class="search" type="search" placeholder="Search player" aria-label="Search players" data-search>\n    </div>\n'
-                + '    <div class="p-grid" data-list="players"></div>\n'),
-    "player": ("Player", '    <div data-p-head></div>\n    <div data-p-body></div>\n'),
-    "transfers": ("Transfers", head("Transfers", "Last two months, Indian orgs and players")
-                  + '    <div class="bar">\n' + GAMES + '    </div>\n'
-                  + '    <div class="list" data-list="transfers"></div>\n'),
-    "stats": ("Stats", head("Stats", "The numbers behind the scene")
-              + '    <div class="bar">\n' + GAMES + '    </div>\n'
-              + '    <div class="grid-2" data-charts></div>\n'),
-    "compare": ("Compare", head("Compare", "Two orgs side by side")
-                + '    <div class="pick" data-pick></div>\n    <div data-compare></div>\n'),
-    "404": ("Not found", head("Out of the zone", "This page isn't on the map.")
-            + '    <a class="btn" href="/">Back home</a>\n'),
+    "index": ("Indian esports in one place",
+              '  <section class="board-wrap"><div class="wrap"><div class="board" data-board aria-label="Live and next matches"></div></div></section>\n'
+              + wrap('    <div class="split">\n      <section data-feature class="feature-slot"></section>\n'
+                     '      <section><h2 class="h2">Transfers this week</h2><div class="moves" data-list="moves"></div><a class="more" href="/transfers">All transfers</a></section>\n    </div>\n'
+                     '    <section><h2 class="h2">Tournaments running now</h2><div class="events" data-list="t-now"></div></section>\n'
+                     '    <section><h2 class="h2">Indian orgs</h2><div class="crests" data-list="orgs"></div><a class="more" href="/orgs">Every team</a></section>\n')),
+    "matches": ("Matches", head("Matches", "Every match of an Indian team, all tiers, times in IST")
+                + wrap('    <div class="bar">\n' + GAMES
+                       + '      <div class="seg" data-seg="v"><button data-v="next" class="on">Coming up</button><button data-v="done">Results</button></div>\n    </div>\n'
+                       + '    <div class="board tall" data-list="matches"></div>\n')),
+    "tournaments": ("Tournaments", head("Tournaments", "Standings, brackets and prize pools for every event Indian teams play")
+                    + wrap('    <div class="bar">\n' + GAMES
+                           + '      <div class="seg" data-seg="s"><button data-s="ongoing" class="on">Running</button><button data-s="upcoming">Coming up</button><button data-s="completed">Finished</button></div>\n    </div>\n'
+                           + '    <div class="events big" data-list="tournaments"></div>\n'
+                           + '    <section><h2 class="h2">Other events on the calendar</h2><div class="events quiet" data-list="events"></div></section>\n')),
+    "tournament": ("Tournament", '  <div data-t-head></div>\n' + wrap('    <div class="tabs" data-tabs></div>\n    <div data-t-body></div>\n')),
+    "orgs": ("Teams", head("Teams", "Every Indian org, with all of its squads across titles")
+             + wrap('    <div class="bar">\n' + GAMES
+                    + '      <input class="search" type="search" placeholder="Search a team or tag" aria-label="Search teams" data-search>\n    </div>\n'
+                    + '    <div class="crests big" data-list="orgs-all"></div>\n'
+                    + '    <label class="check"><input type="checkbox" data-gone> Show disbanded orgs</label>\n')),
+    "org": ("Team", '  <div data-o-head></div>\n' + wrap('    <div class="tabs" data-tabs></div>\n    <div data-o-body></div>\n')),
+    "players": ("Players", head("Players", "Indian rosters and where everyone moved")
+                + wrap('    <div class="bar">\n' + GAMES
+                       + '      <input class="search" type="search" placeholder="Search a player" aria-label="Search players" data-search>\n    </div>\n'
+                       + '    <div class="roll" data-list="players"></div>\n')),
+    "player": ("Player", '  <div data-p-head></div>\n' + wrap('    <div data-p-body></div>\n')),
+    "transfers": ("Transfers", head("Transfers", "Signings and exits from the last two months")
+                  + wrap('    <div class="bar">\n' + GAMES + '    </div>\n    <div class="moves" data-list="transfers"></div>\n')),
+    "stats": ("Stats", head("Stats", "Who wins, who spends, who moves")
+              + wrap('    <div class="bar filters">\n' + GAMES
+                     + '      <div class="seg" data-seg="p"><button data-p="3">3 months</button><button data-p="6">6 months</button><button data-p="12" class="on">12 months</button><button data-p="24">2 years</button></div>\n'
+                     + '      <label class="pick-min">Min. matches <select data-min><option>3</option><option selected>5</option><option>10</option><option>20</option></select></label>\n    </div>\n'
+                     + '    <div class="charts" data-charts></div>\n')),
+    "compare": ("Compare", head("Compare", "Put up to three orgs side by side")
+                + wrap('    <div class="bar filters">\n      <div class="pick" data-pick></div>\n    </div>\n'
+                       + '    <div class="bar filters">\n' + GAMES
+                       + '      <div class="seg" data-seg="p"><button data-p="3">3 months</button><button data-p="6">6 months</button><button data-p="12" class="on">12 months</button><button data-p="24">2 years</button></div>\n    </div>\n'
+                       + '    <div data-compare></div>\n')),
+    "404": ("Not found", head("This page isn't here", "It may have moved. The homepage has everything the site covers.")
+            + wrap('    <a class="btn" href="/">Go to the homepage</a>\n')),
 }
 
 
+def nav_for(path):
+    return "\n".join('      <a href="{}"{}>{}</a>'.format(h, ' aria-current="page"' if path.startswith(h) else "", label)
+                     for h, label in NAV)
+
+
+def write(path, page, title, body, url, desc=DESC, ld=None, attrs="", image=""):
+    ld = ld or {"@context": "https://schema.org", "@type": "WebSite", "name": NAME, "url": BASE + "/", "description": DESC}
+    out = SHELL.format(title=e(title), desc=e(desc), url=url, name=NAME, page=page, attrs=attrs,
+                       nav=nav_for(url.replace(BASE, "")), body=body.rstrip("\n"),
+                       ld=json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"),
+                       image='\n<meta property="og:image" content="{}">'.format(BASE + image) if image else "")
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        f.write(out)
+
+
+def load(name, default):
+    try:
+        with open(os.path.join(DATA, name), encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return default
+
+
+def fid(game, page):
+    import re
+    return game + "--" + re.sub(r"[^a-z0-9]+", "-", page.lower()).strip("-")
+
+
+LINKS = {"website": lambda v: v if v.startswith("http") else "https://" + v, "twitter": lambda v: "https://x.com/" + v,
+         "instagram": lambda v: "https://instagram.com/" + v, "youtube": lambda v: v if v.startswith("http") else "https://youtube.com/" + v}
+
+
+def team_pages(titles):
+    """A static page per org: name, squads, rosters and recent finishes, ready before any script runs."""
+    out = []
+    for o in load("orgs.json", []):
+        games = ", ".join(titles.get(g, g) for g in o["games"])
+        squads, same = [], []
+        for t in o["teams"]:
+            doc = load(os.path.join("teams", fid(t["game"], t["page"]) + ".json"), {}) if t.get("page") else {}
+            people = [p.get("id") for p in doc.get("roster", [])] or [p["name"] for p in t.get("roster", [])]
+            squads.append("<li><h3>{} · {}</h3><p>{}</p></li>".format(
+                e(titles.get(t["game"], t["game"])), e(t["name"]), e(", ".join(people)) or "Roster not listed"))
+            for r in doc.get("results", [])[:4]:
+                squads.append("<li>{} {} at {}</li>".format(e(r["date"]), e(r["place"]), e(r["event"])))
+            same += [f(v) for k, v in (t.get("links") or {}).items() if k in LINKS for f in [LINKS[k]]]
+        desc = "{} is an Indian esports org playing {}. Rosters, matches, results and transfers.".format(o["name"], games)
+        body = ('  <div class="wrap page-head" data-pre><h1>{}</h1><p>{}</p><ul>{}</ul></div>\n'
+                .format(e(o["name"]), e(desc), "".join(squads))) + PAGES["org"][1]
+        ld = {"@context": "https://schema.org", "@type": "SportsOrganization", "name": o["name"], "sport": "Esports",
+              "url": BASE + "/team/" + o["slug"] + "/", "location": "India", "sameAs": sorted(set(same))}
+        if o.get("logo"):
+            ld["logo"] = BASE + o["logo"]
+        url = BASE + "/team/" + o["slug"] + "/"
+        write(os.path.join(SITE, "team", o["slug"], "index.html"), "org", o["name"] + " · " + NAME, body, url, desc, ld,
+              ' data-slug="{}"'.format(e(o["slug"])), o.get("logo", ""))
+        out.append(url)
+    return out
+
+
+def event_pages(titles):
+    out = []
+    for t in load("tournaments.json", []):
+        doc = load(os.path.join("t", t["id"] + ".json"), {})
+        name = t.get("full") or t["name"]
+        desc = "{} ({}): standings, brackets, teams and prize pool{}.".format(
+            name, titles.get(t["game"], t["game"]), ", " + t["start"] + " to " + t["end"] if t.get("start") and t.get("end") else "")
+        rows = []
+        for s in doc.get("sections", [])[:3]:
+            if s["kind"] == "br":
+                rows.append("<h2>{}</h2><ol>{}</ol>".format(e(s["title"]), "".join("<li>{} {} pts</li>".format(e(r["team"]), e(r["pts"])) for r in s["rows"])))
+            elif s["kind"] in ("table", "prize"):
+                rows.append("<h2>{}</h2><ol>{}</ol>".format(e(s["title"]), "".join(
+                    "<li>{}</li>".format(e(" ".join(c["v"] for c in r))) for r in s["rows"][:16])))
+        body = '  <div class="wrap page-head" data-pre><h1>{}</h1><p>{}</p>{}</div>\n'.format(e(name), e(desc), "".join(rows)) + PAGES["tournament"][1]
+        ld = {"@context": "https://schema.org", "@type": "SportsEvent", "name": name, "sport": "Esports",
+              "url": BASE + "/event/" + t["id"] + "/", "startDate": t.get("start") or None, "endDate": t.get("end") or None,
+              "location": {"@type": "Place", "name": t.get("location") or "Online"}}
+        url = BASE + "/event/" + t["id"] + "/"
+        write(os.path.join(SITE, "event", t["id"], "index.html"), "tournament", name + " · " + NAME, body, url, desc, ld,
+              ' data-id="{}"'.format(e(t["id"])))
+        out.append(url)
+    return out
+
+
 def build():
+    titles = {t["id"]: t["name"] for t in load("titles.json", [])}
     for page, (title, body) in PAGES.items():
         path = "/" if page == "index" else "/" + page
-        full = NAME + " · Indian esports hub" if page == "index" else title + " · " + NAME
-        nav = "\n".join('      <a href="{}"{}>{}</a>'.format(
-            h, ' aria-current="page"' if h == path or (h == "/orgs" and page == "org") or
-            (h == "/tournaments" and page == "tournament") or (h == "/players" and page == "player") else "", label)
-            for h, label in NAV)
-        ld = json.dumps({"@context": "https://schema.org", "@type": "WebSite", "name": NAME,
-                         "url": BASE + "/", "description": DESC}, ensure_ascii=False)
-        html = SHELL.format(title=full, desc=DESC, url=BASE + ("/" if page == "index" else path),
-                            name=NAME, ld=ld, page=page, nav=nav, body=body.rstrip("\n"))
-        with open(os.path.join(SITE, page + ".html"), "w", encoding="utf-8", newline="\n") as f:
-            f.write(html)
-    for old in ("events",):
+        full = NAME + " · Indian esports in one place" if page == "index" else title + " · " + NAME
+        write(os.path.join(SITE, page + ".html"), page, full, body, BASE + path)
+    for old in ("events", "schedule"):
         p = os.path.join(SITE, old + ".html")
         if os.path.exists(p):
             os.remove(p)
+    for d in ("team", "event"):
+        shutil.rmtree(os.path.join(SITE, d), ignore_errors=True)
+    urls = [BASE + ("/" if p == "index" else "/" + p) for p in PAGES if p not in ("404", "org", "tournament", "player")]
+    urls += team_pages(titles) + event_pages(titles)
     with open(os.path.join(SITE, "_redirects"), "w", encoding="utf-8", newline="\n") as f:
-        f.write("/events /tournaments 301\n")
+        f.write("/events /tournaments 301\n/schedule /matches 301\n")
     with open(os.path.join(SITE, "sitemap.xml"), "w", encoding="utf-8", newline="\n") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
-        for page in PAGES:
-            if page in ("404", "org", "tournament", "player"):
-                continue
-            f.write("  <url><loc>{}{}</loc></url>\n".format(BASE, "/" if page == "index" else "/" + page))
+        for u in urls:
+            f.write("  <url><loc>{}</loc></url>\n".format(u))
         f.write("</urlset>\n")
 
 

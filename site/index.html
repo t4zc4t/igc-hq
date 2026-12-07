@@ -3,31 +3,30 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>IGC HQ · Indian esports hub</title>
-<meta name="description" content="Indian esports hub: live matches, tournament standings, teams, players and transfers across BGMI, Valorant, CODM and more.">
-<meta name="theme-color" content="#0F1012">
+<title>IGC HQ · Indian esports in one place</title>
+<meta name="description" content="Indian esports in one place: live matches, tournament standings, teams, players and transfers across BGMI, Valorant, CODM and more.">
+<meta name="theme-color" content="#15132B">
 <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Doto:wght@700;900&family=Hind:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css">
 <script src="/assets/theme.js"></script>
 <link rel="canonical" href="https://igc-hq.pages.dev/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="IGC HQ">
-<meta property="og:title" content="IGC HQ · Indian esports hub">
-<meta property="og:description" content="Indian esports hub: live matches, tournament standings, teams, players and transfers across BGMI, Valorant, CODM and more.">
+<meta property="og:title" content="IGC HQ · Indian esports in one place">
+<meta property="og:description" content="Indian esports in one place: live matches, tournament standings, teams, players and transfers across BGMI, Valorant, CODM and more.">
 <meta property="og:url" content="https://igc-hq.pages.dev/">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "IGC HQ", "url": "https://igc-hq.pages.dev/", "description": "Indian esports hub: live matches, tournament standings, teams, players and transfers across BGMI, Valorant, CODM and more."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "IGC HQ", "url": "https://igc-hq.pages.dev/", "description": "Indian esports in one place: live matches, tournament standings, teams, players and transfers across BGMI, Valorant, CODM and more."}</script>
 </head>
 <body data-page="index">
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <div class="top-in">
-    <a class="brand" href="/"><img src="/assets/icon.svg" alt="" width="28" height="28"><span>IGC<b>HQ</b></span></a>
+    <a class="brand" href="/"><img src="/assets/icon.svg" alt="" width="30" height="30"><span>IGC HQ</span></a>
     <nav aria-label="Main">
       <a href="/matches">Matches</a>
-      <a href="/schedule">Schedule</a>
       <a href="/tournaments">Tournaments</a>
       <a href="/orgs">Teams</a>
       <a href="/players">Players</a>
@@ -37,35 +36,21 @@
     </nav>
   </div>
 </header>
-<div class="ticker" data-ticker aria-label="Live and next matches"></div>
-<div class="layout">
-  <aside class="rail" data-rail aria-label="Matches"></aside>
-  <main id="main" tabindex="-1">
-    <div data-feature></div>
-    <div class="grid-2">
-    <section class="box">
-      <div class="box-head"><h2>Tournaments now</h2><a class="more" href="/tournaments">All</a></div>
-      <div class="list" data-list="t-now"></div>
-    </section>
-    <section class="box">
-      <div class="box-head"><h2>Latest transfers</h2><a class="more" href="/transfers">All</a></div>
-      <div class="list" data-list="moves"></div>
-    </section>
+<main id="main" tabindex="-1">
+  <section class="board-wrap"><div class="wrap"><div class="board" data-board aria-label="Live and next matches"></div></div></section>
+  <div class="wrap stack">
+    <div class="split">
+      <section data-feature class="feature-slot"></section>
+      <section><h2 class="h2">Transfers this week</h2><div class="moves" data-list="moves"></div><a class="more" href="/transfers">All transfers</a></section>
     </div>
-    <section class="box">
-      <div class="box-head"><h2>Recent results</h2><a class="more" href="/matches?v=done">All</a></div>
-      <div class="list cards" data-list="results"></div>
-    </section>
-    <section class="box">
-      <div class="box-head"><h2>Top Indian orgs</h2><a class="more" href="/orgs">All teams</a></div>
-      <div class="org-grid" data-list="orgs"></div>
-    </section>
-  </main>
-</div>
+    <section><h2 class="h2">Tournaments running now</h2><div class="events" data-list="t-now"></div></section>
+    <section><h2 class="h2">Indian orgs</h2><div class="crests" data-list="orgs"></div><a class="more" href="/orgs">Every team</a></section>
+  </div>
+</main>
 <footer>
   <div class="foot-in">
-    <span>Independent, non-commercial fan project. Not linked to any team, publisher or Liquipedia.</span>
-    <span>Data and logos via <a href="https://liquipedia.net" rel="noopener" target="_blank">Liquipedia</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener" target="_blank">CC BY-SA 3.0</a></span>
+    <p>An independent fan project, not linked to any team, publisher or Liquipedia.</p>
+    <p>Data and logos from <a href="https://liquipedia.net" rel="noopener" target="_blank">Liquipedia</a>, shared under <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener" target="_blank">CC BY-SA 3.0</a>.</p>
   </div>
 </footer>
 <script type="module" src="/assets/app.js"></script>
