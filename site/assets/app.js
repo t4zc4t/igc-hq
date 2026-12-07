@@ -390,7 +390,7 @@ async function orgPage() {
   const o = orgs.find(x => x.slug === slug);
   if (!o) return;
   $('[data-pre]')?.remove();
-  const docs = await Promise.all(o.teams.map(t => t.page ? get('/data/teams/' + fid(t.game, t.page) + '.json') : null));
+  const docs = await Promise.all(o.teams.map(t => t.page && t.doc ? get('/data/teams/' + fid(t.game, t.page) + '.json') : null));
   const rec = record(matches, slug);
   const players = new Set();
   o.teams.forEach((t, i) => (docs[i]?.roster?.length ? docs[i].roster : t.roster || []).forEach(p => players.add((p.id || p.name || '').toLowerCase())));

@@ -21,6 +21,7 @@
    {
     "created": "2018",
     "disbanded": "",
+    "doc": true,
     "game": "bgmi",
     "links": {
      "discord": "vWrPuXG",
@@ -56,6 +57,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": true,
     "game": "valorant",
     "links": {
      "instagram": "godlike.in",
@@ -113,6 +115,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "codm",
     "links": {
      "instagram": "godlike.in",
@@ -146,6 +149,7 @@
    {
     "created": "2018",
     "disbanded": "2023-12-24",
+    "doc": false,
     "game": "freefire",
     "links": {
      "discord": "vWrPuXG",
@@ -192,6 +196,7 @@
    {
     "created": "2024",
     "disbanded": "",
+    "doc": true,
     "game": "unite",
     "links": {
      "discord": "vWrPuXG",
@@ -233,6 +238,7 @@
    {
     "created": "2018",
     "disbanded": "",
+    "doc": true,
     "game": "mlbb",
     "links": {
      "discord": "vWrPuXG",
@@ -285,6 +291,7 @@
    {
     "created": "2018",
     "disbanded": "2026-08-22",
+    "doc": false,
     "game": "apex",
     "links": {
      "instagram": "godlike.in",
@@ -299,6 +306,7 @@
    {
     "created": "2022-10-17",
     "disbanded": "",
+    "doc": true,
     "game": "fc",
     "links": {
      "discord": "vWrPuXG",
@@ -328,6 +336,7 @@
    {
     "created": "2018",
     "disbanded": "",
+    "doc": false,
     "game": "fgc",
     "links": {
      "instagram": "godlike.in",
@@ -371,6 +380,7 @@
    {
     "created": "2020-10-15",
     "disbanded": "2023-07",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "instagram": "s8ul.esports",
@@ -384,6 +394,7 @@
    {
     "created": "2018-12-21",
     "disbanded": "",
+    "doc": true,
     "game": "bgmi",
     "links": {
      "instagram": "soulesportsofficial",
@@ -423,6 +434,7 @@
    {
     "created": "",
     "disbanded": "2026-10-19",
+    "doc": false,
     "game": "valorant",
     "links": {
      "instagram": "s8ul.esports",
@@ -444,6 +456,7 @@
    {
     "created": "2020-10-15",
     "disbanded": "",
+    "doc": false,
     "game": "codm",
     "links": {
      "instagram": "s8ul.esports",
@@ -471,6 +484,7 @@
    {
     "created": "2020-10-15",
     "disbanded": "2026-05-27",
+    "doc": false,
     "game": "freefire",
     "links": {
      "instagram": "teamelite_ind",
@@ -498,6 +512,7 @@
    {
     "created": "2020-10-15",
     "disbanded": "2021-07-26",
+    "doc": false,
     "game": "freefire",
     "links": {
      "instagram": "s8ul.esports",
@@ -543,6 +558,7 @@
    {
     "created": "2020-10-15",
     "disbanded": "",
+    "doc": false,
     "game": "unite",
     "links": {
      "instagram": "s8ul.esports",
@@ -582,6 +598,7 @@
    {
     "created": "2020-10-15",
     "disbanded": "",
+    "doc": false,
     "game": "mlbb",
     "links": {
      "instagram": "s8ul.esports",
@@ -645,6 +662,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "apex",
     "links": {
      "instagram": "s8ul.esports",
@@ -685,6 +703,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "fc",
     "links": {
      "instagram": "s8ul.esports",
@@ -699,6 +718,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "fgc",
     "links": {
      "instagram": "s8ul.esports",
@@ -786,6 +806,7 @@
    {
     "created": "2020-06",
     "disbanded": "2024-12-07",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "discord": "SZPjDVt",
@@ -802,6 +823,7 @@
    {
     "created": "2019-09-10",
     "disbanded": "",
+    "doc": true,
     "game": "bgmi",
     "joint": "RNTX",
     "joint_of": "revenant-xspark",
@@ -874,6 +896,7 @@
    {
     "created": "",
     "disbanded": "2024-10-31",
+    "doc": false,
     "game": "valorant",
     "links": {
      "discord": "JsKrJeU5WE",
@@ -890,6 +913,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": true,
     "game": "valorant",
     "joint": "RNTX",
     "joint_of": "revenant-xspark",
@@ -945,6 +969,7 @@
    {
     "created": "2020-06",
     "disbanded": "",
+    "doc": false,
     "game": "codm",
     "links": {
      "discord": "JsKrJeU5WE",
@@ -961,6 +986,7 @@
    {
     "created": "2020-09-04",
     "disbanded": "2022-10-20",
+    "doc": false,
     "game": "freefire",
     "links": {
      "discord": "JsKrJeU5WE",
@@ -977,6 +1003,7 @@
    {
     "created": "2024-10-31",
     "disbanded": "",
+    "doc": false,
     "game": "freefire",
     "joint": "RNTX",
     "joint_of": "revenant-xspark",
@@ -1020,6 +1047,7 @@
    {
     "created": "2022-06-13",
     "disbanded": "",
+    "doc": false,
     "game": "unite",
     "joint": "RNTX",
     "joint_of": "revenant-xspark",
@@ -1057,6 +1085,7 @@
    {
     "created": "2020-09-04",
     "disbanded": "2025-03-17",
+    "doc": false,
     "game": "cs2",
     "links": {
      "discord": "JsKrJeU5WE",
@@ -1073,6 +1102,7 @@
    {
     "created": "2020-06",
     "disbanded": "",
+    "doc": false,
     "game": "brawl",
     "joint": "RNTX",
     "joint_of": "revenant-xspark",
@@ -1122,6 +1152,7 @@
    {
     "created": "2020-06",
     "disbanded": "",
+    "doc": false,
     "game": "mlbb",
     "joint": "RNTX",
     "joint_of": "revenant-xspark",
@@ -1201,6 +1232,7 @@
    {
     "created": "",
     "disbanded": "2026-09-11",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "instagram": "truerippers",
@@ -1215,6 +1247,7 @@
    {
     "created": "2018-03-20",
     "disbanded": "2024-12-13",
+    "doc": false,
     "game": "valorant",
     "links": {
      "discord": "JgJtJFZGte",
@@ -1231,6 +1264,7 @@
    {
     "created": "2018-03-20",
     "disbanded": "2022-07-06",
+    "doc": false,
     "game": "codm",
     "links": {
      "discord": "JgJtJFZGte",
@@ -1247,6 +1281,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "unite",
     "links": {},
     "name": "True Rippers",
@@ -1282,6 +1317,7 @@
    {
     "created": "2018-03-20",
     "disbanded": "2024-11-18",
+    "doc": false,
     "game": "cs2",
     "links": {
      "discord": "JgJtJFZGte",
@@ -1298,6 +1334,7 @@
    {
     "created": "2018-03-20",
     "disbanded": "2023-06-10",
+    "doc": false,
     "game": "brawl",
     "links": {
      "twitter": "truerippers"
@@ -1310,6 +1347,7 @@
    {
     "created": "2018-03-20",
     "disbanded": "",
+    "doc": false,
     "game": "mlbb",
     "links": {
      "discord": "JgJtJFZGte",
@@ -1375,6 +1413,7 @@
    {
     "created": "2016",
     "disbanded": "2026-11-01",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "instagram": "reckoningesports",
@@ -1390,6 +1429,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": true,
     "game": "valorant",
     "links": {
      "instagram": "reckoningesports/",
@@ -1412,6 +1452,7 @@
    {
     "created": "2019-03-29",
     "disbanded": "2021-02-16",
+    "doc": false,
     "game": "codm",
     "links": {
      "discord": "CfUV3kAq7w",
@@ -1428,6 +1469,7 @@
    {
     "created": "2016",
     "disbanded": "2024",
+    "doc": false,
     "game": "freefire",
     "links": {
      "instagram": "reckoningesports",
@@ -1450,6 +1492,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "unite",
     "links": {
      "instagram": "reckoningesports",
@@ -1496,6 +1539,7 @@
    {
     "created": "2017",
     "disbanded": "2021-06-09",
+    "doc": false,
     "game": "dota2",
     "links": {
      "discord": "n4pbgmVad4",
@@ -1529,6 +1573,7 @@
    {
     "created": "2022",
     "disbanded": "2026-08-07",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "instagram": "autobotz_esports",
@@ -1543,6 +1588,7 @@
    {
     "created": "2025-03-01",
     "disbanded": "2025-06-27",
+    "doc": false,
     "game": "freefire",
     "links": {
      "instagram": "autobotz_esports",
@@ -1570,6 +1616,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "unite",
     "links": {
      "instagram": "autobotz_esports",
@@ -1621,6 +1668,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "mlbb",
     "links": {},
     "name": "Autobotz Esports",
@@ -1644,6 +1692,7 @@
    {
     "created": "",
     "disbanded": "2026-08-06",
+    "doc": false,
     "game": "apex",
     "links": {
      "instagram": "autobotz_esports",
@@ -1688,6 +1737,7 @@
    {
     "created": "2017-08",
     "disbanded": "2025-09-17",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "instagram": "globalesportsin",
@@ -1703,6 +1753,7 @@
    {
     "created": "",
     "disbanded": "2026-10-19",
+    "doc": false,
     "game": "valorant",
     "links": {
      "discord": "globalesports",
@@ -1719,6 +1770,7 @@
    {
     "created": "2025-02-04",
     "disbanded": "2025-07-16",
+    "doc": false,
     "game": "valorant",
     "links": {
      "discord": "globalesports",
@@ -1735,6 +1787,7 @@
    {
     "created": "",
     "disbanded": "2023-10-30",
+    "doc": false,
     "game": "valorant",
     "links": {
      "discord": "globalesports",
@@ -1751,6 +1804,7 @@
    {
     "created": "2024-11-05",
     "disbanded": "",
+    "doc": false,
     "game": "unite",
     "links": {
      "instagram": "globalesportsin",
@@ -1766,6 +1820,7 @@
    {
     "created": "2017-08",
     "disbanded": "2020",
+    "doc": false,
     "game": "cs2",
     "links": {
      "instagram": "globalesportsin",
@@ -1781,6 +1836,7 @@
    {
     "created": "2017-08",
     "disbanded": "2019-12-15",
+    "doc": false,
     "game": "dota2",
     "links": {
      "instagram": "globalesportsin",
@@ -1823,6 +1879,7 @@
    {
     "created": "2021-08-29",
     "disbanded": "",
+    "doc": true,
     "game": "bgmi",
     "links": {
      "instagram": "orangutan.gg",
@@ -1838,6 +1895,7 @@
    {
     "created": "",
     "disbanded": "2025-02-26",
+    "doc": false,
     "game": "valorant",
     "links": {
      "instagram": "orangutan.gg",
@@ -1852,6 +1910,7 @@
    {
     "created": "2021-08-29",
     "disbanded": "2023-10-23",
+    "doc": false,
     "game": "valorant",
     "links": {
      "instagram": "orangutan.gg",
@@ -1866,6 +1925,7 @@
    {
     "created": "2021-11-22",
     "disbanded": "",
+    "doc": false,
     "game": "freefire",
     "joint": "Orangutan x Elite",
     "joint_of": "orangutan-x-elite",
@@ -1890,6 +1950,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "freefire",
     "links": {},
     "name": "Orangutan Elite",
@@ -1925,6 +1986,7 @@
    {
     "created": "2021-08-29",
     "disbanded": "2023-10-28",
+    "doc": false,
     "game": "unite",
     "links": {
      "instagram": "orangutan.gg",
@@ -1940,6 +2002,7 @@
    {
     "created": "2021-08-29",
     "disbanded": "",
+    "doc": false,
     "game": "mlbb",
     "links": {
      "instagram": "orangutan.gg",
@@ -2008,6 +2071,7 @@
    {
     "created": "2018-04-08",
     "disbanded": "2026-07-24",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "instagram": "godsreign.in",
@@ -2023,6 +2087,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": true,
     "game": "valorant",
     "links": {
      "instagram": "godsreign.in/",
@@ -2037,6 +2102,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "unite",
     "links": {
      "discord": "efXcyatEFw",
@@ -2053,6 +2119,7 @@
    {
     "created": "2018-04-08",
     "disbanded": "2025-05-01",
+    "doc": false,
     "game": "cs2",
     "links": {
      "instagram": "godsreign.in/",
@@ -2083,6 +2150,7 @@
    {
     "created": "2019-12-26",
     "disbanded": "",
+    "doc": true,
     "game": "bgmi",
     "links": {
      "instagram": "marcosgamingofficial",
@@ -2134,6 +2202,7 @@
    {
     "created": "2022-10-05",
     "disbanded": "",
+    "doc": false,
     "game": "unite",
     "links": {
      "instagram": "marcosgamingofficial",
@@ -2180,6 +2249,7 @@
    {
     "created": "2019-12-26",
     "disbanded": "2024-07-20",
+    "doc": false,
     "game": "cs2",
     "links": {
      "instagram": "marcosgamingofficial",
@@ -2194,6 +2264,7 @@
    {
     "created": "2020-01",
     "disbanded": "2023-10-09",
+    "doc": false,
     "game": "brawl",
     "links": {
      "twitter": "MarcosGamingIN"
@@ -2219,6 +2290,7 @@
    {
     "created": "2024-01-20",
     "disbanded": "",
+    "doc": true,
     "game": "bgmi",
     "links": {
      "instagram": "k9squad_esports",
@@ -2269,6 +2341,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "freefire",
     "links": {},
     "name": "K9 Esports (Indian Team)",
@@ -2292,6 +2365,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "mlbb",
     "links": {},
     "name": "K9 Esports",
@@ -2330,6 +2404,7 @@
    {
     "created": "2025-07-19",
     "disbanded": "",
+    "doc": true,
     "game": "bgmi",
     "links": {
      "discord": "bNkbzwj5qc",
@@ -2365,6 +2440,7 @@
    {
     "created": "2025-11-13",
     "disbanded": "",
+    "doc": false,
     "game": "unite",
     "links": {
      "instagram": "metaninza",
@@ -2411,6 +2487,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "mlbb",
     "links": {},
     "name": "Meta Ninza",
@@ -2449,6 +2526,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": true,
     "game": "valorant",
     "links": {
      "discord": "dm8kPvQ5Kn",
@@ -2520,6 +2598,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "freefire",
     "links": {},
     "name": "Rising Esports",
@@ -2561,6 +2640,7 @@
    {
     "created": "2026-03-19",
     "disbanded": "",
+    "doc": false,
     "game": "rl",
     "links": {
      "discord": "dm8kPvQ5Kn",
@@ -2605,6 +2685,7 @@
    {
     "created": "2020-01-11",
     "disbanded": "",
+    "doc": true,
     "game": "bgmi",
     "links": {
      "instagram": "stalwartesports",
@@ -2619,6 +2700,7 @@
    {
     "created": "2020-01-10",
     "disbanded": "2020-10-27",
+    "doc": false,
     "game": "freefire",
     "links": {
      "instagram": "stalwartesports",
@@ -2633,6 +2715,7 @@
    {
     "created": "2020-01-10",
     "disbanded": "2022-12-08",
+    "doc": false,
     "game": "brawl",
     "links": {
      "discord": "MGPCfzZv2E",
@@ -2664,6 +2747,7 @@
    {
     "created": "2026-04-09",
     "disbanded": "",
+    "doc": true,
     "game": "bgmi",
     "links": {
      "instagram": "team.apexgaming",
@@ -2721,6 +2805,7 @@
    {
     "created": "2026-04-09",
     "disbanded": "",
+    "doc": false,
     "game": "freefire",
     "links": {
      "instagram": "team.apexgaming",
@@ -2766,6 +2851,7 @@
    {
     "created": "2026-04-09",
     "disbanded": "",
+    "doc": false,
     "game": "mlbb",
     "links": {
      "instagram": "team.apexgaming",
@@ -2830,6 +2916,7 @@
    {
     "created": "2019-08-22",
     "disbanded": "",
+    "doc": true,
     "game": "bgmi",
     "links": {
      "instagram": "teamtamilas",
@@ -2868,6 +2955,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "freefire",
     "links": {},
     "name": "Team Tamilas",
@@ -2891,6 +2979,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "unite",
     "links": {
      "instagram": "teamtamilas",
@@ -2956,6 +3045,7 @@
    {
     "created": "2024-05-23",
     "disbanded": "2026-07-31",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "instagram": "https://www.instagram.com/victoressumus/",
@@ -2970,6 +3060,7 @@
    {
     "created": "2016",
     "disbanded": "2025-08-25",
+    "doc": false,
     "game": "cs2",
     "links": {
      "instagram": "victoressumus",
@@ -2984,6 +3075,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "mlbb",
     "links": {},
     "name": "Victores Sumus",
@@ -3019,6 +3111,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "bgmi",
     "links": {},
     "name": "4Ends Esports",
@@ -3060,6 +3153,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "freefire",
     "links": {},
     "name": "4 ENDS",
@@ -3164,6 +3258,7 @@
    {
     "created": "2019",
     "disbanded": "2024-12",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "instagram": "blindesportsorg",
@@ -3179,6 +3274,7 @@
    {
     "created": "2019-04-19",
     "disbanded": "",
+    "doc": true,
     "game": "codm",
     "links": {
      "discord": "wZxtVFxTS2",
@@ -3206,6 +3302,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "bgmi",
     "links": {},
     "name": "GODL",
@@ -3241,6 +3338,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "codm",
     "links": {},
     "name": "GODL",
@@ -3294,6 +3392,7 @@
    {
     "created": "2025-08-10",
     "disbanded": "",
+    "doc": true,
     "game": "bgmi",
     "links": {
      "instagram": "nebula.esports.official",
@@ -3345,6 +3444,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "freefire",
     "links": {},
     "name": "Nebula Esports",
@@ -3405,6 +3505,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": true,
     "game": "bgmi",
     "links": {},
     "name": "Team India",
@@ -3415,6 +3516,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "cs2",
     "links": {},
     "name": "Team India",
@@ -3439,6 +3541,7 @@
    {
     "created": "2019",
     "disbanded": "",
+    "doc": true,
     "game": "bgmi",
     "links": {
      "instagram": "teaminsane_esports",
@@ -3483,6 +3586,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "freefire",
     "links": {},
     "name": "Team iNSANE",
@@ -3518,6 +3622,7 @@
    {
     "created": "2023-01-04",
     "disbanded": "",
+    "doc": true,
     "game": "bgmi",
     "links": {
      "instagram": "vasista_esports",
@@ -3568,6 +3673,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "freefire",
     "links": {},
     "name": "Vasista Esports",
@@ -3617,6 +3723,7 @@
    {
     "created": "2025-01-01",
     "disbanded": "",
+    "doc": true,
     "game": "bgmi",
     "links": {
      "discord": "ctgCkNmtWc",
@@ -3644,6 +3751,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "unite",
     "links": {
      "discord": "https://discord.com/invite/vUCSSN4GMn",
@@ -3708,6 +3816,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "bgmi",
     "links": {},
     "name": "4TR Official",
@@ -3754,6 +3863,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "bgmi",
     "links": {},
     "name": "7Gods Esports",
@@ -3796,6 +3906,7 @@
    {
     "created": "2018",
     "disbanded": "",
+    "doc": true,
     "game": "bgmi",
     "links": {
      "discord": "8bit",
@@ -3840,6 +3951,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "freefire",
     "links": {},
     "name": "Aerobotz Esports",
@@ -3892,6 +4004,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "freefire",
     "links": {},
     "name": "Assassins Army Esports",
@@ -3946,6 +4059,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": true,
     "game": "valorant",
     "links": {
      "discord": "invite/asteriskgg",
@@ -4004,6 +4118,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "freefire",
     "links": {},
     "name": "BFA x Rackers",
@@ -4044,6 +4159,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "freefire",
     "links": {},
     "name": "Black Birds",
@@ -4084,6 +4200,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "bgmi",
     "links": {},
     "name": "Blue Army",
@@ -4142,6 +4259,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "freefire",
     "links": {},
     "name": "Boss Official",
@@ -4188,6 +4306,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "bgmi",
     "links": {},
     "name": "Caleb 7",
@@ -4228,6 +4347,7 @@
    {
     "created": "2024",
     "disbanded": "",
+    "doc": true,
     "game": "bgmi",
     "links": {
      "instagram": "carpediem_vamoss"
@@ -4251,6 +4371,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "freefire",
     "links": {
      "discord": "clutza",
@@ -4302,6 +4423,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "freefire",
     "links": {},
     "name": "Clutza Meliora",
@@ -4336,6 +4458,7 @@
    {
     "created": "2021-08-27",
     "disbanded": "",
+    "doc": false,
     "game": "freefire",
     "links": {
      "instagram": "desigamersesports",
@@ -4391,6 +4514,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "freefire",
     "links": {},
     "name": "Divine Gaming",
@@ -4443,6 +4567,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "valorant",
     "links": {},
     "name": "DOT EXE",
@@ -4495,6 +4620,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "valorant",
     "links": {},
     "name": "DXE Game Changers",
@@ -4529,6 +4655,7 @@
    {
     "created": "2026-02-16",
     "disbanded": "",
+    "doc": true,
     "game": "codm",
     "links": {
      "discord": "https://www.discord.gg/elitetitans",
@@ -4599,6 +4726,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "bgmi",
     "links": {},
     "name": "Epigrotive Gaming",
@@ -4651,6 +4779,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "mlbb",
     "links": {},
     "name": "Eternal Esports",
@@ -4703,6 +4832,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "codm",
     "links": {},
     "name": "ETS Integrity",
@@ -4755,6 +4885,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "cs2",
     "links": {},
     "name": "Flashback Gaming",
@@ -4789,6 +4920,7 @@
    {
     "created": "2023-02-01",
     "disbanded": "",
+    "doc": true,
     "game": "bgmi",
     "links": {
      "instagram": "genesis_esports__"
@@ -4845,6 +4977,7 @@
    {
     "created": "2023-06-09",
     "disbanded": "",
+    "doc": true,
     "game": "bgmi",
     "links": {
      "instagram": "godsreign.in",
@@ -4911,6 +5044,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": true,
     "game": "bgmi",
     "links": {
      "discord": "5DyKQuv7AD",
@@ -4936,6 +5070,7 @@
    {
     "created": "2020-09-30",
     "disbanded": "",
+    "doc": false,
     "game": "freefire",
     "links": {
      "instagram": "_headhunters.ff"
@@ -4959,6 +5094,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "bgmi",
     "links": {},
     "name": "Higgboson Esports",
@@ -4999,6 +5135,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "codm",
     "links": {},
     "name": "Imperion 7",
@@ -5045,6 +5182,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "codm",
     "links": {},
     "name": "Incite (indian team)",
@@ -5103,6 +5241,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "freefire",
     "links": {},
     "name": "Insane Power",
@@ -5149,6 +5288,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "freefire",
     "links": {},
     "name": "iNTENSITY",
@@ -5201,6 +5341,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "bgmi",
     "links": {},
     "name": "Iris Esports (Indian Team)",
@@ -5253,6 +5394,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "bgmi",
     "links": {},
     "name": "Kicho Esports",
@@ -5287,6 +5429,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "bgmi",
     "links": {},
     "name": "Lastade Esports",
@@ -5345,6 +5488,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "bgmi",
     "links": {},
     "name": "Likitha Esports",
@@ -5385,6 +5529,7 @@
    {
     "created": "2019",
     "disbanded": "",
+    "doc": true,
     "game": "bgmi",
     "links": {
      "instagram": "loshermanos_esports"
@@ -5421,6 +5566,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "freefire",
     "links": {},
     "name": "LR7 Esports",
@@ -5473,6 +5619,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "bgmi",
     "links": {},
     "name": "MadKings Esports",
@@ -5513,6 +5660,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "mlbb",
     "links": {},
     "name": "Mahi Clutchers",
@@ -5565,6 +5713,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "unite",
     "links": {},
     "name": "Matka Believers",
@@ -5623,6 +5772,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "mlbb",
     "links": {},
     "name": "Megatron Esports",
@@ -5681,6 +5831,7 @@
    {
     "created": "2025-02-01",
     "disbanded": "",
+    "doc": true,
     "game": "bgmi",
     "links": {
      "instagram": "mysterious4.in"
@@ -5741,6 +5892,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "bgmi",
     "links": {},
     "name": "Naqsh Esports",
@@ -5817,6 +5969,7 @@
    {
     "created": "2025-02-03",
     "disbanded": "",
+    "doc": false,
     "game": "freefire",
     "links": {
      "instagram": "ngpros.in"
@@ -5883,6 +6036,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "freefire",
     "links": {},
     "name": "NKG Esports",
@@ -5941,6 +6095,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "mlbb",
     "links": {},
     "name": "Noctura Esports",
@@ -5977,6 +6132,7 @@
    {
     "created": "2023-11-11",
     "disbanded": "",
+    "doc": true,
     "game": "bgmi",
     "links": {
      "instagram": "nonxesp"
@@ -6043,6 +6199,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "brawl",
     "links": {},
     "name": "OK (SEA team)",
@@ -6083,6 +6240,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "freefire",
     "links": {},
     "name": "Olympians (Indian team)",
@@ -6117,6 +6275,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "freefire",
     "links": {},
     "name": "OnyX Esports",
@@ -6163,6 +6322,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "rl",
     "links": {},
     "name": "Overlooked Academy",
@@ -6203,6 +6363,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": true,
     "game": "bgmi",
     "links": {
      "instagram": "phoenixesports.official"
@@ -6259,6 +6420,7 @@
    {
     "created": "2021-06-01",
     "disbanded": "",
+    "doc": false,
     "game": "freefire",
     "links": {
      "instagram": "pvs_esports_tn"
@@ -6301,6 +6463,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "freefire",
     "links": {},
     "name": "Rackers Esports",
@@ -6347,6 +6510,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "bgmi",
     "links": {},
     "name": "Raspator Esports",
@@ -6411,6 +6575,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "bgmi",
     "links": {},
     "name": "Raven Esports (Indian Team)",
@@ -6463,6 +6628,7 @@
    {
     "created": "2026-06-25",
     "disbanded": "",
+    "doc": false,
     "game": "freefire",
     "links": {
      "instagram": "team.resurrectionn"
@@ -6493,6 +6659,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "freefire",
     "links": {},
     "name": "Rex Esports",
@@ -6533,6 +6700,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "freefire",
     "links": {},
     "name": "RNX Esports",
@@ -6591,6 +6759,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "mlbb",
     "links": {},
     "name": "Sacred Shrine",
@@ -6625,6 +6794,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "bgmi",
     "links": {},
     "name": "Santa Esports",
@@ -6659,6 +6829,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "bgmi",
     "links": {},
     "name": "Sbs Esports",
@@ -6699,6 +6870,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "mlbb",
     "links": {},
     "name": "Shadow Esports (Indian team)",
@@ -6757,6 +6929,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "freefire",
     "links": {},
     "name": "Sintonia",
@@ -6812,6 +6985,7 @@
    {
     "created": "2021-05-13",
     "disbanded": "",
+    "doc": true,
     "game": "valorant",
     "links": {
      "instagram": "team.t69"
@@ -6868,6 +7042,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": true,
     "game": "bgmi",
     "links": {
      "instagram": "team.ax__"
@@ -6924,6 +7099,7 @@
    {
     "created": "2020-07-10",
     "disbanded": "",
+    "doc": false,
     "game": "freefire",
     "links": {
      "instagram": "teamchaos_ff"
@@ -6947,6 +7123,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "freefire",
     "links": {},
     "name": "Team Elite Novas",
@@ -6999,6 +7176,7 @@
    {
     "created": "2026-08-03",
     "disbanded": "",
+    "doc": true,
     "game": "bgmi",
     "links": {
      "instagram": "teamoutrage.gg",
@@ -7048,6 +7226,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "bgmi",
     "links": {},
     "name": "Team RedXRoss",
@@ -7082,6 +7261,7 @@
    {
     "created": "2024-08-20",
     "disbanded": "",
+    "doc": true,
     "game": "bgmi",
     "links": {
      "instagram": "teamversatile.bgmi"
@@ -7144,6 +7324,7 @@
    {
     "created": "2025-10-19",
     "disbanded": "",
+    "doc": false,
     "game": "cs2",
     "links": {
      "twitter": "Team_Voca"
@@ -7186,6 +7367,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "freefire",
     "links": {},
     "name": "TG Tycoons",
@@ -7232,6 +7414,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "valorant",
     "links": {},
     "name": "The Rad Syndicate",
@@ -7284,6 +7467,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "bgmi",
     "links": {},
     "name": "Thunder Hawks",
@@ -7336,6 +7520,7 @@
    {
     "created": "2020-08-20",
     "disbanded": "",
+    "doc": false,
     "game": "freefire",
     "links": {
      "instagram": "totalgamingesports",
@@ -7399,6 +7584,7 @@
    {
     "created": "2019",
     "disbanded": "",
+    "doc": false,
     "game": "freefire",
     "links": {
      "discord": "twosidegamers",
@@ -7413,6 +7599,7 @@
    {
     "created": "2026-08-23",
     "disbanded": "2026-10-30",
+    "doc": false,
     "game": "freefire",
     "links": {
      "instagram": "tsgarmy.gg"
@@ -7436,6 +7623,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "bgmi",
     "links": {},
     "name": "Vijay Esports",
@@ -7488,6 +7676,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "bgmi",
     "links": {},
     "name": "White Walkers (Indian team)",
@@ -7540,6 +7729,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "freefire",
     "links": {},
     "name": "WindGod x THW Esports",
@@ -7592,6 +7782,7 @@
    {
     "created": "2024-12-07",
     "disbanded": "",
+    "doc": true,
     "game": "bgmi",
     "links": {
      "instagram": "wyldfangs.gg",
@@ -7629,6 +7820,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "valorant",
     "links": {},
     "name": "xCrew Esports",
@@ -7684,6 +7876,7 @@
    {
     "created": "2024-05-13",
     "disbanded": "",
+    "doc": false,
     "game": "codm",
     "links": {
      "instagram": "teamxlr8ishere",
@@ -7708,6 +7901,7 @@
    {
     "created": "",
     "disbanded": "",
+    "doc": false,
     "game": "valorant",
     "links": {},
     "name": "Z3ST Esports",
@@ -7770,6 +7964,7 @@
    {
     "created": "2020-09-04",
     "disbanded": "2024-06",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "discord": "dMRHqmpCkS",
@@ -7786,6 +7981,7 @@
    {
     "created": "",
     "disbanded": "2023-07-19",
+    "doc": false,
     "game": "valorant",
     "links": {
      "instagram": "enigmagamingindia",
@@ -7801,6 +7997,7 @@
    {
     "created": "2022-07-28",
     "disbanded": "2022-12-31",
+    "doc": false,
     "game": "codm",
     "links": {
      "discord": "dMRHqmpCkS\n<!-- History -->",
@@ -7832,6 +8029,7 @@
    {
     "created": "2016-09-08",
     "disbanded": "2024-08-16",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "instagram": "entity_india",
@@ -7847,6 +8045,7 @@
    {
     "created": "2016-09-08",
     "disbanded": "2020-02-14",
+    "doc": false,
     "game": "cs2",
     "links": {
      "twitter": "EntityGamingIND"
@@ -7859,6 +8058,7 @@
    {
     "created": "2016-04-13",
     "disbanded": "2024-07-21",
+    "doc": false,
     "game": "dota2",
     "links": {
      "discord": "HtpDwSM4At",
@@ -7889,6 +8089,7 @@
    {
     "created": "2021-05-15",
     "disbanded": "2023-12-12",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "instagram": "cheminesports",
@@ -7903,6 +8104,7 @@
    {
     "created": "2021-05-15",
     "disbanded": "2022",
+    "doc": false,
     "game": "freefire",
     "links": {
      "instagram": "cheminesports",
@@ -7930,6 +8132,7 @@
    {
     "created": "2021",
     "disbanded": "2025-11-29",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "instagram": "fs_esportz"
@@ -7942,6 +8145,7 @@
    {
     "created": "",
     "disbanded": "2022-04-02",
+    "doc": false,
     "game": "valorant",
     "links": {
      "instagram": "fs_esportz",
@@ -7970,6 +8174,7 @@
    {
     "created": "2021-03-21",
     "disbanded": "2025-10-03",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "discord": "6D5mqaBes6",
@@ -7985,6 +8190,7 @@
    {
     "created": "",
     "disbanded": "2024-10-29",
+    "doc": false,
     "game": "valorant",
     "links": {
      "discord": "6D5mqaBes6",
@@ -8015,6 +8221,7 @@
    {
     "created": "2020-07-03",
     "disbanded": "2022-10-08",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "instagram": "ngx.india",
@@ -8029,6 +8236,7 @@
    {
     "created": "2021-01-11",
     "disbanded": "2022-10-08",
+    "doc": false,
     "game": "freefire",
     "links": {
      "instagram": "teamnigma",
@@ -8058,6 +8266,7 @@
    {
     "created": "2019-08-29",
     "disbanded": "2024-05-16",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "instagram": "oresportsofficial",
@@ -8073,6 +8282,7 @@
    {
     "created": "",
     "disbanded": "2023-12-20",
+    "doc": false,
     "game": "valorant",
     "links": {
      "instagram": "oresportsofficial",
@@ -8101,6 +8311,7 @@
    {
     "created": "2019-09-16",
     "disbanded": "2020-09-08",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "instagram": "syner.ge",
@@ -8116,6 +8327,7 @@
    {
     "created": "2019-11",
     "disbanded": "2020-09-27",
+    "doc": false,
     "game": "codm",
     "links": {
      "instagram": "syner.ge",
@@ -8145,6 +8357,7 @@
    {
     "created": "2021-03-26",
     "disbanded": "2025-02-18",
+    "doc": false,
     "game": "codm",
     "links": {
      "instagram": "teamvitality_india",
@@ -8160,6 +8373,7 @@
    {
     "created": "2013-08-05",
     "disbanded": "2023-03",
+    "doc": false,
     "game": "freefire",
     "links": {
      "instagram": "teamvitality_india",
@@ -8189,6 +8403,7 @@
    {
     "created": "2021-07-28",
     "disbanded": "2023-05",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "instagram": "teamxo_gg",
@@ -8204,6 +8419,7 @@
    {
     "created": "",
     "disbanded": "2022-01-09",
+    "doc": false,
     "game": "valorant",
     "links": {
      "instagram": "teamxo_gg",
@@ -8232,6 +8448,7 @@
    {
     "created": "2019-03-05",
     "disbanded": "2021-11-25",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "instagram": "teamind_org",
@@ -8246,6 +8463,7 @@
    {
     "created": "2019-06-08",
     "disbanded": "2021-10-17",
+    "doc": false,
     "game": "codm",
     "links": {
      "discord": "C75YCdRPtK",
@@ -8274,6 +8492,7 @@
    {
     "created": "2020-03-06",
     "disbanded": "2021-07-22",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "instagram": "tsm_ind",
@@ -8289,6 +8508,7 @@
    {
     "created": "2009-09",
     "disbanded": "2022-05-24",
+    "doc": false,
     "game": "freefire",
     "links": {
      "discord": "tsm",
@@ -8319,6 +8539,7 @@
    {
     "created": "2017",
     "disbanded": "2023-10-08",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "discord": "R7vRER6H97",
@@ -8334,6 +8555,7 @@
    {
     "created": "",
     "disbanded": "2026-01-13",
+    "doc": false,
     "game": "valorant",
     "links": {
      "discord": "R7vRER6H97",
@@ -8362,6 +8584,7 @@
    {
     "created": "2026-06-13",
     "disbanded": "2026-08-31",
+    "doc": false,
     "game": "brawl",
     "links": {},
     "name": "0 Ping Merchants",
@@ -8392,6 +8615,7 @@
    {
     "created": "2022-07-16",
     "disbanded": "2024-03-09",
+    "doc": false,
     "game": "brawl",
     "links": {},
     "name": "4 Button",
@@ -8415,6 +8639,7 @@
    {
     "created": "2020",
     "disbanded": "2021-10-21",
+    "doc": false,
     "game": "freefire",
     "links": {},
     "name": "4 Unknown",
@@ -8457,6 +8682,7 @@
    {
     "created": "2020-05-01",
     "disbanded": "2022-05-01",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "discord": "https://discord.gg/6k6zN3gUwx",
@@ -8486,6 +8712,7 @@
    {
     "created": "",
     "disbanded": "2023-11-27",
+    "doc": false,
     "game": "valorant",
     "links": {
      "instagram": "asterarmyofficial",
@@ -8513,6 +8740,7 @@
    {
     "created": "2015-08-20",
     "disbanded": "2016-09-08",
+    "doc": false,
     "game": "dota2",
     "links": {},
     "name": "Beyond Infinity",
@@ -8536,6 +8764,7 @@
    {
     "created": "2021",
     "disbanded": "2024-05",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "instagram": "bigbrother_esports",
@@ -8560,6 +8789,7 @@
    {
     "created": "2025-04-11",
     "disbanded": "2025-11-11",
+    "doc": false,
     "game": "rl",
     "links": {},
     "name": "Big Dawgs",
@@ -8590,6 +8820,7 @@
    {
     "created": "2019-07-09",
     "disbanded": "2021-04-28",
+    "doc": false,
     "game": "cs2",
     "links": {
      "instagram": "bl4zegg",
@@ -8618,6 +8849,7 @@
    {
     "created": "2022",
     "disbanded": "2022-12-14",
+    "doc": false,
     "game": "brawl",
     "links": {
      "discord": "9Nztu5G",
@@ -8644,6 +8876,7 @@
    {
     "created": "2024-01-05",
     "disbanded": "2024-11-08",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "twitter": "CarnivalGamingg",
@@ -8670,6 +8903,7 @@
    {
     "created": "2019",
     "disbanded": "2020-07-03",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "instagram": "teamceltz"
@@ -8693,6 +8927,7 @@
    {
     "created": "2024-12-09",
     "disbanded": "2025-10-31",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "instagram": "cincinnatikids_ck",
@@ -8727,6 +8962,7 @@
    {
     "created": "2021-12-05",
     "disbanded": "2024-05",
+    "doc": false,
     "game": "rl",
     "links": {
      "discord": "C4rxVA2TUE",
@@ -8754,6 +8990,7 @@
    {
     "created": "2021-05-02",
     "disbanded": "2021-12-12",
+    "doc": false,
     "game": "rl",
     "links": {
      "discord": "FrSdAqnkXW",
@@ -8780,6 +9017,7 @@
    {
     "created": "2016-09-08",
     "disbanded": "2016-12-17",
+    "doc": false,
     "game": "cs2",
     "links": {},
     "name": "Entity.Blue",
@@ -8803,6 +9041,7 @@
    {
     "created": "2016-09-08",
     "disbanded": "2016-12-17",
+    "doc": false,
     "game": "cs2",
     "links": {},
     "name": "Entity.Gold",
@@ -8826,6 +9065,7 @@
    {
     "created": "2004",
     "disbanded": "2021-03-24",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "instagram": "fnatic",
@@ -8854,6 +9094,7 @@
    {
     "created": "2020-02-20",
     "disbanded": "2021-06-26",
+    "doc": false,
     "game": "codm",
     "links": {
      "discord": "SJ7AwKN",
@@ -8881,6 +9122,7 @@
    {
     "created": "",
     "disbanded": "2021-09-16",
+    "doc": false,
     "game": "valorant",
     "links": {
      "discord": "SJ7AwKN",
@@ -8909,6 +9151,7 @@
    {
     "created": "2020-03-28",
     "disbanded": "2021-08-17",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "instagram": "futurestation.gg",
@@ -8935,6 +9178,7 @@
    {
     "created": "",
     "disbanded": "2024-05-18",
+    "doc": false,
     "game": "valorant",
     "links": {
      "instagram": "grayfoxesports\n<!--",
@@ -8962,6 +9206,7 @@
    {
     "created": "",
     "disbanded": "2025-05-08",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "instagram": "gujarattigersesports",
@@ -8989,6 +9234,7 @@
    {
     "created": "2020-10-05",
     "disbanded": "2021-03-10",
+    "doc": false,
     "game": "codm",
     "links": {
      "instagram": "heroes_official_org"
@@ -9014,6 +9260,7 @@
    {
     "created": "2021-05-29",
     "disbanded": "2025-08-19",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "discord": "4JdqbJ2nna",
@@ -9042,6 +9289,7 @@
    {
     "created": "2019",
     "disbanded": "2024-05-21",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "instagram": "team.hydraesports",
@@ -9069,6 +9317,7 @@
    {
     "created": "2020-01-01",
     "disbanded": "2024-02-27",
+    "doc": false,
     "game": "codm",
     "links": {
      "instagram": "teami2k",
@@ -9097,6 +9346,7 @@
    {
     "created": "2019-05-01",
     "disbanded": "2021-07-18",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "instagram": "indiantigers.gg"
@@ -9120,6 +9370,7 @@
    {
     "created": "2023-01-14",
     "disbanded": "2023-07-10",
+    "doc": false,
     "game": "rl",
     "links": {
      "discord": "vGp5ckesmm",
@@ -9147,6 +9398,7 @@
    {
     "created": "2019",
     "disbanded": "2020-08-11",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "instagram": "youarematrixgg",
@@ -9175,6 +9427,7 @@
    {
     "created": "2019",
     "disbanded": "2024-05-31",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "instagram": "megastarsesports",
@@ -9202,6 +9455,7 @@
    {
     "created": "2022-11",
     "disbanded": "2024-08-23",
+    "doc": false,
     "game": "valorant",
     "links": {
      "instagram": "mltesports_",
@@ -9227,6 +9481,7 @@
    {
     "created": "2021-03",
     "disbanded": "2024-11-01",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "discord": "Mm4ydEdpj6",
@@ -9256,6 +9511,7 @@
    {
     "created": "2022",
     "disbanded": "2026-01-01",
+    "doc": false,
     "game": "brawl",
     "links": {},
     "name": "Monarchy",
@@ -9279,6 +9535,7 @@
    {
     "created": "",
     "disbanded": "2024-12-09",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "instagram": "numen.gg"
@@ -9304,6 +9561,7 @@
    {
     "created": "2022-10",
     "disbanded": "2025-06",
+    "doc": false,
     "game": "brawl",
     "links": {},
     "name": "Ok",
@@ -9328,6 +9586,7 @@
    {
     "created": "2018-06-01",
     "disbanded": "2018-10-19",
+    "doc": false,
     "game": "cs2",
     "links": {
      "twitter": "OpTicIndia",
@@ -9353,6 +9612,7 @@
    {
     "created": "2025-03-08",
     "disbanded": "2026-05-30",
+    "doc": false,
     "game": "brawl",
     "links": {},
     "name": "Overthrow",
@@ -9376,6 +9636,7 @@
    {
     "created": "2019",
     "disbanded": "2023-12-31",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "instagram": "team_rvng"
@@ -9401,6 +9662,7 @@
    {
     "created": "",
     "disbanded": "2025-01-10",
+    "doc": false,
     "game": "valorant",
     "links": {
      "instagram": "mogoesports",
@@ -9429,6 +9691,7 @@
    {
     "created": "2021-09-01",
     "disbanded": "2022-07-31",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "instagram": "rivalryesportsbgmi",
@@ -9455,6 +9718,7 @@
    {
     "created": "",
     "disbanded": "2021-09-05",
+    "doc": false,
     "game": "valorant",
     "links": {
      "discord": "gdNtrDKuNw",
@@ -9483,6 +9747,7 @@
    {
     "created": "2017-07-06",
     "disbanded": "2019-06-27",
+    "doc": false,
     "game": "dota2",
     "links": {
      "instagram": "signifyteam",
@@ -9510,6 +9775,7 @@
    {
     "created": "2020",
     "disbanded": "2022-02-14",
+    "doc": false,
     "game": "freefire",
     "links": {
      "instagram": "sixthsense_official__"
@@ -9535,6 +9801,7 @@
    {
     "created": "2020",
     "disbanded": "2022-12-14",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "discord": "skylightzgaming",
@@ -9563,6 +9830,7 @@
    {
     "created": "",
     "disbanded": "2019",
+    "doc": false,
     "game": "cs2",
     "links": {
      "instagram": "teambrutality",
@@ -9600,6 +9868,7 @@
    {
     "created": "2020-12-02",
     "disbanded": "2021-11-22",
+    "doc": false,
     "game": "freefire",
     "links": {
      "instagram": "ind.teamelite"
@@ -9632,6 +9901,7 @@
    {
     "created": "2020-03",
     "disbanded": "2021-07-29",
+    "doc": false,
     "game": "valorant",
     "links": {
      "instagram": "officialteamfangs",
@@ -9658,6 +9928,7 @@
    {
     "created": "",
     "disbanded": "2025-08-15",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "instagram": "teamforever.bgmi"
@@ -9681,6 +9952,7 @@
    {
     "created": "2020",
     "disbanded": "2026-06-13",
+    "doc": false,
     "game": "freefire",
     "links": {
      "instagram": "team_hind_official",
@@ -9707,6 +9979,7 @@
    {
     "created": "2019-03-05",
     "disbanded": "2020-01-03",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "instagram": "insidious_org"
@@ -9732,6 +10005,7 @@
    {
     "created": "2010",
     "disbanded": "2019-10",
+    "doc": false,
     "game": "cs2",
     "links": {},
     "name": "Team iNvictus",
@@ -9753,6 +10027,7 @@
    {
     "created": "",
     "disbanded": "2024-12-26",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "instagram": "team_limra",
@@ -9779,6 +10054,7 @@
    {
     "created": "2019-06",
     "disbanded": "2021-03-25",
+    "doc": false,
     "game": "codm",
     "links": {
      "discord": "HARt4Tqfwf",
@@ -9807,6 +10083,7 @@
    {
     "created": "",
     "disbanded": "2022-06-07",
+    "doc": false,
     "game": "valorant",
     "links": {
      "instagram": "https://www.instagram.com/team_val0r/"
@@ -9830,6 +10107,7 @@
    {
     "created": "2020-08",
     "disbanded": "2025-03-06",
+    "doc": false,
     "game": "freefire",
     "links": {},
     "name": "The Mafia's",
@@ -9854,6 +10132,7 @@
    {
     "created": "2020",
     "disbanded": "2024-07-01",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "instagram": "theworldofbattle",
@@ -9880,6 +10159,7 @@
    {
     "created": "2021-06-08",
     "disbanded": "2025-03-31",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "instagram": "twm__gaming__nagaland"
@@ -9906,6 +10186,7 @@
    {
     "created": "",
     "disbanded": "2025-09-30",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "instagram": "theworldofbattle",
@@ -9945,6 +10226,7 @@
    {
     "created": "2019-03-15",
     "disbanded": "2020-09-10",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "instagram": "umumbaesports",
@@ -9972,6 +10254,7 @@
    {
     "created": "2025-02-14",
     "disbanded": "2025-12-31",
+    "doc": false,
     "game": "brawl",
     "links": {
      "twitter": "UPCoreEsports",
@@ -9998,6 +10281,7 @@
    {
     "created": "2019-11-24",
     "disbanded": "2020-08-04",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "instagram": "vsg_esportsofficial",
@@ -10022,6 +10306,7 @@
    {
     "created": "2023",
     "disbanded": "2024-12",
+    "doc": false,
     "game": "bgmi",
     "links": {
      "instagram": "wsb_gaming",
@@ -10058,6 +10343,7 @@
    {
     "created": "2019-09-10",
     "disbanded": "2022-01-16",
+    "doc": false,
     "game": "apex",
     "links": {
      "instagram": "teamx_spark"
@@ -10083,6 +10369,7 @@
    {
     "created": "2020-10-27",
     "disbanded": "2021-02-04",
+    "doc": false,
     "game": "freefire",
     "links": {
      "instagram": "xtz.esports",
@@ -10108,6 +10395,7 @@
    {
     "created": "",
     "disbanded": "2026-07-21",
+    "doc": false,
     "game": "apex",
     "links": {
      "instagram": "zedi_esports",

@@ -487,6 +487,12 @@ def main():
         deep.tournaments(TITLES, all_events, all_matches, keys_by_game, today,
                          int(os.environ.get("TOURNEY_BUDGET", "16")))
         deep.teams(TITLES, squads, int(os.environ.get("TEAM_BUDGET", "18")))
+    # Mark squads whose full team copy exists so the site only asks for files it has
+    for o in orgs.values():
+        for t in o["teams"]:
+            t["doc"] = bool(t.get("page")) and os.path.exists(
+                os.path.join(deep.TEAMDIR, deep.fid(t["game"], t["page"]) + ".json"))
+    save("orgs.json", sorted(orgs.values(), key=lambda o: (not o["active"], -len(o["games"]), o["name"].lower())))
     if not only:
         players(orgs, all_rows)
         stats(orgs, all_rows, today)
