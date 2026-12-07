@@ -381,7 +381,7 @@
  {
   "game": "bgmi",
   "id": "AIMGOD",
-  "joined": "",
+  "joined": "2026-10-31",
   "moves": [
    [
     "2026-01-25",
@@ -424,9 +424,9 @@
     ""
    ]
   ],
-  "org": "",
+  "org": "welt",
   "role": "",
-  "team": ""
+  "team": "Welt Esports"
  },
  {
   "game": "bgmi",
@@ -500,7 +500,7 @@
  {
   "game": "bgmi",
   "id": "Amit",
-  "joined": "2026-08-03",
+  "joined": "",
   "moves": [
    [
     "2026-08-03",
@@ -543,9 +543,9 @@
     ""
    ]
   ],
-  "org": "outrage",
-  "role": "Coach",
-  "team": "Team Outrage"
+  "org": "",
+  "role": "",
+  "team": ""
  },
  {
   "game": "bgmi",
@@ -1056,7 +1056,7 @@
  {
   "game": "bgmi",
   "id": "AryanOG",
-  "joined": "2026-01-10",
+  "joined": "",
   "moves": [
    [
     "2026-01-10",
@@ -1067,9 +1067,9 @@
     ""
    ]
   ],
-  "org": "insane",
+  "org": "",
   "role": "",
-  "team": "TEAM iNSANE"
+  "team": ""
  },
  {
   "game": "bgmi",
@@ -1271,7 +1271,7 @@
  {
   "game": "bgmi",
   "id": "Ayogi",
-  "joined": "2025-07-28",
+  "joined": "",
   "moves": [
    [
     "2025-07-28",
@@ -1282,9 +1282,9 @@
     "Coach"
    ]
   ],
-  "org": "s8ul",
-  "role": "Coach",
-  "team": "Team SouL"
+  "org": "",
+  "role": "",
+  "team": ""
  },
  {
   "game": "bgmi",
@@ -1693,7 +1693,7 @@
  {
   "game": "bgmi",
   "id": "Clutcher",
-  "joined": "2026-01-10",
+  "joined": "",
   "moves": [
    [
     "2026-01-10",
@@ -1704,9 +1704,9 @@
     ""
    ]
   ],
-  "org": "insane",
+  "org": "",
   "role": "",
-  "team": "TEAM iNSANE"
+  "team": ""
  },
  {
   "game": "bgmi",
@@ -1830,8 +1830,17 @@
  },
  {
   "game": "bgmi",
+  "id": "David",
+  "joined": "2019",
+  "moves": [],
+  "org": "insane",
+  "role": "Owner",
+  "team": "TEAM iNSANE"
+ },
+ {
+  "game": "bgmi",
   "id": "DeadPlayer",
-  "joined": "2025-12-28",
+  "joined": "",
   "moves": [
    [
     "2025-12-28",
@@ -1842,9 +1851,9 @@
     ""
    ]
   ],
-  "org": "versatile",
+  "org": "",
   "role": "",
-  "team": "Team Versatile"
+  "team": ""
  },
  {
   "game": "bgmi",
@@ -2908,7 +2917,7 @@
    [
     "2025-10-23",
     "rntx",
-    "",
+    "revenant",
     "victores sumus",
     "victores-sumus",
     ""
@@ -2945,7 +2954,7 @@
  {
   "game": "bgmi",
   "id": "FusionOP",
-  "joined": "2025-12-07",
+  "joined": "",
   "moves": [
    [
     "2025-12-07",
@@ -2956,9 +2965,9 @@
     ""
    ]
   ],
-  "org": "vasista",
+  "org": "",
   "role": "",
-  "team": "Vasista Esports"
+  "team": ""
  },
  {
   "game": "bgmi",
@@ -2993,6 +3002,15 @@
   "org": "carpe-diem",
   "role": "",
   "team": "Carpe Diem"
+ },
+ {
+  "game": "bgmi",
+  "id": "Ghastly",
+  "joined": "2021-05-??",
+  "moves": [],
+  "org": "insane",
+  "role": "Content Creator",
+  "team": "TEAM iNSANE"
  },
  {
   "game": "bgmi",
@@ -3277,7 +3295,7 @@
  {
   "game": "bgmi",
   "id": "GyroGOD",
-  "joined": "2026-11-02",
+  "joined": "2026-09-14",
   "moves": [
    [
     "2026-09-14",
@@ -3304,9 +3322,9 @@
     ""
    ]
   ],
-  "org": "mysterious-4",
+  "org": "4ends",
   "role": "",
-  "team": "MYSTERIOUS 4"
+  "team": "4Ends Esports"
  },
  {
   "game": "bgmi",
@@ -4409,7 +4427,7 @@
  {
   "game": "bgmi",
   "id": "Kanha",
-  "joined": "",
+  "joined": "2025-11-02",
   "moves": [
    [
     "2025-10-30",
@@ -4428,9 +4446,9 @@
     ""
    ]
   ],
-  "org": "",
+  "org": "wyld-fangs",
   "role": "",
-  "team": ""
+  "team": "Wyld Fangs"
  },
  {
   "game": "bgmi",
@@ -4523,7 +4541,7 @@
  {
   "game": "bgmi",
   "id": "Knight",
-  "joined": "",
+  "joined": "2026-08-03",
   "moves": [
    [
     "2026-08-03",
@@ -4574,9 +4592,9 @@
     ""
    ]
   ],
-  "org": "",
+  "org": "outrage",
   "role": "",
-  "team": ""
+  "team": "Team Outrage"
  },
  {
   "game": "bgmi",
@@ -4778,8 +4796,17 @@
  },
  {
   "game": "bgmi",
+  "id": "Lady",
+  "joined": "2019",
+  "moves": [],
+  "org": "insane",
+  "role": "Co-Owner and Content Creator",
+  "team": "TEAM iNSANE"
+ },
+ {
+  "game": "bgmi",
   "id": "LEGIT",
-  "joined": "",
+  "joined": "2025-05-13",
   "moves": [
    [
     "2025-05-13",
@@ -4798,9 +4825,9 @@
     ""
    ]
   ],
-  "org": "",
+  "org": "s8ul",
   "role": "",
-  "team": ""
+  "team": "Team SouL"
  },
  {
   "game": "bgmi",
@@ -5366,7 +5393,7 @@
  {
   "game": "bgmi",
   "id": "Maxus",
-  "joined": "2026-01-10",
+  "joined": "",
   "moves": [
    [
     "2026-01-10",
@@ -5377,9 +5404,9 @@
     ""
    ]
   ],
-  "org": "insane",
+  "org": "",
   "role": "",
-  "team": "TEAM iNSANE"
+  "team": ""
  },
  {
   "game": "bgmi",
@@ -5511,6 +5538,15 @@
  },
  {
   "game": "bgmi",
+  "id": "Michael",
+  "joined": "2021-05-??",
+  "moves": [],
+  "org": "insane",
+  "role": "Content Creator",
+  "team": "TEAM iNSANE"
+ },
+ {
+  "game": "bgmi",
   "id": "Mighty",
   "joined": "",
   "moves": [
@@ -5625,6 +5661,15 @@
  },
  {
   "game": "bgmi",
+  "id": "MrIGL",
+  "joined": "2023-10-14",
+  "moves": [],
+  "org": "tamilas",
+  "role": "",
+  "team": "Team Tamilas"
+ },
+ {
+  "game": "bgmi",
   "id": "MrSpray",
   "joined": "",
   "moves": [
@@ -5666,6 +5711,15 @@
   "org": "meta-ninza",
   "role": "",
   "team": "Meta Ninza"
+ },
+ {
+  "game": "bgmi",
+  "id": "NakuL",
+  "joined": "2024-01-01",
+  "moves": [],
+  "org": "s8ul",
+  "role": "",
+  "team": "Team SouL"
  },
  {
   "game": "bgmi",
@@ -5728,7 +5782,7 @@
  {
   "game": "bgmi",
   "id": "Neooo",
-  "joined": "2026-01-10",
+  "joined": "",
   "moves": [
    [
     "2026-01-10",
@@ -5739,9 +5793,9 @@
     ""
    ]
   ],
-  "org": "insane",
+  "org": "",
   "role": "",
-  "team": "TEAM iNSANE"
+  "team": ""
  },
  {
   "game": "bgmi",
@@ -5869,7 +5923,7 @@
    [
     "2025-08-15",
     "rntx",
-    "",
+    "revenant",
     "",
     "",
     ""
@@ -5879,7 +5933,7 @@
     "gods reign",
     "gods-reign",
     "rntx",
-    "",
+    "revenant",
     ""
    ]
   ],
@@ -5890,7 +5944,7 @@
  {
   "game": "bgmi",
   "id": "NinjaOP",
-  "joined": "2026-01-10",
+  "joined": "",
   "moves": [
    [
     "2026-01-10",
@@ -5901,9 +5955,9 @@
     ""
    ]
   ],
-  "org": "insane",
+  "org": "",
   "role": "",
-  "team": "TEAM iNSANE"
+  "team": ""
  },
  {
   "game": "bgmi",
@@ -6134,7 +6188,7 @@
  {
   "game": "bgmi",
   "id": "Omega",
-  "joined": "",
+  "joined": "2026-08-03",
   "moves": [
    [
     "2026-10-29",
@@ -6249,9 +6303,9 @@
     ""
    ]
   ],
-  "org": "",
+  "org": "outrage",
   "role": "",
-  "team": ""
+  "team": "Team Outrage"
  },
  {
   "game": "bgmi",
@@ -6311,7 +6365,7 @@
    [
     "2025-08-15",
     "rntx",
-    "",
+    "revenant",
     "",
     "",
     ""
@@ -6615,7 +6669,7 @@
     "",
     "",
     "rntx",
-    "",
+    "revenant",
     ""
    ],
    [
@@ -7306,7 +7360,7 @@
  {
   "game": "bgmi",
   "id": "Rapido",
-  "joined": "2026-11-02",
+  "joined": "2026-04-19",
   "moves": [
    [
     "2026-04-19",
@@ -7341,9 +7395,9 @@
     ""
    ]
   ],
-  "org": "mysterious-4",
+  "org": "4tr",
   "role": "",
-  "team": "MYSTERIOUS 4"
+  "team": "4TR Official"
  },
  {
   "game": "bgmi",
@@ -7418,7 +7472,7 @@
  {
   "game": "bgmi",
   "id": "Rico",
-  "joined": "",
+  "joined": "2026-04-20",
   "moves": [
    [
     "2026-04-20",
@@ -7477,9 +7531,9 @@
     ""
    ]
   ],
-  "org": "",
+  "org": "welt",
   "role": "",
-  "team": ""
+  "team": "Welt Esports"
  },
  {
   "game": "bgmi",
@@ -7671,7 +7725,7 @@
    [
     "2025-08-15",
     "rntx",
-    "",
+    "revenant",
     "",
     "",
     ""
@@ -8067,7 +8121,7 @@
    [
     "2025-08-15",
     "rntx",
-    "",
+    "revenant",
     "",
     "",
     ""
@@ -8486,7 +8540,7 @@
  {
   "game": "bgmi",
   "id": "SENSEI",
-  "joined": "",
+  "joined": "2025-11-02",
   "moves": [
    [
     "2025-08-17",
@@ -8497,9 +8551,9 @@
     ""
    ]
   ],
-  "org": "",
+  "org": "wyld-fangs",
   "role": "",
-  "team": ""
+  "team": "Wyld Fangs"
  },
  {
   "game": "bgmi",
@@ -8601,7 +8655,7 @@
     "",
     "",
     "rntx",
-    "",
+    "revenant",
     ""
    ],
    [
@@ -8639,7 +8693,7 @@
    [
     "2025-08-15",
     "rntx",
-    "",
+    "revenant",
     "",
     "",
     ""
@@ -9434,7 +9488,7 @@
     "",
     "",
     "rntx",
-    "",
+    "revenant",
     "Content Creator"
    ]
   ],
@@ -9505,7 +9559,7 @@
  {
   "game": "bgmi",
   "id": "SPRAYGOD",
-  "joined": "",
+  "joined": "2025-09-17",
   "moves": [
    [
     "2025-09-17",
@@ -9534,7 +9588,7 @@
    [
     "2025-07-21",
     "rntx",
-    "",
+    "revenant",
     "carpe diem",
     "carpe-diem",
     ""
@@ -9544,21 +9598,21 @@
     "",
     "",
     "rntx",
-    "",
+    "revenant",
     ""
    ],
    [
     "2025-05-07",
     "rntx",
-    "",
+    "revenant",
     "",
     "",
     ""
    ]
   ],
-  "org": "",
+  "org": "wyld-fangs",
   "role": "",
-  "team": ""
+  "team": "Wyld Fangs"
  },
  {
   "game": "bgmi",
@@ -12241,7 +12295,7 @@
    [
     "2025-06-05",
     "S8UL Esports",
-    "",
+    "s8ul",
     "XLR8",
     "xlr8",
     "Coach"
@@ -12349,6 +12403,24 @@
  },
  {
   "game": "codm",
+  "id": "DEADLY",
+  "joined": "2020-11-02",
+  "moves": [],
+  "org": "blind",
+  "role": "",
+  "team": "Blind eSports"
+ },
+ {
+  "game": "codm",
+  "id": "DEADSHOT",
+  "joined": "2020-11-02",
+  "moves": [],
+  "org": "blind",
+  "role": "Substitute",
+  "team": "Blind eSports"
+ },
+ {
+  "game": "codm",
   "id": "Empathy",
   "joined": "2026-04-28",
   "moves": [
@@ -12422,6 +12494,15 @@
   "org": "",
   "role": "",
   "team": ""
+ },
+ {
+  "game": "codm",
+  "id": "FALCON",
+  "joined": "2020-11-02",
+  "moves": [],
+  "org": "blind",
+  "role": "IGL",
+  "team": "Blind eSports"
  },
  {
   "game": "codm",
@@ -12565,7 +12646,7 @@
    [
     "2025-06-05",
     "S8UL Esports",
-    "",
+    "s8ul",
     "XLR8",
     "xlr8",
     ""
@@ -12575,7 +12656,7 @@
     "",
     "",
     "S8UL Esports",
-    "",
+    "s8ul",
     ""
    ],
    [
@@ -12671,13 +12752,22 @@
     "",
     "",
     "S8UL Esports",
-    "",
+    "s8ul",
     ""
    ]
   ],
   "org": "",
   "role": "",
   "team": ""
+ },
+ {
+  "game": "codm",
+  "id": "K1DB00",
+  "joined": "2020-11-02",
+  "moves": [],
+  "org": "blind",
+  "role": "",
+  "team": "Blind eSports"
  },
  {
   "game": "codm",
@@ -12705,9 +12795,9 @@
    [
     "2025-07-14",
     "GodLike",
-    "",
+    "godlike",
     "GodLike",
-    "",
+    "godlike",
     "Coach"
    ]
   ],
@@ -12877,9 +12967,9 @@
    [
     "2025-02-28",
     "godlike",
-    "",
+    "godlike",
     "S8UL Esports",
-    "",
+    "s8ul",
     ""
    ]
   ],
@@ -13030,6 +13120,15 @@
   "org": "incite-indian",
   "role": "",
   "team": "Incite (indian team)"
+ },
+ {
+  "game": "codm",
+  "id": "P1XY",
+  "joined": "2020-11-02",
+  "moves": [],
+  "org": "blind",
+  "role": "",
+  "team": "Blind eSports"
  },
  {
   "game": "codm",
@@ -13211,7 +13310,7 @@
     "",
     "",
     "S8UL Esports",
-    "",
+    "s8ul",
     ""
    ],
    [
@@ -13333,7 +13432,7 @@
     "",
     "",
     "S8UL Esports",
-    "",
+    "s8ul",
     "Manager"
    ]
   ],
@@ -13375,15 +13474,24 @@
    [
     "2025-02-28",
     "godlike",
-    "",
+    "godlike",
     "S8UL Esports",
-    "",
+    "s8ul",
     ""
    ]
   ],
   "org": "",
   "role": "",
   "team": ""
+ },
+ {
+  "game": "codm",
+  "id": "UNMOIST",
+  "joined": "2020-11-02",
+  "moves": [],
+  "org": "blind",
+  "role": "Substitute",
+  "team": "Blind eSports"
  },
  {
   "game": "codm",
@@ -14782,7 +14890,7 @@
     "Cruel Esports (Indian Team)",
     "",
     "4 ENDS",
-    "4-ends",
+    "4ends",
     ""
    ],
    [
@@ -14794,7 +14902,7 @@
     ""
    ]
   ],
-  "org": "4-ends",
+  "org": "4ends",
   "role": "",
   "team": "4 ENDS"
  },
@@ -14894,11 +15002,11 @@
     "FX Elite",
     "",
     "4 ENDS",
-    "4-ends",
+    "4ends",
     ""
    ]
   ],
-  "org": "4-ends",
+  "org": "4ends",
   "role": "",
   "team": "4 ENDS"
  },
@@ -15106,11 +15214,11 @@
     "Cruel Esports (Indian Team)",
     "",
     "4 ENDS",
-    "4-ends",
+    "4ends",
     ""
    ]
   ],
-  "org": "4-ends",
+  "org": "4ends",
   "role": "",
   "team": "4 ENDS"
  },
@@ -15238,11 +15346,11 @@
     "FX Elite",
     "",
     "4 ENDS",
-    "4-ends",
+    "4ends",
     ""
    ]
   ],
-  "org": "4-ends",
+  "org": "4ends",
   "role": "",
   "team": "4 ENDS"
  },
@@ -15314,7 +15422,7 @@
     "NG Pros",
     "ng-pros",
     "Total Gaming",
-    "",
+    "total",
     ""
    ],
    [
@@ -15392,11 +15500,11 @@
     "Cruel Esports (Indian Team)",
     "",
     "4 ENDS",
-    "4-ends",
+    "4ends",
     ""
    ]
   ],
-  "org": "4-ends",
+  "org": "4ends",
   "role": "",
   "team": "4 ENDS"
  },
@@ -15618,11 +15726,11 @@
     "",
     "",
     "4 ENDS",
-    "4-ends",
+    "4ends",
     "Coach"
    ]
   ],
-  "org": "4-ends",
+  "org": "4ends",
   "role": "Coach",
   "team": "4 ENDS"
  },
@@ -15704,11 +15812,11 @@
     "FX Elite",
     "",
     "4 ENDS",
-    "4-ends",
+    "4ends",
     ""
    ]
   ],
-  "org": "4-ends",
+  "org": "4ends",
   "role": "",
   "team": "4 ENDS"
  },
@@ -15764,7 +15872,7 @@
     "the mafia's",
     "the-mafias",
     "total gaming",
-    "",
+    "total",
     ""
    ]
   ],
@@ -16056,7 +16164,7 @@
    [
     "2025-08-22",
     "Total Gaming",
-    "",
+    "total",
     "",
     "",
     ""
@@ -16066,7 +16174,7 @@
     "",
     "",
     "Total Gaming",
-    "",
+    "total",
     ""
    ]
   ],
@@ -16118,7 +16226,7 @@
     "the mafia's",
     "the-mafias",
     "total gaming",
-    "",
+    "total",
     ""
    ]
   ],
@@ -16190,11 +16298,11 @@
     "",
     "",
     "4 ENDS",
-    "4-ends",
+    "4ends",
     "Manager"
    ]
   ],
-  "org": "4-ends",
+  "org": "4ends",
   "role": "Manager",
   "team": "4 ENDS"
  },
@@ -16728,7 +16836,7 @@
    [
     "2025-06-08",
     "Total Gaming",
-    "",
+    "total",
     "",
     "",
     ""
@@ -16738,7 +16846,7 @@
     "the mafia's",
     "the-mafias",
     "total gaming",
-    "",
+    "total",
     ""
    ]
   ],
@@ -17808,11 +17916,11 @@
     "",
     "",
     "4 ENDS",
-    "4-ends",
+    "4ends",
     "Analyst"
    ]
   ],
-  "org": "4-ends",
+  "org": "4ends",
   "role": "Analyst",
   "team": "4 ENDS"
  },
@@ -17826,7 +17934,7 @@
     "the mafia's",
     "the-mafias",
     "total gaming",
-    "",
+    "total",
     ""
    ]
   ],
@@ -17852,7 +17960,7 @@
     "the mafia's",
     "the-mafias",
     "total gaming",
-    "",
+    "total",
     ""
    ]
   ],
@@ -18766,11 +18874,11 @@
     "Cruel Esports (Indian Team)",
     "",
     "4 ENDS",
-    "4-ends",
+    "4ends",
     ""
    ]
   ],
-  "org": "4-ends",
+  "org": "4ends",
   "role": "",
   "team": "4 ENDS"
  },
@@ -19082,11 +19190,11 @@
     "FX Elite",
     "",
     "4 ENDS",
-    "4-ends",
+    "4ends",
     ""
    ]
   ],
-  "org": "4-ends",
+  "org": "4ends",
   "role": "",
   "team": "4 ENDS"
  },
@@ -19492,7 +19600,7 @@
    [
     "2025-08-22",
     "Total Gaming",
-    "",
+    "total",
     "",
     "",
     ""
@@ -19502,7 +19610,7 @@
     "",
     "",
     "Total Gaming",
-    "",
+    "total",
     ""
    ]
   ],
@@ -20116,7 +20224,7 @@
     "",
     "",
     "Total Gaming",
-    "",
+    "total",
     ""
    ],
    [
@@ -20908,11 +21016,11 @@
     "FX Elite",
     "",
     "4 ENDS",
-    "4-ends",
+    "4ends",
     ""
    ]
   ],
-  "org": "4-ends",
+  "org": "4ends",
   "role": "",
   "team": "4 ENDS"
  },
@@ -21262,11 +21370,11 @@
     "Cruel Esports (Indian Team)",
     "",
     "4 ENDS",
-    "4-ends",
+    "4ends",
     ""
    ]
   ],
-  "org": "4-ends",
+  "org": "4ends",
   "role": "",
   "team": "4 ENDS"
  },
@@ -25134,7 +25242,7 @@
    [
     "2026-02-24",
     "True Rippers Esports",
-    "",
+    "true-rippers",
     "S8UL Esports",
     "s8ul",
     ""
@@ -25556,7 +25664,7 @@
     "",
     "",
     "S8ul",
-    "",
+    "s8ul",
     ""
    ]
   ],
@@ -25592,7 +25700,7 @@
     "",
     "",
     "s8ul",
-    "",
+    "s8ul",
     "coach"
    ],
    [
@@ -26247,6 +26355,15 @@
  },
  {
   "game": "valorant",
+  "id": "Binks",
+  "joined": "2021-12-??",
+  "moves": [],
+  "org": "69",
+  "role": "",
+  "team": "Team 69"
+ },
+ {
+  "game": "valorant",
   "id": "CaspeR",
   "joined": "2026-06-05",
   "moves": [
@@ -26318,7 +26435,7 @@
  {
   "game": "valorant",
   "id": "Clashy",
-  "joined": "2025-10-28",
+  "joined": "",
   "moves": [
    [
     "2025-10-28",
@@ -26329,9 +26446,9 @@
     "Manager"
    ]
   ],
-  "org": "asterisk",
-  "role": "Manager",
-  "team": "Asterisk"
+  "org": "",
+  "role": "",
+  "team": ""
  },
  {
   "game": "valorant",
@@ -26368,6 +26485,15 @@
   "org": "",
   "role": "",
   "team": ""
+ },
+ {
+  "game": "valorant",
+  "id": "Cyb0rG",
+  "joined": "2022-12-29",
+  "moves": [],
+  "org": "gods-reign",
+  "role": "Team Manager",
+  "team": "Gods Reign"
  },
  {
   "game": "valorant",
@@ -26788,7 +26914,7 @@
  {
   "game": "valorant",
   "id": "GodspeedxD",
-  "joined": "2026-03-17",
+  "joined": "",
   "moves": [
    [
     "2026-03-17",
@@ -26797,27 +26923,11 @@
     "Revenant XSpark",
     "revenant",
     "Coach"
-   ],
-   [
-    "2026-01-13",
-    "Velocity Gaming",
-    "velocity",
-    "",
-    "",
-    ""
-   ],
-   [
-    "2025-02-01",
-    "",
-    "",
-    "Velocity Gaming",
-    "velocity",
-    "Coach"
    ]
   ],
-  "org": "revenant",
-  "role": "Coach",
-  "team": "Revenant XSpark"
+  "org": "",
+  "role": "",
+  "team": ""
  },
  {
   "game": "valorant",
@@ -27152,7 +27262,7 @@
  {
   "game": "valorant",
   "id": "karam1L",
-  "joined": "2025-09-05",
+  "joined": "2026-11-22",
   "moves": [
    [
     "2025-09-05",
@@ -27179,9 +27289,9 @@
     ""
    ]
   ],
-  "org": "asterisk",
+  "org": "godlike",
   "role": "",
-  "team": "Asterisk"
+  "team": "GodLike Esports"
  },
  {
   "game": "valorant",
@@ -27281,24 +27391,6 @@
  },
  {
   "game": "valorant",
-  "id": "KnightRider",
-  "joined": "2026-06-05",
-  "moves": [
-   [
-    "2026-06-05",
-    "",
-    "",
-    "Rising Esports GC",
-    "rising",
-    "Coach"
-   ]
-  ],
-  "org": "rising",
-  "role": "Coach",
-  "team": "Rising Esports GC"
- },
- {
-  "game": "valorant",
   "id": "Kohliii",
   "joined": "",
   "moves": [
@@ -27330,6 +27422,15 @@
   "org": "",
   "role": "",
   "team": ""
+ },
+ {
+  "game": "valorant",
+  "id": "KR",
+  "joined": "2022-08-01",
+  "moves": [],
+  "org": "gods-reign",
+  "role": "CEO",
+  "team": "Gods Reign"
  },
  {
   "game": "valorant",
@@ -27672,7 +27773,7 @@
  {
   "game": "valorant",
   "id": "Newcoln",
-  "joined": "2026-06-05",
+  "joined": "",
   "moves": [
    [
     "2026-06-05",
@@ -27683,9 +27784,9 @@
     "Manager"
    ]
   ],
-  "org": "rising",
-  "role": "Manager",
-  "team": "Rising Esports GC"
+  "org": "",
+  "role": "",
+  "team": ""
  },
  {
   "game": "valorant",
@@ -27804,7 +27905,7 @@
  {
   "game": "valorant",
   "id": "Preature",
-  "joined": "2025-06-26",
+  "joined": "",
   "moves": [
    [
     "2025-06-26",
@@ -27815,9 +27916,9 @@
     "General Manager"
    ]
   ],
-  "org": "asterisk",
-  "role": "General Manager",
-  "team": "Asterisk"
+  "org": "",
+  "role": "",
+  "team": ""
  },
  {
   "game": "valorant",
@@ -28129,6 +28230,15 @@
  },
  {
   "game": "valorant",
+  "id": "RuDyy",
+  "joined": "2024-09-11",
+  "moves": [],
+  "org": "69",
+  "role": "",
+  "team": "Team 69"
+ },
+ {
+  "game": "valorant",
   "id": "RvK",
   "joined": "2026-11-22",
   "moves": [
@@ -28372,7 +28482,7 @@
  {
   "game": "valorant",
   "id": "ShiderZ",
-  "joined": "2025-02-03",
+  "joined": "",
   "moves": [
    [
     "2025-02-03",
@@ -28391,9 +28501,9 @@
     "Performance Coach"
    ]
   ],
-  "org": "asterisk",
-  "role": "Inactive Coach",
-  "team": "Asterisk"
+  "org": "",
+  "role": "",
+  "team": ""
  },
  {
   "game": "valorant",
@@ -28761,7 +28871,7 @@
  },
  {
   "game": "valorant",
-  "id": "Twirly",
+  "id": "twirly",
   "joined": "2026-06-05",
   "moves": [
    [
@@ -28855,7 +28965,7 @@
  },
  {
   "game": "valorant",
-  "id": "Venka",
+  "id": "venka",
   "joined": "2026-02-18",
   "moves": [
    [
@@ -29070,24 +29180,6 @@
   "org": "",
   "role": "",
   "team": ""
- },
- {
-  "game": "valorant",
-  "id": "Yuri",
-  "joined": "2026-08-05",
-  "moves": [
-   [
-    "2026-08-05",
-    "",
-    "",
-    "Rising Esports GC",
-    "rising",
-    "Analyst"
-   ]
-  ],
-  "org": "rising",
-  "role": "Analyst",
-  "team": "Rising Esports GC"
  },
  {
   "game": "valorant",

@@ -14,7 +14,6 @@
    "fgc"
   ],
   "logo": "/assets/logos/godlike.png",
-  "logo_dark": "/assets/logos/godlike-dark.png",
   "name": "GodLike Esports",
   "short": "",
   "slug": "godlike",
@@ -771,7 +770,7 @@
   "joint": [
    {
     "home": "revenant",
-    "name": "Revenant XSpark",
+    "name": "RNTX",
     "tag": "RNTX",
     "with": [
      "xspark"
@@ -805,6 +804,7 @@
     "disbanded": "",
     "game": "bgmi",
     "joint": "RNTX",
+    "joint_of": "revenant-xspark",
     "links": {
      "discord": "r4T2Ncy5fa",
      "instagram": "revenantesports.gg",
@@ -892,6 +892,7 @@
     "disbanded": "",
     "game": "valorant",
     "joint": "RNTX",
+    "joint_of": "revenant-xspark",
     "links": {
      "discord": "JsKrJeU5WE",
      "instagram": "revenantesports.gg",
@@ -1021,6 +1022,7 @@
     "disbanded": "",
     "game": "unite",
     "joint": "RNTX",
+    "joint_of": "revenant-xspark",
     "links": {
      "discord": "JsKrJeU5WE",
      "instagram": "revenantesports.gg",
@@ -1073,6 +1075,7 @@
     "disbanded": "",
     "game": "brawl",
     "joint": "RNTX",
+    "joint_of": "revenant-xspark",
     "links": {
      "discord": "SZPjDVt",
      "instagram": "revenantesports.gg",
@@ -1121,6 +1124,7 @@
     "disbanded": "",
     "game": "mlbb",
     "joint": "RNTX",
+    "joint_of": "revenant-xspark",
     "links": {
      "instagram": "revenantesports.gg",
      "twitter": "RevenantGGWP",
@@ -1518,7 +1522,6 @@
    "apex"
   ],
   "logo": "/assets/logos/autobotz.png",
-  "logo_dark": "/assets/logos/autobotz-dark.png",
   "name": "Autobotz Esports",
   "short": "",
   "slug": "autobotz",
@@ -1998,7 +2001,6 @@
    "cs2"
   ],
   "logo": "/assets/logos/gods-reign.png",
-  "logo_dark": "/assets/logos/gods-reign-dark.png",
   "name": "Gods Reign",
   "short": "",
   "slug": "gods-reign",
@@ -3006,13 +3008,155 @@
  },
  {
   "active": true,
-  "color": "#E02827",
+  "games": [
+   "bgmi",
+   "freefire"
+  ],
+  "name": "4 ENDS",
+  "short": "",
+  "slug": "4ends",
+  "teams": [
+   {
+    "created": "",
+    "disbanded": "",
+    "game": "bgmi",
+    "links": {},
+    "name": "4Ends Esports",
+    "page": "",
+    "roster": [
+     {
+      "flag": "in",
+      "name": "BaDop",
+      "role": "",
+      "since": "2026-09-14"
+     },
+     {
+      "flag": "in",
+      "name": "GyroGOD",
+      "role": "",
+      "since": "2026-09-14"
+     },
+     {
+      "flag": "in",
+      "name": "Joyesh",
+      "role": "",
+      "since": "2026-09-14"
+     },
+     {
+      "flag": "in",
+      "name": "MannyJOD",
+      "role": "",
+      "since": "2026-09-14"
+     },
+     {
+      "flag": "in",
+      "name": "SuperMan",
+      "role": "",
+      "since": "2026-09-14"
+     }
+    ],
+    "url": ""
+   },
+   {
+    "created": "",
+    "disbanded": "",
+    "game": "freefire",
+    "links": {},
+    "name": "4 ENDS",
+    "page": "",
+    "roster": [
+     {
+      "flag": "in",
+      "name": "ANSHU26",
+      "role": "",
+      "since": "2026-08-24"
+     },
+     {
+      "flag": "in",
+      "name": "ARIJEET07",
+      "role": "",
+      "since": "2026-03-13"
+     },
+     {
+      "flag": "in",
+      "name": "ARYAN08",
+      "role": "",
+      "since": "2026-08-24"
+     },
+     {
+      "flag": "in",
+      "name": "AVIJIT20",
+      "role": "",
+      "since": "2026-03-13"
+     },
+     {
+      "flag": "in",
+      "name": "BELUGA",
+      "role": "",
+      "since": "2026-08-24"
+     },
+     {
+      "flag": "in",
+      "name": "CYBER",
+      "role": "",
+      "since": "2026-03-13"
+     },
+     {
+      "flag": "in",
+      "name": "PIYUSH17",
+      "role": "",
+      "since": "2026-08-24"
+     },
+     {
+      "flag": "in",
+      "name": "RAICHU02",
+      "role": "",
+      "since": "2026-03-13"
+     },
+     {
+      "flag": "in",
+      "name": "SURYA08",
+      "role": "",
+      "since": "2026-03-13"
+     },
+     {
+      "flag": "in",
+      "name": "VEER17",
+      "role": "",
+      "since": "2026-08-24"
+     },
+     {
+      "flag": "in",
+      "name": "Chirayu",
+      "role": "Coach",
+      "since": "2026-03-13"
+     },
+     {
+      "flag": "in",
+      "name": "GAURAV",
+      "role": "Manager",
+      "since": "2026-03-13"
+     },
+     {
+      "flag": "in",
+      "name": "MADKING",
+      "role": "Analyst",
+      "since": "2026-03-13"
+     }
+    ],
+    "url": ""
+   }
+  ]
+ },
+ {
+  "active": true,
+  "color": "#A91312",
   "games": [
    "bgmi",
    "codm"
   ],
   "logo": "/assets/logos/blind.png",
-  "logo_dark": "/assets/logos/blind-dark.png",
+  "logo_plate": true,
   "name": "Blind eSports",
   "short": "",
   "slug": "blind",
@@ -3549,158 +3693,6 @@
      }
     ],
     "url": "https://liquipedia.net/pokemon/Welt_Esports"
-   }
-  ]
- },
- {
-  "active": true,
-  "games": [
-   "freefire"
-  ],
-  "name": "4 ENDS",
-  "short": "",
-  "slug": "4-ends",
-  "teams": [
-   {
-    "created": "",
-    "disbanded": "",
-    "game": "freefire",
-    "links": {},
-    "name": "4 ENDS",
-    "page": "",
-    "roster": [
-     {
-      "flag": "in",
-      "name": "ANSHU26",
-      "role": "",
-      "since": "2026-08-24"
-     },
-     {
-      "flag": "in",
-      "name": "ARIJEET07",
-      "role": "",
-      "since": "2026-03-13"
-     },
-     {
-      "flag": "in",
-      "name": "ARYAN08",
-      "role": "",
-      "since": "2026-08-24"
-     },
-     {
-      "flag": "in",
-      "name": "AVIJIT20",
-      "role": "",
-      "since": "2026-03-13"
-     },
-     {
-      "flag": "in",
-      "name": "BELUGA",
-      "role": "",
-      "since": "2026-08-24"
-     },
-     {
-      "flag": "in",
-      "name": "CYBER",
-      "role": "",
-      "since": "2026-03-13"
-     },
-     {
-      "flag": "in",
-      "name": "PIYUSH17",
-      "role": "",
-      "since": "2026-08-24"
-     },
-     {
-      "flag": "in",
-      "name": "RAICHU02",
-      "role": "",
-      "since": "2026-03-13"
-     },
-     {
-      "flag": "in",
-      "name": "SURYA08",
-      "role": "",
-      "since": "2026-03-13"
-     },
-     {
-      "flag": "in",
-      "name": "VEER17",
-      "role": "",
-      "since": "2026-08-24"
-     },
-     {
-      "flag": "in",
-      "name": "Chirayu",
-      "role": "Coach",
-      "since": "2026-03-13"
-     },
-     {
-      "flag": "in",
-      "name": "GAURAV",
-      "role": "Manager",
-      "since": "2026-03-13"
-     },
-     {
-      "flag": "in",
-      "name": "MADKING",
-      "role": "Analyst",
-      "since": "2026-03-13"
-     }
-    ],
-    "url": ""
-   }
-  ]
- },
- {
-  "active": true,
-  "games": [
-   "bgmi"
-  ],
-  "name": "4Ends Esports",
-  "short": "",
-  "slug": "4ends",
-  "teams": [
-   {
-    "created": "",
-    "disbanded": "",
-    "game": "bgmi",
-    "links": {},
-    "name": "4Ends Esports",
-    "page": "",
-    "roster": [
-     {
-      "flag": "in",
-      "name": "BaDop",
-      "role": "",
-      "since": "2026-09-14"
-     },
-     {
-      "flag": "in",
-      "name": "GyroGOD",
-      "role": "",
-      "since": "2026-09-14"
-     },
-     {
-      "flag": "in",
-      "name": "Joyesh",
-      "role": "",
-      "since": "2026-09-14"
-     },
-     {
-      "flag": "in",
-      "name": "MannyJOD",
-      "role": "",
-      "since": "2026-09-14"
-     },
-     {
-      "flag": "in",
-      "name": "SuperMan",
-      "role": "",
-      "since": "2026-09-14"
-     }
-    ],
-    "url": ""
    }
   ]
  },
@@ -8274,7 +8266,7 @@
    "freefire"
   ],
   "logo": "/assets/logos/tsm.png",
-  "logo_dark": "/assets/logos/tsm-dark.png",
+  "logo_plate": true,
   "name": "TSM",
   "short": "",
   "slug": "tsm",
@@ -10051,7 +10043,7 @@
   "joint": [
    {
     "home": "revenant",
-    "name": "Revenant XSpark",
+    "name": "RNTX",
     "tag": "RNTX",
     "with": [
      "revenant"
