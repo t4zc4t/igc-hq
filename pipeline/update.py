@@ -658,7 +658,10 @@ def dedupe(teams):
         score = (not t.get("disbanded"), len(t.get("roster", [])), bool(t.get("page")))
         if old is None or score > old[0]:
             keep[k] = (score, t)
-    return [t for _, t in keep.values()]
+    out = [t for _, t in keep.values()]
+    # a squad known only from match lists ("GODL") is the same team as the org's real page in that title
+    paged = {t["game"] for t in out if t.get("page") and not t.get("disbanded")}
+    return [t for t in out if t.get("page") or t["game"] not in paged]
 
 
 def players(orgs, rows):

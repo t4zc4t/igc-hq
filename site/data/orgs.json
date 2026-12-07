@@ -55,42 +55,6 @@
    {
     "created": "",
     "disbanded": "",
-    "doc": false,
-    "game": "bgmi",
-    "links": {},
-    "name": "GODL",
-    "page": "",
-    "roster": [
-     {
-      "flag": "in",
-      "name": "Godz",
-      "role": "",
-      "since": "2025-08-14"
-     },
-     {
-      "flag": "in",
-      "name": "Manya",
-      "role": "",
-      "since": "2025-10-15"
-     },
-     {
-      "flag": "in",
-      "name": "Spower",
-      "role": "",
-      "since": "2025-10-15"
-     },
-     {
-      "flag": "in",
-      "name": "Aurum",
-      "role": "Coach",
-      "since": "2025-08-14"
-     }
-    ],
-    "url": ""
-   },
-   {
-    "created": "",
-    "disbanded": "",
     "doc": true,
     "game": "valorant",
     "links": {
@@ -179,48 +143,6 @@
      }
     ],
     "url": "https://liquipedia.net/callofduty/GodLike_Esports/Warzone"
-   },
-   {
-    "created": "",
-    "disbanded": "",
-    "doc": false,
-    "game": "codm",
-    "links": {},
-    "name": "GODL",
-    "page": "",
-    "roster": [
-     {
-      "flag": "",
-      "name": "Prevail",
-      "role": "",
-      "since": "2026-11-03"
-     },
-     {
-      "flag": "",
-      "name": "VipeR",
-      "role": "",
-      "since": "2026-09-23"
-     },
-     {
-      "flag": "in",
-      "name": "Anshxl",
-      "role": "Analyst",
-      "since": "2025-09-20"
-     },
-     {
-      "flag": "",
-      "name": "Flirt",
-      "role": "Inactive",
-      "since": "2026-11-03"
-     },
-     {
-      "flag": "in",
-      "name": "Neutrino",
-      "role": "Content Creator",
-      "since": "2025-06-26"
-     }
-    ],
-    "url": ""
    },
    {
     "created": "2018",
@@ -1525,42 +1447,6 @@
      }
     ],
     "url": "https://liquipedia.net/freefire/Orangutan_x_Elite"
-   },
-   {
-    "created": "",
-    "disbanded": "",
-    "doc": false,
-    "game": "freefire",
-    "links": {},
-    "name": "Orangutan Elite",
-    "page": "",
-    "roster": [
-     {
-      "flag": "in",
-      "name": "CROPSE",
-      "role": "",
-      "since": "2026-08-25"
-     },
-     {
-      "flag": "in",
-      "name": "JOHAN",
-      "role": "",
-      "since": "2026-08-25"
-     },
-     {
-      "flag": "in",
-      "name": "PAHADI",
-      "role": "",
-      "since": "2026-08-25"
-     },
-     {
-      "flag": "in",
-      "name": "SOUL",
-      "role": "",
-      "since": "2026-08-25"
-     }
-    ],
-    "url": ""
    },
    {
     "created": "2021-08-29",
@@ -4062,30 +3948,6 @@
      }
     ],
     "url": "https://liquipedia.net/freefire/Clutza_Esports"
-   },
-   {
-    "created": "",
-    "disbanded": "",
-    "doc": false,
-    "game": "freefire",
-    "links": {},
-    "name": "Clutza Meliora",
-    "page": "",
-    "roster": [
-     {
-      "flag": "in",
-      "name": "NOOR",
-      "role": "",
-      "since": "2026-08-22"
-     },
-     {
-      "flag": "in",
-      "name": "SNOW",
-      "role": "",
-      "since": "2026-08-22"
-     }
-    ],
-    "url": ""
    }
   ]
  },
