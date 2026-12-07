@@ -142,7 +142,13 @@ def tournaments(titles, events, matches, keys_by_game, today, budget):
         got = scrape.page(html)
         box = wiki.templates(boxes.get(game, {}).get(page.replace("_", " "), ""), "Infobox league")
         b = box[0] if box else {}
-        name = wiki.plain(b.get("tickername") or b.get("name")) or page.replace("_", " ").split("/")[-1]
+        parts = page.replace("_", " ").split("/")
+        name = wiki.plain(b.get("tickername") or b.get("name")) or parts[-1]
+        full = wiki.plain(b.get("name"))
+        if not full:
+            # stage pages carry no infobox name: "Call of Duty Mobile World Championship 2026 · Group Stage"
+            full = " ".join(p for p in parts[:-1] if not p.isdigit() or True) + " · " + parts[-1] if len(parts) > 1 else parts[0]
+            name = full
         keys = keys_by_game.get(game, {})
         teams = []
         for c in got["teams"]:
@@ -151,7 +157,7 @@ def tournaments(titles, events, matches, keys_by_game, today, budget):
         doc = {
             "id": fid(game, page), "game": game, "page": page.replace("_", " "),
             "url": "https://liquipedia.net/{}/{}".format(wikis[game], page.replace(" ", "_")),
-            "name": name, "full": wiki.plain(b.get("name")) or name, "state": state,
+            "name": name, "full": full, "state": state,
             "start": wiki.plain(b.get("sdate") or b.get("startdate"))[:10],
             "end": wiki.plain(b.get("edate") or b.get("enddate"))[:10],
             "tier": wiki.plain(b.get("liquipediatier")), "prize": re.sub(r"[^0-9.]", "", wiki.plain(b.get("prizepoolusd"))),
