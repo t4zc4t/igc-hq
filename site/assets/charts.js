@@ -16,7 +16,7 @@ export function hbar(items, fmt = v => v, max) {
     const w = Math.max(2, (W - labelW - room) * it.value / top1);
     const label = it.href ? `<a href="${esc(it.href)}"><text class="lbl" x="${labelW - 8}" y="${y + 15}" text-anchor="end">${esc(it.label)}</text></a>`
       : `<text class="lbl" x="${labelW - 8}" y="${y + 15}" text-anchor="end">${esc(it.label)}</text>`;
-    return `${label}<rect x="${labelW}" y="${y + 4}" width="${w}" height="15" rx="3" fill="${it.color || 'var(--red)'}"/>
+    return `${label}<rect x="${labelW}" y="${y + 4}" width="${w}" height="15" rx="3" fill="${it.color || 'var(--gold)'}"/>
       <text class="val" x="${labelW + w + 6}" y="${y + 15}">${esc(fmt(it.value))}${it.note ? ` <tspan class="dim" fill="var(--dim)">${esc(it.note)}</tspan>` : ''}</text>`;
   }).join('');
   return `<svg viewBox="0 0 ${W} ${H}" role="img">${bars}</svg>`;
@@ -28,19 +28,20 @@ export function stacked(labels, series) {
   const totals = labels.map((_, i) => series.reduce((a, s) => a + s.values[i], 0));
   const max = Math.max(1, ...totals);
   const colW = (W - left) / labels.length;
+  const bw = Math.min(colW * .64, 44);
   const y = v => top + (H - top - bottom) * (1 - v / max);
   const grid = [0, .5, 1].map(f => `<line x1="${left}" x2="${W}" y1="${y(max * f)}" y2="${y(max * f)}" stroke="var(--line)"/><text x="${left - 4}" y="${y(max * f) + 4}" text-anchor="end">${Math.round(max * f)}</text>`).join('');
   const cols = labels.map((l, i) => {
     let acc = 0;
-    const x = left + i * colW + colW * .18;
+    const x = left + i * colW + (colW - bw) / 2;
     const rects = series.map(s => {
       const v = s.values[i];
       if (!v) return '';
-      const r = `<rect x="${x}" y="${y(acc + v)}" width="${colW * .64}" height="${y(acc) - y(acc + v)}" fill="${s.color}"><title>${esc(s.label)}: ${v}</title></rect>`;
+      const r = `<rect x="${x}" y="${y(acc + v)}" width="${bw}" height="${y(acc) - y(acc + v)}" fill="${s.color}"><title>${esc(s.label)}: ${v}</title></rect>`;
       acc += v;
       return r;
     }).join('');
-    return `${rects}<text x="${x + colW * .32}" y="${H - 6}" text-anchor="middle">${esc(l)}</text>`;
+    return `${rects}<text x="${x + bw / 2}" y="${H - 6}" text-anchor="middle">${esc(l)}</text>`;
   }).join('');
   return `<svg viewBox="0 0 ${W} ${H}" role="img">${grid}${cols}</svg>`;
 }

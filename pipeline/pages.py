@@ -21,11 +21,11 @@ SHELL = """<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
 <meta name="description" content="{desc}">
-<meta name="theme-color" content="#15132B">
+<meta name="theme-color" content="#120A22">
 <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Doto:wght@700;900&family=Hind:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Saira:ital,wdth,wght@0,75..100,500..800;1,75..100,600..900&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css">
 <script src="/assets/theme.js"></script>
 <link rel="canonical" href="{url}">
@@ -152,6 +152,21 @@ LINKS = {"website": lambda v: v if v.startswith("http") else "https://" + v, "tw
          "instagram": lambda v: "https://instagram.com/" + v, "youtube": lambda v: v if v.startswith("http") else "https://youtube.com/" + v}
 
 
+def slab(o, titles):
+    """The team header as the script draws it, so the page doesn't jump when the script takes over."""
+    if o.get("logo"):
+        dark = '<img class="l-dark" src="{}" alt="">'.format(e(o["logo_dark"])) if o.get("logo_dark") else ""
+        cls = "logo has xl" + (" two" if o.get("logo_dark") else "") + (" plate" if o.get("logo_plate") else "")
+        mark = '<span class="{}"><img class="l-light" src="{}" alt="">{}</span>'.format(cls, e(o["logo"]), dark)
+    else:
+        mark = '<span class="logo xl">{}</span>'.format(e(o.get("short") or o["name"][:2].upper()))
+    tags = "".join('<span class="game">{}</span>'.format(e(titles.get(g, g))) for g in o["games"])
+    nums = '<div class="num"><b class="sk"></b><span>&nbsp;</span></div>' * 4
+    colour = ' data-c="{}"'.format(e(o["color"])) if o.get("color") else ""
+    return ('<section class="slab"{}><div class="slab-in">{}<div class="min0"><h1>{}</h1><div class="facts">{}</div></div>'
+            '<div class="numbers">{}</div></div></section>').format(colour, mark, e(o["name"]), tags, nums)
+
+
 def team_pages(titles):
     """A static page per org: name, squads, rosters and recent finishes, ready before any script runs."""
     out = []
@@ -167,8 +182,9 @@ def team_pages(titles):
                 squads.append("<li>{} {} at {}</li>".format(e(r["date"]), e(r["place"]), e(r["event"])))
             same += [f(v) for k, v in (t.get("links") or {}).items() if k in LINKS for f in [LINKS[k]]]
         desc = "{} is an Indian esports org playing {}. Rosters, matches, results and transfers.".format(o["name"], games)
-        body = ('  <div class="wrap page-head" data-pre><h1>{}</h1><p>{}</p><ul>{}</ul></div>\n'
-                .format(e(o["name"]), e(desc), "".join(squads))) + PAGES["org"][1]
+        body = ('  <div data-o-head>{}</div>\n'.format(slab(o, titles))
+                + wrap('    <div class="tabs" data-tabs></div>\n    <div data-o-body><div class="page-head" data-pre><p>{}</p><ul>{}</ul></div></div>\n'
+                       .format(e(desc), "".join(squads))))
         ld = {"@context": "https://schema.org", "@type": "SportsOrganization", "name": o["name"], "sport": "Esports",
               "url": BASE + "/team/" + o["slug"] + "/", "location": "India", "sameAs": sorted(set(same))}
         if o.get("logo"):

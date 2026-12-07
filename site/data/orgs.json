@@ -777,6 +777,7 @@
  },
  {
   "active": true,
+  "color": "#6C3FC9",
   "games": [
    "bgmi",
    "valorant",

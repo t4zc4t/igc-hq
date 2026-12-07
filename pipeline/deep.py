@@ -145,7 +145,7 @@ def tournaments(titles, events, matches, keys_by_game, today, budget):
         parts = page.replace("_", " ").split("/")
         name = wiki.plain(b.get("tickername") or b.get("name")) or parts[-1]
         full = wiki.plain(b.get("name"))
-        if not full:
+        if not full or (len(parts) > 1 and full.lower() == parts[-1].lower()):
             # stage pages carry no infobox name: "Call of Duty Mobile World Championship 2026 · Group Stage"
             full = " ".join(p for p in parts[:-1] if not p.isdigit() or True) + " · " + parts[-1] if len(parts) > 1 else parts[0]
             name = full

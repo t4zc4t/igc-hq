@@ -139,6 +139,11 @@ def logos(orgs):
             c = main_colour(os.path.join(LOGOS, o["slug"] + ".png"))
             if c:
                 o["color"] = c
+    # black and white logos have no colour to take, so these orgs get their brand colour by hand
+    with open(os.path.join(os.path.dirname(__file__), "colours.json"), encoding="utf-8") as f:
+        for slug, c in json.load(f).items():
+            if slug in orgs:
+                orgs[slug]["color"] = c
 
 
 def main_colour(path):

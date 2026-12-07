@@ -10,6 +10,9 @@ const load = name => get('/data/' + name + '.json').then(d => d || []);
 const fid = (game, page) => game + '--' + page.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 const params = new URLSearchParams(location.search);
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+// filter and tab changes cross-fade instead of snapping
+const smooth = fn => (...a) => document.startViewTransition && !calm ? document.startViewTransition(() => fn(...a)) : fn(...a);
 const body = document.body;
 const page = body.dataset.page;
 let GAMES = {}, ORGS = {}, TIDS = new Set();
@@ -47,7 +50,8 @@ function logo(slug, name = '', size = '') {
   }
   return `<span class="logo ${size}"${tint(slug)}>${esc(initials(o?.name || name, o?.short))}</span>`;
 }
-const named = (slug, name) => slug && ORGS[slug] ? `<a href="${orgHref(slug)}">${esc(name || ORGS[slug].name)}</a>` : esc(name);
+const bare = n => String(n ?? '').replace(/\s*\([^)]*\bteam\)$/i, '');
+const named = (slug, name) => slug && ORGS[slug] ? `<a href="${orgHref(slug)}">${esc(bare(name || ORGS[slug].name))}</a>` : esc(bare(name));
 const eventLink = m => {
   const pg = (m.event_url || '').split('#')[0].split('liquipedia.net/')[1]?.split('/').slice(1).join('/');
   const id = pg ? fid(m.game, decodeURIComponent(pg)) : '';
@@ -87,9 +91,7 @@ let ticking = null;
 function mountBoard(el, html) {
   el.innerHTML = html;
   paint(el);
-  el.classList.remove('flip');
-  void el.offsetWidth;
-  el.classList.add('flip');
+  if (!el.dataset.shown) { el.dataset.shown = '1'; el.classList.add('flip'); } else el.classList.remove('flip');
   const c = $('[data-clock]', el);
   if (c) {
     const tick = () => { c.textContent = new Date().toLocaleTimeString('en-IN', { ...IST, hour12: false }) + ' IST'; };
@@ -103,6 +105,22 @@ function fixture(m) {
   const side = t => `<div class="fx-side${m.done ? (t.won ? ' won' : ' lost') : ''}"><span class="bar-c"${tint(t.org)}></span>${logo(t.org, t.name, 'm')}<span class="nm">${named(t.org, t.name)}</span><span class="sc">${esc(m.done || isLive(m) ? t.score : '')}</span></div>`;
   return `<div class="fx"><div class="fx-top"><span>${isLive(m) ? '<span class="live-tag">Live</span>' : `${day(m.time)}, ${clock(m.time)}`}</span><span>${esc(GAMES[m.game] || m.game)}</span></div>
     ${side(m.teams[0])}${side(m.teams[1])}<div class="fx-ev">${eventLink(m)}${m.format ? ', ' + esc(m.format) : ''}</div></div>`;
+}
+
+// big numbers roll up from zero once
+function countUp(els) {
+  if (calm) return;
+  els.forEach(el => {
+    const m = el.textContent.match(/^(\D*)([\d,]+)(\D*)$/);
+    if (!m) return;
+    const end = +m[2].replace(/,/g, ''), t0 = performance.now(), dur = 900;
+    const step = t => {
+      const k = Math.min(1, (t - t0) / dur), v = Math.round(end * (1 - Math.pow(1 - k, 3)));
+      el.textContent = m[1] + (m[2].includes(',') ? v.toLocaleString('en-US') : v) + m[3];
+      if (k < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  });
 }
 
 // ----- controls -----
@@ -126,7 +144,7 @@ function gameChips(ids, onChange) {
     pick = b.dataset.g;
     $$('.chip', el).forEach(c => c.classList.toggle('on', c === b));
     setParam('g', pick);
-    onChange();
+    smooth(onChange)();
   });
   return () => pick;
 }
@@ -138,7 +156,7 @@ function seg(name, onChange) {
   const def = btns.find(b => b.classList.contains('on')) || btns[0];
   let val = btns.some(b => b.dataset[name] === params.get(name)) ? params.get(name) : def.dataset[name];
   const sync = () => btns.forEach(b => b.classList.toggle('on', b.dataset[name] === val));
-  btns.forEach(b => b.addEventListener('click', () => { val = b.dataset[name]; sync(); setParam(name, val); onChange(); }));
+  btns.forEach(b => b.addEventListener('click', () => { val = b.dataset[name]; sync(); setParam(name, val); smooth(onChange)(); }));
   sync();
   return () => val;
 }
@@ -152,7 +170,7 @@ function tabs(list, onPick) {
   el.addEventListener('click', e => {
     const b = e.target.closest('[data-tab]');
     if (!b) return;
-    cur = b.dataset.tab; sync(); setParam('tab', cur); onPick(cur);
+    cur = b.dataset.tab; sync(); setParam('tab', cur); smooth(onPick)(cur);
   });
   sync();
   onPick(cur);
@@ -403,6 +421,7 @@ async function orgPage() {
     <div class="numbers"><div class="num"><b>${o.games.length}</b><span>titles</span></div><div class="num"><b>${players.size}</b><span>players</span></div>
       <div class="num"><b>${rec.n ? Math.round(rec.rate * 100) + '%' : '-'}</b><span>matches won, ${rec.w} of ${rec.n}</span></div><div class="num"><b>${prize ? money(prize) : '-'}</b><span>prize money, last 12 months</span></div></div></div></section>`;
   paint($('[data-o-head]'));
+  countUp($$('.num b', $('[data-o-head]')));
   if (o.color) $('[data-tabs]').style.setProperty('--c', o.color);
   const mine = matches.filter(m => sideOf(m, slug) >= 0);
   const out = $('[data-o-body]');
@@ -412,7 +431,7 @@ async function orgPage() {
       const per = o.games.map(g => ({ g, r: record(matches, slug, g) })).filter(x => x.r.n);
       out.innerHTML = `<div class="two-col">
         <section class="chart"><h2>Form</h2><p class="note">Last ten finished matches, newest on the right</p>${formStrip(rec.form)}
-          ${per.length ? `<div class="mt16">${hbar(per.map(x => ({ label: GAMES[x.g], value: Math.round(x.r.rate * 100), note: `${x.r.w}-${x.r.l}`, color: o.color || 'var(--amber)' })), v => v + '%', 100)}</div>` : ''}</section>
+          ${per.length ? `<div class="mt16">${hbar(per.map(x => ({ label: GAMES[x.g], value: Math.round(x.r.rate * 100), note: `${x.r.w}-${x.r.l}`, color: o.color || 'var(--gold)' })), v => v + '%', 100)}</div>` : ''}</section>
         <section><h2 class="h2">Playing now</h2><div class="events">${live.map(t => evRow(t)).join('') || empty('Not in a tournament we follow right now.')}</div></section></div>
       <section><h2 class="h2">Next and last matches</h2><div class="fixtures">${[...mine.filter(m => !m.done).slice(0, 3), ...mine.filter(m => m.done).slice(-6).reverse()].map(fixture).join('') || empty('No matches yet.')}</div></section>
       <section><h2 class="h2">Best finishes this year</h2>${resultsTable(results.filter(r => r.date >= yr + '-01').sort((a, b) => (parseInt(a.place) || 99) - (parseInt(b.place) || 99)).slice(0, 8))}</section>`;
@@ -502,7 +521,7 @@ async function statsPage() {
     const prize = Object.keys(stats?.prize || {}).map(s => [s, sumGames(stats.prize[s], g, since)]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]).slice(0, 12);
     const flow = Object.keys(stats?.flow || {}).map(s => [s, flowOf(stats, s, g, since)]).filter(([, f]) => f.in + f.out).sort((a, b) => (b[1].in + b[1].out) - (a[1].in + a[1].out)).slice(0, 12);
     const pod = Object.keys(stats?.podiums || {}).map(s => [s, sumGames(stats.podiums[s], g, since)]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]).slice(0, 12);
-    const per = ids.map(id => ({ label: GAMES[id], value: matches.filter(m => m.game === id && m.done && dayKey(m.time).slice(0, 7) >= since).length, color: 'var(--amber)' })).filter(x => x.value).sort((a, b) => b.value - a.value);
+    const per = ids.map(id => ({ label: GAMES[id], value: matches.filter(m => m.game === id && m.done && dayKey(m.time).slice(0, 7) >= since).length, color: 'var(--gold)' })).filter(x => x.value).sort((a, b) => b.value - a.value);
     const span = months === 24 ? 'two years' : months + ' months';
     $('[data-charts]').innerHTML = [
       chart('Transfer market', `Players moving each month, last ${span}`, series.length ? `${stacked(ms.map(m => new Date(m + '-01').toLocaleDateString('en-IN', { month: 'short' })), series)}<div class="legend">${series.map(s => `<span><i data-c="${s.color}"></i>${esc(s.label)}</span>`).join('')}</div>` : empty('No moves in this period.')),
@@ -574,6 +593,16 @@ async function comparePage() {
   const period = seg('p', draw);
   draw();
 }
+
+// the tapped team's logo flies into its page header
+document.addEventListener('click', e => {
+  const a = e.target.closest('a.crest, .cmp-names > a');
+  const l = a && $('.logo', a);
+  if (l) l.style.viewTransitionName = 'org-logo';
+});
+addEventListener('pageshow', () => $$('.logo').forEach(l => { if (l.style.viewTransitionName) l.style.viewTransitionName = ''; }));
+const header = $('.top');
+if (header) addEventListener('scroll', () => header.classList.toggle('scrolled', scrollY > 8), { passive: true });
 
 (async () => {
   const [titles, orgs, ts] = await Promise.all([load('titles'), load('orgs'), load('tournaments')]);
