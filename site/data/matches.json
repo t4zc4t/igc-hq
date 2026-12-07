@@ -7,6 +7,30 @@
   "game": "valorant",
   "teams": [
    {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "2",
+    "short": "AST",
+    "won": true
+   },
+   {
+    "name": "Team Ruthless",
+    "org": "",
+    "score": "0",
+    "short": "TRH",
+    "won": false
+   }
+  ],
+  "time": 1727091000
+ },
+ {
+  "done": true,
+  "event": "VCL SA: Split 3",
+  "event_url": "https://liquipedia.net/valorant/VCL/2024/South_Asia/Split_3#Group_B",
+  "format": "Group B - Bo2",
+  "game": "valorant",
+  "teams": [
+   {
     "name": "MOGO eSports",
     "org": "",
     "score": "2",
@@ -361,6 +385,654 @@
  },
  {
   "done": true,
+  "event": "ACL25 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2025/India/Group_Stage#Day_7",
+  "format": "Day 7 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "Gods Reign",
+    "org": "gods-reign",
+    "score": "0",
+    "short": "GR",
+    "won": false
+   },
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "2",
+    "short": "RNTX",
+    "won": true
+   }
+  ],
+  "time": 1737801000
+ },
+ {
+  "done": true,
+  "event": "ACL25 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2025/India/Group_Stage#Day_7",
+  "format": "Day 7 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "score": "2",
+    "short": "S8UL",
+    "won": true
+   },
+   {
+    "name": "Gods Reign",
+    "org": "gods-reign",
+    "score": "0",
+    "short": "GR",
+    "won": false
+   }
+  ],
+  "time": 1737804600
+ },
+ {
+  "done": true,
+  "event": "ACL25 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2025/India/Group_Stage#Day_7",
+  "format": "Day 7 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "Reckoning Esports",
+    "org": "reckoning",
+    "score": "0",
+    "short": "RE",
+    "won": false
+   },
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "2",
+    "short": "RNTX",
+    "won": true
+   }
+  ],
+  "time": 1737808200
+ },
+ {
+  "done": true,
+  "event": "ACL25 IN Playoffs",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2025/India/Playoffs#Detailed_Results",
+  "format": "Detailed Results - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "1",
+    "short": "GE",
+    "won": false
+   },
+   {
+    "name": "GodLike Esports",
+    "org": "godlike",
+    "score": "2",
+    "short": "GODL",
+    "won": true
+   }
+  ],
+  "time": 1737885600
+ },
+ {
+  "done": true,
+  "event": "ACL25 IN Playoffs",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2025/India/Playoffs#Detailed_Results",
+  "format": "Detailed Results - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "1",
+    "short": "RNTX",
+    "won": false
+   },
+   {
+    "name": "GodLike Esports",
+    "org": "godlike",
+    "score": "2",
+    "short": "GODL",
+    "won": true
+   }
+  ],
+  "time": 1737894600
+ },
+ {
+  "done": true,
+  "event": "Winter India Group Stage",
+  "event_url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Winter_Tournament/2025/India/Group_Stage#Group_A",
+  "format": "Group A - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "True Rippers Esports",
+    "org": "true-rippers",
+    "score": "0",
+    "short": "TR",
+    "won": false
+   },
+   {
+    "name": "Matka Believers",
+    "org": "matka-believers",
+    "score": "2",
+    "short": "Matka",
+    "won": true
+   }
+  ],
+  "time": 1738398600
+ },
+ {
+  "done": true,
+  "event": "Winter India Group Stage",
+  "event_url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Winter_Tournament/2025/India/Group_Stage#Group_B",
+  "format": "Group B - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "2",
+    "short": "RNTX",
+    "won": true
+   },
+   {
+    "name": "IND Elites",
+    "org": "",
+    "score": "0",
+    "short": "Elites",
+    "won": false
+   }
+  ],
+  "time": 1738398600
+ },
+ {
+  "done": true,
+  "event": "Winter India Group Stage",
+  "event_url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Winter_Tournament/2025/India/Group_Stage#Group_C",
+  "format": "Group C - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "score": "2",
+    "short": "S8UL",
+    "won": true
+   },
+   {
+    "name": "5 Strugglers",
+    "org": "",
+    "score": "0",
+    "short": "5S",
+    "won": false
+   }
+  ],
+  "time": 1738398600
+ },
+ {
+  "done": true,
+  "event": "Winter India Group Stage",
+  "event_url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Winter_Tournament/2025/India/Group_Stage#Group_D",
+  "format": "Group D - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "2",
+    "short": "GE",
+    "won": true
+   },
+   {
+    "name": "Creativity Gone",
+    "org": "",
+    "score": "1",
+    "short": "CG",
+    "won": false
+   }
+  ],
+  "time": 1738398600
+ },
+ {
+  "done": true,
+  "event": "Winter India Group Stage",
+  "event_url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Winter_Tournament/2025/India/Group_Stage#Group_A",
+  "format": "Group A - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "Lost Paradise",
+    "org": "",
+    "score": "2",
+    "short": "Lost",
+    "won": true
+   },
+   {
+    "name": "Gods Reign",
+    "org": "gods-reign",
+    "score": "0",
+    "short": "GR",
+    "won": false
+   }
+  ],
+  "time": 1738399200
+ },
+ {
+  "done": true,
+  "event": "Winter India Group Stage",
+  "event_url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Winter_Tournament/2025/India/Group_Stage#Group_B",
+  "format": "Group B - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "Reckoning Esports",
+    "org": "reckoning",
+    "score": "2",
+    "short": "RE",
+    "won": true
+   },
+   {
+    "name": "Asylum",
+    "org": "",
+    "score": "0",
+    "short": "Asylum",
+    "won": false
+   }
+  ],
+  "time": 1738399200
+ },
+ {
+  "done": true,
+  "event": "Winter India Group Stage",
+  "event_url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Winter_Tournament/2025/India/Group_Stage#Group_A",
+  "format": "Group A - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "True Rippers Esports",
+    "org": "true-rippers",
+    "score": "2",
+    "short": "TR",
+    "won": true
+   },
+   {
+    "name": "Lost Paradise",
+    "org": "",
+    "score": "0",
+    "short": "Lost",
+    "won": false
+   }
+  ],
+  "time": 1738402200
+ },
+ {
+  "done": true,
+  "event": "Winter India Group Stage",
+  "event_url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Winter_Tournament/2025/India/Group_Stage#Group_B",
+  "format": "Group B - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "2",
+    "short": "RNTX",
+    "won": true
+   },
+   {
+    "name": "Reckoning Esports",
+    "org": "reckoning",
+    "score": "0",
+    "short": "RE",
+    "won": false
+   }
+  ],
+  "time": 1738402200
+ },
+ {
+  "done": true,
+  "event": "Winter India Group Stage",
+  "event_url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Winter_Tournament/2025/India/Group_Stage#Group_C",
+  "format": "Group C - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "score": "2",
+    "short": "S8UL",
+    "won": true
+   },
+   {
+    "name": "The Last Show",
+    "org": "",
+    "score": "0",
+    "short": "TLS",
+    "won": false
+   }
+  ],
+  "time": 1738402200
+ },
+ {
+  "done": true,
+  "event": "Winter India Group Stage",
+  "event_url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Winter_Tournament/2025/India/Group_Stage#Group_D",
+  "format": "Group D - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "2",
+    "short": "GE",
+    "won": true
+   },
+   {
+    "name": "False Promise",
+    "org": "",
+    "score": "0",
+    "short": "FP",
+    "won": false
+   }
+  ],
+  "time": 1738402200
+ },
+ {
+  "done": true,
+  "event": "Winter India Group Stage",
+  "event_url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Winter_Tournament/2025/India/Group_Stage#Group_A",
+  "format": "Group A - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "Matka Believers",
+    "org": "matka-believers",
+    "score": "0",
+    "short": "Matka",
+    "won": false
+   },
+   {
+    "name": "Gods Reign",
+    "org": "gods-reign",
+    "score": "2",
+    "short": "GR",
+    "won": true
+   }
+  ],
+  "time": 1738402800
+ },
+ {
+  "done": true,
+  "event": "Winter India Group Stage",
+  "event_url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Winter_Tournament/2025/India/Group_Stage#Group_A",
+  "format": "Group A - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "True Rippers Esports",
+    "org": "true-rippers",
+    "score": "2",
+    "short": "TR",
+    "won": true
+   },
+   {
+    "name": "Gods Reign",
+    "org": "gods-reign",
+    "score": "1",
+    "short": "GR",
+    "won": false
+   }
+  ],
+  "time": 1738405800
+ },
+ {
+  "done": true,
+  "event": "Winter India Group Stage",
+  "event_url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Winter_Tournament/2025/India/Group_Stage#Group_B",
+  "format": "Group B - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "2",
+    "short": "RNTX",
+    "won": true
+   },
+   {
+    "name": "Asylum",
+    "org": "",
+    "score": "0",
+    "short": "Asylum",
+    "won": false
+   }
+  ],
+  "time": 1738405800
+ },
+ {
+  "done": true,
+  "event": "Winter India Group Stage",
+  "event_url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Winter_Tournament/2025/India/Group_Stage#Group_C",
+  "format": "Group C - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "score": "2",
+    "short": "S8UL",
+    "won": true
+   },
+   {
+    "name": "Alpha Q",
+    "org": "",
+    "score": "1",
+    "short": "Alpha",
+    "won": false
+   }
+  ],
+  "time": 1738405800
+ },
+ {
+  "done": true,
+  "event": "Winter India Group Stage",
+  "event_url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Winter_Tournament/2025/India/Group_Stage#Group_D",
+  "format": "Group D - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "2",
+    "short": "GE",
+    "won": true
+   },
+   {
+    "name": "Six Uppermoon",
+    "org": "",
+    "score": "0",
+    "short": "6U",
+    "won": false
+   }
+  ],
+  "time": 1738405800
+ },
+ {
+  "done": true,
+  "event": "Winter India Group Stage",
+  "event_url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Winter_Tournament/2025/India/Group_Stage#Group_B",
+  "format": "Group B - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "IND Elites",
+    "org": "",
+    "score": "2",
+    "short": "Elites",
+    "won": true
+   },
+   {
+    "name": "Reckoning Esports",
+    "org": "reckoning",
+    "score": "0",
+    "short": "RE",
+    "won": false
+   }
+  ],
+  "time": 1738406400
+ },
+ {
+  "done": true,
+  "event": "Winter India Playoffs",
+  "event_url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Winter_Tournament/2025/India/Playoffs#Results",
+  "format": "Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "Alpha Q",
+    "org": "",
+    "score": "1",
+    "short": "Alpha",
+    "won": false
+   },
+   {
+    "name": "True Rippers Esports",
+    "org": "true-rippers",
+    "score": "2",
+    "short": "TR",
+    "won": true
+   }
+  ],
+  "time": 1738477800
+ },
+ {
+  "done": true,
+  "event": "Winter India Playoffs",
+  "event_url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Winter_Tournament/2025/India/Playoffs#Results",
+  "format": "Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "2",
+    "short": "GE",
+    "won": true
+   },
+   {
+    "name": "True Rippers Esports",
+    "org": "true-rippers",
+    "score": "1",
+    "short": "TR",
+    "won": false
+   }
+  ],
+  "time": 1738483800
+ },
+ {
+  "done": true,
+  "event": "Winter India Playoffs",
+  "event_url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Winter_Tournament/2025/India/Playoffs#Results",
+  "format": "Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "Six Uppermoon",
+    "org": "",
+    "score": "0",
+    "short": "6U",
+    "won": false
+   },
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "2",
+    "short": "GE",
+    "won": true
+   }
+  ],
+  "time": 1738488000
+ },
+ {
+  "done": true,
+  "event": "Winter India Playoffs",
+  "event_url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Winter_Tournament/2025/India/Playoffs#Results",
+  "format": "Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "2",
+    "short": "RNTX",
+    "won": true
+   },
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "score": "1",
+    "short": "S8UL",
+    "won": false
+   }
+  ],
+  "time": 1738490400
+ },
+ {
+  "done": true,
+  "event": "Winter India Playoffs",
+  "event_url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Winter_Tournament/2025/India/Playoffs#Results",
+  "format": "Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "score": "2",
+    "short": "S8UL",
+    "won": true
+   },
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "1",
+    "short": "GE",
+    "won": false
+   }
+  ],
+  "time": 1738494600
+ },
+ {
+  "done": true,
+  "event": "Winter India Playoffs",
+  "event_url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Winter_Tournament/2025/India/Playoffs#Results",
+  "format": "Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "2",
+    "short": "RNTX",
+    "won": true
+   },
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "score": "1",
+    "short": "S8UL",
+    "won": false
+   }
+  ],
+  "time": 1738498200
+ },
+ {
+  "done": true,
   "event": "VCL SA 2025: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2025/South_Asia/Split_1#Week_1",
   "format": "Week 1 - Bo3",
@@ -526,6 +1198,318 @@
    }
   ],
   "time": 1742549400
+ },
+ {
+  "done": true,
+  "event": "Unite ACL: Group Stage",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2025/Group_Stage#Group_A",
+  "format": "Group A - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "2",
+    "short": "RNTX",
+    "won": true
+   },
+   {
+    "name": "Utopia",
+    "org": "",
+    "score": "0",
+    "short": "UT",
+    "won": false
+   }
+  ],
+  "time": 1743206400
+ },
+ {
+  "done": true,
+  "event": "Unite ACL: Group Stage",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2025/Group_Stage#Group_B",
+  "format": "Group B - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "GodLike Esports",
+    "org": "godlike",
+    "score": "1",
+    "short": "GODL",
+    "won": false
+   },
+   {
+    "name": "IGZIST",
+    "org": "",
+    "score": "2",
+    "short": "IGZIST",
+    "won": true
+   }
+  ],
+  "time": 1743210000
+ },
+ {
+  "done": true,
+  "event": "Unite ACL: Group Stage",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2025/Group_Stage#Group_A",
+  "format": "Group A - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "INSOMNIA",
+    "org": "",
+    "score": "2",
+    "short": "INS",
+    "won": true
+   },
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "1",
+    "short": "RNTX",
+    "won": false
+   }
+  ],
+  "time": 1743220800
+ },
+ {
+  "done": true,
+  "event": "Unite ACL: Group Stage",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2025/Group_Stage#Group_B",
+  "format": "Group B - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "FENNEL",
+    "org": "",
+    "score": "2",
+    "short": "FL",
+    "won": true
+   },
+   {
+    "name": "GodLike Esports",
+    "org": "godlike",
+    "score": "0",
+    "short": "GODL",
+    "won": false
+   }
+  ],
+  "time": 1743224400
+ },
+ {
+  "done": true,
+  "event": "Unite ACL: Group Stage",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2025/Group_Stage#Group_A",
+  "format": "Group A - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "FN Esports",
+    "org": "",
+    "score": "2",
+    "short": "FNE",
+    "won": true
+   },
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "0",
+    "short": "RNTX",
+    "won": false
+   }
+  ],
+  "time": 1743235200
+ },
+ {
+  "done": true,
+  "event": "Unite ACL: Group Stage",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2025/Group_Stage#Group_B",
+  "format": "Group B - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "Alter Ego",
+    "org": "",
+    "score": "2",
+    "short": "AE",
+    "won": true
+   },
+   {
+    "name": "GodLike Esports",
+    "org": "godlike",
+    "score": "0",
+    "short": "GODL",
+    "won": false
+   }
+  ],
+  "time": 1743238800
+ },
+ {
+  "done": true,
+  "event": "UCS 2025: IND Champs",
+  "event_url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Championship_Series/2025/India#Results",
+  "format": "Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "BB Believers",
+    "org": "",
+    "score": "0",
+    "short": "BBB",
+    "won": false
+   },
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "2",
+    "short": "RNTX",
+    "won": true
+   }
+  ],
+  "time": 1743917400
+ },
+ {
+  "done": true,
+  "event": "UCS 2025: IND Champs",
+  "event_url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Championship_Series/2025/India#Results",
+  "format": "Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "Autobotz Esports",
+    "org": "autobotz",
+    "score": "2",
+    "short": "ABz",
+    "won": true
+   },
+   {
+    "name": "Reckoning Esports",
+    "org": "reckoning",
+    "score": "0",
+    "short": "RE",
+    "won": false
+   }
+  ],
+  "time": 1743917400
+ },
+ {
+  "done": true,
+  "event": "UCS 2025: IND Champs",
+  "event_url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Championship_Series/2025/India#Results",
+  "format": "Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "True Rippers Esports",
+    "org": "true-rippers",
+    "score": "2",
+    "short": "TR",
+    "won": true
+   },
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "score": "0",
+    "short": "S8UL",
+    "won": false
+   }
+  ],
+  "time": 1743917400
+ },
+ {
+  "done": true,
+  "event": "UCS 2025: IND Champs",
+  "event_url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Championship_Series/2025/India#Results",
+  "format": "Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "2",
+    "short": "RNTX",
+    "won": true
+   },
+   {
+    "name": "Autobotz Esports",
+    "org": "autobotz",
+    "score": "0",
+    "short": "ABz",
+    "won": false
+   }
+  ],
+  "time": 1743922800
+ },
+ {
+  "done": true,
+  "event": "UCS 2025: IND Champs",
+  "event_url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Championship_Series/2025/India#Results",
+  "format": "Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "True Rippers Esports",
+    "org": "true-rippers",
+    "score": "0",
+    "short": "TR",
+    "won": false
+   },
+   {
+    "name": "QML",
+    "org": "",
+    "score": "2",
+    "short": "QML",
+    "won": true
+   }
+  ],
+  "time": 1743922800
+ },
+ {
+  "done": true,
+  "event": "UCS 2025: IND Champs",
+  "event_url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Championship_Series/2025/India#Results",
+  "format": "Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "BB Believers",
+    "org": "",
+    "score": "1",
+    "short": "BBB",
+    "won": false
+   },
+   {
+    "name": "Reckoning Esports",
+    "org": "reckoning",
+    "score": "2",
+    "short": "RE",
+    "won": true
+   }
+  ],
+  "time": 1743923400
+ },
+ {
+  "done": true,
+  "event": "UCS 2025: IND Champs",
+  "event_url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Championship_Series/2025/India#Results",
+  "format": "Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "score": "2",
+    "short": "S8UL",
+    "won": true
+   },
+   {
+    "name": "Team Dynamis",
+    "org": "",
+    "score": "0",
+    "short": "Dynamis",
+    "won": false
+   }
+  ],
+  "time": 1743927600
  },
  {
   "done": true,
@@ -745,6 +1729,246 @@
  },
  {
   "done": true,
+  "event": "CDM 2025 Stage 3",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2025/Stage_3#Day_3",
+  "format": "Day 3 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Xceed",
+    "org": "",
+    "score": "3",
+    "short": "XC",
+    "won": true
+   },
+   {
+    "name": "XLR8",
+    "org": "xlr8",
+    "score": "0",
+    "short": "XLR8",
+    "won": false
+   }
+  ],
+  "time": 1755352200
+ },
+ {
+  "done": true,
+  "event": "CDM 2025 Stage 3",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2025/Stage_3#Day_4",
+  "format": "Day 4 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "XLR8",
+    "org": "xlr8",
+    "score": "0",
+    "short": "XLR8",
+    "won": false
+   },
+   {
+    "name": "S8UL",
+    "org": "s8ul",
+    "score": "3",
+    "short": "S8UL",
+    "won": true
+   }
+  ],
+  "time": 1755435600
+ },
+ {
+  "done": true,
+  "event": "CDM 2025 Stage 3",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2025/Stage_3#Day_5",
+  "format": "Day 5 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "All Gamers",
+    "org": "",
+    "score": "3",
+    "short": "AG",
+    "won": true
+   },
+   {
+    "name": "XLR8",
+    "org": "xlr8",
+    "score": "0",
+    "short": "XLR8",
+    "won": false
+   }
+  ],
+  "time": 1755697800
+ },
+ {
+  "done": true,
+  "event": "CDM 2025 Stage 3",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2025/Stage_3#Day_6",
+  "format": "Day 6 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "All Gamers",
+    "org": "",
+    "score": "1",
+    "short": "AG",
+    "won": false
+   }
+  ],
+  "time": 1755764100
+ },
+ {
+  "done": true,
+  "event": "CDM 2025 Stage 3",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2025/Stage_3#Day_7",
+  "format": "Day 7 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "Xceed",
+    "org": "",
+    "score": "0",
+    "short": "XC",
+    "won": false
+   }
+  ],
+  "time": 1755853200
+ },
+ {
+  "done": true,
+  "event": "CDM 2025 Stage 3",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2025/Stage_3#Day_8",
+  "format": "Day 8 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "Diavolos",
+    "org": "",
+    "score": "0",
+    "short": "DvS",
+    "won": false
+   }
+  ],
+  "time": 1755942600
+ },
+ {
+  "done": true,
+  "event": "CDM 2025 Bracket Decider",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2025/Bracket_Decider#Qualifiers_Bracket_Decider",
+  "format": "Qualifiers Bracket Decider - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "WL Esports",
+    "org": "",
+    "score": "0",
+    "short": "WL",
+    "won": false
+   },
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   }
+  ],
+  "time": 1756032000
+ },
+ {
+  "done": true,
+  "event": "CODM Champs 2025 IN",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_World_Championship/2025/India#Playoffs",
+  "format": "Playoffs - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "Time2Pound",
+    "org": "",
+    "score": "0",
+    "short": "T2P",
+    "won": false
+   }
+  ],
+  "time": 1756554180
+ },
+ {
+  "done": true,
+  "event": "CODM Champs 2025 IN",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_World_Championship/2025/India#Playoffs",
+  "format": "Playoffs - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "S8UL",
+    "org": "s8ul",
+    "score": "0",
+    "short": "S8UL",
+    "won": false
+   }
+  ],
+  "time": 1756561200
+ },
+ {
+  "done": true,
+  "event": "CODM Champs 2025 IN",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_World_Championship/2025/India#Playoffs",
+  "format": "Playoffs - Bo7",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "4",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "S8UL",
+    "org": "s8ul",
+    "score": "1",
+    "short": "S8UL",
+    "won": false
+   }
+  ],
+  "time": 1756649700
+ },
+ {
+  "done": true,
   "event": "Predator League India",
   "event_url": "https://liquipedia.net/valorant/Predator_League/2026/India#Results",
   "format": "Bo3",
@@ -865,6 +2089,30 @@
  },
  {
   "done": true,
+  "event": "CDM 2025 Playoffs",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2025/Playoffs#Results",
+  "format": "Bo7",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Stand Point Gaming",
+    "org": "",
+    "score": "4",
+    "short": "SPG",
+    "won": true
+   },
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": false
+   }
+  ],
+  "time": 1757660400
+ },
+ {
+  "done": true,
   "event": "Pokemon Unite Master Series - Season 1",
   "event_url": "https://liquipedia.net/pokemon/Ragnite/Pokemon_Unite_Master_Series/S1#Results",
   "format": "Bo3",
@@ -951,7 +2199,7 @@
    },
    {
     "name": "MetaNinza",
-    "org": "metaninza",
+    "org": "meta-ninza",
     "score": "2",
     "short": "MZ",
     "won": true
@@ -1016,7 +2264,7 @@
   "teams": [
    {
     "name": "MetaNinza",
-    "org": "metaninza",
+    "org": "meta-ninza",
     "score": "0",
     "short": "MZ",
     "won": false
@@ -1088,7 +2336,7 @@
   "teams": [
    {
     "name": "MetaNinza",
-    "org": "metaninza",
+    "org": "meta-ninza",
     "score": "2",
     "short": "MZ",
     "won": true
@@ -1167,7 +2415,7 @@
    },
    {
     "name": "MetaNinza",
-    "org": "metaninza",
+    "org": "meta-ninza",
     "score": "2",
     "short": "MZ",
     "won": true
@@ -1208,7 +2456,7 @@
   "teams": [
    {
     "name": "MetaNinza",
-    "org": "metaninza",
+    "org": "meta-ninza",
     "score": "0",
     "short": "MZ",
     "won": false
@@ -1376,7 +2624,7 @@
   "teams": [
    {
     "name": "MetaNinza",
-    "org": "metaninza",
+    "org": "meta-ninza",
     "score": "0",
     "short": "MZ",
     "won": false
@@ -1695,7 +2943,7 @@
    },
    {
     "name": "MetaNinza",
-    "org": "metaninza",
+    "org": "meta-ninza",
     "score": "1",
     "short": "MZ",
     "won": false
@@ -1863,7 +3111,7 @@
    },
    {
     "name": "MetaNinza",
-    "org": "metaninza",
+    "org": "meta-ninza",
     "score": "2",
     "short": "MZ",
     "won": true
@@ -1904,7 +3152,7 @@
   "teams": [
    {
     "name": "MetaNinza",
-    "org": "metaninza",
+    "org": "meta-ninza",
     "score": "2",
     "short": "MZ",
     "won": true
@@ -1959,7 +3207,7 @@
    },
    {
     "name": "MetaNinza",
-    "org": "metaninza",
+    "org": "meta-ninza",
     "score": "1",
     "short": "MZ",
     "won": false
@@ -2079,7 +3327,7 @@
    },
    {
     "name": "MetaNinza",
-    "org": "metaninza",
+    "org": "meta-ninza",
     "score": "1",
     "short": "MZ",
     "won": false
@@ -2353,6 +3601,30 @@
  },
  {
   "done": true,
+  "event": "CDM Spring 2026",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Spring/Group_Stage#Day_3",
+  "format": "Day 3 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Elite Titans Esports",
+    "org": "elite-titans",
+    "score": "0",
+    "short": "ETS",
+    "won": false
+   },
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   }
+  ],
+  "time": 1773480000
+ },
+ {
+  "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_1_&_2",
   "format": "Day 1 & 2 - Bo3",
@@ -2374,6 +3646,30 @@
    }
   ],
   "time": 1773653400
+ },
+ {
+  "done": true,
+  "event": "CDM Spring 2026",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Spring/Group_Stage#Day_5",
+  "format": "Day 5 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "0",
+    "short": "GodL",
+    "won": false
+   },
+   {
+    "name": "Al-Ula Club",
+    "org": "",
+    "score": "3",
+    "short": "Al-Ula",
+    "won": true
+   }
+  ],
+  "time": 1773909900
  },
  {
   "done": true,
@@ -2401,6 +3697,30 @@
  },
  {
   "done": true,
+  "event": "CDM Spring 2026",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Spring/Group_Stage#Day_6",
+  "format": "Day 6 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "OUG",
+    "org": "",
+    "score": "1",
+    "short": "OUG",
+    "won": false
+   }
+  ],
+  "time": 1774008300
+ },
+ {
+  "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_5_&_6",
   "format": "Day 5 & 6 - Bo3",
@@ -2425,6 +3745,30 @@
  },
  {
   "done": true,
+  "event": "CDM Spring 2026",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Spring/Group_Stage#Day_7",
+  "format": "Day 7 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "HF",
+    "org": "",
+    "score": "0",
+    "short": "HF",
+    "won": false
+   },
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   }
+  ],
+  "time": 1774096500
+ },
+ {
+  "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_7_&_8",
   "format": "Day 7 & 8 - Bo3",
@@ -2446,6 +3790,54 @@
    }
   ],
   "time": 1774180800
+ },
+ {
+  "done": true,
+  "event": "CDM Spring 2026",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Spring/Group_Stage#Day_9",
+  "format": "Day 9 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "0",
+    "short": "GodL",
+    "won": false
+   },
+   {
+    "name": "Wolves",
+    "org": "",
+    "score": "3",
+    "short": "WOL",
+    "won": true
+   }
+  ],
+  "time": 1774519200
+ },
+ {
+  "done": true,
+  "event": "CDM Spring 2026",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Spring/Group_Stage#Day_10",
+  "format": "Day 10 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "XROCK",
+    "org": "",
+    "score": "0",
+    "short": "XROCK",
+    "won": false
+   }
+  ],
+  "time": 1774604400
  },
  {
   "done": true,
@@ -2617,6 +4009,54 @@
  },
  {
   "done": true,
+  "event": "CDM Spring 2026",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Spring/Group_Stage#Day_13",
+  "format": "Day 13 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "Team StarMagic",
+    "org": "",
+    "score": "2",
+    "short": "TSM",
+    "won": false
+   }
+  ],
+  "time": 1775125800
+ },
+ {
+  "done": true,
+  "event": "CDM Spring 2026",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Spring/Group_Stage#Day_15",
+  "format": "Day 15 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Galorys",
+    "org": "",
+    "score": "0",
+    "short": "GC",
+    "won": false
+   },
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   }
+  ],
+  "time": 1775291400
+ },
+ {
+  "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Playoffs",
   "format": "Playoffs - Bo3",
@@ -2638,6 +4078,174 @@
    }
   ],
   "time": 1775640600
+ },
+ {
+  "done": true,
+  "event": "CDM Spring 2026",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Spring/Group_Stage#Day_18",
+  "format": "Day 18 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Elevate",
+    "org": "",
+    "score": "1",
+    "short": "ELV",
+    "won": false
+   },
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   }
+  ],
+  "time": 1775815200
+ },
+ {
+  "done": true,
+  "event": "CDM Spring 2026",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Spring/Group_Stage#Day_19",
+  "format": "Day 19 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "Qing Jiu Club",
+    "org": "",
+    "score": "0",
+    "short": "Q9",
+    "won": false
+   }
+  ],
+  "time": 1775905200
+ },
+ {
+  "done": true,
+  "event": "CDM Spring 2026",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Spring/Group_Stage#Day_20",
+  "format": "Day 20 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Team Felines",
+    "org": "",
+    "score": "0",
+    "short": "FLN",
+    "won": false
+   },
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   }
+  ],
+  "time": 1775995800
+ },
+ {
+  "done": true,
+  "event": "CDM Spring 2026",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Spring/Group_Stage#Day_21",
+  "format": "Day 21 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "Stand Point Gaming",
+    "org": "",
+    "score": "0",
+    "short": "SPG",
+    "won": false
+   }
+  ],
+  "time": 1776343200
+ },
+ {
+  "done": true,
+  "event": "CDM Spring 2026",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Spring/Group_Stage#Day_23",
+  "format": "Day 23 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "Diavolos",
+    "org": "",
+    "score": "0",
+    "short": "DvS",
+    "won": false
+   }
+  ],
+  "time": 1776517200
+ },
+ {
+  "done": true,
+  "event": "CDM 2026 Spring Playoffs",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Spring/Playoffs#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "Elevate",
+    "org": "",
+    "score": "0",
+    "short": "ELV",
+    "won": false
+   }
+  ],
+  "time": 1776938580
+ },
+ {
+  "done": true,
+  "event": "CDM 2026 Spring Playoffs",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Spring/Playoffs#Results",
+  "format": "Bo7",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Al-Ula Club",
+    "org": "",
+    "score": "4",
+    "short": "Al-Ula",
+    "won": true
+   },
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "1",
+    "short": "GodL",
+    "won": false
+   }
+  ],
+  "time": 1777186800
  },
  {
   "done": true,
@@ -2737,6 +4345,246 @@
  },
  {
   "done": true,
+  "event": "Summer Open Qual. 1 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Qualifier/2026/1/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Prodigies",
+    "org": "",
+    "score": "0",
+    "short": "Prodigies",
+    "won": false
+   },
+   {
+    "name": "XLR8",
+    "org": "xlr8",
+    "score": "3",
+    "short": "XLR8",
+    "won": true
+   }
+  ],
+  "time": 1780149600
+ },
+ {
+  "done": true,
+  "event": "Summer Open Qual. 1 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Qualifier/2026/1/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "Team Extraction",
+    "org": "",
+    "score": "0",
+    "short": "Extraction",
+    "won": false
+   }
+  ],
+  "time": 1780149600
+ },
+ {
+  "done": true,
+  "event": "Summer Open Qual. 1 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Qualifier/2026/1/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Incite",
+    "org": "incite-indian",
+    "score": "3",
+    "short": "Incite",
+    "won": true
+   },
+   {
+    "name": "XLR8",
+    "org": "xlr8",
+    "score": "0",
+    "short": "XLR8",
+    "won": false
+   }
+  ],
+  "time": 1780155000
+ },
+ {
+  "done": true,
+  "event": "Summer Open Qual. 1 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Qualifier/2026/1/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "1",
+    "short": "GodL",
+    "won": false
+   },
+   {
+    "name": "Galorys",
+    "org": "",
+    "score": "3",
+    "short": "GC",
+    "won": true
+   }
+  ],
+  "time": 1780155000
+ },
+ {
+  "done": true,
+  "event": "Summer Open Qual. 1 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Qualifier/2026/1/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "XLR8",
+    "org": "xlr8",
+    "score": "3",
+    "short": "XLR8",
+    "won": true
+   },
+   {
+    "name": "GeN",
+    "org": "",
+    "score": "0",
+    "short": "GeN",
+    "won": false
+   }
+  ],
+  "time": 1780159860
+ },
+ {
+  "done": true,
+  "event": "Summer Open Qual. 1 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Qualifier/2026/1/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "Killzite",
+    "org": "",
+    "score": "0",
+    "short": "Killzite",
+    "won": false
+   }
+  ],
+  "time": 1780161000
+ },
+ {
+  "done": true,
+  "event": "Summer Open Qual. 1 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Qualifier/2026/1/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "Team Spectalar",
+    "org": "",
+    "score": "0",
+    "short": "Spectalar",
+    "won": false
+   }
+  ],
+  "time": 1780164060
+ },
+ {
+  "done": true,
+  "event": "Summer Open Qual. 1 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Qualifier/2026/1/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "XLR8",
+    "org": "xlr8",
+    "score": "W",
+    "short": "XLR8",
+    "won": true
+   },
+   {
+    "name": "Prodigies",
+    "org": "",
+    "score": "FF",
+    "short": "Prodigies",
+    "won": false
+   }
+  ],
+  "time": 1780168260
+ },
+ {
+  "done": true,
+  "event": "Summer Open Qual. 1 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Qualifier/2026/1/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Imperion 7",
+    "org": "imperion-7",
+    "score": "3",
+    "short": "i7",
+    "won": true
+   },
+   {
+    "name": "XLR8",
+    "org": "xlr8",
+    "score": "1",
+    "short": "XLR8",
+    "won": false
+   }
+  ],
+  "time": 1780221000
+ },
+ {
+  "done": true,
+  "event": "Summer Open Qual. 1 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Qualifier/2026/1/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Elite Titans Esports",
+    "org": "elite-titans",
+    "score": "0",
+    "short": "ETS",
+    "won": false
+   },
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   }
+  ],
+  "time": 1780221000
+ },
+ {
+  "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_9_&_10",
   "format": "Day 9 & 10 - Bo3",
@@ -2758,6 +4606,78 @@
    }
   ],
   "time": 1780226100
+ },
+ {
+  "done": true,
+  "event": "Summer Open Qual. 1 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Qualifier/2026/1/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Imperion 7",
+    "org": "imperion-7",
+    "score": "0",
+    "short": "i7",
+    "won": false
+   },
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   }
+  ],
+  "time": 1780227000
+ },
+ {
+  "done": true,
+  "event": "Summer Open Qual. 1 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Qualifier/2026/1/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Incite",
+    "org": "incite-indian",
+    "score": "0",
+    "short": "Incite",
+    "won": false
+   },
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   }
+  ],
+  "time": 1780231800
+ },
+ {
+  "done": true,
+  "event": "Summer Open Qual. 1 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Qualifier/2026/1/India#Results",
+  "format": "Bo7",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Galorys",
+    "org": "",
+    "score": "3",
+    "short": "GC",
+    "won": false
+   },
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "4",
+    "short": "GodL",
+    "won": true
+   }
+  ],
+  "time": 1780237560
  },
  {
   "done": true,
@@ -2806,6 +4726,30 @@
    }
   ],
   "time": 1780658100
+ },
+ {
+  "done": true,
+  "event": "Summer Open Qual. 2 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Qualifier/2026/2/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "GeN",
+    "org": "",
+    "score": "0",
+    "short": "GeN",
+    "won": false
+   }
+  ],
+  "time": 1781357400
  },
  {
   "done": true,

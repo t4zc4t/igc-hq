@@ -4,12 +4,8 @@
    "in": 5,
    "out": 5
   },
-  "4-ends": {
-   "in": 5,
-   "out": 0
-  },
   "4ends": {
-   "in": 5,
+   "in": 10,
    "out": 0
   },
   "apex": {
@@ -205,7 +201,7 @@
    "out": 0
   },
   "revenant-xspark": {
-   "in": 14,
+   "in": 16,
    "out": 14
   },
   "rex": {
@@ -217,10 +213,6 @@
    "out": 1
   },
   "rising-gc": {
-   "in": 2,
-   "out": 0
-  },
-  "rntx": {
    "in": 2,
    "out": 0
   },
@@ -428,15 +420,69 @@
   }
  },
  "podiums": {
-  "godlike": 12
+  "8bit": 1,
+  "carpe-diem": 1,
+  "genesis": 3,
+  "gladiators": 2,
+  "godlike": 12,
+  "k9": 1,
+  "meta-ninza": 2,
+  "nebula": 2,
+  "orangutan": 2,
+  "revenant-xspark": 1
  },
  "prize": {
+  "8bit": {
+   "bgmi": 10530.0
+  },
+  "apex": {
+   "bgmi": 33066.0
+  },
+  "aryan": {
+   "bgmi": 1687.0
+  },
+  "carpe-diem": {
+   "bgmi": 2106.0
+  },
+  "genesis": {
+   "bgmi": 67094.0
+  },
+  "gladiators": {
+   "bgmi": 39572.0
+  },
   "godlike": {
    "bgmi": 227638.0,
    "fc": 11000.0,
    "mlbb": 16362.01,
    "unite": 11000.0,
    "valorant": 809.23
+  },
+  "k9": {
+   "bgmi": 31753.0
+  },
+  "los-hermanos": {
+   "bgmi": 511.0
+  },
+  "meta-ninza": {
+   "bgmi": 16795.0
+  },
+  "mysterious-4": {
+   "bgmi": 1590.0
+  },
+  "nebula": {
+   "bgmi": 70102.0
+  },
+  "nonx": {
+   "bgmi": 5803.0
+  },
+  "orangutan": {
+   "bgmi": 157359.0
+  },
+  "phoenix": {
+   "bgmi": 5275.0
+  },
+  "revenant-xspark": {
+   "bgmi": 18469.0
   }
  }
 }

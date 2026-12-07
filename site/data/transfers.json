@@ -1,5 +1,22 @@
 [
  {
+  "date": "2026-12-06",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "freefire",
+  "players": [
+   {
+    "flag": "in",
+    "name": "NOBITA"
+   }
+  ],
+  "source": "https://www.instagram.com/p/Dgm__WbJz-i/",
+  "to": "NKG Esports",
+  "to_org": "nkg",
+  "to_role": ""
+ },
+ {
   "date": "2026-12-04",
   "from": "Quantum Sparks",
   "from_org": "",
@@ -1277,7 +1294,7 @@
   ],
   "source": "https://www.instagram.com/p/DfROEAgumhQ/",
   "to": "rntx",
-  "to_org": "rntx",
+  "to_org": "revenant-xspark",
   "to_role": ""
  },
  {

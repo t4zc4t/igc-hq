@@ -1195,7 +1195,7 @@
   ],
   "logo": "/assets/logos/revenant-xspark.png",
   "name": "Revenant XSpark",
-  "short": "",
+  "short": "RNTX",
   "slug": "revenant-xspark",
   "teams": [
    {
@@ -1267,6 +1267,35 @@
      }
     ],
     "url": "https://liquipedia.net/pubgmobile/Revenant_XSpark"
+   },
+   {
+    "created": "",
+    "disbanded": "",
+    "game": "bgmi",
+    "links": {},
+    "name": "RNTX",
+    "page": "",
+    "roster": [
+     {
+      "flag": "in",
+      "name": "Phoenix",
+      "role": "",
+      "since": "2026-11-03"
+     },
+     {
+      "flag": "in",
+      "name": "Shadow7",
+      "role": "",
+      "since": "2026-11-03"
+     },
+     {
+      "flag": "in",
+      "name": "Spero",
+      "role": "Content Creator",
+      "since": "2025-04-17"
+     }
+    ],
+    "url": ""
    },
    {
     "created": "",
@@ -2179,6 +2208,124 @@
   "active": true,
   "games": [
    "bgmi",
+   "unite",
+   "mlbb"
+  ],
+  "logo": "/assets/logos/meta-ninza.png",
+  "name": "MetaNinza",
+  "short": "",
+  "slug": "meta-ninza",
+  "teams": [
+   {
+    "created": "2025-07-19",
+    "disbanded": "",
+    "game": "bgmi",
+    "links": {
+     "discord": "bNkbzwj5qc",
+     "instagram": "metaninza.esports",
+     "twitter": "metaninzaesp",
+     "website": "https://www.metaninza.com",
+     "youtube": "@MetaninzaEsports"
+    },
+    "name": "Meta Ninza",
+    "page": "Meta Ninza",
+    "roster": [
+     {
+      "flag": "in",
+      "name": "Auxin",
+      "role": "",
+      "since": "2026-07-28"
+     },
+     {
+      "flag": "in",
+      "name": "Javin",
+      "role": "",
+      "since": "2026-07-28"
+     },
+     {
+      "flag": "in",
+      "name": "Osmium",
+      "role": "Coach",
+      "since": "2026-07-28"
+     }
+    ],
+    "url": "https://liquipedia.net/pubgmobile/Meta_Ninza"
+   },
+   {
+    "created": "2025-11-13",
+    "disbanded": "",
+    "game": "unite",
+    "links": {
+     "instagram": "metaninza",
+     "twitter": "metaninza",
+     "website": "https://web.metaninza.com/",
+     "youtube": "@Metaninza"
+    },
+    "name": "MetaNinza",
+    "page": "MetaNinza",
+    "roster": [
+     {
+      "flag": "in",
+      "name": "Aadi",
+      "role": "",
+      "since": "2025-11-13"
+     },
+     {
+      "flag": "in",
+      "name": "Artist",
+      "role": "",
+      "since": "2025-11-13"
+     },
+     {
+      "flag": "in",
+      "name": "Genius",
+      "role": "",
+      "since": "2025-11-13"
+     },
+     {
+      "flag": "in",
+      "name": "KiD",
+      "role": "",
+      "since": "2025-11-13"
+     },
+     {
+      "flag": "in",
+      "name": "Ragnar",
+      "role": "",
+      "since": "2025-11-13"
+     }
+    ],
+    "url": "https://liquipedia.net/pokemon/MetaNinza"
+   },
+   {
+    "created": "",
+    "disbanded": "",
+    "game": "mlbb",
+    "links": {},
+    "name": "Meta Ninza",
+    "page": "",
+    "roster": [
+     {
+      "flag": "in",
+      "name": "AbyssTzy",
+      "role": "",
+      "since": "2026-03-25"
+     },
+     {
+      "flag": "in",
+      "name": "Roro",
+      "role": "",
+      "since": "2026-02-25"
+     }
+    ],
+    "url": ""
+   }
+  ]
+ },
+ {
+  "active": true,
+  "games": [
+   "bgmi",
    "freefire",
    "brawl"
   ],
@@ -2594,6 +2741,148 @@
   "active": true,
   "games": [
    "bgmi",
+   "freefire"
+  ],
+  "name": "4 ENDS",
+  "short": "",
+  "slug": "4ends",
+  "teams": [
+   {
+    "created": "",
+    "disbanded": "",
+    "game": "bgmi",
+    "links": {},
+    "name": "4Ends Esports",
+    "page": "",
+    "roster": [
+     {
+      "flag": "in",
+      "name": "BaDop",
+      "role": "",
+      "since": "2026-09-14"
+     },
+     {
+      "flag": "in",
+      "name": "GyroGOD",
+      "role": "",
+      "since": "2026-09-14"
+     },
+     {
+      "flag": "in",
+      "name": "Joyesh",
+      "role": "",
+      "since": "2026-09-14"
+     },
+     {
+      "flag": "in",
+      "name": "MannyJOD",
+      "role": "",
+      "since": "2026-09-14"
+     },
+     {
+      "flag": "in",
+      "name": "SuperMan",
+      "role": "",
+      "since": "2026-09-14"
+     }
+    ],
+    "url": ""
+   },
+   {
+    "created": "",
+    "disbanded": "",
+    "game": "freefire",
+    "links": {},
+    "name": "4 ENDS",
+    "page": "",
+    "roster": [
+     {
+      "flag": "in",
+      "name": "ANSHU26",
+      "role": "",
+      "since": "2026-08-24"
+     },
+     {
+      "flag": "in",
+      "name": "ARIJEET07",
+      "role": "",
+      "since": "2026-03-13"
+     },
+     {
+      "flag": "in",
+      "name": "ARYAN08",
+      "role": "",
+      "since": "2026-08-24"
+     },
+     {
+      "flag": "in",
+      "name": "AVIJIT20",
+      "role": "",
+      "since": "2026-03-13"
+     },
+     {
+      "flag": "in",
+      "name": "BELUGA",
+      "role": "",
+      "since": "2026-08-24"
+     },
+     {
+      "flag": "in",
+      "name": "CYBER",
+      "role": "",
+      "since": "2026-03-13"
+     },
+     {
+      "flag": "in",
+      "name": "PIYUSH17",
+      "role": "",
+      "since": "2026-08-24"
+     },
+     {
+      "flag": "in",
+      "name": "RAICHU02",
+      "role": "",
+      "since": "2026-03-13"
+     },
+     {
+      "flag": "in",
+      "name": "SURYA08",
+      "role": "",
+      "since": "2026-03-13"
+     },
+     {
+      "flag": "in",
+      "name": "VEER17",
+      "role": "",
+      "since": "2026-08-24"
+     },
+     {
+      "flag": "in",
+      "name": "Chirayu",
+      "role": "Coach",
+      "since": "2026-03-13"
+     },
+     {
+      "flag": "in",
+      "name": "GAURAV",
+      "role": "Manager",
+      "since": "2026-03-13"
+     },
+     {
+      "flag": "in",
+      "name": "MADKING",
+      "role": "Analyst",
+      "since": "2026-03-13"
+     }
+    ],
+    "url": ""
+   }
+  ]
+ },
+ {
+  "active": true,
+  "games": [
+   "bgmi",
    "codm"
   ],
   "logo": "/assets/logos/blind.png",
@@ -2801,76 +3090,6 @@
       "name": "Sara",
       "role": "",
       "since": "2026-02-20"
-     }
-    ],
-    "url": ""
-   }
-  ]
- },
- {
-  "active": true,
-  "games": [
-   "bgmi",
-   "mlbb"
-  ],
-  "name": "Meta Ninza",
-  "short": "",
-  "slug": "meta-ninza",
-  "teams": [
-   {
-    "created": "2025-07-19",
-    "disbanded": "",
-    "game": "bgmi",
-    "links": {
-     "discord": "bNkbzwj5qc",
-     "instagram": "metaninza.esports",
-     "twitter": "metaninzaesp",
-     "website": "https://www.metaninza.com",
-     "youtube": "@MetaninzaEsports"
-    },
-    "name": "Meta Ninza",
-    "page": "Meta Ninza",
-    "roster": [
-     {
-      "flag": "in",
-      "name": "Auxin",
-      "role": "",
-      "since": "2026-07-28"
-     },
-     {
-      "flag": "in",
-      "name": "Javin",
-      "role": "",
-      "since": "2026-07-28"
-     },
-     {
-      "flag": "in",
-      "name": "Osmium",
-      "role": "Coach",
-      "since": "2026-07-28"
-     }
-    ],
-    "url": "https://liquipedia.net/pubgmobile/Meta_Ninza"
-   },
-   {
-    "created": "",
-    "disbanded": "",
-    "game": "mlbb",
-    "links": {},
-    "name": "Meta Ninza",
-    "page": "",
-    "roster": [
-     {
-      "flag": "in",
-      "name": "AbyssTzy",
-      "role": "",
-      "since": "2026-03-25"
-     },
-     {
-      "flag": "in",
-      "name": "Roro",
-      "role": "",
-      "since": "2026-02-25"
      }
     ],
     "url": ""
@@ -3369,158 +3588,6 @@
      }
     ],
     "url": "https://liquipedia.net/pokemon/Welt_Esports"
-   }
-  ]
- },
- {
-  "active": true,
-  "games": [
-   "freefire"
-  ],
-  "name": "4 ENDS",
-  "short": "",
-  "slug": "4-ends",
-  "teams": [
-   {
-    "created": "",
-    "disbanded": "",
-    "game": "freefire",
-    "links": {},
-    "name": "4 ENDS",
-    "page": "",
-    "roster": [
-     {
-      "flag": "in",
-      "name": "ANSHU26",
-      "role": "",
-      "since": "2026-08-24"
-     },
-     {
-      "flag": "in",
-      "name": "ARIJEET07",
-      "role": "",
-      "since": "2026-03-13"
-     },
-     {
-      "flag": "in",
-      "name": "ARYAN08",
-      "role": "",
-      "since": "2026-08-24"
-     },
-     {
-      "flag": "in",
-      "name": "AVIJIT20",
-      "role": "",
-      "since": "2026-03-13"
-     },
-     {
-      "flag": "in",
-      "name": "BELUGA",
-      "role": "",
-      "since": "2026-08-24"
-     },
-     {
-      "flag": "in",
-      "name": "CYBER",
-      "role": "",
-      "since": "2026-03-13"
-     },
-     {
-      "flag": "in",
-      "name": "PIYUSH17",
-      "role": "",
-      "since": "2026-08-24"
-     },
-     {
-      "flag": "in",
-      "name": "RAICHU02",
-      "role": "",
-      "since": "2026-03-13"
-     },
-     {
-      "flag": "in",
-      "name": "SURYA08",
-      "role": "",
-      "since": "2026-03-13"
-     },
-     {
-      "flag": "in",
-      "name": "VEER17",
-      "role": "",
-      "since": "2026-08-24"
-     },
-     {
-      "flag": "in",
-      "name": "Chirayu",
-      "role": "Coach",
-      "since": "2026-03-13"
-     },
-     {
-      "flag": "in",
-      "name": "GAURAV",
-      "role": "Manager",
-      "since": "2026-03-13"
-     },
-     {
-      "flag": "in",
-      "name": "MADKING",
-      "role": "Analyst",
-      "since": "2026-03-13"
-     }
-    ],
-    "url": ""
-   }
-  ]
- },
- {
-  "active": true,
-  "games": [
-   "bgmi"
-  ],
-  "name": "4Ends Esports",
-  "short": "",
-  "slug": "4ends",
-  "teams": [
-   {
-    "created": "",
-    "disbanded": "",
-    "game": "bgmi",
-    "links": {},
-    "name": "4Ends Esports",
-    "page": "",
-    "roster": [
-     {
-      "flag": "in",
-      "name": "BaDop",
-      "role": "",
-      "since": "2026-09-14"
-     },
-     {
-      "flag": "in",
-      "name": "GyroGOD",
-      "role": "",
-      "since": "2026-09-14"
-     },
-     {
-      "flag": "in",
-      "name": "Joyesh",
-      "role": "",
-      "since": "2026-09-14"
-     },
-     {
-      "flag": "in",
-      "name": "MannyJOD",
-      "role": "",
-      "since": "2026-09-14"
-     },
-     {
-      "flag": "in",
-      "name": "SuperMan",
-      "role": "",
-      "since": "2026-09-14"
-     }
-    ],
-    "url": ""
    }
   ]
  },
@@ -5543,64 +5610,6 @@
  {
   "active": true,
   "games": [
-   "unite"
-  ],
-  "logo": "/assets/logos/metaninza.png",
-  "name": "MetaNinza",
-  "short": "",
-  "slug": "metaninza",
-  "teams": [
-   {
-    "created": "2025-11-13",
-    "disbanded": "",
-    "game": "unite",
-    "links": {
-     "instagram": "metaninza",
-     "twitter": "metaninza",
-     "website": "https://web.metaninza.com/",
-     "youtube": "@Metaninza"
-    },
-    "name": "MetaNinza",
-    "page": "MetaNinza",
-    "roster": [
-     {
-      "flag": "in",
-      "name": "Aadi",
-      "role": "",
-      "since": "2025-11-13"
-     },
-     {
-      "flag": "in",
-      "name": "Artist",
-      "role": "",
-      "since": "2025-11-13"
-     },
-     {
-      "flag": "in",
-      "name": "Genius",
-      "role": "",
-      "since": "2025-11-13"
-     },
-     {
-      "flag": "in",
-      "name": "KiD",
-      "role": "",
-      "since": "2025-11-13"
-     },
-     {
-      "flag": "in",
-      "name": "Ragnar",
-      "role": "",
-      "since": "2025-11-13"
-     }
-    ],
-    "url": "https://liquipedia.net/pokemon/MetaNinza"
-   }
-  ]
- },
- {
-  "active": true,
-  "games": [
    "bgmi"
   ],
   "name": "MYSTERIOUS 4",
@@ -5834,6 +5843,12 @@
       "name": "MANI7",
       "role": "",
       "since": "2026-10-01"
+     },
+     {
+      "flag": "in",
+      "name": "NOBITA",
+      "role": "",
+      "since": "2026-12-06"
      },
      {
       "flag": "in",
@@ -6280,12 +6295,6 @@
      },
      {
       "flag": "in",
-      "name": "NOBITA",
-      "role": "",
-      "since": "2026-07-24"
-     },
-     {
-      "flag": "in",
       "name": "SCRIPT18",
       "role": "",
       "since": "2026-06-15"
@@ -6607,46 +6616,6 @@
      }
     ],
     "url": "https://liquipedia.net/valorant/Rising_Esports_GC"
-   }
-  ]
- },
- {
-  "active": true,
-  "games": [
-   "bgmi"
-  ],
-  "name": "RNTX",
-  "short": "",
-  "slug": "rntx",
-  "teams": [
-   {
-    "created": "",
-    "disbanded": "",
-    "game": "bgmi",
-    "links": {},
-    "name": "RNTX",
-    "page": "",
-    "roster": [
-     {
-      "flag": "in",
-      "name": "Phoenix",
-      "role": "",
-      "since": "2026-11-03"
-     },
-     {
-      "flag": "in",
-      "name": "Shadow7",
-      "role": "",
-      "since": "2026-11-03"
-     },
-     {
-      "flag": "in",
-      "name": "Spero",
-      "role": "Content Creator",
-      "since": "2025-04-17"
-     }
-    ],
-    "url": ""
    }
   ]
  },

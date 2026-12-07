@@ -219,6 +219,15 @@
  },
  {
   "game": "bgmi",
+  "id": "Aaru",
+  "joined": "2024-07-15",
+  "moves": [],
+  "org": "orangutan",
+  "role": "",
+  "team": "Orangutan"
+ },
+ {
+  "game": "bgmi",
   "id": "Achuk",
   "joined": "",
   "moves": [
@@ -312,6 +321,15 @@
  },
  {
   "game": "bgmi",
+  "id": "ADONIS",
+  "joined": "2026-11-01",
+  "moves": [],
+  "org": "meta-ninza",
+  "role": "",
+  "team": "Meta Ninza"
+ },
+ {
+  "game": "bgmi",
   "id": "AFU",
   "joined": "2026-11-02",
   "moves": [
@@ -362,8 +380,8 @@
  },
  {
   "game": "bgmi",
-  "id": "AimGoD",
-  "joined": "2026-01-25",
+  "id": "AIMGOD",
+  "joined": "",
   "moves": [
    [
     "2026-01-25",
@@ -406,9 +424,18 @@
     ""
    ]
   ],
-  "org": "nonx",
+  "org": "",
   "role": "",
-  "team": "NoNx Esports"
+  "team": ""
+ },
+ {
+  "game": "bgmi",
+  "id": "AK",
+  "joined": "2023-12-17",
+  "moves": [],
+  "org": "orangutan",
+  "role": "",
+  "team": "Orangutan"
  },
  {
   "game": "bgmi",
@@ -575,7 +602,7 @@
  {
   "game": "bgmi",
   "id": "Apollo",
-  "joined": "",
+  "joined": "2026-11-01",
   "moves": [
    [
     "2026-07-28",
@@ -626,9 +653,9 @@
     ""
    ]
   ],
-  "org": "",
+  "org": "meta-ninza",
   "role": "",
-  "team": ""
+  "team": "Meta Ninza"
  },
  {
   "game": "bgmi",
@@ -979,7 +1006,7 @@
  {
   "game": "bgmi",
   "id": "Aryan",
-  "joined": "",
+  "joined": "2025-11-26",
   "moves": [
    [
     "2025-11-25",
@@ -1022,9 +1049,9 @@
     ""
    ]
   ],
-  "org": "",
+  "org": "aryan",
   "role": "",
-  "team": ""
+  "team": "Team Aryan"
  },
  {
   "game": "bgmi",
@@ -1122,6 +1149,15 @@
  },
  {
   "game": "bgmi",
+  "id": "Attanki",
+  "joined": "2024-07-15",
+  "moves": [],
+  "org": "orangutan",
+  "role": "",
+  "team": "Orangutan"
+ },
+ {
+  "game": "bgmi",
   "id": "Aurum",
   "joined": "2025-08-14",
   "moves": [
@@ -1149,7 +1185,7 @@
  {
   "game": "bgmi",
   "id": "Auxin",
-  "joined": "2026-07-28",
+  "joined": "",
   "moves": [
    [
     "2026-07-28",
@@ -1176,9 +1212,9 @@
     ""
    ]
   ],
-  "org": "meta-ninza",
+  "org": "",
   "role": "",
-  "team": "Meta Ninza"
+  "team": ""
  },
  {
   "game": "bgmi",
@@ -1561,7 +1597,7 @@
  {
   "game": "bgmi",
   "id": "Ch1rag",
-  "joined": "2025-11-01",
+  "joined": "",
   "moves": [
    [
     "2025-11-01",
@@ -1588,9 +1624,9 @@
     "Analyst"
    ]
   ],
-  "org": "revenant-xspark",
-  "role": "Analyst",
-  "team": "Revenant XSpark"
+  "org": "",
+  "role": "",
+  "team": ""
  },
  {
   "game": "bgmi",
@@ -1849,7 +1885,7 @@
  {
   "game": "bgmi",
   "id": "Destro",
-  "joined": "2026-07-25",
+  "joined": "",
   "moves": [
    [
     "2026-07-25",
@@ -1876,14 +1912,14 @@
     "Inactive"
    ]
   ],
-  "org": "gladiators",
-  "role": "Inactive",
-  "team": "Gladiators Esports"
+  "org": "",
+  "role": "",
+  "team": ""
  },
  {
   "game": "bgmi",
   "id": "Devotee",
-  "joined": "",
+  "joined": "2025-11-26",
   "moves": [
    [
     "2025-11-25",
@@ -1926,9 +1962,9 @@
     ""
    ]
   ],
-  "org": "",
+  "org": "aryan",
   "role": "",
-  "team": ""
+  "team": "Team Aryan"
  },
  {
   "game": "bgmi",
@@ -2433,7 +2469,7 @@
  {
   "game": "bgmi",
   "id": "EXPLICIT",
-  "joined": "2025-08-17",
+  "joined": "",
   "moves": [
    [
     "2025-08-17",
@@ -2444,9 +2480,9 @@
     "Coach"
    ]
   ],
-  "org": "revenant-xspark",
-  "role": "Coach",
-  "team": "Revenant XSpark"
+  "org": "",
+  "role": "",
+  "team": ""
  },
  {
   "game": "bgmi",
@@ -2503,7 +2539,7 @@
  {
   "game": "bgmi",
   "id": "FAMEeeeee",
-  "joined": "2026-01-25",
+  "joined": "",
   "moves": [
    [
     "2026-01-25",
@@ -2514,9 +2550,9 @@
     ""
    ]
   ],
-  "org": "nonx",
+  "org": "",
   "role": "",
-  "team": "NoNx Esports"
+  "team": ""
  },
  {
   "game": "bgmi",
@@ -2797,7 +2833,7 @@
  {
   "game": "bgmi",
   "id": "Fragger",
-  "joined": "2025-08-18",
+  "joined": "",
   "moves": [
    [
     "2025-08-18",
@@ -2808,9 +2844,9 @@
     ""
    ]
   ],
-  "org": "mysterious-4",
+  "org": "",
   "role": "",
-  "team": "MYSTERIOUS 4"
+  "team": ""
  },
  {
   "game": "bgmi",
@@ -2872,7 +2908,7 @@
    [
     "2025-10-23",
     "rntx",
-    "rntx",
+    "revenant-xspark",
     "victores sumus",
     "victores-sumus",
     ""
@@ -2927,7 +2963,7 @@
  {
   "game": "bgmi",
   "id": "GamlaBoy",
-  "joined": "",
+  "joined": "2026-04-28",
   "moves": [
    [
     "2025-07-15",
@@ -2954,9 +2990,9 @@
     ""
    ]
   ],
-  "org": "",
+  "org": "carpe-diem",
   "role": "",
-  "team": ""
+  "team": "Carpe Diem"
  },
  {
   "game": "bgmi",
@@ -3327,7 +3363,7 @@
  {
   "game": "bgmi",
   "id": "Hastar",
-  "joined": "2025-04-10",
+  "joined": "",
   "moves": [
    [
     "2025-04-10",
@@ -3338,9 +3374,9 @@
     "Content Creator"
    ]
   ],
-  "org": "revenant-xspark",
-  "role": "Content Creator",
-  "team": "Revenant XSpark"
+  "org": "",
+  "role": "",
+  "team": ""
  },
  {
   "game": "bgmi",
@@ -3821,7 +3857,7 @@
  {
   "game": "bgmi",
   "id": "Insidious",
-  "joined": "",
+  "joined": "2026-04-28",
   "moves": [
    [
     "2025-12-19",
@@ -3854,11 +3890,19 @@
     "8bit",
     "8bit",
     ""
+   ],
+   [
+    "2025-07-17",
+    "FS Esports",
+    "fs",
+    "",
+    "",
+    ""
    ]
   ],
-  "org": "",
+  "org": "carpe-diem",
   "role": "",
-  "team": ""
+  "team": "Carpe Diem"
  },
  {
   "game": "bgmi",
@@ -3913,7 +3957,7 @@
  {
   "game": "bgmi",
   "id": "Javin",
-  "joined": "2026-07-28",
+  "joined": "2026-11-01",
   "moves": [
    [
     "2026-07-28",
@@ -4231,7 +4275,7 @@
  {
   "game": "bgmi",
   "id": "K47",
-  "joined": "",
+  "joined": "2026-06-01",
   "moves": [
    [
     "2025-09-08",
@@ -4250,9 +4294,9 @@
     ""
    ]
   ],
-  "org": "",
+  "org": "carpe-diem",
   "role": "",
-  "team": ""
+  "team": "Carpe Diem"
  },
  {
   "game": "bgmi",
@@ -4562,8 +4606,8 @@
  },
  {
   "game": "bgmi",
-  "id": "Kratos",
-  "joined": "",
+  "id": "KRATOS",
+  "joined": "2026-10-27",
   "moves": [
    [
     "2026-10-29",
@@ -4614,9 +4658,9 @@
     "Coach"
    ]
   ],
-  "org": "",
+  "org": "genesis",
   "role": "",
-  "team": ""
+  "team": "Genesis Esports"
  },
  {
   "game": "bgmi",
@@ -4657,7 +4701,7 @@
  {
   "game": "bgmi",
   "id": "KRSNAJOD19",
-  "joined": "2026-05-06",
+  "joined": "",
   "moves": [
    [
     "2026-05-06",
@@ -4668,9 +4712,9 @@
     ""
    ]
   ],
-  "org": "mysterious-4",
+  "org": "",
   "role": "",
-  "team": "MYSTERIOUS 4"
+  "team": ""
  },
  {
   "game": "bgmi",
@@ -5014,8 +5058,17 @@
  },
  {
   "game": "bgmi",
-  "id": "Mafia36",
+  "id": "Mafia",
   "joined": "2026-11-03",
+  "moves": [],
+  "org": "nebula",
+  "role": "",
+  "team": "Nebula Esports"
+ },
+ {
+  "game": "bgmi",
+  "id": "Mafia36",
+  "joined": "",
   "moves": [
    [
     "2026-11-03",
@@ -5066,9 +5119,9 @@
     ""
    ]
   ],
-  "org": "nebula",
+  "org": "",
   "role": "",
-  "team": "Nebula Esports"
+  "team": ""
  },
  {
   "game": "bgmi",
@@ -5091,7 +5144,7 @@
  {
   "game": "bgmi",
   "id": "Manas4u",
-  "joined": "2025-07-07",
+  "joined": "",
   "moves": [
    [
     "2025-07-07",
@@ -5118,9 +5171,9 @@
     ""
    ]
   ],
-  "org": "aryan",
+  "org": "",
   "role": "",
-  "team": "Team Aryan"
+  "team": ""
  },
  {
   "game": "bgmi",
@@ -5349,7 +5402,7 @@
  {
   "game": "bgmi",
   "id": "Mayavi",
-  "joined": "2026-08-29",
+  "joined": "",
   "moves": [
    [
     "2026-08-29",
@@ -5400,9 +5453,9 @@
     ""
    ]
   ],
-  "org": "revenant-xspark",
-  "role": "Content Creator",
-  "team": "Revenant XSpark"
+  "org": "",
+  "role": "",
+  "team": ""
  },
  {
   "game": "bgmi",
@@ -5591,7 +5644,7 @@
  {
   "game": "bgmi",
   "id": "Nadegod",
-  "joined": "",
+  "joined": "2026-11-01",
   "moves": [
    [
     "2026-04-05",
@@ -5610,14 +5663,14 @@
     ""
    ]
   ],
-  "org": "",
+  "org": "meta-ninza",
   "role": "",
-  "team": ""
+  "team": "Meta Ninza"
  },
  {
   "game": "bgmi",
   "id": "NAMAN",
-  "joined": "2026-05-06",
+  "joined": "",
   "moves": [
    [
     "2026-05-06",
@@ -5668,9 +5721,9 @@
     ""
    ]
   ],
-  "org": "mysterious-4",
+  "org": "",
   "role": "",
-  "team": "MYSTERIOUS 4"
+  "team": ""
  },
  {
   "game": "bgmi",
@@ -5735,7 +5788,7 @@
  {
   "game": "bgmi",
   "id": "Neyoo",
-  "joined": "2026-05-10",
+  "joined": "",
   "moves": [
    [
     "2026-05-10",
@@ -5754,9 +5807,9 @@
     "Retired"
    ]
   ],
-  "org": "revenant-xspark",
-  "role": "Content Creator",
-  "team": "Revenant XSpark"
+  "org": "",
+  "role": "",
+  "team": ""
  },
  {
   "game": "bgmi",
@@ -5816,7 +5869,7 @@
    [
     "2025-08-15",
     "rntx",
-    "rntx",
+    "revenant-xspark",
     "",
     "",
     ""
@@ -5826,7 +5879,7 @@
     "gods reign",
     "gods-reign",
     "rntx",
-    "rntx",
+    "revenant-xspark",
     ""
    ]
   ],
@@ -6203,7 +6256,7 @@
  {
   "game": "bgmi",
   "id": "Oreo",
-  "joined": "2026-05-05",
+  "joined": "",
   "moves": [
    [
     "2026-05-05",
@@ -6214,14 +6267,14 @@
     "Analyst"
    ]
   ],
-  "org": "aryan",
-  "role": "Analyst",
-  "team": "Team Aryan"
+  "org": "",
+  "role": "",
+  "team": ""
  },
  {
   "game": "bgmi",
   "id": "Osmium",
-  "joined": "2026-07-28",
+  "joined": "",
   "moves": [
    [
     "2026-07-28",
@@ -6258,15 +6311,15 @@
    [
     "2025-08-15",
     "rntx",
-    "rntx",
+    "revenant-xspark",
     "",
     "",
     ""
    ]
   ],
-  "org": "meta-ninza",
-  "role": "Coach",
-  "team": "Meta Ninza"
+  "org": "",
+  "role": "",
+  "team": ""
  },
  {
   "game": "bgmi",
@@ -6489,7 +6542,7 @@
  {
   "game": "bgmi",
   "id": "PHANTOM",
-  "joined": "",
+  "joined": "2026-04-28",
   "moves": [
    [
     "2026-04-22",
@@ -6548,9 +6601,9 @@
     ""
    ]
   ],
-  "org": "",
+  "org": "carpe-diem",
   "role": "",
-  "team": ""
+  "team": "Carpe Diem"
  },
  {
   "game": "bgmi",
@@ -6562,7 +6615,7 @@
     "",
     "",
     "rntx",
-    "rntx",
+    "revenant-xspark",
     ""
    ],
    [
@@ -6574,7 +6627,7 @@
     ""
    ]
   ],
-  "org": "rntx",
+  "org": "revenant-xspark",
   "role": "",
   "team": "RNTX"
  },
@@ -7057,7 +7110,7 @@
  {
   "game": "bgmi",
   "id": "RA1",
-  "joined": "2025-10-28",
+  "joined": "",
   "moves": [
    [
     "2025-10-28",
@@ -7068,9 +7121,9 @@
     "Content Creator"
    ]
   ],
-  "org": "nebula",
-  "role": "Content Creator",
-  "team": "Nebula Esports"
+  "org": "",
+  "role": "",
+  "team": ""
  },
  {
   "game": "bgmi",
@@ -7431,7 +7484,7 @@
  {
   "game": "bgmi",
   "id": "Robin",
-  "joined": "2026-07-24",
+  "joined": "",
   "moves": [
    [
     "2026-07-24",
@@ -7442,9 +7495,9 @@
     "Coach"
    ]
   ],
-  "org": "gladiators",
-  "role": "Coach",
-  "team": "Gladiators Esports"
+  "org": "",
+  "role": "",
+  "team": ""
  },
  {
   "game": "bgmi",
@@ -7618,7 +7671,7 @@
    [
     "2025-08-15",
     "rntx",
-    "rntx",
+    "revenant-xspark",
     "",
     "",
     ""
@@ -7977,7 +8030,7 @@
  {
   "game": "bgmi",
   "id": "Sarang",
-  "joined": "",
+  "joined": "2025-10-20",
   "moves": [
    [
     "2026-03-31",
@@ -8014,15 +8067,15 @@
    [
     "2025-08-15",
     "rntx",
-    "rntx",
+    "revenant-xspark",
     "",
     "",
     ""
    ]
   ],
-  "org": "",
+  "org": "8bit",
   "role": "",
-  "team": ""
+  "team": "8Bit"
  },
  {
   "game": "bgmi",
@@ -8087,7 +8140,7 @@
  {
   "game": "bgmi",
   "id": "Satyam",
-  "joined": "2026-05-05",
+  "joined": "",
   "moves": [
    [
     "2026-05-05",
@@ -8114,9 +8167,9 @@
     "Coach"
    ]
   ],
-  "org": "apex",
-  "role": "Coach",
-  "team": "Team Apex Gaming"
+  "org": "",
+  "role": "",
+  "team": ""
  },
  {
   "game": "bgmi",
@@ -8433,7 +8486,7 @@
  {
   "game": "bgmi",
   "id": "SENSEI",
-  "joined": "2025-08-17",
+  "joined": "",
   "moves": [
    [
     "2025-08-17",
@@ -8444,9 +8497,9 @@
     ""
    ]
   ],
-  "org": "revenant-xspark",
+  "org": "",
   "role": "",
-  "team": "Revenant XSpark"
+  "team": ""
  },
  {
   "game": "bgmi",
@@ -8548,7 +8601,7 @@
     "",
     "",
     "rntx",
-    "rntx",
+    "revenant-xspark",
     ""
    ],
    [
@@ -8586,13 +8639,13 @@
    [
     "2025-08-15",
     "rntx",
-    "rntx",
+    "revenant-xspark",
     "",
     "",
     ""
    ]
   ],
-  "org": "rntx",
+  "org": "revenant-xspark",
   "role": "",
   "team": "RNTX"
  },
@@ -8681,7 +8734,7 @@
  {
   "game": "bgmi",
   "id": "Sheek",
-  "joined": "2026-09-18",
+  "joined": "",
   "moves": [
    [
     "2026-09-18",
@@ -8740,9 +8793,9 @@
     ""
    ]
   ],
-  "org": "apex",
-  "role": "Content Creator",
-  "team": "Team Apex Gaming"
+  "org": "",
+  "role": "",
+  "team": ""
  },
  {
   "game": "bgmi",
@@ -8891,7 +8944,7 @@
  {
   "game": "bgmi",
   "id": "Shorty",
-  "joined": "",
+  "joined": "2026-04-26",
   "moves": [
    [
     "2025-10-02",
@@ -8910,9 +8963,9 @@
     ""
    ]
   ],
-  "org": "",
+  "org": "8bit",
   "role": "",
-  "team": ""
+  "team": "8Bit"
  },
  {
   "game": "bgmi",
@@ -9160,6 +9213,15 @@
  },
  {
   "game": "bgmi",
+  "id": "Skryyy",
+  "joined": "2024-04-21",
+  "moves": [],
+  "org": "stalwart",
+  "role": "",
+  "team": "Stalwart Esports"
+ },
+ {
+  "game": "bgmi",
   "id": "Slug",
   "joined": "2026-08-03",
   "moves": [
@@ -9372,11 +9434,11 @@
     "",
     "",
     "rntx",
-    "rntx",
+    "revenant-xspark",
     "Content Creator"
    ]
   ],
-  "org": "rntx",
+  "org": "revenant-xspark",
   "role": "Content Creator",
   "team": "RNTX"
  },
@@ -9472,7 +9534,7 @@
    [
     "2025-07-21",
     "rntx",
-    "rntx",
+    "revenant-xspark",
     "carpe diem",
     "carpe-diem",
     ""
@@ -9482,13 +9544,13 @@
     "",
     "",
     "rntx",
-    "rntx",
+    "revenant-xspark",
     ""
    ],
    [
     "2025-05-07",
     "rntx",
-    "rntx",
+    "revenant-xspark",
     "",
     "",
     ""
@@ -9723,7 +9785,7 @@
  {
   "game": "bgmi",
   "id": "Sukuna",
-  "joined": "",
+  "joined": "2026-11-01",
   "moves": [
    [
     "2026-10-24",
@@ -9742,9 +9804,9 @@
     ""
    ]
   ],
-  "org": "",
+  "org": "meta-ninza",
   "role": "",
-  "team": ""
+  "team": "Meta Ninza"
  },
  {
   "game": "bgmi",
@@ -10283,7 +10345,7 @@
  {
   "game": "bgmi",
   "id": "Truce",
-  "joined": "2026-11-02",
+  "joined": "",
   "moves": [
    [
     "2026-11-02",
@@ -10310,9 +10372,9 @@
     "Analyst"
    ]
   ],
-  "org": "genesis",
-  "role": "coach",
-  "team": "Genesis Esports"
+  "org": "",
+  "role": "",
+  "team": ""
  },
  {
   "game": "bgmi",
@@ -10970,6 +11032,15 @@
  },
  {
   "game": "bgmi",
+  "id": "WizzGOD",
+  "joined": "2023-12-17",
+  "moves": [],
+  "org": "orangutan",
+  "role": "",
+  "team": "Orangutan"
+ },
+ {
+  "game": "bgmi",
   "id": "XoXo45",
   "joined": "2025-05-19",
   "moves": [
@@ -10989,7 +11060,7 @@
  {
   "game": "bgmi",
   "id": "Xypex",
-  "joined": "2026-04-26",
+  "joined": "",
   "moves": [
    [
     "2026-04-26",
@@ -11032,9 +11103,9 @@
     "Coach"
    ]
   ],
-  "org": "k9",
-  "role": "Coach",
-  "team": "K9 Esports"
+  "org": "",
+  "role": "",
+  "team": ""
  },
  {
   "game": "bgmi",
@@ -14711,7 +14782,7 @@
     "Cruel Esports (Indian Team)",
     "",
     "4 ENDS",
-    "4-ends",
+    "4ends",
     ""
    ],
    [
@@ -14723,7 +14794,7 @@
     ""
    ]
   ],
-  "org": "4-ends",
+  "org": "4ends",
   "role": "",
   "team": "4 ENDS"
  },
@@ -14823,11 +14894,11 @@
     "FX Elite",
     "",
     "4 ENDS",
-    "4-ends",
+    "4ends",
     ""
    ]
   ],
-  "org": "4-ends",
+  "org": "4ends",
   "role": "",
   "team": "4 ENDS"
  },
@@ -15035,11 +15106,11 @@
     "Cruel Esports (Indian Team)",
     "",
     "4 ENDS",
-    "4-ends",
+    "4ends",
     ""
    ]
   ],
-  "org": "4-ends",
+  "org": "4ends",
   "role": "",
   "team": "4 ENDS"
  },
@@ -15167,11 +15238,11 @@
     "FX Elite",
     "",
     "4 ENDS",
-    "4-ends",
+    "4ends",
     ""
    ]
   ],
-  "org": "4-ends",
+  "org": "4ends",
   "role": "",
   "team": "4 ENDS"
  },
@@ -15321,11 +15392,11 @@
     "Cruel Esports (Indian Team)",
     "",
     "4 ENDS",
-    "4-ends",
+    "4ends",
     ""
    ]
   ],
-  "org": "4-ends",
+  "org": "4ends",
   "role": "",
   "team": "4 ENDS"
  },
@@ -15547,11 +15618,11 @@
     "",
     "",
     "4 ENDS",
-    "4-ends",
+    "4ends",
     "Coach"
    ]
   ],
-  "org": "4-ends",
+  "org": "4ends",
   "role": "Coach",
   "team": "4 ENDS"
  },
@@ -15633,11 +15704,11 @@
     "FX Elite",
     "",
     "4 ENDS",
-    "4-ends",
+    "4ends",
     ""
    ]
   ],
-  "org": "4-ends",
+  "org": "4ends",
   "role": "",
   "team": "4 ENDS"
  },
@@ -16119,11 +16190,11 @@
     "",
     "",
     "4 ENDS",
-    "4-ends",
+    "4ends",
     "Manager"
    ]
   ],
-  "org": "4-ends",
+  "org": "4ends",
   "role": "Manager",
   "team": "4 ENDS"
  },
@@ -17737,11 +17808,11 @@
     "",
     "",
     "4 ENDS",
-    "4-ends",
+    "4ends",
     "Analyst"
    ]
   ],
-  "org": "4-ends",
+  "org": "4ends",
   "role": "Analyst",
   "team": "4 ENDS"
  },
@@ -18290,7 +18361,7 @@
  {
   "game": "freefire",
   "id": "NOBITA",
-  "joined": "2026-07-24",
+  "joined": "2026-12-06",
   "moves": [
    [
     "2026-12-06",
@@ -18333,9 +18404,9 @@
     ""
    ]
   ],
-  "org": "pvs",
+  "org": "nkg",
   "role": "",
-  "team": "PVS Gaming"
+  "team": "NKG Esports"
  },
  {
   "game": "freefire",
@@ -18695,11 +18766,11 @@
     "Cruel Esports (Indian Team)",
     "",
     "4 ENDS",
-    "4-ends",
+    "4ends",
     ""
    ]
   ],
-  "org": "4-ends",
+  "org": "4ends",
   "role": "",
   "team": "4 ENDS"
  },
@@ -19011,11 +19082,11 @@
     "FX Elite",
     "",
     "4 ENDS",
-    "4-ends",
+    "4ends",
     ""
    ]
   ],
-  "org": "4-ends",
+  "org": "4ends",
   "role": "",
   "team": "4 ENDS"
  },
@@ -20837,11 +20908,11 @@
     "FX Elite",
     "",
     "4 ENDS",
-    "4-ends",
+    "4ends",
     ""
    ]
   ],
-  "org": "4-ends",
+  "org": "4ends",
   "role": "",
   "team": "4 ENDS"
  },
@@ -21191,11 +21262,11 @@
     "Cruel Esports (Indian Team)",
     "",
     "4 ENDS",
-    "4-ends",
+    "4ends",
     ""
    ]
   ],
-  "org": "4-ends",
+  "org": "4ends",
   "role": "",
   "team": "4 ENDS"
  },
@@ -24492,11 +24563,11 @@
     "marcos gaming",
     "marcos",
     "metaninza",
-    "metaninza",
+    "meta-ninza",
     ""
    ]
   ],
-  "org": "metaninza",
+  "org": "meta-ninza",
   "role": "",
   "team": "MetaNinza"
  },
@@ -24599,11 +24670,11 @@
     "godlike esports",
     "godlike",
     "metaninza",
-    "metaninza",
+    "meta-ninza",
     ""
    ]
   ],
-  "org": "metaninza",
+  "org": "meta-ninza",
   "role": "",
   "team": "MetaNinza"
  },
@@ -24913,11 +24984,11 @@
     "marcos gaming",
     "marcos",
     "metaninza",
-    "metaninza",
+    "meta-ninza",
     ""
    ]
   ],
-  "org": "metaninza",
+  "org": "meta-ninza",
   "role": "",
   "team": "MetaNinza"
  },
@@ -25109,11 +25180,11 @@
     "",
     "",
     "metaninza",
-    "metaninza",
+    "meta-ninza",
     ""
    ]
   ],
-  "org": "metaninza",
+  "org": "meta-ninza",
   "role": "",
   "team": "MetaNinza"
  },
@@ -25503,11 +25574,11 @@
     "reckoning esports",
     "reckoning",
     "metaninza",
-    "metaninza",
+    "meta-ninza",
     ""
    ]
   ],
-  "org": "metaninza",
+  "org": "meta-ninza",
   "role": "",
   "team": "MetaNinza"
  },
@@ -25912,7 +25983,7 @@
    [
     "2026-02-24",
     "MetaNinza",
-    "metaninza",
+    "meta-ninza",
     "S8UL Esports",
     "s8ul",
     ""
@@ -25922,7 +25993,7 @@
     "",
     "",
     "metaninza",
-    "metaninza",
+    "meta-ninza",
     ""
    ]
   ],

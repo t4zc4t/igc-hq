@@ -1248,6 +1248,18 @@
   "url": "https://liquipedia.net/dota2/IESF_World_Championship/2026"
  },
  {
+  "country": "Europe",
+  "end": "2026-12-28",
+  "game": "dota2",
+  "india": false,
+  "name": "EPL Masters IV",
+  "prize": "100000",
+  "start": "2026-12-16",
+  "state": "upcoming",
+  "tier": "3",
+  "url": "https://liquipedia.net/dota2/EPL/Masters/4"
+ },
+ {
   "country": "China",
   "end": "2026-12-27",
   "game": "dota2",
@@ -1282,18 +1294,6 @@
   "state": "upcoming",
   "tier": "1",
   "url": "https://liquipedia.net/dota2/DreamLeague/31"
- },
- {
-  "country": "Europe",
-  "end": "2027-02-28",
-  "game": "dota2",
-  "india": false,
-  "name": "BLAST SLAM X",
-  "prize": "750000",
-  "start": "2027-02-16",
-  "state": "upcoming",
-  "tier": "1",
-  "url": "https://liquipedia.net/dota2/BLAST/SLAM/10"
  },
  {
   "country": "Europe",
