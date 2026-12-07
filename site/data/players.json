@@ -73,24 +73,6 @@
  },
  {
   "game": "apex",
-  "id": "Rogers",
-  "joined": "2025-04-10",
-  "moves": [
-   [
-    "2025-04-10",
-    "",
-    "",
-    "s8ul esports",
-    "s8ul",
-    "Coach"
-   ]
-  ],
-  "org": "s8ul",
-  "role": "Coach",
-  "team": "S8UL Esports"
- },
- {
-  "game": "apex",
   "id": "Sharky",
   "joined": "2025-04-10",
   "moves": [
@@ -597,7 +579,7 @@
   ],
   "org": "white-walkers-indian",
   "role": "",
-  "team": "White Walkers (Indian team)"
+  "team": "White Walkers"
  },
  {
   "game": "bgmi",
@@ -1001,7 +983,7 @@
   ],
   "org": "iris-indian",
   "role": "",
-  "team": "Iris Esports (Indian Team)"
+  "team": "Iris Esports"
  },
  {
   "game": "bgmi",
@@ -1087,7 +1069,7 @@
   ],
   "org": "white-walkers-indian",
   "role": "",
-  "team": "White Walkers (Indian team)"
+  "team": "White Walkers"
  },
  {
   "game": "bgmi",
@@ -1166,7 +1148,7 @@
     "phoenix esports (indian team)",
     "phoenix",
     "godl",
-    "godl",
+    "godlike",
     "Coach"
    ],
    [
@@ -1178,7 +1160,7 @@
     "Coach"
    ]
   ],
-  "org": "godl",
+  "org": "godlike",
   "role": "Coach",
   "team": "GODL"
  },
@@ -1480,7 +1462,7 @@
   ],
   "org": "white-walkers-indian",
   "role": "",
-  "team": "White Walkers (Indian team)"
+  "team": "White Walkers"
  },
  {
   "game": "bgmi",
@@ -1652,7 +1634,7 @@
   ],
   "org": "raven-indian",
   "role": "",
-  "team": "Raven Esports (Indian Team)"
+  "team": "Raven Esports"
  },
  {
   "game": "bgmi",
@@ -1670,7 +1652,7 @@
   ],
   "org": "iris-indian",
   "role": "",
-  "team": "Iris Esports (Indian Team)"
+  "team": "Iris Esports"
  },
  {
   "game": "bgmi",
@@ -2217,7 +2199,7 @@
   ],
   "org": "white-walkers-indian",
   "role": "",
-  "team": "White Walkers (Indian team)"
+  "team": "White Walkers"
  },
  {
   "game": "bgmi",
@@ -3106,7 +3088,7 @@
     "",
     "",
     "godl",
-    "godl",
+    "godlike",
     ""
    ],
    [
@@ -3118,7 +3100,7 @@
     ""
    ]
   ],
-  "org": "godl",
+  "org": "godlike",
   "role": "",
   "team": "GODL"
  },
@@ -3376,7 +3358,7 @@
   ],
   "org": "iris-indian",
   "role": "",
-  "team": "Iris Esports (Indian Team)"
+  "team": "Iris Esports"
  },
  {
   "game": "bgmi",
@@ -3970,7 +3952,7 @@
   ],
   "org": "raven-indian",
   "role": "",
-  "team": "Raven Esports (Indian Team)"
+  "team": "Raven Esports"
  },
  {
   "game": "bgmi",
@@ -5264,7 +5246,7 @@
     "wyld fangs",
     "wyld-fangs",
     "godl",
-    "godl",
+    "godlike",
     ""
    ],
    [
@@ -5300,7 +5282,7 @@
     ""
    ]
   ],
-  "org": "godl",
+  "org": "godlike",
   "role": "",
   "team": "GODL"
  },
@@ -5657,7 +5639,7 @@
   ],
   "org": "raven-indian",
   "role": "",
-  "team": "Raven Esports (Indian Team)"
+  "team": "Raven Esports"
  },
  {
   "game": "bgmi",
@@ -6549,7 +6531,7 @@
   ],
   "org": "raven-indian",
   "role": "",
-  "team": "Raven Esports (Indian Team)"
+  "team": "Raven Esports"
  },
  {
   "game": "bgmi",
@@ -8189,7 +8171,7 @@
   ],
   "org": "raven-indian",
   "role": "",
-  "team": "Raven Esports (Indian Team)"
+  "team": "Raven Esports"
  },
  {
   "game": "bgmi",
@@ -9524,7 +9506,7 @@
     "8bit",
     "8bit",
     "godl",
-    "godl",
+    "godlike",
     ""
    ],
    [
@@ -9538,7 +9520,7 @@
    [
     "2025-07-12",
     "godl",
-    "godl",
+    "godlike",
     "",
     "",
     ""
@@ -9548,11 +9530,11 @@
     "team versatile",
     "versatile",
     "godl",
-    "godl",
+    "godlike",
     ""
    ]
   ],
-  "org": "godl",
+  "org": "godlike",
   "role": "",
   "team": "GODL"
  },
@@ -10056,7 +10038,7 @@
   ],
   "org": "iris-indian",
   "role": "",
-  "team": "Iris Esports (Indian Team)"
+  "team": "Iris Esports"
  },
  {
   "game": "bgmi",
@@ -10224,7 +10206,7 @@
    [
     "2025-01-01",
     "Revenant Esports",
-    "revenant-xspark",
+    "revenant",
     "Genesis Esports (indian Team)",
     "genesis",
     "COO"
@@ -10672,7 +10654,7 @@
   ],
   "org": "white-walkers-indian",
   "role": "",
-  "team": "White Walkers (Indian team)"
+  "team": "White Walkers"
  },
  {
   "game": "bgmi",
@@ -11239,7 +11221,7 @@
   ],
   "org": "iris-indian",
   "role": "",
-  "team": "Iris Esports (Indian Team)"
+  "team": "Iris Esports"
  },
  {
   "game": "bgmi",
@@ -11709,7 +11691,7 @@
   ],
   "org": "ok-sea",
   "role": "",
-  "team": "OK (SEA team)"
+  "team": "OK"
  },
  {
   "game": "brawl",
@@ -11787,7 +11769,7 @@
   ],
   "org": "ok-sea",
   "role": "",
-  "team": "OK (SEA team)"
+  "team": "OK"
  },
  {
   "game": "brawl",
@@ -11929,33 +11911,7 @@
   ],
   "org": "ok-sea",
   "role": "",
-  "team": "OK (SEA team)"
- },
- {
-  "game": "brawl",
-  "id": "Response",
-  "joined": "2026-02-12",
-  "moves": [
-   [
-    "2026-02-12",
-    "Revenant Xspark",
-    "revenant-xspark",
-    "Revenant Xspark",
-    "revenant-xspark",
-    "Inactive"
-   ],
-   [
-    "2025-03-01",
-    "Coco Loco",
-    "",
-    "Revenant XSpark",
-    "revenant-xspark",
-    ""
-   ]
-  ],
-  "org": "revenant-xspark",
-  "role": "Inactive",
-  "team": "Revenant XSpark"
+  "team": "OK"
  },
  {
   "game": "brawl",
@@ -12009,24 +11965,6 @@
   ],
   "org": "revenant-xspark",
   "role": "",
-  "team": "Revenant XSpark"
- },
- {
-  "game": "brawl",
-  "id": "Stardragon",
-  "joined": "2026-09-04",
-  "moves": [
-   [
-    "2026-09-04",
-    "",
-    "",
-    "Revenant XSpark",
-    "revenant-xspark",
-    "Coach"
-   ]
-  ],
-  "org": "revenant-xspark",
-  "role": "Coach",
   "team": "Revenant XSpark"
  },
  {
@@ -12271,11 +12209,11 @@
     "",
     "",
     "godl",
-    "godl",
+    "godlike",
     "Analyst"
    ]
   ],
-  "org": "godl",
+  "org": "godlike",
   "role": "Analyst",
   "team": "GODL"
  },
@@ -12390,7 +12328,7 @@
   ],
   "org": "incite-indian",
   "role": "",
-  "team": "Incite (indian team)"
+  "team": "Incite"
  },
  {
   "game": "codm",
@@ -12539,9 +12477,9 @@
    [
     "2026-11-03",
     "godl",
+    "godlike",
     "godl",
-    "godl",
-    "godl",
+    "godlike",
     "Inactive"
    ],
    [
@@ -12549,7 +12487,7 @@
     "imperion 7",
     "imperion-7",
     "godl",
-    "godl",
+    "godlike",
     ""
    ],
    [
@@ -12577,7 +12515,7 @@
     ""
    ]
   ],
-  "org": "godl",
+  "org": "godlike",
   "role": "Inactive",
   "team": "GODL"
  },
@@ -12864,7 +12802,7 @@
   ],
   "org": "incite-indian",
   "role": "",
-  "team": "Incite (indian team)"
+  "team": "Incite"
  },
  {
   "game": "codm",
@@ -12874,7 +12812,7 @@
    [
     "2026-09-23",
     "godl",
-    "godl",
+    "godlike",
     "",
     "",
     "Retired"
@@ -12884,7 +12822,7 @@
     "imperion 7",
     "imperion-7",
     "godl",
-    "godl",
+    "godlike",
     ""
    ],
    [
@@ -12962,7 +12900,7 @@
     "",
     "",
     "godl",
-    "godl",
+    "godlike",
     "Content Creator"
    ],
    [
@@ -12982,7 +12920,7 @@
     ""
    ]
   ],
-  "org": "godl",
+  "org": "godlike",
   "role": "Content Creator",
   "team": "GODL"
  },
@@ -13137,7 +13075,7 @@
   ],
   "org": "incite-indian",
   "role": "",
-  "team": "Incite (indian team)"
+  "team": "Incite"
  },
  {
   "game": "codm",
@@ -13174,21 +13112,21 @@
    [
     "2026-11-03",
     "godl",
+    "godlike",
     "godl",
-    "godl",
-    "godl",
+    "godlike",
     ""
    ],
    [
     "2026-09-28",
     "godl",
+    "godlike",
     "godl",
-    "godl",
-    "godl",
+    "godlike",
     "Substitute"
    ]
   ],
-  "org": "godl",
+  "org": "godlike",
   "role": "",
   "team": "GODL"
  },
@@ -13308,7 +13246,7 @@
   ],
   "org": "incite-indian",
   "role": "",
-  "team": "Incite (indian team)"
+  "team": "Incite"
  },
  {
   "game": "codm",
@@ -13360,7 +13298,7 @@
   ],
   "org": "incite-indian",
   "role": "",
-  "team": "Incite (indian team)"
+  "team": "Incite"
  },
  {
   "game": "codm",
@@ -13438,7 +13376,7 @@
   ],
   "org": "incite-indian",
   "role": "",
-  "team": "Incite (indian team)"
+  "team": "Incite"
  },
  {
   "game": "codm",
@@ -13556,13 +13494,13 @@
     "",
     "",
     "godl",
-    "godl",
+    "godlike",
     ""
    ],
    [
     "2026-09-20",
     "godl",
-    "godl",
+    "godlike",
     "",
     "",
     ""
@@ -13572,13 +13510,13 @@
     "newgen ninjas",
     "",
     "godl",
-    "godl",
+    "godlike",
     ""
    ],
    [
     "2025-11-04",
     "godl",
-    "godl",
+    "godlike",
     "newgen ninjas",
     "",
     "Loan"
@@ -13588,7 +13526,7 @@
     "",
     "",
     "godl",
-    "godl",
+    "godlike",
     ""
    ],
    [
@@ -13608,7 +13546,7 @@
     ""
    ]
   ],
-  "org": "godl",
+  "org": "godlike",
   "role": "",
   "team": "GODL"
  },
@@ -13638,13 +13576,13 @@
     "newgen ninjas",
     "",
     "godl",
-    "godl",
+    "godlike",
     ""
    ],
    [
     "2025-11-04",
     "godl",
-    "godl",
+    "godlike",
     "newgen ninjas",
     "",
     "Loan"
@@ -13654,7 +13592,7 @@
     "",
     "",
     "godl",
-    "godl",
+    "godlike",
     ""
    ],
    [
@@ -13857,6 +13795,15 @@
  },
  {
   "game": "cs2",
+  "id": "dare",
+  "joined": "2026-07-??",
+  "moves": [],
+  "org": "voca",
+  "role": "",
+  "team": "Team Voca"
+ },
+ {
+  "game": "cs2",
   "id": "Defaulter",
   "joined": "2025-02-15",
   "moves": [
@@ -13939,6 +13886,15 @@
     ""
    ]
   ],
+  "org": "voca",
+  "role": "",
+  "team": "Team Voca"
+ },
+ {
+  "game": "cs2",
+  "id": "MarKE",
+  "joined": "2026-07-??",
+  "moves": [],
   "org": "voca",
   "role": "",
   "team": "Team Voca"
@@ -14132,6 +14088,24 @@
  },
  {
   "game": "fc",
+  "id": "Jonny",
+  "joined": "2025-05-12",
+  "moves": [
+   [
+    "2025-05-12",
+    "VfL Bochum 1848",
+    "",
+    "S8UL Esports",
+    "s8ul",
+    ""
+   ]
+  ],
+  "org": "s8ul",
+  "role": "",
+  "team": "S8UL Esports"
+ },
+ {
+  "game": "fc",
   "id": "Krusher",
   "joined": "",
   "moves": [
@@ -14271,24 +14245,6 @@
   "moves": [
    [
     "2026-05-01",
-    "",
-    "",
-    "S8UL Esports",
-    "s8ul",
-    ""
-   ]
-  ],
-  "org": "s8ul",
-  "role": "",
-  "team": "S8UL Esports"
- },
- {
-  "game": "fgc",
-  "id": "Nino2003",
-  "joined": "2025-05-14",
-  "moves": [
-   [
-    "2025-05-14",
     "",
     "",
     "S8UL Esports",
@@ -16165,7 +16121,7 @@
   ],
   "org": "olympians-indian",
   "role": "",
-  "team": "Olympians (Indian team)"
+  "team": "Olympians"
  },
  {
   "game": "freefire",
@@ -16723,7 +16679,7 @@
   ],
   "org": "olympians-indian",
   "role": "",
-  "team": "Olympians (Indian team)"
+  "team": "Olympians"
  },
  {
   "game": "freefire",
@@ -22336,7 +22292,7 @@
  {
   "game": "mlbb",
   "id": "Abhi",
-  "joined": "2026-03-21",
+  "joined": "2026-08-26",
   "moves": [
    [
     "2026-03-21",
@@ -22347,9 +22303,9 @@
     ""
    ]
   ],
-  "org": "true-rippers",
+  "org": "s8ul",
   "role": "",
-  "team": "True Rippers"
+  "team": "S8UL Esports"
  },
  {
   "game": "mlbb",
@@ -22534,7 +22490,7 @@
    ]
   ],
   "org": "s8ul",
-  "role": "Loan",
+  "role": "",
   "team": "S8UL Esports"
  },
  {
@@ -22586,7 +22542,7 @@
    ]
   ],
   "org": "s8ul",
-  "role": "Loan",
+  "role": "",
   "team": "S8UL Esports"
  },
  {
@@ -22624,42 +22580,6 @@
   "org": "megatron",
   "role": "",
   "team": "Megatron Esports"
- },
- {
-  "game": "mlbb",
-  "id": "Coach Hans",
-  "joined": "2026-11-21",
-  "moves": [
-   [
-    "2026-11-21",
-    "",
-    "",
-    "Orangutan",
-    "orangutan",
-    ""
-   ]
-  ],
-  "org": "orangutan",
-  "role": "",
-  "team": "Orangutan"
- },
- {
-  "game": "mlbb",
-  "id": "Coach Zen",
-  "joined": "2026-11-23",
-  "moves": [
-   [
-    "2026-11-23",
-    "True Rippers Esports",
-    "true-rippers",
-    "Team Apex Gaming",
-    "apex",
-    ""
-   ]
-  ],
-  "org": "apex",
-  "role": "",
-  "team": "Team Apex Gaming"
  },
  {
   "game": "mlbb",
@@ -23064,24 +22984,6 @@
  },
  {
   "game": "mlbb",
-  "id": "Haan",
-  "joined": "2026-02-16",
-  "moves": [
-   [
-    "2026-02-16",
-    "",
-    "",
-    "True Rippers Esports",
-    "true-rippers",
-    ""
-   ]
-  ],
-  "org": "true-rippers",
-  "role": "",
-  "team": "True Rippers"
- },
- {
-  "game": "mlbb",
   "id": "Haney",
   "joined": "2026-02-12",
   "moves": [
@@ -23386,7 +23288,7 @@
   ],
   "org": "shadow-indian",
   "role": "",
-  "team": "Shadow Esports (Indian team)"
+  "team": "Shadow Esports"
  },
  {
   "game": "mlbb",
@@ -23526,7 +23428,7 @@
   ],
   "org": "shadow-indian",
   "role": "",
-  "team": "Shadow Esports (Indian team)"
+  "team": "Shadow Esports"
  },
  {
   "game": "mlbb",
@@ -23606,7 +23508,7 @@
   ],
   "org": "shadow-indian",
   "role": "",
-  "team": "Shadow Esports (Indian team)"
+  "team": "Shadow Esports"
  },
  {
   "game": "mlbb",
@@ -23666,7 +23568,16 @@
   ],
   "org": "shadow-indian",
   "role": "",
-  "team": "Shadow Esports (Indian team)"
+  "team": "Shadow Esports"
+ },
+ {
+  "game": "mlbb",
+  "id": "Rehansyah",
+  "joined": "2026-02-16",
+  "moves": [],
+  "org": "true-rippers",
+  "role": "",
+  "team": "True Rippers"
  },
  {
   "game": "mlbb",
@@ -23702,25 +23613,7 @@
   ],
   "org": "shadow-indian",
   "role": "",
-  "team": "Shadow Esports (Indian team)"
- },
- {
-  "game": "mlbb",
-  "id": "Rin",
-  "joined": "2026-08-20",
-  "moves": [
-   [
-    "2026-08-20",
-    "",
-    "",
-    "True Rippers Esports",
-    "true-rippers",
-    ""
-   ]
-  ],
-  "org": "true-rippers",
-  "role": "",
-  "team": "True Rippers"
+  "team": "Shadow Esports"
  },
  {
   "game": "mlbb",
@@ -23990,12 +23883,12 @@
   ],
   "org": "shadow-indian",
   "role": "",
-  "team": "Shadow Esports (Indian team)"
+  "team": "Shadow Esports"
  },
  {
   "game": "mlbb",
   "id": "SuchisLife",
-  "joined": "2025-10-20",
+  "joined": "",
   "moves": [
    [
     "2025-10-20",
@@ -24006,9 +23899,9 @@
     ""
    ]
   ],
-  "org": "revenant-xspark",
+  "org": "",
   "role": "",
-  "team": "Revenant XSpark"
+  "team": ""
  },
  {
   "game": "mlbb",
@@ -24027,24 +23920,6 @@
   "org": "megatron",
   "role": "",
   "team": "Megatron Esports"
- },
- {
-  "game": "mlbb",
-  "id": "Theo",
-  "joined": "2026-11-30",
-  "moves": [
-   [
-    "2026-11-30",
-    "Saigon Phantom",
-    "",
-    "S8UL Esports",
-    "s8ul",
-    ""
-   ]
-  ],
-  "org": "s8ul",
-  "role": "",
-  "team": "S8UL Esports"
  },
  {
   "game": "mlbb",
@@ -24281,24 +24156,6 @@
   "org": "victores-sumus",
   "role": "",
   "team": "Victores Sumus"
- },
- {
-  "game": "mlbb",
-  "id": "Zen",
-  "joined": "2026-03-06",
-  "moves": [
-   [
-    "2026-03-06",
-    "Zino Esports",
-    "",
-    "True Rippers Esports",
-    "true-rippers",
-    ""
-   ]
-  ],
-  "org": "true-rippers",
-  "role": "",
-  "team": "True Rippers"
  },
  {
   "game": "mlbb",
@@ -24924,7 +24781,7 @@
  {
   "game": "unite",
   "id": "Beelzeboy",
-  "joined": "2026-03-11",
+  "joined": "",
   "moves": [
    [
     "2026-03-11",
@@ -24935,9 +24792,9 @@
     "Pokemon Go"
    ]
   ],
-  "org": "s8ul",
-  "role": "Pokemon Go",
-  "team": "S8UL Esports"
+  "org": "",
+  "role": "",
+  "team": ""
  },
  {
   "game": "unite",
@@ -25530,6 +25387,15 @@
  },
  {
   "game": "unite",
+  "id": "Might",
+  "joined": "2022-05-11",
+  "moves": [],
+  "org": "s8ul",
+  "role": "",
+  "team": "S8UL Esports"
+ },
+ {
+  "game": "unite",
   "id": "MimicOP",
   "joined": "",
   "moves": [
@@ -25765,7 +25631,7 @@
  {
   "game": "unite",
   "id": "Qing",
-  "joined": "",
+  "joined": "2026-04-24",
   "moves": [
    [
     "2026-04-24",
@@ -25776,9 +25642,9 @@
     ""
    ]
   ],
-  "org": "",
+  "org": "s8ul",
   "role": "",
-  "team": ""
+  "team": "S8UL Esports"
  },
  {
   "game": "unite",
@@ -25859,6 +25725,15 @@
   "org": "godlike",
   "role": "",
   "team": "GodLike Esports"
+ },
+ {
+  "game": "unite",
+  "id": "Reuben",
+  "joined": "2024-11-06",
+  "moves": [],
+  "org": "revenant-xspark",
+  "role": "",
+  "team": "Revenant XSpark"
  },
  {
   "game": "unite",
@@ -26199,6 +26074,15 @@
   "org": "",
   "role": "",
   "team": ""
+ },
+ {
+  "game": "unite",
+  "id": "Vulcan",
+  "joined": "2024-11-06",
+  "moves": [],
+  "org": "revenant-xspark",
+  "role": "",
+  "team": "Revenant XSpark"
  },
  {
   "game": "unite",

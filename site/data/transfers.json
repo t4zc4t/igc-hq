@@ -1078,7 +1078,7 @@
  {
   "date": "2026-11-03",
   "from": "godl",
-  "from_org": "godl",
+  "from_org": "godlike",
   "from_role": "Substitute",
   "game": "codm",
   "players": [
@@ -1089,13 +1089,13 @@
   ],
   "source": "",
   "to": "godl",
-  "to_org": "godl",
+  "to_org": "godlike",
   "to_role": ""
  },
  {
   "date": "2026-11-03",
   "from": "godl",
-  "from_org": "godl",
+  "from_org": "godlike",
   "from_role": "",
   "game": "codm",
   "players": [
@@ -1106,7 +1106,7 @@
   ],
   "source": "https://x.com/flirtt1/status/2117655244926795989",
   "to": "godl",
-  "to_org": "godl",
+  "to_org": "godlike",
   "to_role": "Inactive"
  },
  {

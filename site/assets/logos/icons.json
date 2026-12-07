@@ -568,11 +568,11 @@
  },
  "incite-indian": {
   "at": "2026-12-07",
-  "dark": "Incite darkmode.png",
-  "light": "Incite lightmode.png",
+  "dark": "",
+  "light": "",
   "q": [
    "codm",
-   "Incite (indian team)"
+   "Incite"
   ]
  },
  "indian-tigers": {
@@ -640,11 +640,11 @@
  },
  "iris-indian": {
   "at": "2026-12-07",
-  "dark": "Iris Esports darkmode.png",
-  "light": "Iris Esports lightmode.png",
+  "dark": "",
+  "light": "IRIS Esports 2022 allmode.png",
   "q": [
    "bgmi",
-   "Iris Esports (Indian Team)"
+   "Iris Esports"
   ]
  },
  "k9": {
@@ -893,10 +893,10 @@
  "ok-sea": {
   "at": "2026-12-07",
   "dark": "",
-  "light": "OK allmode.png",
+  "light": "",
   "q": [
    "brawl",
-   "OK (SEA team)"
+   "OK"
   ]
  },
  "olympians-indian": {
@@ -905,7 +905,7 @@
   "light": "",
   "q": [
    "freefire",
-   "Olympians (Indian team)"
+   "Olympians"
   ]
  },
  "onyx": {
@@ -1000,11 +1000,11 @@
  },
  "raven-indian": {
   "at": "2026-12-07",
-  "dark": "Raven Esports darkmode.png",
-  "light": "Raven Esports lightmode.png",
+  "dark": "",
+  "light": "",
   "q": [
    "bgmi",
-   "Raven Esports (Indian Team)"
+   "Raven Esports"
   ]
  },
  "reckoning": {
@@ -1127,10 +1127,10 @@
  "shadow-indian": {
   "at": "2026-12-07",
   "dark": "",
-  "light": "Shadow Esports MLBB2026 allmode.png",
+  "light": "Shadow esports allmode.png",
   "q": [
    "mlbb",
-   "Shadow Esports (Indian team)"
+   "Shadow Esports"
   ]
  },
  "sintonia": {
@@ -1352,10 +1352,10 @@
  "white-walkers-indian": {
   "at": "2026-12-07",
   "dark": "",
-  "light": "White Walkers IN allmode.png",
+  "light": "White_Walkers.png",
   "q": [
    "bgmi",
-   "White Walkers (Indian team)"
+   "White Walkers"
   ]
  },
  "windgod-x-thw": {
