@@ -360,8 +360,8 @@ def main():
                 all_rows.append(dict(r, from_org=team_keys.get(wiki.key(r["from"]), ""),
                                      to_org=team_keys.get(wiki.key(r["to"]), "")))
         for s in found:
-            players = now.get(wiki.key(s["page"]), []) + (now.get(wiki.key(s["name"]), []) if wiki.key(s["name"]) != wiki.key(s["page"]) else [])
-            s["roster"] = sorted(players, key=lambda p: (bool(p["role"]), p["name"].lower()))
+            people = now.get(wiki.key(s["page"]), []) + (now.get(wiki.key(s["name"]), []) if wiki.key(s["name"]) != wiki.key(s["page"]) else [])
+            s["roster"] = sorted(people, key=lambda p: (bool(p["role"]), p["name"].lower()))
             squads.append(dict(s, game=t["id"]))
         all_transfers += recent_moves(rows, today, team_keys)
         all_events += events(t, today)
