@@ -426,6 +426,9 @@ def main():
         log("  teams", len(found))
 
     remap, joint_of = merges(squads, keys_by_game)
+    moved = load("moved.json", {})
+    moved.update(remap)
+    save("moved.json", {k: remap.get(v, v) for k, v in moved.items() if k != remap.get(v, v)})
     for s in squads:
         if s["org"] in joint_of or s.get("joint_of") in joint_of:
             child = s["org"] if s["org"] in joint_of else s["joint_of"]
