@@ -1,0 +1,54 @@
+[
+ {
+  "id": "bgmi",
+  "name": "BGMI"
+ },
+ {
+  "id": "valorant",
+  "name": "Valorant"
+ },
+ {
+  "id": "codm",
+  "name": "CODM"
+ },
+ {
+  "id": "freefire",
+  "name": "Free Fire"
+ },
+ {
+  "id": "unite",
+  "name": "Pokémon Unite"
+ },
+ {
+  "id": "cs2",
+  "name": "CS2"
+ },
+ {
+  "id": "brawl",
+  "name": "Brawl Stars"
+ },
+ {
+  "id": "dota2",
+  "name": "Dota 2"
+ },
+ {
+  "id": "mlbb",
+  "name": "Mobile Legends"
+ },
+ {
+  "id": "rl",
+  "name": "Rocket League"
+ },
+ {
+  "id": "apex",
+  "name": "Apex Legends"
+ },
+ {
+  "id": "fc",
+  "name": "EA FC"
+ },
+ {
+  "id": "fgc",
+  "name": "Fighting games"
+ }
+]

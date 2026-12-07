@@ -1,0 +1,6938 @@
+[
+ {
+  "done": true,
+  "event": "World Cyber Games 2003 Nations Cup",
+  "event_url": "https://liquipedia.net/easportsfc/World_Cyber_Games/2003/2v2#Results",
+  "format": "",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "Netherlands",
+    "org": "",
+    "score": "1",
+    "short": "NED",
+    "won": true
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "0",
+    "short": "IND",
+    "won": false
+   }
+  ],
+  "time": 1066267800
+ },
+ {
+  "done": true,
+  "event": "IeSF WC South Asia Finals",
+  "event_url": "https://liquipedia.net/dota2/IeSF_World_Championship/2020/South_Asia#Results",
+  "format": "Bo1",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "1",
+    "short": "IND",
+    "won": true
+   },
+   {
+    "name": "Nepal",
+    "org": "",
+    "score": "0",
+    "short": "NPL",
+    "won": false
+   }
+  ],
+  "time": 1605681240
+ },
+ {
+  "done": true,
+  "event": "IeSF WC South Asia Finals",
+  "event_url": "https://liquipedia.net/dota2/IeSF_World_Championship/2020/South_Asia#Results",
+  "format": "Bo1",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "Sri Lanka",
+    "org": "",
+    "score": "0",
+    "short": "LKA",
+    "won": false
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "1",
+    "short": "IND",
+    "won": true
+   }
+  ],
+  "time": 1605687360
+ },
+ {
+  "done": true,
+  "event": "IeSF WC South Asia Finals",
+  "event_url": "https://liquipedia.net/dota2/IeSF_World_Championship/2020/South_Asia#Results",
+  "format": "Bo2",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "0",
+    "short": "IND",
+    "won": false
+   },
+   {
+    "name": "Nepal",
+    "org": "",
+    "score": "2",
+    "short": "NPL",
+    "won": true
+   }
+  ],
+  "time": 1605692700
+ },
+ {
+  "done": true,
+  "event": "Nations Cup 21 MEA",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Cup/2021/Middle_East_%26_Africa#Knockout_Stage",
+  "format": "Knockout Stage",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "Saudi Arabia",
+    "org": "",
+    "score": "0",
+    "short": "KSA",
+    "won": false
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "2",
+    "short": "IND",
+    "won": true
+   }
+  ],
+  "time": 1619872200
+ },
+ {
+  "done": true,
+  "event": "Nations Cup 21 MEA",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Cup/2021/Middle_East_%26_Africa#Knockout_Stage",
+  "format": "Knockout Stage",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "1",
+    "short": "IND",
+    "won": false
+   },
+   {
+    "name": "Qatar",
+    "org": "",
+    "score": "2",
+    "short": "QAT",
+    "won": true
+   }
+  ],
+  "time": 1619949600
+ },
+ {
+  "done": true,
+  "event": "Nations Cup 21 MEA",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Cup/2021/Middle_East_%26_Africa#Knockout_Stage",
+  "format": "Knockout Stage",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "0",
+    "short": "IND",
+    "won": false
+   },
+   {
+    "name": "Saudi Arabia",
+    "org": "",
+    "score": "2",
+    "short": "KSA",
+    "won": true
+   }
+  ],
+  "time": 1619955000
+ },
+ {
+  "done": true,
+  "event": "IESF WC 2021: South Asia",
+  "event_url": "https://liquipedia.net/dota2/IESF_World_Championship/2021/South_Asia#Sep_12",
+  "format": "Sep 12 - Bo2",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "0",
+    "short": "IND",
+    "won": false
+   },
+   {
+    "name": "Nepal",
+    "org": "",
+    "score": "2",
+    "short": "NPL",
+    "won": true
+   }
+  ],
+  "time": 1631446200
+ },
+ {
+  "done": true,
+  "event": "IESF WC 2021: South Asia",
+  "event_url": "https://liquipedia.net/dota2/IESF_World_Championship/2021/South_Asia#Sep_13",
+  "format": "Sep 13 - Bo2",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "Pakistan",
+    "org": "",
+    "score": "2",
+    "short": "PAK",
+    "won": true
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "0",
+    "short": "IND",
+    "won": false
+   }
+  ],
+  "time": 1631532900
+ },
+ {
+  "done": true,
+  "event": "IESF WC 2021: South Asia",
+  "event_url": "https://liquipedia.net/dota2/IESF_World_Championship/2021/South_Asia#Sep_18",
+  "format": "Sep 18 - Bo2",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "0",
+    "short": "IND",
+    "won": false
+   },
+   {
+    "name": "Sri Lanka",
+    "org": "",
+    "score": "2",
+    "short": "LKA",
+    "won": true
+   }
+  ],
+  "time": 1631965500
+ },
+ {
+  "done": true,
+  "event": "IESF WC 2021: South Asia",
+  "event_url": "https://liquipedia.net/dota2/IESF_World_Championship/2021/South_Asia#Sep_19",
+  "format": "Sep 19",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "Maldives",
+    "org": "",
+    "score": "FF",
+    "short": "MDV",
+    "won": false
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "W",
+    "short": "IND",
+    "won": true
+   }
+  ],
+  "time": 1632051000
+ },
+ {
+  "done": true,
+  "event": "FeNS APAC Playoffs 2022",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Series/2022/Asia_%26_Oceania/Playoffs#Results",
+  "format": "",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "South Korea",
+    "org": "",
+    "score": "3",
+    "short": "KOR",
+    "won": false
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "4",
+    "short": "IND",
+    "won": true
+   }
+  ],
+  "time": 1654934400
+ },
+ {
+  "done": true,
+  "event": "FeNS APAC Playoffs 2022",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Series/2022/Asia_%26_Oceania/Playoffs#Results",
+  "format": "",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "Japan",
+    "org": "",
+    "score": "1",
+    "short": "JPN",
+    "won": true
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "0",
+    "short": "IND",
+    "won": false
+   }
+  ],
+  "time": 1654938600
+ },
+ {
+  "done": true,
+  "event": "FeNS APAC Playoffs 2022",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Series/2022/Asia_%26_Oceania/Playoffs#Results",
+  "format": "",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "6",
+    "short": "IND",
+    "won": true
+   },
+   {
+    "name": "Malaysia",
+    "org": "",
+    "score": "1",
+    "short": "MAS",
+    "won": false
+   }
+  ],
+  "time": 1654942800
+ },
+ {
+  "done": true,
+  "event": "FeNS APAC Playoffs 2022",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Series/2022/Asia_%26_Oceania/Playoffs#Results",
+  "format": "",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "3",
+    "short": "IND",
+    "won": true
+   },
+   {
+    "name": "South Korea",
+    "org": "",
+    "score": "1",
+    "short": "KOR",
+    "won": false
+   }
+  ],
+  "time": 1655020800
+ },
+ {
+  "done": true,
+  "event": "FeNS APAC Playoffs 2022",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Series/2022/Asia_%26_Oceania/Playoffs#Results",
+  "format": "",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "Japan",
+    "org": "",
+    "score": "6",
+    "short": "JPN",
+    "won": true
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "0",
+    "short": "IND",
+    "won": false
+   }
+  ],
+  "time": 1655025000
+ },
+ {
+  "done": true,
+  "event": "FIFAe Nations Cup 2022",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Cup/2022#Group_D",
+  "format": "Group D",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "Italy",
+    "org": "",
+    "score": "0",
+    "short": "ITA",
+    "won": false
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "0",
+    "short": "IND",
+    "won": false
+   }
+  ],
+  "time": 1658937900
+ },
+ {
+  "done": true,
+  "event": "FIFAe Nations Cup 2022",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Cup/2022#Group_D",
+  "format": "Group D",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "0",
+    "short": "IND",
+    "won": false
+   },
+   {
+    "name": "Netherlands",
+    "org": "",
+    "score": "1",
+    "short": "NED",
+    "won": true
+   }
+  ],
+  "time": 1658939400
+ },
+ {
+  "done": true,
+  "event": "FIFAe Nations Cup 2022",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Cup/2022#Group_D",
+  "format": "Group D",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "Poland",
+    "org": "",
+    "score": "3",
+    "short": "POL",
+    "won": true
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "2",
+    "short": "IND",
+    "won": false
+   }
+  ],
+  "time": 1658940900
+ },
+ {
+  "done": true,
+  "event": "FIFAe Nations Cup 2022",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Cup/2022#Group_D",
+  "format": "Group D",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "0",
+    "short": "IND",
+    "won": false
+   },
+   {
+    "name": "Mexico",
+    "org": "",
+    "score": "0",
+    "short": "MEX",
+    "won": false
+   }
+  ],
+  "time": 1658943600
+ },
+ {
+  "done": true,
+  "event": "FIFAe Nations Cup 2022",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Cup/2022#Group_D",
+  "format": "Group D",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "Morocco",
+    "org": "",
+    "score": "1",
+    "short": "MAR",
+    "won": false
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "2",
+    "short": "IND",
+    "won": true
+   }
+  ],
+  "time": 1658945100
+ },
+ {
+  "done": true,
+  "event": "FIFAe Nations Cup 2022",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Cup/2022#Group_D",
+  "format": "Group D",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "1",
+    "short": "IND",
+    "won": false
+   },
+   {
+    "name": "Italy",
+    "org": "",
+    "score": "5",
+    "short": "ITA",
+    "won": true
+   }
+  ],
+  "time": 1659024300
+ },
+ {
+  "done": true,
+  "event": "FIFAe Nations Cup 2022",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Cup/2022#Group_D",
+  "format": "Group D",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "Netherlands",
+    "org": "",
+    "score": "3",
+    "short": "NED",
+    "won": true
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "1",
+    "short": "IND",
+    "won": false
+   }
+  ],
+  "time": 1659025800
+ },
+ {
+  "done": true,
+  "event": "FIFAe Nations Cup 2022",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Cup/2022#Group_D",
+  "format": "Group D",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "0",
+    "short": "IND",
+    "won": false
+   },
+   {
+    "name": "Poland",
+    "org": "",
+    "score": "1",
+    "short": "POL",
+    "won": true
+   }
+  ],
+  "time": 1659027300
+ },
+ {
+  "done": true,
+  "event": "FIFAe Nations Cup 2022",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Cup/2022#Group_D",
+  "format": "Group D",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "Mexico",
+    "org": "",
+    "score": "1",
+    "short": "MEX",
+    "won": true
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "0",
+    "short": "IND",
+    "won": false
+   }
+  ],
+  "time": 1659030000
+ },
+ {
+  "done": true,
+  "event": "FIFAe Nations Cup 2022",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Cup/2022#Group_D",
+  "format": "Group D",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "0",
+    "short": "IND",
+    "won": false
+   },
+   {
+    "name": "Morocco",
+    "org": "",
+    "score": "3",
+    "short": "MAR",
+    "won": true
+   }
+  ],
+  "time": 1659031500
+ },
+ {
+  "done": true,
+  "event": "CEC 2022 Men's",
+  "event_url": "https://liquipedia.net/dota2/Commonwealth_Esports_Championships/2022/Open#Day_1",
+  "format": "Day 1",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "Trinidad and Tobago",
+    "org": "",
+    "score": "FF",
+    "short": "TTO",
+    "won": false
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "W",
+    "short": "IND",
+    "won": true
+   }
+  ],
+  "time": 1659522600
+ },
+ {
+  "done": true,
+  "event": "CEC 2022 Men's",
+  "event_url": "https://liquipedia.net/dota2/Commonwealth_Esports_Championships/2022/Open#Day_2",
+  "format": "Day 2 - Bo1",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "Wales",
+    "org": "",
+    "score": "0",
+    "short": "WAL",
+    "won": false
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "1",
+    "short": "IND",
+    "won": true
+   }
+  ],
+  "time": 1659604500
+ },
+ {
+  "done": true,
+  "event": "CEC 2022 Men's",
+  "event_url": "https://liquipedia.net/dota2/Commonwealth_Esports_Championships/2022/Open#Day_2",
+  "format": "Day 2 - Bo1",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "0",
+    "short": "IND",
+    "won": false
+   },
+   {
+    "name": "England",
+    "org": "",
+    "score": "1",
+    "short": "ENG",
+    "won": true
+   }
+  ],
+  "time": 1659613500
+ },
+ {
+  "done": true,
+  "event": "CEC 2022 Men's",
+  "event_url": "https://liquipedia.net/dota2/Commonwealth_Esports_Championships/2022/Open#Playoffs",
+  "format": "Playoffs - Bo2",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "0",
+    "short": "IND",
+    "won": false
+   },
+   {
+    "name": "Malaysia",
+    "org": "",
+    "score": "2",
+    "short": "MAS",
+    "won": true
+   }
+  ],
+  "time": 1659633300
+ },
+ {
+  "done": true,
+  "event": "CEC 2022 Men's",
+  "event_url": "https://liquipedia.net/dota2/Commonwealth_Esports_Championships/2022/Open#Playoffs",
+  "format": "Playoffs - Bo2",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "New Zealand",
+    "org": "",
+    "score": "0",
+    "short": "NZL",
+    "won": false
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "2",
+    "short": "IND",
+    "won": true
+   }
+  ],
+  "time": 1659881700
+ },
+ {
+  "done": true,
+  "event": "FeNS 23 APAC W3",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Series/2023/Asia_%26_Oceania/Play-ins/Week_3#Division_2_A",
+  "format": "Division 2 A",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "0",
+    "short": "IND",
+    "won": false
+   },
+   {
+    "name": "Hong Kong",
+    "org": "",
+    "score": "2",
+    "short": "HKG",
+    "won": true
+   }
+  ],
+  "time": 1677747600
+ },
+ {
+  "done": true,
+  "event": "FeNS 23 APAC W3",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Series/2023/Asia_%26_Oceania/Play-ins/Week_3#Division_2_A",
+  "format": "Division 2 A",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "2",
+    "short": "IND",
+    "won": true
+   },
+   {
+    "name": "Brunei",
+    "org": "",
+    "score": "1",
+    "short": "BRU",
+    "won": false
+   }
+  ],
+  "time": 1677749400
+ },
+ {
+  "done": true,
+  "event": "FeNS 23 APAC W3",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Series/2023/Asia_%26_Oceania/Play-ins/Week_3#Division_2_A",
+  "format": "Division 2 A",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "Vietnam",
+    "org": "",
+    "score": "1",
+    "short": "VIE",
+    "won": false
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "3",
+    "short": "IND",
+    "won": true
+   }
+  ],
+  "time": 1677751200
+ },
+ {
+  "done": true,
+  "event": "FeNS 23 APAC W3",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Series/2023/Asia_%26_Oceania/Play-ins/Week_3#Division_2_A",
+  "format": "Division 2 A",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "Chinese Taipei",
+    "org": "",
+    "score": "0",
+    "short": "TPE",
+    "won": false
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "6",
+    "short": "IND",
+    "won": true
+   }
+  ],
+  "time": 1677753600
+ },
+ {
+  "done": true,
+  "event": "FeNS 23 APAC W3",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Series/2023/Asia_%26_Oceania/Play-ins/Week_3#Division_2_A",
+  "format": "Division 2 A",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "1",
+    "short": "IND",
+    "won": true
+   },
+   {
+    "name": "Mongolia",
+    "org": "",
+    "score": "0",
+    "short": "MNG",
+    "won": false
+   }
+  ],
+  "time": 1677757200
+ },
+ {
+  "done": true,
+  "event": "FeNS 23 APAC W3",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Series/2023/Asia_%26_Oceania/Play-ins/Week_3#Division_2_A",
+  "format": "Division 2 A",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "Indonesia",
+    "org": "",
+    "score": "3",
+    "short": "IDN",
+    "won": true
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "0",
+    "short": "IND",
+    "won": false
+   }
+  ],
+  "time": 1677759000
+ },
+ {
+  "done": true,
+  "event": "FeNS 23 APAC W3",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Series/2023/Asia_%26_Oceania/Play-ins/Week_3#Division_2_B",
+  "format": "Division 2 B",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "Hong Kong",
+    "org": "",
+    "score": "3",
+    "short": "HKG",
+    "won": true
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "1",
+    "short": "IND",
+    "won": false
+   }
+  ],
+  "time": 1678352400
+ },
+ {
+  "done": true,
+  "event": "FeNS 23 APAC W3",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Series/2023/Asia_%26_Oceania/Play-ins/Week_3#Division_2_B",
+  "format": "Division 2 B",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "Brunei",
+    "org": "",
+    "score": "1",
+    "short": "BRU",
+    "won": false
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "2",
+    "short": "IND",
+    "won": true
+   }
+  ],
+  "time": 1678354200
+ },
+ {
+  "done": true,
+  "event": "FeNS 23 APAC W3",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Series/2023/Asia_%26_Oceania/Play-ins/Week_3#Division_2_B",
+  "format": "Division 2 B",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "2",
+    "short": "IND",
+    "won": false
+   },
+   {
+    "name": "Vietnam",
+    "org": "",
+    "score": "4",
+    "short": "VIE",
+    "won": true
+   }
+  ],
+  "time": 1678356000
+ },
+ {
+  "done": true,
+  "event": "FeNS 23 APAC W3",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Series/2023/Asia_%26_Oceania/Play-ins/Week_3#Division_2_B",
+  "format": "Division 2 B",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "4",
+    "short": "IND",
+    "won": false
+   },
+   {
+    "name": "Chinese Taipei",
+    "org": "",
+    "score": "4",
+    "short": "TPE",
+    "won": false
+   }
+  ],
+  "time": 1678358400
+ },
+ {
+  "done": true,
+  "event": "FeNS 23 APAC W3",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Series/2023/Asia_%26_Oceania/Play-ins/Week_3#Division_2_B",
+  "format": "Division 2 B",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "Mongolia",
+    "org": "",
+    "score": "0",
+    "short": "MNG",
+    "won": false
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "6",
+    "short": "IND",
+    "won": true
+   }
+  ],
+  "time": 1678362000
+ },
+ {
+  "done": true,
+  "event": "FeNS 23 APAC W3",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Series/2023/Asia_%26_Oceania/Play-ins/Week_3#Division_2_B",
+  "format": "Division 2 B",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "2",
+    "short": "IND",
+    "won": true
+   },
+   {
+    "name": "Indonesia",
+    "org": "",
+    "score": "1",
+    "short": "IDN",
+    "won": false
+   }
+  ],
+  "time": 1678363800
+ },
+ {
+  "done": true,
+  "event": "FeNS 23 APAC Qual",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Series/2023/Asia_%26_Oceania/Online_Qualifiers/Group_B#Detailed_Results",
+  "format": "Detailed Results",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "8",
+    "short": "IND",
+    "won": true
+   },
+   {
+    "name": "Mongolia",
+    "org": "",
+    "score": "2",
+    "short": "MNG",
+    "won": false
+   }
+  ],
+  "time": 1681376400
+ },
+ {
+  "done": true,
+  "event": "FeNS 23 APAC Qual",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Series/2023/Asia_%26_Oceania/Online_Qualifiers/Group_B#Detailed_Results",
+  "format": "Detailed Results",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "Macau",
+    "org": "",
+    "score": "2",
+    "short": "MAC",
+    "won": false
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "2",
+    "short": "IND",
+    "won": false
+   }
+  ],
+  "time": 1681378200
+ },
+ {
+  "done": true,
+  "event": "FeNS 23 APAC Qual",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Series/2023/Asia_%26_Oceania/Online_Qualifiers/Group_B#Detailed_Results",
+  "format": "Detailed Results",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "2",
+    "short": "IND",
+    "won": false
+   },
+   {
+    "name": "South Korea",
+    "org": "",
+    "score": "2",
+    "short": "KOR",
+    "won": false
+   }
+  ],
+  "time": 1681380000
+ },
+ {
+  "done": true,
+  "event": "FeNS 23 APAC Qual",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Series/2023/Asia_%26_Oceania/Online_Qualifiers/Group_B#Detailed_Results",
+  "format": "Detailed Results",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "2",
+    "short": "IND",
+    "won": true
+   },
+   {
+    "name": "Vietnam",
+    "org": "",
+    "score": "0",
+    "short": "VIE",
+    "won": false
+   }
+  ],
+  "time": 1681381800
+ },
+ {
+  "done": true,
+  "event": "FeNS 23 APAC Qual",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Series/2023/Asia_%26_Oceania/Online_Qualifiers/Group_B#Detailed_Results",
+  "format": "Detailed Results",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "Indonesia",
+    "org": "",
+    "score": "3",
+    "short": "IDN",
+    "won": true
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "2",
+    "short": "IND",
+    "won": false
+   }
+  ],
+  "time": 1681384200
+ },
+ {
+  "done": true,
+  "event": "FeNS 23 APAC Qual",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Series/2023/Asia_%26_Oceania/Online_Qualifiers/Group_B#Detailed_Results",
+  "format": "Detailed Results",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "Mongolia",
+    "org": "",
+    "score": "0",
+    "short": "MNG",
+    "won": false
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "4",
+    "short": "IND",
+    "won": true
+   }
+  ],
+  "time": 1681462800
+ },
+ {
+  "done": true,
+  "event": "FeNS 23 APAC Qual",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Series/2023/Asia_%26_Oceania/Online_Qualifiers/Group_B#Detailed_Results",
+  "format": "Detailed Results",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "2",
+    "short": "IND",
+    "won": true
+   },
+   {
+    "name": "Macau",
+    "org": "",
+    "score": "0",
+    "short": "MAC",
+    "won": false
+   }
+  ],
+  "time": 1681464600
+ },
+ {
+  "done": true,
+  "event": "FeNS 23 APAC Qual",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Series/2023/Asia_%26_Oceania/Online_Qualifiers/Group_B#Detailed_Results",
+  "format": "Detailed Results",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "South Korea",
+    "org": "",
+    "score": "1",
+    "short": "KOR",
+    "won": false
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "3",
+    "short": "IND",
+    "won": true
+   }
+  ],
+  "time": 1681466400
+ },
+ {
+  "done": true,
+  "event": "FeNS 23 APAC Qual",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Series/2023/Asia_%26_Oceania/Online_Qualifiers/Group_B#Detailed_Results",
+  "format": "Detailed Results",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "Vietnam",
+    "org": "",
+    "score": "0",
+    "short": "VIE",
+    "won": false
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "3",
+    "short": "IND",
+    "won": true
+   }
+  ],
+  "time": 1681468200
+ },
+ {
+  "done": true,
+  "event": "FeNS 23 APAC Qual",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Series/2023/Asia_%26_Oceania/Online_Qualifiers/Group_B#Detailed_Results",
+  "format": "Detailed Results",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "5",
+    "short": "IND",
+    "won": true
+   },
+   {
+    "name": "Indonesia",
+    "org": "",
+    "score": "0",
+    "short": "IDN",
+    "won": false
+   }
+  ],
+  "time": 1681470600
+ },
+ {
+  "done": true,
+  "event": "FeNS 23 APAC Qual",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Series/2023/Asia_%26_Oceania/Online_Qualifiers/Winner_Bracket",
+  "format": "",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "5",
+    "short": "IND",
+    "won": true
+   },
+   {
+    "name": "Singapore",
+    "org": "",
+    "score": "4",
+    "short": "SGP",
+    "won": false
+   }
+  ],
+  "time": 1681549200
+ },
+ {
+  "done": true,
+  "event": "FeNS 23 APAC",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Series/2023/Asia_%26_Oceania/Playoffs#Results",
+  "format": "",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "Indonesia",
+    "org": "",
+    "score": "3",
+    "short": "IDN",
+    "won": true
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "2",
+    "short": "IND",
+    "won": false
+   }
+  ],
+  "time": 1684483200
+ },
+ {
+  "done": true,
+  "event": "FeNS 23 APAC",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Series/2023/Asia_%26_Oceania/Playoffs#Results",
+  "format": "",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "New Zealand",
+    "org": "",
+    "score": "0",
+    "short": "NZL",
+    "won": false
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "9",
+    "short": "IND",
+    "won": true
+   }
+  ],
+  "time": 1684487400
+ },
+ {
+  "done": true,
+  "event": "FeNS 23 APAC",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Series/2023/Asia_%26_Oceania/Playoffs#Results",
+  "format": "",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "Japan",
+    "org": "",
+    "score": "1",
+    "short": "JPN",
+    "won": false
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "2",
+    "short": "IND",
+    "won": true
+   }
+  ],
+  "time": 1684491600
+ },
+ {
+  "done": true,
+  "event": "FeNS 23 APAC",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Series/2023/Asia_%26_Oceania/Playoffs#Results",
+  "format": "",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "3",
+    "short": "IND",
+    "won": true
+   },
+   {
+    "name": "Malaysia",
+    "org": "",
+    "score": "1",
+    "short": "MAS",
+    "won": false
+   }
+  ],
+  "time": 1684569600
+ },
+ {
+  "done": true,
+  "event": "FeNS 23 APAC",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Series/2023/Asia_%26_Oceania/Playoffs#Results",
+  "format": "",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "Singapore",
+    "org": "",
+    "score": "1",
+    "short": "SGP",
+    "won": false
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "4",
+    "short": "IND",
+    "won": true
+   }
+  ],
+  "time": 1684573800
+ },
+ {
+  "done": true,
+  "event": "FeNS 23 APAC",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Series/2023/Asia_%26_Oceania/Playoffs#Results",
+  "format": "",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "Australia",
+    "org": "",
+    "score": "2",
+    "short": "AUS",
+    "won": false
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "4",
+    "short": "IND",
+    "won": true
+   }
+  ],
+  "time": 1684578000
+ },
+ {
+  "done": true,
+  "event": "IESF Asia 2023",
+  "event_url": "https://liquipedia.net/dota2/IESF_World_Championship/2023/Asia/Asian_Championship#Matches",
+  "format": "Matches - Bo1",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "0",
+    "short": "IND",
+    "won": false
+   },
+   {
+    "name": "Mongolia",
+    "org": "",
+    "score": "1",
+    "short": "MGL",
+    "won": true
+   }
+  ],
+  "time": 1688997000
+ },
+ {
+  "done": true,
+  "event": "IESF Asia 2023",
+  "event_url": "https://liquipedia.net/dota2/IESF_World_Championship/2023/Asia/Asian_Championship#Matches",
+  "format": "Matches - Bo1",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "Philippines",
+    "org": "",
+    "score": "1",
+    "short": "PHI",
+    "won": true
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "0",
+    "short": "IND",
+    "won": false
+   }
+  ],
+  "time": 1689059100
+ },
+ {
+  "done": true,
+  "event": "IESF Asia 2023",
+  "event_url": "https://liquipedia.net/dota2/IESF_World_Championship/2023/Asia/Asian_Championship#Matches",
+  "format": "Matches - Bo1",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "Kyrgyzstan",
+    "org": "",
+    "score": "1",
+    "short": "KGZ",
+    "won": true
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "0",
+    "short": "IND",
+    "won": false
+   }
+  ],
+  "time": 1689087000
+ },
+ {
+  "done": true,
+  "event": "eNations Cup 2023",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Cup/2023/Group_Stage#Group_D",
+  "format": "Group D",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "1",
+    "short": "IND",
+    "won": false
+   },
+   {
+    "name": "Germany",
+    "org": "",
+    "score": "2",
+    "short": "GER",
+    "won": true
+   }
+  ],
+  "time": 1689094800
+ },
+ {
+  "done": true,
+  "event": "eNations Cup 2023",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Cup/2023/Group_Stage#Group_D",
+  "format": "Group D",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "South Africa",
+    "org": "",
+    "score": "0",
+    "short": "RSA",
+    "won": false
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "1",
+    "short": "IND",
+    "won": true
+   }
+  ],
+  "time": 1689096300
+ },
+ {
+  "done": true,
+  "event": "eNations Cup 2023",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Cup/2023/Group_Stage#Group_D",
+  "format": "Group D",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "0",
+    "short": "IND",
+    "won": false
+   },
+   {
+    "name": "Sweden",
+    "org": "",
+    "score": "3",
+    "short": "SWE",
+    "won": true
+   }
+  ],
+  "time": 1689097800
+ },
+ {
+  "done": true,
+  "event": "eNations Cup 2023",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Cup/2023/Group_Stage#Group_D",
+  "format": "Group D",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "0",
+    "short": "IND",
+    "won": false
+   },
+   {
+    "name": "Israel",
+    "org": "",
+    "score": "6",
+    "short": "ISR",
+    "won": true
+   }
+  ],
+  "time": 1689100500
+ },
+ {
+  "done": true,
+  "event": "eNations Cup 2023",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Cup/2023/Group_Stage#Group_D",
+  "format": "Group D",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "Peru",
+    "org": "",
+    "score": "1",
+    "short": "PER",
+    "won": false
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "1",
+    "short": "IND",
+    "won": false
+   }
+  ],
+  "time": 1689102000
+ },
+ {
+  "done": true,
+  "event": "eNations Cup 2023",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Cup/2023/Group_Stage#Group_D",
+  "format": "Group D",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "Germany",
+    "org": "",
+    "score": "1",
+    "short": "GER",
+    "won": true
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "0",
+    "short": "IND",
+    "won": false
+   }
+  ],
+  "time": 1689181200
+ },
+ {
+  "done": true,
+  "event": "eNations Cup 2023",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Cup/2023/Group_Stage#Group_D",
+  "format": "Group D",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "1",
+    "short": "IND",
+    "won": false
+   },
+   {
+    "name": "South Africa",
+    "org": "",
+    "score": "1",
+    "short": "RSA",
+    "won": false
+   }
+  ],
+  "time": 1689182700
+ },
+ {
+  "done": true,
+  "event": "eNations Cup 2023",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Cup/2023/Group_Stage#Group_D",
+  "format": "Group D",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "Sweden",
+    "org": "",
+    "score": "0",
+    "short": "SWE",
+    "won": false
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "1",
+    "short": "IND",
+    "won": true
+   }
+  ],
+  "time": 1689184200
+ },
+ {
+  "done": true,
+  "event": "eNations Cup 2023",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Cup/2023/Group_Stage#Group_D",
+  "format": "Group D",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "Israel",
+    "org": "",
+    "score": "1",
+    "short": "ISR",
+    "won": false
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "1",
+    "short": "IND",
+    "won": false
+   }
+  ],
+  "time": 1689186900
+ },
+ {
+  "done": true,
+  "event": "eNations Cup 2023",
+  "event_url": "https://liquipedia.net/easportsfc/FIFAe_Nations_Cup/2023/Group_Stage#Group_D",
+  "format": "Group D",
+  "game": "fc",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "3",
+    "short": "IND",
+    "won": false
+   },
+   {
+    "name": "Peru",
+    "org": "",
+    "score": "3",
+    "short": "PER",
+    "won": false
+   }
+  ],
+  "time": 1689188400
+ },
+ {
+  "done": true,
+  "event": "ASIAD 19 - South Asia",
+  "event_url": "https://liquipedia.net/dota2/Road_to_Asian_Games/2022/South_Asia#Results",
+  "format": "Bo3",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "0",
+    "short": "IND",
+    "won": false
+   },
+   {
+    "name": "Nepal",
+    "org": "",
+    "score": "2",
+    "short": "NPL",
+    "won": true
+   }
+  ],
+  "time": 1689248700
+ },
+ {
+  "done": true,
+  "event": "Asian Games 2022",
+  "event_url": "https://liquipedia.net/dota2/Asian_Games/2022#Group_A",
+  "format": "Group A - Bo1",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "0",
+    "short": "IND",
+    "won": false
+   },
+   {
+    "name": "Kyrgyzstan",
+    "org": "",
+    "score": "1",
+    "short": "KGZ",
+    "won": true
+   }
+  ],
+  "time": 1695967200
+ },
+ {
+  "done": true,
+  "event": "Asian Games 2022",
+  "event_url": "https://liquipedia.net/dota2/Asian_Games/2022#Group_A",
+  "format": "Group A - Bo1",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "0",
+    "short": "IND",
+    "won": false
+   },
+   {
+    "name": "Philippines",
+    "org": "",
+    "score": "1",
+    "short": "PHI",
+    "won": true
+   }
+  ],
+  "time": 1695970800
+ },
+ {
+  "done": true,
+  "event": "IESF S. Asia Quals 2024",
+  "event_url": "https://liquipedia.net/dota2/IESF_World_Championship/2024/Asia/South#Matches",
+  "format": "Matches - Bo3",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "Bangladesh",
+    "org": "",
+    "score": "0",
+    "short": "BGD",
+    "won": false
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "2",
+    "short": "IND",
+    "won": true
+   }
+  ],
+  "time": 1719648000
+ },
+ {
+  "done": true,
+  "event": "IESF S. Asia Quals 2024",
+  "event_url": "https://liquipedia.net/dota2/IESF_World_Championship/2024/Asia/South#Matches",
+  "format": "Matches - Bo2",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "2",
+    "short": "IND",
+    "won": true
+   },
+   {
+    "name": "Sri Lanka",
+    "org": "",
+    "score": "0",
+    "short": "LKA",
+    "won": false
+   }
+  ],
+  "time": 1719658800
+ },
+ {
+  "done": true,
+  "event": "IESF S. Asia Quals 2024",
+  "event_url": "https://liquipedia.net/dota2/IESF_World_Championship/2024/Asia/South#Matches",
+  "format": "Matches - Bo3",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "2",
+    "short": "IND",
+    "won": true
+   },
+   {
+    "name": "Nepal",
+    "org": "",
+    "score": "1",
+    "short": "NPL",
+    "won": false
+   }
+  ],
+  "time": 1719745200
+ },
+ {
+  "done": true,
+  "event": "IESF SEA/South Asia 2024",
+  "event_url": "https://liquipedia.net/dota2/IESF_World_Championship/2024/Asia/SEA_South_Finals#Matches",
+  "format": "Matches - Bo3",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "0",
+    "short": "IND",
+    "won": false
+   },
+   {
+    "name": "Malaysia",
+    "org": "",
+    "score": "2",
+    "short": "MAS",
+    "won": true
+   }
+  ],
+  "time": 1725876000
+ },
+ {
+  "done": true,
+  "event": "IESF SEA/South Asia 2024",
+  "event_url": "https://liquipedia.net/dota2/IESF_World_Championship/2024/Asia/SEA_South_Finals#Matches",
+  "format": "Matches",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "W",
+    "short": "IND",
+    "won": true
+   },
+   {
+    "name": "Nepal",
+    "org": "",
+    "score": "FF",
+    "short": "NPL",
+    "won": false
+   }
+  ],
+  "time": 1725886800
+ },
+ {
+  "done": true,
+  "event": "IESF SEA/South Asia 2024",
+  "event_url": "https://liquipedia.net/dota2/IESF_World_Championship/2024/Asia/SEA_South_Finals#Matches",
+  "format": "Matches - Bo2",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "0",
+    "short": "IND",
+    "won": false
+   },
+   {
+    "name": "Philippines",
+    "org": "",
+    "score": "2",
+    "short": "PHI",
+    "won": true
+   }
+  ],
+  "time": 1725973200
+ },
+ {
+  "done": true,
+  "event": "VCL SA: Split 3",
+  "event_url": "https://liquipedia.net/valorant/VCL/2024/South_Asia/Split_3#Group_B",
+  "format": "Group B - Bo2",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "MOGO eSports",
+    "org": "",
+    "score": "2",
+    "short": "MOGO",
+    "won": true
+   },
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "0",
+    "short": "AST",
+    "won": false
+   }
+  ],
+  "time": 1727253000
+ },
+ {
+  "done": true,
+  "event": "VCL SA: Split 3",
+  "event_url": "https://liquipedia.net/valorant/VCL/2024/South_Asia/Split_3#Group_B",
+  "format": "Group B - Bo2",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "2",
+    "short": "AST",
+    "won": true
+   },
+   {
+    "name": "Airavata Esports",
+    "org": "",
+    "score": "0",
+    "short": "AVT",
+    "won": false
+   }
+  ],
+  "time": 1727339400
+ },
+ {
+  "done": true,
+  "event": "VCL SA: Split 3",
+  "event_url": "https://liquipedia.net/valorant/VCL/2024/South_Asia/Split_3#Group_B",
+  "format": "Group B - Bo2",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "2",
+    "short": "AST",
+    "won": true
+   },
+   {
+    "name": "Perfectionists",
+    "org": "",
+    "score": "0",
+    "short": "PRFS",
+    "won": false
+   }
+  ],
+  "time": 1727436600
+ },
+ {
+  "done": true,
+  "event": "VCL SA: Split 3",
+  "event_url": "https://liquipedia.net/valorant/VCL/2024/South_Asia/Split_3#Group_B",
+  "format": "Group B - Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Alternate Realities",
+    "org": "",
+    "score": "1",
+    "short": "AR",
+    "won": false
+   },
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "2",
+    "short": "AST",
+    "won": true
+   }
+  ],
+  "time": 1727699400
+ },
+ {
+  "done": true,
+  "event": "GEG Open: Asia",
+  "event_url": "https://liquipedia.net/dota2/Global_Esports_Games/2024/Open/Asia#Group_B",
+  "format": "Group B - Bo2",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "Singapore",
+    "org": "",
+    "score": "W",
+    "short": "SGP",
+    "won": true
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "FF",
+    "short": "IND",
+    "won": false
+   }
+  ],
+  "time": 1728118800
+ },
+ {
+  "done": true,
+  "event": "GEG Open: Asia",
+  "event_url": "https://liquipedia.net/dota2/Global_Esports_Games/2024/Open/Asia#Group_B",
+  "format": "Group B",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "FF",
+    "short": "IND",
+    "won": false
+   },
+   {
+    "name": "Malaysia",
+    "org": "",
+    "score": "W",
+    "short": "MAS",
+    "won": true
+   }
+  ],
+  "time": 1728126000
+ },
+ {
+  "done": true,
+  "event": "VCL SA: Split 3",
+  "event_url": "https://liquipedia.net/valorant/VCL/2024/South_Asia/Split_3#Group_B",
+  "format": "Group B - Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Medal Esports",
+    "org": "medal",
+    "score": "0",
+    "short": "MDL",
+    "won": false
+   },
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "2",
+    "short": "AST",
+    "won": true
+   }
+  ],
+  "time": 1728138600
+ },
+ {
+  "done": true,
+  "event": "VCL SA: Split 3",
+  "event_url": "https://liquipedia.net/valorant/VCL/2024/South_Asia/Split_3#Group_B",
+  "format": "Group B - Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "1",
+    "short": "AST",
+    "won": false
+   },
+   {
+    "name": "MOGO eSports",
+    "org": "",
+    "score": "2",
+    "short": "MOGO",
+    "won": true
+   }
+  ],
+  "time": 1728392400
+ },
+ {
+  "done": true,
+  "event": "VCL SA: Split 3",
+  "event_url": "https://liquipedia.net/valorant/VCL/2024/South_Asia/Split_3#Group_B",
+  "format": "Group B - Bo5",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "0",
+    "short": "AST",
+    "won": false
+   },
+   {
+    "name": "Reckoning Esports",
+    "org": "reckoning",
+    "score": "3",
+    "short": "RGE",
+    "won": true
+   }
+  ],
+  "time": 1728554400
+ },
+ {
+  "done": true,
+  "event": "Penta Pro Series Season 2",
+  "event_url": "https://liquipedia.net/valorant/Penta_Pro_Series/Season_2#Group_B",
+  "format": "Group B - Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Orangutan",
+    "org": "orangutan",
+    "score": "2",
+    "short": "OGS",
+    "won": true
+   },
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "0",
+    "short": "AST",
+    "won": false
+   }
+  ],
+  "time": 1729603800
+ },
+ {
+  "done": true,
+  "event": "OESG 2024",
+  "event_url": "https://liquipedia.net/dota2/Open_Esports_Student_Games/2024#B_-_Tour_1",
+  "format": "B - Tour 1 - Bo1",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "0",
+    "short": "IND",
+    "won": false
+   },
+   {
+    "name": "Mongolia",
+    "org": "",
+    "score": "1",
+    "short": "MGL",
+    "won": true
+   }
+  ],
+  "time": 1729670400
+ },
+ {
+  "done": true,
+  "event": "OESG 2024",
+  "event_url": "https://liquipedia.net/dota2/Open_Esports_Student_Games/2024#B_-_Tour_2",
+  "format": "B - Tour 2 - Bo1",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "1",
+    "short": "IND",
+    "won": true
+   },
+   {
+    "name": "Bangladesh",
+    "org": "",
+    "score": "0",
+    "short": "BGD",
+    "won": false
+   }
+  ],
+  "time": 1729674000
+ },
+ {
+  "done": true,
+  "event": "OESG 2024",
+  "event_url": "https://liquipedia.net/dota2/Open_Esports_Student_Games/2024#B_-_Tour_3",
+  "format": "B - Tour 3 - Bo1",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "Serbia",
+    "org": "",
+    "score": "1",
+    "short": "SRB",
+    "won": true
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "0",
+    "short": "IND",
+    "won": false
+   }
+  ],
+  "time": 1729677600
+ },
+ {
+  "done": true,
+  "event": "OESG 2024",
+  "event_url": "https://liquipedia.net/dota2/Open_Esports_Student_Games/2024#B_-_Tour_4",
+  "format": "B - Tour 4 - Bo1",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "Belarus",
+    "org": "",
+    "score": "1",
+    "short": "BLR",
+    "won": true
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "0",
+    "short": "IND",
+    "won": false
+   }
+  ],
+  "time": 1729681200
+ },
+ {
+  "done": true,
+  "event": "OESG 2024",
+  "event_url": "https://liquipedia.net/dota2/Open_Esports_Student_Games/2024#B_-_Tour_5",
+  "format": "B - Tour 5 - Bo1",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "Vietnam",
+    "org": "",
+    "score": "0",
+    "short": "VIE",
+    "won": false
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "1",
+    "short": "IND",
+    "won": true
+   }
+  ],
+  "time": 1729684800
+ },
+ {
+  "done": true,
+  "event": "OESG 2024",
+  "event_url": "https://liquipedia.net/dota2/Open_Esports_Student_Games/2024#B_-_Tour_6",
+  "format": "B - Tour 6 - Bo1",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "Colombia",
+    "org": "",
+    "score": "0",
+    "short": "COL",
+    "won": false
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "1",
+    "short": "IND",
+    "won": true
+   }
+  ],
+  "time": 1729688400
+ },
+ {
+  "done": true,
+  "event": "Penta Pro Series Season 2",
+  "event_url": "https://liquipedia.net/valorant/Penta_Pro_Series/Season_2#Group_B",
+  "format": "Group B - Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Reckoning Esports",
+    "org": "reckoning",
+    "score": "2",
+    "short": "RGE",
+    "won": true
+   },
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "1",
+    "short": "AST",
+    "won": false
+   }
+  ],
+  "time": 1729690200
+ },
+ {
+  "done": true,
+  "event": "OESG 2024",
+  "event_url": "https://liquipedia.net/dota2/Open_Esports_Student_Games/2024#B_-_Tour_7",
+  "format": "B - Tour 7 - Bo1",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "Russia",
+    "org": "",
+    "score": "0",
+    "short": "RUS",
+    "won": false
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "1",
+    "short": "IND",
+    "won": true
+   }
+  ],
+  "time": 1729692000
+ },
+ {
+  "done": true,
+  "event": "Predator League India 2025",
+  "event_url": "https://liquipedia.net/valorant/Predator_League/2025/India#Results",
+  "format": "Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Reckoning Esports",
+    "org": "reckoning",
+    "score": "2",
+    "short": "RGE",
+    "won": true
+   },
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "0",
+    "short": "AST",
+    "won": false
+   }
+  ],
+  "time": 1732116600
+ },
+ {
+  "done": true,
+  "event": "Predator League India 2025",
+  "event_url": "https://liquipedia.net/valorant/Predator_League/2025/India#Results",
+  "format": "Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "MiBH",
+    "org": "",
+    "score": "0",
+    "short": "MIBH",
+    "won": false
+   },
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "2",
+    "short": "AST",
+    "won": true
+   }
+  ],
+  "time": 1732203000
+ },
+ {
+  "done": true,
+  "event": "Predator League India 2025",
+  "event_url": "https://liquipedia.net/valorant/Predator_League/2025/India#Results",
+  "format": "Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "True Rippers",
+    "org": "true-rippers",
+    "score": "1",
+    "short": "TR",
+    "won": false
+   },
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "2",
+    "short": "AST",
+    "won": true
+   }
+  ],
+  "time": 1732375800
+ },
+ {
+  "done": true,
+  "event": "Predator League India 2025",
+  "event_url": "https://liquipedia.net/valorant/Predator_League/2025/India#Results",
+  "format": "Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Reckoning Esports",
+    "org": "reckoning",
+    "score": "2",
+    "short": "RGE",
+    "won": true
+   },
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "0",
+    "short": "AST",
+    "won": false
+   }
+  ],
+  "time": 1732451400
+ },
+ {
+  "done": true,
+  "event": "OneGame Showdown 2024: SA Play-In",
+  "event_url": "https://liquipedia.net/valorant/One_Game/2024/Showdown/South_Asia#Group_B",
+  "format": "Group B - Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "RIVAL",
+    "org": "rival",
+    "score": "2",
+    "short": "RVL",
+    "won": true
+   },
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "0",
+    "short": "AST",
+    "won": false
+   }
+  ],
+  "time": 1732890600
+ },
+ {
+  "done": true,
+  "event": "OneGame Showdown 2024: SA Play-In",
+  "event_url": "https://liquipedia.net/valorant/One_Game/2024/Showdown/South_Asia#Group_B",
+  "format": "Group B - Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Level 5",
+    "org": "",
+    "score": "2",
+    "short": "LV5",
+    "won": true
+   },
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "1",
+    "short": "AST",
+    "won": false
+   }
+  ],
+  "time": 1733128200
+ },
+ {
+  "done": true,
+  "event": "VCL SA 2025: Split 1",
+  "event_url": "https://liquipedia.net/valorant/VCL/2025/South_Asia/Split_1#Week_1",
+  "format": "Week 1 - Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "0",
+    "short": "AST",
+    "won": false
+   },
+   {
+    "name": "Orangutan",
+    "org": "orangutan",
+    "score": "2",
+    "short": "OGS",
+    "won": true
+   }
+  ],
+  "time": 1741094100
+ },
+ {
+  "done": true,
+  "event": "VCL SA 2025: Split 1",
+  "event_url": "https://liquipedia.net/valorant/VCL/2025/South_Asia/Split_1#Week_1",
+  "format": "Week 1 - Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "0",
+    "short": "AST",
+    "won": false
+   },
+   {
+    "name": "Global Esports Academy",
+    "org": "global-academy",
+    "score": "2",
+    "short": "GEA",
+    "won": true
+   }
+  ],
+  "time": 1741261800
+ },
+ {
+  "done": true,
+  "event": "VCL SA 2025: Split 1",
+  "event_url": "https://liquipedia.net/valorant/VCL/2025/South_Asia/Split_1#Week_1",
+  "format": "Week 1 - Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "0",
+    "short": "AST",
+    "won": false
+   },
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "2",
+    "short": "RNTX",
+    "won": true
+   }
+  ],
+  "time": 1741426200
+ },
+ {
+  "done": true,
+  "event": "VCL SA 2025: Split 1",
+  "event_url": "https://liquipedia.net/valorant/VCL/2025/South_Asia/Split_1#Week_2",
+  "format": "Week 2 - Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "AURA",
+    "org": "",
+    "score": "2",
+    "short": "AURA",
+    "won": true
+   },
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "0",
+    "short": "AST",
+    "won": false
+   }
+  ],
+  "time": 1742040000
+ },
+ {
+  "done": true,
+  "event": "VCL SA 2025: Split 1",
+  "event_url": "https://liquipedia.net/valorant/VCL/2025/South_Asia/Split_1#Week_2",
+  "format": "Week 2 - Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "score": "2",
+    "short": "S8UL",
+    "won": true
+   },
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "1",
+    "short": "AST",
+    "won": false
+   }
+  ],
+  "time": 1742211600
+ },
+ {
+  "done": true,
+  "event": "VCL SA 2025: Split 1",
+  "event_url": "https://liquipedia.net/valorant/VCL/2025/South_Asia/Split_1#Week_2",
+  "format": "Week 2 - Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Velocity Gaming",
+    "org": "velocity",
+    "score": "2",
+    "short": "VLT",
+    "won": true
+   },
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "0",
+    "short": "AST",
+    "won": false
+   }
+  ],
+  "time": 1742387400
+ },
+ {
+  "done": true,
+  "event": "VCL SA 2025: Split 1",
+  "event_url": "https://liquipedia.net/valorant/VCL/2025/South_Asia/Split_1#Week_2",
+  "format": "Week 2 - Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Reckoning Esports",
+    "org": "reckoning",
+    "score": "2",
+    "short": "RGE",
+    "won": true
+   },
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "0",
+    "short": "AST",
+    "won": false
+   }
+  ],
+  "time": 1742549400
+ },
+ {
+  "done": true,
+  "event": "VCL SA: Split 1 - Relegation",
+  "event_url": "https://liquipedia.net/valorant/VCL/2025/South_Asia/Split_1/Relegation#Results",
+  "format": "Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "1",
+    "short": "AST",
+    "won": false
+   },
+   {
+    "name": "XØ Ind",
+    "org": "",
+    "score": "2",
+    "short": "XOGG",
+    "won": true
+   }
+  ],
+  "time": 1744709400
+ },
+ {
+  "done": true,
+  "event": "VCL SA: Split 2",
+  "event_url": "https://liquipedia.net/valorant/VCL/2025/South_Asia/Split_2#Results",
+  "format": "Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "0",
+    "short": "AST",
+    "won": false
+   },
+   {
+    "name": "Velocity Gaming",
+    "org": "velocity",
+    "score": "2",
+    "short": "VLT",
+    "won": true
+   }
+  ],
+  "time": 1747387800
+ },
+ {
+  "done": true,
+  "event": "VCL SA: Split 2",
+  "event_url": "https://liquipedia.net/valorant/VCL/2025/South_Asia/Split_2#Results",
+  "format": "Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "0",
+    "short": "AST",
+    "won": false
+   },
+   {
+    "name": "Global Esports Academy",
+    "org": "global-academy",
+    "score": "2",
+    "short": "GEA",
+    "won": true
+   }
+  ],
+  "time": 1747560600
+ },
+ {
+  "done": true,
+  "event": "VCL SA: Split 3",
+  "event_url": "https://liquipedia.net/valorant/VCL/2025/South_Asia/Split_3#Group_B",
+  "format": "Group B - Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Reckoning Esports",
+    "org": "reckoning",
+    "score": "1",
+    "short": "RGE",
+    "won": false
+   },
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "2",
+    "short": "AST",
+    "won": true
+   }
+  ],
+  "time": 1751109300
+ },
+ {
+  "done": true,
+  "event": "VCL SA: Split 3",
+  "event_url": "https://liquipedia.net/valorant/VCL/2025/South_Asia/Split_3#Group_B",
+  "format": "Group B - Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Velocity Gaming",
+    "org": "velocity",
+    "score": "2",
+    "short": "VLT",
+    "won": true
+   },
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "0",
+    "short": "AST",
+    "won": false
+   }
+  ],
+  "time": 1751201400
+ },
+ {
+  "done": true,
+  "event": "VCL SA: Split 3",
+  "event_url": "https://liquipedia.net/valorant/VCL/2025/South_Asia/Split_3#Group_B",
+  "format": "Group B - Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "1",
+    "short": "AST",
+    "won": false
+   },
+   {
+    "name": "DOT EXE",
+    "org": "",
+    "score": "2",
+    "short": "DXE",
+    "won": true
+   }
+  ],
+  "time": 1751373600
+ },
+ {
+  "done": true,
+  "event": "Unite 2025 Groups",
+  "event_url": "https://liquipedia.net/pokemon/Pokemon_UNITE_World_Championship/2025/Group_Stage#Group_E",
+  "format": "Group E - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "score": "0",
+    "short": "S8UL",
+    "won": false
+   },
+   {
+    "name": "Santos Laguna",
+    "org": "",
+    "score": "2",
+    "short": "Santos",
+    "won": true
+   }
+  ],
+  "time": 1755279000
+ },
+ {
+  "done": true,
+  "event": "Unite 2025 Groups",
+  "event_url": "https://liquipedia.net/pokemon/Pokemon_UNITE_World_Championship/2025/Group_Stage#Group_E",
+  "format": "Group E - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "score": "2",
+    "short": "S8UL",
+    "won": true
+   },
+   {
+    "name": "U NEED COACHING",
+    "org": "",
+    "score": "1",
+    "short": "UNC",
+    "won": false
+   }
+  ],
+  "time": 1755287700
+ },
+ {
+  "done": true,
+  "event": "Unite 2025 Groups",
+  "event_url": "https://liquipedia.net/pokemon/Pokemon_UNITE_World_Championship/2025/Group_Stage#Group_E",
+  "format": "Group E - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "score": "0",
+    "short": "S8UL",
+    "won": false
+   },
+   {
+    "name": "QT DIG∞",
+    "org": "",
+    "score": "2",
+    "short": "QTD",
+    "won": true
+   }
+  ],
+  "time": 1755293400
+ },
+ {
+  "done": true,
+  "event": "IESF SSEA 2025",
+  "event_url": "https://liquipedia.net/dota2/IESF_World_Championship/2025/Asia/SSEA#August_18-A",
+  "format": "August 18-A - Bo1",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "0",
+    "short": "IND",
+    "won": false
+   },
+   {
+    "name": "Indonesia",
+    "org": "",
+    "score": "1",
+    "short": "IDN",
+    "won": true
+   }
+  ],
+  "time": 1755511200
+ },
+ {
+  "done": true,
+  "event": "IESF SSEA 2025",
+  "event_url": "https://liquipedia.net/dota2/IESF_World_Championship/2025/Asia/SSEA#August_18-A",
+  "format": "August 18-A - Bo1",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "Mongolia",
+    "org": "",
+    "score": "1",
+    "short": "MGL",
+    "won": true
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "0",
+    "short": "IND",
+    "won": false
+   }
+  ],
+  "time": 1755522000
+ },
+ {
+  "done": true,
+  "event": "IESF SSEA 2025",
+  "event_url": "https://liquipedia.net/dota2/IESF_World_Championship/2025/Asia/SSEA#August_19-A",
+  "format": "August 19-A",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "W",
+    "short": "IND",
+    "won": true
+   },
+   {
+    "name": "Sri Lanka",
+    "org": "",
+    "score": "FF",
+    "short": "LKA",
+    "won": false
+   }
+  ],
+  "time": 1755597600
+ },
+ {
+  "done": true,
+  "event": "IESF SSEA 2025",
+  "event_url": "https://liquipedia.net/dota2/IESF_World_Championship/2025/Asia/SSEA#August_19-A",
+  "format": "August 19-A - Bo1",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "Myanmar",
+    "org": "",
+    "score": "1",
+    "short": "MYA",
+    "won": true
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "0",
+    "short": "IND",
+    "won": false
+   }
+  ],
+  "time": 1755608400
+ },
+ {
+  "done": true,
+  "event": "IESF SSEA 2025",
+  "event_url": "https://liquipedia.net/dota2/IESF_World_Championship/2025/Asia/SSEA#August_20-A",
+  "format": "August 20-A - Bo1",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "1",
+    "short": "IND",
+    "won": true
+   },
+   {
+    "name": "Bangladesh",
+    "org": "",
+    "score": "0",
+    "short": "BGD",
+    "won": false
+   }
+  ],
+  "time": 1755684000
+ },
+ {
+  "done": true,
+  "event": "Predator League India",
+  "event_url": "https://liquipedia.net/valorant/Predator_League/2026/India#Results",
+  "format": "Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "2",
+    "short": "AST",
+    "won": true
+   },
+   {
+    "name": "Last Hope",
+    "org": "",
+    "score": "0",
+    "short": "LH",
+    "won": false
+   }
+  ],
+  "time": 1757079000
+ },
+ {
+  "done": true,
+  "event": "Predator League India",
+  "event_url": "https://liquipedia.net/valorant/Predator_League/2026/India#Results",
+  "format": "Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "score": "2",
+    "short": "S8UL",
+    "won": true
+   },
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "0",
+    "short": "AST",
+    "won": false
+   }
+  ],
+  "time": 1757248200
+ },
+ {
+  "done": true,
+  "event": "Predator League India",
+  "event_url": "https://liquipedia.net/valorant/Predator_League/2026/India#Results",
+  "format": "Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "2",
+    "short": "AST",
+    "won": true
+   },
+   {
+    "name": "Gangan Galaxy",
+    "org": "",
+    "score": "0",
+    "short": "GGX",
+    "won": false
+   }
+  ],
+  "time": 1757334600
+ },
+ {
+  "done": true,
+  "event": "Predator League India",
+  "event_url": "https://liquipedia.net/valorant/Predator_League/2026/India#Results",
+  "format": "Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "2",
+    "short": "AST",
+    "won": true
+   },
+   {
+    "name": "The Rad Syndicate",
+    "org": "",
+    "score": "0",
+    "short": "RAD",
+    "won": false
+   }
+  ],
+  "time": 1757425200
+ },
+ {
+  "done": true,
+  "event": "Predator League India",
+  "event_url": "https://liquipedia.net/valorant/Predator_League/2026/India#Results",
+  "format": "Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "GGEZ",
+    "org": "",
+    "score": "2",
+    "short": "GGEZ",
+    "won": true
+   },
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "1",
+    "short": "AST",
+    "won": false
+   }
+  ],
+  "time": 1757509200
+ },
+ {
+  "done": true,
+  "event": "Pokemon Unite Master Series - Season 1",
+  "event_url": "https://liquipedia.net/pokemon/Ragnite/Pokemon_Unite_Master_Series/S1#Results",
+  "format": "Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "Autobotz Esports",
+    "org": "autobotz",
+    "score": "0",
+    "short": "ABz",
+    "won": false
+   },
+   {
+    "name": "Flip It",
+    "org": "",
+    "score": "2",
+    "short": "FLIP",
+    "won": true
+   }
+  ],
+  "time": 1758360600
+ },
+ {
+  "done": true,
+  "event": "ACL26 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_1",
+  "format": "Day 1 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "GodLike Esports",
+    "org": "godlike",
+    "score": "2",
+    "short": "GODL",
+    "won": true
+   },
+   {
+    "name": "Welt Esports",
+    "org": "welt",
+    "score": "0",
+    "short": "WLT",
+    "won": false
+   }
+  ],
+  "time": 1764401400
+ },
+ {
+  "done": true,
+  "event": "ACL26 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_1",
+  "format": "Day 1 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "Reckoning Esports",
+    "org": "reckoning",
+    "score": "2",
+    "short": "RE",
+    "won": true
+   },
+   {
+    "name": "True Rippers Esports",
+    "org": "true-rippers",
+    "score": "0",
+    "short": "TR",
+    "won": false
+   }
+  ],
+  "time": 1764405000
+ },
+ {
+  "done": true,
+  "event": "ACL26 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_1",
+  "format": "Day 1 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "1",
+    "short": "RNTX",
+    "won": false
+   },
+   {
+    "name": "MetaNinza",
+    "org": "metaninza",
+    "score": "2",
+    "short": "MZ",
+    "won": true
+   }
+  ],
+  "time": 1764408600
+ },
+ {
+  "done": true,
+  "event": "ACL26 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_1",
+  "format": "Day 1 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "score": "2",
+    "short": "S8UL",
+    "won": true
+   },
+   {
+    "name": "Marcos Gaming",
+    "org": "marcos",
+    "score": "0",
+    "short": "Marcos",
+    "won": false
+   }
+  ],
+  "time": 1764412200
+ },
+ {
+  "done": true,
+  "event": "ACL26 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_1",
+  "format": "Day 1 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "GodLike Esports",
+    "org": "godlike",
+    "score": "1",
+    "short": "GODL",
+    "won": false
+   },
+   {
+    "name": "Reckoning Esports",
+    "org": "reckoning",
+    "score": "2",
+    "short": "RE",
+    "won": true
+   }
+  ],
+  "time": 1764415800
+ },
+ {
+  "done": true,
+  "event": "ACL26 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_1",
+  "format": "Day 1 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "MetaNinza",
+    "org": "metaninza",
+    "score": "0",
+    "short": "MZ",
+    "won": false
+   },
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "score": "2",
+    "short": "S8UL",
+    "won": true
+   }
+  ],
+  "time": 1764419400
+ },
+ {
+  "done": true,
+  "event": "ACL26 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_1",
+  "format": "Day 1 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "Reckoning Esports",
+    "org": "reckoning",
+    "score": "2",
+    "short": "RE",
+    "won": true
+   },
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "score": "0",
+    "short": "S8UL",
+    "won": false
+   }
+  ],
+  "time": 1764426600
+ },
+ {
+  "done": true,
+  "event": "ACL26 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_2",
+  "format": "Day 2 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "Reckoning Esports",
+    "org": "reckoning",
+    "score": "0",
+    "short": "RE",
+    "won": false
+   },
+   {
+    "name": "True Rippers Esports",
+    "org": "true-rippers",
+    "score": "2",
+    "short": "TR",
+    "won": true
+   }
+  ],
+  "time": 1764487800
+ },
+ {
+  "done": true,
+  "event": "ACL26 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_2",
+  "format": "Day 2 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "MetaNinza",
+    "org": "metaninza",
+    "score": "2",
+    "short": "MZ",
+    "won": true
+   },
+   {
+    "name": "Welt Esports",
+    "org": "welt",
+    "score": "0",
+    "short": "WLT",
+    "won": false
+   }
+  ],
+  "time": 1764491400
+ },
+ {
+  "done": true,
+  "event": "ACL26 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_2",
+  "format": "Day 2 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "score": "2",
+    "short": "S8UL",
+    "won": true
+   },
+   {
+    "name": "Team Tamilas",
+    "org": "tamilas",
+    "score": "0",
+    "short": "TT",
+    "won": false
+   }
+  ],
+  "time": 1764495000
+ },
+ {
+  "done": true,
+  "event": "ACL26 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_2",
+  "format": "Day 2 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "GodLike Esports",
+    "org": "godlike",
+    "score": "0",
+    "short": "GODL",
+    "won": false
+   },
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "2",
+    "short": "RNTX",
+    "won": true
+   }
+  ],
+  "time": 1764498600
+ },
+ {
+  "done": true,
+  "event": "ACL26 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_2",
+  "format": "Day 2 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "True Rippers Esports",
+    "org": "true-rippers",
+    "score": "1",
+    "short": "TR",
+    "won": false
+   },
+   {
+    "name": "MetaNinza",
+    "org": "metaninza",
+    "score": "2",
+    "short": "MZ",
+    "won": true
+   }
+  ],
+  "time": 1764502200
+ },
+ {
+  "done": true,
+  "event": "ACL26 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_2",
+  "format": "Day 2 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "score": "1",
+    "short": "S8UL",
+    "won": false
+   },
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "2",
+    "short": "RNTX",
+    "won": true
+   }
+  ],
+  "time": 1764505800
+ },
+ {
+  "done": true,
+  "event": "ACL26 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_2",
+  "format": "Day 2 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "MetaNinza",
+    "org": "metaninza",
+    "score": "0",
+    "short": "MZ",
+    "won": false
+   },
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "2",
+    "short": "RNTX",
+    "won": true
+   }
+  ],
+  "time": 1764513000
+ },
+ {
+  "done": true,
+  "event": "Ascend Breakpoint Series Last Stand",
+  "event_url": "https://liquipedia.net/valorant/Ascend/Breakpoint_Series/Last_Stand#Group_C",
+  "format": "Group C - Bo1",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "13",
+    "short": "AST",
+    "won": true
+   },
+   {
+    "name": "Zenith",
+    "org": "",
+    "score": "2",
+    "short": "ZEN",
+    "won": false
+   }
+  ],
+  "time": 1765456200
+ },
+ {
+  "done": true,
+  "event": "ACL26 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_3",
+  "format": "Day 3 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "Welt Esports",
+    "org": "welt",
+    "score": "2",
+    "short": "WLT",
+    "won": true
+   },
+   {
+    "name": "Autobotz Esports",
+    "org": "autobotz",
+    "score": "0",
+    "short": "ABz",
+    "won": false
+   }
+  ],
+  "time": 1765697400
+ },
+ {
+  "done": true,
+  "event": "ACL26 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_3",
+  "format": "Day 3 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "2",
+    "short": "RNTX",
+    "won": true
+   },
+   {
+    "name": "Welt Esports",
+    "org": "welt",
+    "score": "1",
+    "short": "WLT",
+    "won": false
+   }
+  ],
+  "time": 1765697400
+ },
+ {
+  "done": true,
+  "event": "ACL26 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_3",
+  "format": "Day 3 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "GodLike Esports",
+    "org": "godlike",
+    "score": "2",
+    "short": "GODL",
+    "won": true
+   },
+   {
+    "name": "Marcos Gaming",
+    "org": "marcos",
+    "score": "0",
+    "short": "Marcos",
+    "won": false
+   }
+  ],
+  "time": 1765701000
+ },
+ {
+  "done": true,
+  "event": "ACL26 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_3",
+  "format": "Day 3 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "score": "0",
+    "short": "S8UL",
+    "won": false
+   },
+   {
+    "name": "Reckoning Esports",
+    "org": "reckoning",
+    "score": "2",
+    "short": "RE",
+    "won": true
+   }
+  ],
+  "time": 1765701000
+ },
+ {
+  "done": true,
+  "event": "Ascend Breakpoint Series",
+  "event_url": "https://liquipedia.net/valorant/Ascend/Breakpoint_Series#Results",
+  "format": "Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Gangan Galaxy",
+    "org": "",
+    "score": "0",
+    "short": "GGX",
+    "won": false
+   },
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "2",
+    "short": "AST",
+    "won": true
+   }
+  ],
+  "time": 1765704600
+ },
+ {
+  "done": true,
+  "event": "ACL26 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_3",
+  "format": "Day 3 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "MetaNinza",
+    "org": "metaninza",
+    "score": "0",
+    "short": "MZ",
+    "won": false
+   },
+   {
+    "name": "GodLike Esports",
+    "org": "godlike",
+    "score": "2",
+    "short": "GODL",
+    "won": true
+   }
+  ],
+  "time": 1765704600
+ },
+ {
+  "done": true,
+  "event": "ACL26 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_3",
+  "format": "Day 3 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "True Rippers Esports",
+    "org": "true-rippers",
+    "score": "2",
+    "short": "TR",
+    "won": true
+   },
+   {
+    "name": "Team Tamilas",
+    "org": "tamilas",
+    "score": "0",
+    "short": "TT",
+    "won": false
+   }
+  ],
+  "time": 1765708200
+ },
+ {
+  "done": true,
+  "event": "ACL26 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_3",
+  "format": "Day 3 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "1",
+    "short": "RNTX",
+    "won": false
+   },
+   {
+    "name": "Reckoning Esports",
+    "org": "reckoning",
+    "score": "2",
+    "short": "RE",
+    "won": true
+   }
+  ],
+  "time": 1765711800
+ },
+ {
+  "done": true,
+  "event": "ACL26 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_3",
+  "format": "Day 3 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "GodLike Esports",
+    "org": "godlike",
+    "score": "2",
+    "short": "GODL",
+    "won": true
+   },
+   {
+    "name": "True Rippers Esports",
+    "org": "true-rippers",
+    "score": "1",
+    "short": "TR",
+    "won": false
+   }
+  ],
+  "time": 1765715400
+ },
+ {
+  "done": true,
+  "event": "ACL26 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_3",
+  "format": "Day 3 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "Reckoning Esports",
+    "org": "reckoning",
+    "score": "2",
+    "short": "RE",
+    "won": true
+   },
+   {
+    "name": "GodLike Esports",
+    "org": "godlike",
+    "score": "0",
+    "short": "GODL",
+    "won": false
+   }
+  ],
+  "time": 1765722600
+ },
+ {
+  "done": true,
+  "event": "Ascend Breakpoint Series",
+  "event_url": "https://liquipedia.net/valorant/Ascend/Breakpoint_Series#Results",
+  "format": "Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "0",
+    "short": "AST",
+    "won": false
+   },
+   {
+    "name": "ItsMeViko",
+    "org": "",
+    "score": "2",
+    "short": "IMV",
+    "won": true
+   }
+  ],
+  "time": 1765978200
+ },
+ {
+  "done": true,
+  "event": "Ascend Breakpoint Series",
+  "event_url": "https://liquipedia.net/valorant/Ascend/Breakpoint_Series#Results",
+  "format": "Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "2",
+    "short": "AST",
+    "won": true
+   },
+   {
+    "name": "Humble 5",
+    "org": "",
+    "score": "0",
+    "short": "HUM5",
+    "won": false
+   }
+  ],
+  "time": 1766050200
+ },
+ {
+  "done": true,
+  "event": "Ascend Breakpoint Series",
+  "event_url": "https://liquipedia.net/valorant/Ascend/Breakpoint_Series#Results",
+  "format": "Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "0",
+    "short": "AST",
+    "won": false
+   },
+   {
+    "name": "GGEZ",
+    "org": "",
+    "score": "2",
+    "short": "GGEZ",
+    "won": true
+   }
+  ],
+  "time": 1766140200
+ },
+ {
+  "done": true,
+  "event": "OESG 2025",
+  "event_url": "https://liquipedia.net/dota2/Open_Esports_Student_Games/2025#Group_C",
+  "format": "Group C - Bo1",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "0",
+    "short": "IND",
+    "won": false
+   },
+   {
+    "name": "Kyrgyzstan",
+    "org": "",
+    "score": "1",
+    "short": "KGZ",
+    "won": true
+   }
+  ],
+  "time": 1766214900
+ },
+ {
+  "done": true,
+  "event": "OESG 2025",
+  "event_url": "https://liquipedia.net/dota2/Open_Esports_Student_Games/2025#Group_C",
+  "format": "Group C - Bo1",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "Argentina",
+    "org": "",
+    "score": "1",
+    "short": "ARG",
+    "won": true
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "0",
+    "short": "IND",
+    "won": false
+   }
+  ],
+  "time": 1766223000
+ },
+ {
+  "done": true,
+  "event": "ACL26 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_4",
+  "format": "Day 4 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "score": "2",
+    "short": "S8UL",
+    "won": true
+   },
+   {
+    "name": "Autobotz Esports",
+    "org": "autobotz",
+    "score": "0",
+    "short": "ABz",
+    "won": false
+   }
+  ],
+  "time": 1768116600
+ },
+ {
+  "done": true,
+  "event": "ACL26 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_4",
+  "format": "Day 4 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "Reckoning Esports",
+    "org": "reckoning",
+    "score": "2",
+    "short": "RE",
+    "won": true
+   },
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "score": "1",
+    "short": "S8UL",
+    "won": false
+   }
+  ],
+  "time": 1768116600
+ },
+ {
+  "done": true,
+  "event": "ACL26 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_4",
+  "format": "Day 4 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "Team Tamilas",
+    "org": "tamilas",
+    "score": "2",
+    "short": "TT",
+    "won": true
+   },
+   {
+    "name": "Marcos Gaming",
+    "org": "marcos",
+    "score": "1",
+    "short": "Marcos",
+    "won": false
+   }
+  ],
+  "time": 1768120200
+ },
+ {
+  "done": true,
+  "event": "ACL26 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_4",
+  "format": "Day 4 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "True Rippers Esports",
+    "org": "true-rippers",
+    "score": "2",
+    "short": "TR",
+    "won": true
+   },
+   {
+    "name": "Welt Esports",
+    "org": "welt",
+    "score": "0",
+    "short": "WLT",
+    "won": false
+   }
+  ],
+  "time": 1768120200
+ },
+ {
+  "done": true,
+  "event": "ACL26 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_4",
+  "format": "Day 4 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "GodLike Esports",
+    "org": "godlike",
+    "score": "2",
+    "short": "GODL",
+    "won": true
+   },
+   {
+    "name": "Team Tamilas",
+    "org": "tamilas",
+    "score": "1",
+    "short": "TT",
+    "won": false
+   }
+  ],
+  "time": 1768123800
+ },
+ {
+  "done": true,
+  "event": "ACL26 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_4",
+  "format": "Day 4 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "2",
+    "short": "RNTX",
+    "won": true
+   },
+   {
+    "name": "MetaNinza",
+    "org": "metaninza",
+    "score": "1",
+    "short": "MZ",
+    "won": false
+   }
+  ],
+  "time": 1768127400
+ },
+ {
+  "done": true,
+  "event": "ACL26 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_4",
+  "format": "Day 4 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "Reckoning Esports",
+    "org": "reckoning",
+    "score": "1",
+    "short": "RE",
+    "won": false
+   },
+   {
+    "name": "True Rippers Esports",
+    "org": "true-rippers",
+    "score": "2",
+    "short": "TR",
+    "won": true
+   }
+  ],
+  "time": 1768131000
+ },
+ {
+  "done": true,
+  "event": "ACL26 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_4",
+  "format": "Day 4 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "GodLike Esports",
+    "org": "godlike",
+    "score": "2",
+    "short": "GODL",
+    "won": true
+   },
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "0",
+    "short": "RNTX",
+    "won": false
+   }
+  ],
+  "time": 1768134600
+ },
+ {
+  "done": true,
+  "event": "ACL26 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_4",
+  "format": "Day 4 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "True Rippers Esports",
+    "org": "true-rippers",
+    "score": "2",
+    "short": "TR",
+    "won": true
+   },
+   {
+    "name": "GodLike Esports",
+    "org": "godlike",
+    "score": "1",
+    "short": "GODL",
+    "won": false
+   }
+  ],
+  "time": 1768141800
+ },
+ {
+  "done": true,
+  "event": "ACL26 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_1",
+  "format": "Day 1 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "Welt Esports",
+    "org": "welt",
+    "score": "2",
+    "short": "WLT",
+    "won": true
+   },
+   {
+    "name": "Autobotz Esports",
+    "org": "autobotz",
+    "score": "1",
+    "short": "ABz",
+    "won": false
+   }
+  ],
+  "time": 1768721400
+ },
+ {
+  "done": true,
+  "event": "ACL26 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_2",
+  "format": "Day 2 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "True Rippers Esports",
+    "org": "true-rippers",
+    "score": "2",
+    "short": "TR",
+    "won": true
+   },
+   {
+    "name": "Autobotz Esports",
+    "org": "autobotz",
+    "score": "0",
+    "short": "ABz",
+    "won": false
+   }
+  ],
+  "time": 1768721400
+ },
+ {
+  "done": true,
+  "event": "ACL26 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_5",
+  "format": "Day 5 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "True Rippers Esports",
+    "org": "true-rippers",
+    "score": "2",
+    "short": "TR",
+    "won": true
+   },
+   {
+    "name": "Welt Esports",
+    "org": "welt",
+    "score": "0",
+    "short": "WLT",
+    "won": false
+   }
+  ],
+  "time": 1768721400
+ },
+ {
+  "done": true,
+  "event": "ACL26 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_1",
+  "format": "Day 1 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "Team Tamilas",
+    "org": "tamilas",
+    "score": "1",
+    "short": "TT",
+    "won": false
+   },
+   {
+    "name": "MetaNinza",
+    "org": "metaninza",
+    "score": "2",
+    "short": "MZ",
+    "won": true
+   }
+  ],
+  "time": 1768725000
+ },
+ {
+  "done": true,
+  "event": "ACL26 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_2",
+  "format": "Day 2 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "Marcos Gaming",
+    "org": "marcos",
+    "score": "0",
+    "short": "Marcos",
+    "won": false
+   },
+   {
+    "name": "Team Tamilas",
+    "org": "tamilas",
+    "score": "2",
+    "short": "TT",
+    "won": true
+   }
+  ],
+  "time": 1768725000
+ },
+ {
+  "done": true,
+  "event": "ACL26 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_5",
+  "format": "Day 5 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "MetaNinza",
+    "org": "metaninza",
+    "score": "2",
+    "short": "MZ",
+    "won": true
+   },
+   {
+    "name": "Marcos Gaming",
+    "org": "marcos",
+    "score": "1",
+    "short": "Marcos",
+    "won": false
+   }
+  ],
+  "time": 1768725000
+ },
+ {
+  "done": true,
+  "event": "ACL26 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_5",
+  "format": "Day 5 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "2",
+    "short": "RNTX",
+    "won": true
+   },
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "score": "1",
+    "short": "S8UL",
+    "won": false
+   }
+  ],
+  "time": 1768725000
+ },
+ {
+  "done": true,
+  "event": "ACL26 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_5",
+  "format": "Day 5 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "GodLike Esports",
+    "org": "godlike",
+    "score": "2",
+    "short": "GODL",
+    "won": true
+   },
+   {
+    "name": "MetaNinza",
+    "org": "metaninza",
+    "score": "1",
+    "short": "MZ",
+    "won": false
+   }
+  ],
+  "time": 1768728600
+ },
+ {
+  "done": true,
+  "event": "ACL26 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_5",
+  "format": "Day 5 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "Reckoning Esports",
+    "org": "reckoning",
+    "score": "2",
+    "short": "RE",
+    "won": true
+   },
+   {
+    "name": "Team Tamilas",
+    "org": "tamilas",
+    "score": "0",
+    "short": "TT",
+    "won": false
+   }
+  ],
+  "time": 1768732200
+ },
+ {
+  "done": true,
+  "event": "ACL26 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_5",
+  "format": "Day 5 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "True Rippers Esports",
+    "org": "true-rippers",
+    "score": "0",
+    "short": "TR",
+    "won": false
+   },
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "2",
+    "short": "RNTX",
+    "won": true
+   }
+  ],
+  "time": 1768735800
+ },
+ {
+  "done": true,
+  "event": "ACL26 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_5",
+  "format": "Day 5 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "GodLike Esports",
+    "org": "godlike",
+    "score": "2",
+    "short": "GODL",
+    "won": true
+   },
+   {
+    "name": "Reckoning Esports",
+    "org": "reckoning",
+    "score": "1",
+    "short": "RE",
+    "won": false
+   }
+  ],
+  "time": 1768739400
+ },
+ {
+  "done": true,
+  "event": "ACL26 IN Grp.S",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_5",
+  "format": "Day 5 - Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "0",
+    "short": "RNTX",
+    "won": false
+   },
+   {
+    "name": "GodLike Esports",
+    "org": "godlike",
+    "score": "2",
+    "short": "GODL",
+    "won": true
+   }
+  ],
+  "time": 1768746600
+ },
+ {
+  "done": true,
+  "event": "UNITE Winter - India",
+  "event_url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Winter_Tournament/2026/India#Results",
+  "format": "Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "GodLike Esports",
+    "org": "godlike",
+    "score": "2",
+    "short": "GODL",
+    "won": true
+   },
+   {
+    "name": "MetaNinza",
+    "org": "metaninza",
+    "score": "1",
+    "short": "MZ",
+    "won": false
+   }
+  ],
+  "time": 1770531900
+ },
+ {
+  "done": true,
+  "event": "UNITE Winter - India",
+  "event_url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Winter_Tournament/2026/India#Results",
+  "format": "Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "True Rippers Esports",
+    "org": "true-rippers",
+    "score": "2",
+    "short": "TR",
+    "won": true
+   },
+   {
+    "name": "Goat Team",
+    "org": "",
+    "score": "1",
+    "short": "GT",
+    "won": false
+   }
+  ],
+  "time": 1770535800
+ },
+ {
+  "done": true,
+  "event": "UNITE Winter - India",
+  "event_url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Winter_Tournament/2026/India#Results",
+  "format": "Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "Autobotz Esports",
+    "org": "autobotz",
+    "score": "0",
+    "short": "ABz",
+    "won": false
+   },
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "2",
+    "short": "RNTX",
+    "won": true
+   }
+  ],
+  "time": 1770540600
+ },
+ {
+  "done": true,
+  "event": "UNITE Winter - India",
+  "event_url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Winter_Tournament/2026/India#Results",
+  "format": "Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "Orange Flag",
+    "org": "",
+    "score": "2",
+    "short": "OF",
+    "won": true
+   },
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "score": "1",
+    "short": "S8UL",
+    "won": false
+   }
+  ],
+  "time": 1770543300
+ },
+ {
+  "done": true,
+  "event": "UNITE Winter - India",
+  "event_url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Winter_Tournament/2026/India#Results",
+  "format": "Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "GodLike Esports",
+    "org": "godlike",
+    "score": "2",
+    "short": "GODL",
+    "won": true
+   },
+   {
+    "name": "True Rippers Esports",
+    "org": "true-rippers",
+    "score": "0",
+    "short": "TR",
+    "won": false
+   }
+  ],
+  "time": 1770547200
+ },
+ {
+  "done": true,
+  "event": "UNITE Winter - India",
+  "event_url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Winter_Tournament/2026/India#Results",
+  "format": "Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "1",
+    "short": "RNTX",
+    "won": false
+   },
+   {
+    "name": "Orange Flag",
+    "org": "",
+    "score": "2",
+    "short": "OF",
+    "won": true
+   }
+  ],
+  "time": 1770549600
+ },
+ {
+  "done": true,
+  "event": "UNITE Winter - India",
+  "event_url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Winter_Tournament/2026/India#Results",
+  "format": "Bo5",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "GodLike Esports",
+    "org": "godlike",
+    "score": "3",
+    "short": "GODL",
+    "won": true
+   },
+   {
+    "name": "Orange Flag",
+    "org": "",
+    "score": "0",
+    "short": "OF",
+    "won": false
+   }
+  ],
+  "time": 1770553800
+ },
+ {
+  "done": true,
+  "event": "VCL SA: Split 1 Qual.",
+  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Qualifier_Playoffs#Results",
+  "format": "Bo2",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "2",
+    "short": "AST",
+    "won": true
+   },
+   {
+    "name": "RedViperZ",
+    "org": "",
+    "score": "0",
+    "short": "RV",
+    "won": false
+   }
+  ],
+  "time": 1770622200
+ },
+ {
+  "done": true,
+  "event": "VCL SA: Split 1 Qual.",
+  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Qualifier_Playoffs#Results",
+  "format": "Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Gods Reign",
+    "org": "gods-reign",
+    "score": "2",
+    "short": "GODS",
+    "won": true
+   },
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "1",
+    "short": "AST",
+    "won": false
+   }
+  ],
+  "time": 1773052200
+ },
+ {
+  "done": true,
+  "event": "VCL SA: Split 1 Qual.",
+  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Qualifier_Playoffs#Results",
+  "format": "Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "2",
+    "short": "AST",
+    "won": true
+   },
+   {
+    "name": "SIGN Esports",
+    "org": "",
+    "score": "1",
+    "short": "SIGN",
+    "won": false
+   }
+  ],
+  "time": 1773063000
+ },
+ {
+  "done": true,
+  "event": "VCL SA: Split 1 Qual.",
+  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Qualifier_Playoffs#Results",
+  "format": "Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "XØ Ind",
+    "org": "",
+    "score": "0",
+    "short": "XOGG",
+    "won": false
+   },
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "2",
+    "short": "AST",
+    "won": true
+   }
+  ],
+  "time": 1773133200
+ },
+ {
+  "done": true,
+  "event": "VCL SA: Split 1 Qual.",
+  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Qualifier_Playoffs#Results",
+  "format": "Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "The Rad Syndicate",
+    "org": "",
+    "score": "1",
+    "short": "RAD",
+    "won": false
+   },
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "2",
+    "short": "AST",
+    "won": true
+   }
+  ],
+  "time": 1773138600
+ },
+ {
+  "done": true,
+  "event": "VCL SA: Split 1",
+  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_1_&_2",
+  "format": "Day 1 & 2 - Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "2",
+    "short": "AST",
+    "won": true
+   },
+   {
+    "name": "Leosun Esports",
+    "org": "",
+    "score": "0",
+    "short": "LSE",
+    "won": false
+   }
+  ],
+  "time": 1773653400
+ },
+ {
+  "done": true,
+  "event": "VCL SA: Split 1",
+  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_3_&_4",
+  "format": "Day 3 & 4 - Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "0",
+    "short": "RNTX",
+    "won": false
+   },
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "2",
+    "short": "AST",
+    "won": true
+   }
+  ],
+  "time": 1773919800
+ },
+ {
+  "done": true,
+  "event": "GEG Mumbai",
+  "event_url": "https://liquipedia.net/dota2/Global_Esports_Games/2025#Matches",
+  "format": "Matches - Bo3",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "Ghana",
+    "org": "",
+    "score": "0",
+    "short": "GHA",
+    "won": false
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "2",
+    "short": "IND",
+    "won": true
+   }
+  ],
+  "time": 1773981000
+ },
+ {
+  "done": true,
+  "event": "GEG Mumbai",
+  "event_url": "https://liquipedia.net/dota2/Global_Esports_Games/2025#Matches",
+  "format": "Matches - Bo3",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "Australia",
+    "org": "",
+    "score": "1",
+    "short": "AUS",
+    "won": false
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "2",
+    "short": "IND",
+    "won": true
+   }
+  ],
+  "time": 1773999000
+ },
+ {
+  "done": true,
+  "event": "GEG Mumbai",
+  "event_url": "https://liquipedia.net/dota2/Global_Esports_Games/2025#Playoff",
+  "format": "Playoff - Bo3",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "0",
+    "short": "IND",
+    "won": false
+   },
+   {
+    "name": "Mongolia",
+    "org": "",
+    "score": "2",
+    "short": "MGL",
+    "won": true
+   }
+  ],
+  "time": 1774081800
+ },
+ {
+  "done": true,
+  "event": "VCL SA: Split 1",
+  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_5_&_6",
+  "format": "Day 5 & 6 - Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "2",
+    "short": "AST",
+    "won": true
+   },
+   {
+    "name": "DOT EXE",
+    "org": "",
+    "score": "0",
+    "short": "DXE",
+    "won": false
+   }
+  ],
+  "time": 1774093500
+ },
+ {
+  "done": true,
+  "event": "GEG Mumbai",
+  "event_url": "https://liquipedia.net/dota2/Global_Esports_Games/2025#Playoff",
+  "format": "Playoff - Bo3",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "Australia",
+    "org": "",
+    "score": "0",
+    "short": "AUS",
+    "won": false
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "2",
+    "short": "IND",
+    "won": true
+   }
+  ],
+  "time": 1774094400
+ },
+ {
+  "done": true,
+  "event": "GEG Mumbai",
+  "event_url": "https://liquipedia.net/dota2/Global_Esports_Games/2025#Playoff",
+  "format": "Playoff - Bo3",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "Mongolia",
+    "org": "",
+    "score": "2",
+    "short": "MGL",
+    "won": true
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "0",
+    "short": "IND",
+    "won": false
+   }
+  ],
+  "time": 1774153800
+ },
+ {
+  "done": true,
+  "event": "VCL SA: Split 1",
+  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_7_&_8",
+  "format": "Day 7 & 8 - Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "xCrew Esports",
+    "org": "",
+    "score": "0",
+    "short": "XRE",
+    "won": false
+   },
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "2",
+    "short": "AST",
+    "won": true
+   }
+  ],
+  "time": 1774180800
+ },
+ {
+  "done": true,
+  "event": "UNITE ACL 2026 Finals",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026#Results",
+  "format": "Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "Reckoning Esports",
+    "org": "reckoning",
+    "score": "1",
+    "short": "RE",
+    "won": false
+   },
+   {
+    "name": "Dark Peach",
+    "org": "",
+    "score": "2",
+    "short": "Dark",
+    "won": true
+   }
+  ],
+  "time": 1774663800
+ },
+ {
+  "done": true,
+  "event": "UNITE ACL 2026 Finals",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026#Results",
+  "format": "Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "FENNEL",
+    "org": "",
+    "score": "2",
+    "short": "FL",
+    "won": true
+   },
+   {
+    "name": "GodLike Esports",
+    "org": "godlike",
+    "score": "0",
+    "short": "GODL",
+    "won": false
+   }
+  ],
+  "time": 1774673400
+ },
+ {
+  "done": true,
+  "event": "VCL SA: Split 1",
+  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_9_&_10",
+  "format": "Day 9 & 10 - Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "2",
+    "short": "AST",
+    "won": true
+   },
+   {
+    "name": "The Rad Syndicate",
+    "org": "",
+    "score": "0",
+    "short": "RAD",
+    "won": false
+   }
+  ],
+  "time": 1774690800
+ },
+ {
+  "done": true,
+  "event": "UNITE ACL 2026 Finals",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026#Results",
+  "format": "Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "Reckoning Esports",
+    "org": "reckoning",
+    "score": "0",
+    "short": "RE",
+    "won": false
+   },
+   {
+    "name": "REJECT",
+    "org": "",
+    "score": "2",
+    "short": "REJECT",
+    "won": true
+   }
+  ],
+  "time": 1774692000
+ },
+ {
+  "done": true,
+  "event": "UNITE ACL 2026 Finals",
+  "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026#Results",
+  "format": "Bo3",
+  "game": "unite",
+  "teams": [
+   {
+    "name": "GodLike Esports",
+    "org": "godlike",
+    "score": "0",
+    "short": "GODL",
+    "won": false
+   },
+   {
+    "name": "FULL SENSE",
+    "org": "",
+    "score": "2",
+    "short": "FS",
+    "won": true
+   }
+  ],
+  "time": 1774696800
+ },
+ {
+  "done": true,
+  "event": "VCL SA: Split 1",
+  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_11_&_12",
+  "format": "Day 11 & 12 - Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Gods Reign",
+    "org": "gods-reign",
+    "score": "1",
+    "short": "GODS",
+    "won": false
+   },
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "2",
+    "short": "AST",
+    "won": true
+   }
+  ],
+  "time": 1774776600
+ },
+ {
+  "done": true,
+  "event": "VCL SA: Split 1",
+  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_13_&_14",
+  "format": "Day 13 & 14 - Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "score": "2",
+    "short": "S8UL",
+    "won": true
+   },
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "0",
+    "short": "AST",
+    "won": false
+   }
+  ],
+  "time": 1775035800
+ },
+ {
+  "done": true,
+  "event": "VCL SA: Split 1",
+  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Playoffs",
+  "format": "Playoffs - Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "0",
+    "short": "AST",
+    "won": false
+   },
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "score": "2",
+    "short": "S8UL",
+    "won": true
+   }
+  ],
+  "time": 1775640600
+ },
+ {
+  "done": true,
+  "event": "VCL SA: Split 2",
+  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_1_&_2",
+  "format": "Day 1 & 2 - Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "2",
+    "short": "AST",
+    "won": true
+   },
+   {
+    "name": "Leosun Esports",
+    "org": "",
+    "score": "0",
+    "short": "LSE",
+    "won": false
+   }
+  ],
+  "time": 1779269400
+ },
+ {
+  "done": true,
+  "event": "VCL SA: Split 2",
+  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_3_&_4",
+  "format": "Day 3 & 4 - Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "2",
+    "short": "RNTX",
+    "won": true
+   },
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "1",
+    "short": "AST",
+    "won": false
+   }
+  ],
+  "time": 1779539400
+ },
+ {
+  "done": true,
+  "event": "VCL SA: Split 2",
+  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_5_&_6",
+  "format": "Day 5 & 6 - Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "2",
+    "short": "AST",
+    "won": true
+   },
+   {
+    "name": "No Salary Peek",
+    "org": "",
+    "score": "0",
+    "short": "NSP",
+    "won": false
+   }
+  ],
+  "time": 1779711000
+ },
+ {
+  "done": true,
+  "event": "VCL SA: Split 2",
+  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_5_&_6",
+  "format": "Day 5 & 6 - Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "SIGN Esports",
+    "org": "",
+    "score": "2",
+    "short": "SIGN",
+    "won": true
+   },
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "1",
+    "short": "AST",
+    "won": false
+   }
+  ],
+  "time": 1779798600
+ },
+ {
+  "done": true,
+  "event": "VCL SA: Split 2",
+  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_9_&_10",
+  "format": "Day 9 & 10 - Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "The Rad Syndicate",
+    "org": "",
+    "score": "2",
+    "short": "RAD",
+    "won": true
+   },
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "0",
+    "short": "AST",
+    "won": false
+   }
+  ],
+  "time": 1780226100
+ },
+ {
+  "done": true,
+  "event": "VCL SA: Split 2",
+  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_11_&_12",
+  "format": "Day 11 & 12 - Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "XØ Ind",
+    "org": "",
+    "score": "1",
+    "short": "XOGG",
+    "won": false
+   },
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "2",
+    "short": "AST",
+    "won": true
+   }
+  ],
+  "time": 1780398900
+ },
+ {
+  "done": true,
+  "event": "VCL SA: Split 2",
+  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_13_&_14",
+  "format": "Day 13 & 14 - Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "2",
+    "short": "AST",
+    "won": true
+   },
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "score": "1",
+    "short": "S8UL",
+    "won": false
+   }
+  ],
+  "time": 1780658100
+ },
+ {
+  "done": true,
+  "event": "Summer Open Qual. 2 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Qualifier/2026/2/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "ETS Integrity",
+    "org": "",
+    "score": "0",
+    "short": "ETS Int.",
+    "won": false
+   }
+  ],
+  "time": 1781361240
+ },
+ {
+  "done": true,
+  "event": "Summer Open Qual. 2 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Qualifier/2026/2/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "Imperion 7",
+    "org": "",
+    "score": "0",
+    "short": "i7",
+    "won": false
+   }
+  ],
+  "time": 1781366220
+ },
+ {
+  "done": true,
+  "event": "Summer Open Qual. 2 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Qualifier/2026/2/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "2",
+    "short": "GodL",
+    "won": false
+   },
+   {
+    "name": "Galorys",
+    "org": "",
+    "score": "3",
+    "short": "GC",
+    "won": true
+   }
+  ],
+  "time": 1781431200
+ },
+ {
+  "done": true,
+  "event": "Summer Open Qual. 2 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Qualifier/2026/2/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "Imperion 7",
+    "org": "",
+    "score": "0",
+    "short": "i7",
+    "won": false
+   }
+  ],
+  "time": 1781445000
+ },
+ {
+  "done": true,
+  "event": "Summer Open Qual. 2 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Qualifier/2026/2/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Galorys",
+    "org": "",
+    "score": "4",
+    "short": "GC",
+    "won": true
+   },
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": false
+   }
+  ],
+  "time": 1781449800
+ },
+ {
+  "done": true,
+  "event": "VCL SA: Split 2",
+  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Playoffs",
+  "format": "Playoffs - Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "2",
+    "short": "RNTX",
+    "won": true
+   },
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "0",
+    "short": "AST",
+    "won": false
+   }
+  ],
+  "time": 1782466200
+ },
+ {
+  "done": true,
+  "event": "VCL SA: Split 2",
+  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Playoffs",
+  "format": "Playoffs - Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "No Salary Peek",
+    "org": "",
+    "score": "2",
+    "short": "NSP",
+    "won": true
+   },
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "1",
+    "short": "AST",
+    "won": false
+   }
+  ],
+  "time": 1782475200
+ },
+ {
+  "done": true,
+  "event": "Summer Open Qual. 3 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Split/2026/Qualifier_3/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "Smooth Criminals",
+    "org": "",
+    "score": "0",
+    "short": "SC",
+    "won": false
+   }
+  ],
+  "time": 1782567000
+ },
+ {
+  "done": true,
+  "event": "Summer Open Qual. 3 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Split/2026/Qualifier_3/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "ETS Integrity",
+    "org": "",
+    "score": "0",
+    "short": "ETS Int.",
+    "won": false
+   }
+  ],
+  "time": 1782571260
+ },
+ {
+  "done": true,
+  "event": "Summer Open Qual. 3 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Split/2026/Qualifier_3/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "Imperion 7",
+    "org": "",
+    "score": "0",
+    "short": "i7",
+    "won": false
+   }
+  ],
+  "time": 1782576420
+ },
+ {
+  "done": true,
+  "event": "CDM Summer 2026 Stage 1",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Summer/Stage_1#Day_4",
+  "format": "Day 4 - Bo3",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "1",
+    "short": "GodL",
+    "won": false
+   },
+   {
+    "name": "OUG",
+    "org": "",
+    "score": "2",
+    "short": "OUG",
+    "won": true
+   }
+  ],
+  "time": 1782630000
+ },
+ {
+  "done": true,
+  "event": "Summer Open Qual. 3 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Split/2026/Qualifier_3/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Galorys",
+    "org": "",
+    "score": "1",
+    "short": "GC",
+    "won": false
+   },
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   }
+  ],
+  "time": 1782641400
+ },
+ {
+  "done": true,
+  "event": "Summer Open Qual. 3 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Split/2026/Qualifier_3/India#Results",
+  "format": "Bo7",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": false
+   },
+   {
+    "name": "Galorys",
+    "org": "",
+    "score": "4",
+    "short": "GC",
+    "won": true
+   }
+  ],
+  "time": 1782657900
+ },
+ {
+  "done": true,
+  "event": "ENC 2026: Asia (S + E) Qual",
+  "event_url": "https://liquipedia.net/dota2/Esports_Nations_Cup/2027/South_and_East_Asia#Results",
+  "format": "Bo3",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "Mongolia",
+    "org": "",
+    "score": "2",
+    "short": "MGL",
+    "won": true
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "0",
+    "short": "IND",
+    "won": false
+   }
+  ],
+  "time": 1782810300
+ },
+ {
+  "done": true,
+  "event": "ENC 2026: Asia (S + E) Qual",
+  "event_url": "https://liquipedia.net/dota2/Esports_Nations_Cup/2027/South_and_East_Asia#Results",
+  "format": "Bo3",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "India",
+    "org": "india",
+    "score": "2",
+    "short": "IND",
+    "won": true
+   },
+   {
+    "name": "Bangladesh",
+    "org": "",
+    "score": "0",
+    "short": "BGD",
+    "won": false
+   }
+  ],
+  "time": 1782892800
+ },
+ {
+  "done": true,
+  "event": "ENC 2026: Asia (S + E) Qual",
+  "event_url": "https://liquipedia.net/dota2/Esports_Nations_Cup/2027/South_and_East_Asia#Results",
+  "format": "Bo3",
+  "game": "dota2",
+  "teams": [
+   {
+    "name": "Pakistan",
+    "org": "",
+    "score": "2",
+    "short": "PAK",
+    "won": true
+   },
+   {
+    "name": "India",
+    "org": "india",
+    "score": "1",
+    "short": "IND",
+    "won": false
+   }
+  ],
+  "time": 1782901200
+ },
+ {
+  "done": true,
+  "event": "CDM Summer 2026 Stage 1",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Summer/Stage_1#Day_5",
+  "format": "Day 5 - Bo3",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Wolves",
+    "org": "",
+    "score": "2",
+    "short": "WOL",
+    "won": true
+   },
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "1",
+    "short": "GodL",
+    "won": false
+   }
+  ],
+  "time": 1782982800
+ },
+ {
+  "done": true,
+  "event": "CDM Summer 2026 Stage 1",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Summer/Stage_1#Day_5",
+  "format": "Day 5 - Bo3",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Elevate",
+    "org": "",
+    "score": "0",
+    "short": "ELV",
+    "won": false
+   },
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   }
+  ],
+  "time": 1782989400
+ },
+ {
+  "done": true,
+  "event": "CDM Summer 2026 Stage 1",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Summer/Stage_1#Day_6",
+  "format": "Day 6 - Bo3",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Qing Jiu Club",
+    "org": "",
+    "score": "2",
+    "short": "Q9",
+    "won": true
+   },
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "1",
+    "short": "GodL",
+    "won": false
+   }
+  ],
+  "time": 1783068300
+ },
+ {
+  "done": true,
+  "event": "CDM Summer 2026 Stage 1",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Summer/Stage_1#Day_6",
+  "format": "Day 6 - Bo3",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "2",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "Galorys",
+    "org": "",
+    "score": "1",
+    "short": "GC",
+    "won": false
+   }
+  ],
+  "time": 1783073700
+ },
+ {
+  "done": true,
+  "event": "CDM Summer 2026 Stage 1",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Summer/Stage_1#Day_7",
+  "format": "Day 7 - Bo3",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "Diavolos",
+    "org": "",
+    "score": "0",
+    "short": "DvS",
+    "won": false
+   }
+  ],
+  "time": 1783158900
+ },
+ {
+  "done": true,
+  "event": "CDM Summer 2026 Stage 1",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Summer/Stage_1#Day_8",
+  "format": "Day 8 - Bo3",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Al-Ula Club",
+    "org": "",
+    "score": "1",
+    "short": "Al-Ula",
+    "won": false
+   },
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "2",
+    "short": "GodL",
+    "won": true
+   }
+  ],
+  "time": 1783253100
+ },
+ {
+  "done": true,
+  "event": "Points Major 26' IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM/Points_Major/2026/India#Group_B",
+  "format": "Group B - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "ChaosZero",
+    "org": "",
+    "score": "0",
+    "short": "C0",
+    "won": false
+   }
+  ],
+  "time": 1783690200
+ },
+ {
+  "done": true,
+  "event": "Points Major 26' IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM/Points_Major/2026/India#Group_B",
+  "format": "Group B - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "ETS Integrity",
+    "org": "",
+    "score": "0",
+    "short": "ETS Int.",
+    "won": false
+   }
+  ],
+  "time": 1783697100
+ },
+ {
+  "done": true,
+  "event": "Points Major 26' IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM/Points_Major/2026/India#Playoffs",
+  "format": "Playoffs - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "ETS.PRODIGIES",
+    "org": "",
+    "score": "0",
+    "short": "PROD",
+    "won": false
+   }
+  ],
+  "time": 1783776600
+ },
+ {
+  "done": true,
+  "event": "Points Major 26' IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM/Points_Major/2026/India#Playoffs",
+  "format": "Playoffs - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "Elite Titans Esports",
+    "org": "elite-titans",
+    "score": "0",
+    "short": "ETS",
+    "won": false
+   }
+  ],
+  "time": 1783782000
+ },
+ {
+  "done": true,
+  "event": "Points Major 26' IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM/Points_Major/2026/India#Playoffs",
+  "format": "Playoffs - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Galorys",
+    "org": "",
+    "score": "0",
+    "short": "GC",
+    "won": false
+   },
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   }
+  ],
+  "time": 1783848600
+ },
+ {
+  "done": true,
+  "event": "Points Major 26' IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM/Points_Major/2026/India#Playoffs",
+  "format": "Playoffs - Bo7",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "4",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "Galorys",
+    "org": "",
+    "score": "0",
+    "short": "GC",
+    "won": false
+   }
+  ],
+  "time": 1783857600
+ },
+ {
+  "done": true,
+  "event": "CDM 2026 Summer Stage 2",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Summer/Stage_2#Day_2",
+  "format": "Day 2 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "Galorys",
+    "org": "",
+    "score": "2",
+    "short": "GC",
+    "won": false
+   }
+  ],
+  "time": 1784292000
+ },
+ {
+  "done": true,
+  "event": "CDM 2026 Summer Stage 2",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Summer/Stage_2#Day_3",
+  "format": "Day 3 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Qing Jiu Club",
+    "org": "",
+    "score": "3",
+    "short": "Q9",
+    "won": true
+   },
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "0",
+    "short": "GodL",
+    "won": false
+   }
+  ],
+  "time": 1784373600
+ },
+ {
+  "done": true,
+  "event": "CDM 2026 Summer Stage 2",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Summer/Stage_2#Day_5",
+  "format": "Day 5 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Wolves",
+    "org": "",
+    "score": "3",
+    "short": "WOL",
+    "won": true
+   },
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "0",
+    "short": "GodL",
+    "won": false
+   }
+  ],
+  "time": 1784804400
+ },
+ {
+  "done": true,
+  "event": "CDM 2026 Summer Stage 2",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Summer/Stage_2#Day_6",
+  "format": "Day 6 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Elevate",
+    "org": "",
+    "score": "1",
+    "short": "ELV",
+    "won": false
+   },
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   }
+  ],
+  "time": 1784883600
+ },
+ {
+  "done": true,
+  "event": "Fall Open Qual. 1 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Fall_Split/2026/Qualifier_1/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "Frame One eSports",
+    "org": "",
+    "score": "0",
+    "short": "F1",
+    "won": false
+   }
+  ],
+  "time": 1784986200
+ },
+ {
+  "done": true,
+  "event": "Fall Open Qual. 1 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Fall_Split/2026/Qualifier_1/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "Team XO",
+    "org": "",
+    "score": "0",
+    "short": "XO",
+    "won": false
+   }
+  ],
+  "time": 1784992200
+ },
+ {
+  "done": true,
+  "event": "Fall Open Qual. 1 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Fall_Split/2026/Qualifier_1/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "Incite",
+    "org": "",
+    "score": "0",
+    "short": "Incite",
+    "won": false
+   }
+  ],
+  "time": 1784997000
+ },
+ {
+  "done": true,
+  "event": "Fall Open Qual. 1 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Fall_Split/2026/Qualifier_1/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "2",
+    "short": "GodL",
+    "won": false
+   },
+   {
+    "name": "Galorys",
+    "org": "",
+    "score": "3",
+    "short": "GC",
+    "won": true
+   }
+  ],
+  "time": 1785058200
+ },
+ {
+  "done": true,
+  "event": "Fall Open Qual. 1 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Fall_Split/2026/Qualifier_1/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "Elite Titans Esports",
+    "org": "elite-titans",
+    "score": "0",
+    "short": "ETS",
+    "won": false
+   }
+  ],
+  "time": 1785072000
+ },
+ {
+  "done": true,
+  "event": "Fall Open Qual. 1 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Fall_Split/2026/Qualifier_1/India#Results",
+  "format": "Bo7",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Galorys",
+    "org": "",
+    "score": "2",
+    "short": "GC",
+    "won": false
+   },
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "4",
+    "short": "GodL",
+    "won": true
+   }
+  ],
+  "time": 1785074400
+ },
+ {
+  "done": true,
+  "event": "CDM 2026 Summer Stage 2",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Summer/Stage_2#Day_9",
+  "format": "Day 9 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "OUG",
+    "org": "",
+    "score": "3",
+    "short": "OUG",
+    "won": true
+   },
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "1",
+    "short": "GodL",
+    "won": false
+   }
+  ],
+  "time": 1785402000
+ },
+ {
+  "done": true,
+  "event": "CDM 2026 Summer Bracket Decider",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Summer/Bracket_Decider#Stage_2_Bracket_Decider",
+  "format": "Stage 2 Bracket Decider - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "Rival Esports",
+    "org": "",
+    "score": "1",
+    "short": "RVL",
+    "won": false
+   }
+  ],
+  "time": 1785583800
+ },
+ {
+  "done": true,
+  "event": "CDM 2026 Summer Bracket Decider",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Summer/Bracket_Decider#Stage_2_Bracket_Decider",
+  "format": "Stage 2 Bracket Decider - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Elevate",
+    "org": "",
+    "score": "0",
+    "short": "ELV",
+    "won": false
+   },
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   }
+  ],
+  "time": 1785658080
+ },
+ {
+  "done": true,
+  "event": "CDM 2026 Summer Playoffs",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Summer/Playoffs#Results",
+  "format": "Bo7",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Wolves",
+    "org": "",
+    "score": "4",
+    "short": "WOL",
+    "won": true
+   },
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "0",
+    "short": "GodL",
+    "won": false
+   }
+  ],
+  "time": 1786014180
+ },
+ {
+  "done": true,
+  "event": "Fall Open Qual. 2 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Fall_Split/2026/Qualifier_2/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "Frame One eSports",
+    "org": "",
+    "score": "0",
+    "short": "F1",
+    "won": false
+   }
+  ],
+  "time": 1786109400
+ },
+ {
+  "done": true,
+  "event": "CDM 2026 Summer Playoffs",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Summer/Playoffs#Results",
+  "format": "Bo7",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "2",
+    "short": "GodL",
+    "won": false
+   },
+   {
+    "name": "Qing Jiu Club",
+    "org": "",
+    "score": "4",
+    "short": "Q9",
+    "won": true
+   }
+  ],
+  "time": 1786189500
+ },
+ {
+  "done": true,
+  "event": "Fall Open Qual. 2 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Fall_Split/2026/Qualifier_2/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "Team XO",
+    "org": "",
+    "score": "0",
+    "short": "XO",
+    "won": false
+   }
+  ],
+  "time": 1786195800
+ },
+ {
+  "done": true,
+  "event": "Fall Open Qual. 2 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Fall_Split/2026/Qualifier_2/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "Incite",
+    "org": "",
+    "score": "0",
+    "short": "Incite",
+    "won": false
+   }
+  ],
+  "time": 1786203600
+ },
+ {
+  "done": true,
+  "event": "Fall Open Qual. 2 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Fall_Split/2026/Qualifier_2/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "Galorys",
+    "org": "",
+    "score": "1",
+    "short": "GC",
+    "won": false
+   }
+  ],
+  "time": 1786282200
+ },
+ {
+  "done": true,
+  "event": "Fall Open Qual. 2 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Fall_Split/2026/Qualifier_2/India#Results",
+  "format": "Bo7",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "4",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "Galorys",
+    "org": "",
+    "score": "2",
+    "short": "GC",
+    "won": false
+   }
+  ],
+  "time": 1786298400
+ },
+ {
+  "done": true,
+  "event": "Fall Open Qual. 3 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Fall_Split/2026/Qualifier_3/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "Mystic Legion",
+    "org": "",
+    "score": "0",
+    "short": "MAT",
+    "won": false
+   }
+  ],
+  "time": 1787324400
+ },
+ {
+  "done": true,
+  "event": "Fall Open Qual. 3 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Fall_Split/2026/Qualifier_3/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "Zero Two",
+    "org": "",
+    "score": "0",
+    "short": "Zero Two",
+    "won": false
+   }
+  ],
+  "time": 1787405400
+ },
+ {
+  "done": true,
+  "event": "Fall Open Qual. 3 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Fall_Split/2026/Qualifier_3/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "Incite",
+    "org": "",
+    "score": "0",
+    "short": "Incite",
+    "won": false
+   }
+  ],
+  "time": 1787410200
+ },
+ {
+  "done": true,
+  "event": "Fall Open Qual. 3 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Fall_Split/2026/Qualifier_3/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "Galorys",
+    "org": "",
+    "score": "1",
+    "short": "GC",
+    "won": false
+   }
+  ],
+  "time": 1787477400
+ },
+ {
+  "done": true,
+  "event": "Fall Open Qual. 3 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Fall_Split/2026/Qualifier_3/India#Results",
+  "format": "Bo7",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "4",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "Galorys",
+    "org": "",
+    "score": "2",
+    "short": "GC",
+    "won": false
+   }
+  ],
+  "time": 1787493600
+ },
+ {
+  "done": true,
+  "event": "Regional Finals 26' IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM/Regional_Championship/2026/India#Group_A",
+  "format": "Group A - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "Mystic Legion",
+    "org": "",
+    "score": "0",
+    "short": "MAT",
+    "won": false
+   }
+  ],
+  "time": 1788528600
+ },
+ {
+  "done": true,
+  "event": "Regional Finals 26' IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM/Regional_Championship/2026/India#Group_A",
+  "format": "Group A - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "Team XO",
+    "org": "",
+    "score": "0",
+    "short": "XO",
+    "won": false
+   }
+  ],
+  "time": 1788535800
+ },
+ {
+  "done": true,
+  "event": "Regional Finals 26' IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM/Regional_Championship/2026/India#Playoffs",
+  "format": "Playoffs - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "Team Spectalar",
+    "org": "",
+    "score": "0",
+    "short": "Spectalar",
+    "won": false
+   }
+  ],
+  "time": 1788615000
+ },
+ {
+  "done": true,
+  "event": "Regional Finals 26' IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM/Regional_Championship/2026/India#Playoffs",
+  "format": "Playoffs - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "Elite Titans Esports",
+    "org": "elite-titans",
+    "score": "0",
+    "short": "ETS",
+    "won": false
+   }
+  ],
+  "time": 1788623400
+ },
+ {
+  "done": true,
+  "event": "Regional Finals 26' IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM/Regional_Championship/2026/India#Playoffs",
+  "format": "Playoffs - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "1",
+    "short": "GodL",
+    "won": false
+   },
+   {
+    "name": "Galorys",
+    "org": "",
+    "score": "3",
+    "short": "GC",
+    "won": true
+   }
+  ],
+  "time": 1788687000
+ },
+ {
+  "done": true,
+  "event": "Regional Finals 26' IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM/Regional_Championship/2026/India#Playoffs",
+  "format": "Playoffs - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "Sicarios Reborn",
+    "org": "",
+    "score": "0",
+    "short": "SIC",
+    "won": false
+   }
+  ],
+  "time": 1788693300
+ },
+ {
+  "done": true,
+  "event": "Regional Finals 26' IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM/Regional_Championship/2026/India#Playoffs",
+  "format": "Playoffs - Bo7",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Galorys",
+    "org": "",
+    "score": "4",
+    "short": "GC",
+    "won": true
+   },
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "0",
+    "short": "GodL",
+    "won": false
+   }
+  ],
+  "time": 1788697800
+ },
+ {
+  "done": true,
+  "event": "MLMS Season 2 - Group Stage",
+  "event_url": "https://liquipedia.net/mobilelegends/ML_Masters_Series/Season_2/Group_Stage#Group_B",
+  "format": "Group B - Bo3",
+  "game": "mlbb",
+  "teams": [
+   {
+    "name": "Orangutan",
+    "org": "orangutan",
+    "score": "2",
+    "short": "OG",
+    "won": true
+   },
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "1",
+    "short": "RNTX",
+    "won": false
+   }
+  ],
+  "time": 1795782600
+ },
+ {
+  "done": true,
+  "event": "MLMS Season 2 - Group Stage",
+  "event_url": "https://liquipedia.net/mobilelegends/ML_Masters_Series/Season_2/Group_Stage#Group_B",
+  "format": "Group B - Bo3",
+  "game": "mlbb",
+  "teams": [
+   {
+    "name": "Orangutan",
+    "org": "orangutan",
+    "score": "1",
+    "short": "OG",
+    "won": false
+   },
+   {
+    "name": "GodLike Esports",
+    "org": "godlike",
+    "score": "2",
+    "short": "GODL",
+    "won": true
+   }
+  ],
+  "time": 1795944600
+ },
+ {
+  "done": true,
+  "event": "MLMS Season 2 - Group Stage",
+  "event_url": "https://liquipedia.net/mobilelegends/ML_Masters_Series/Season_2/Group_Stage#Group_B",
+  "format": "Group B - Bo3",
+  "game": "mlbb",
+  "teams": [
+   {
+    "name": "Orangutan",
+    "org": "orangutan",
+    "score": "2",
+    "short": "OG",
+    "won": true
+   },
+   {
+    "name": "Crux Requiem",
+    "org": "",
+    "score": "0",
+    "short": "CRQ",
+    "won": false
+   }
+  ],
+  "time": 1796036400
+ },
+ {
+  "done": true,
+  "event": "CODM WC 26 Group Stage",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_World_Championship/2026/Group_Stage#Group_A",
+  "format": "Group A - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Diavolos",
+    "org": "",
+    "score": "0",
+    "short": "DvS",
+    "won": false
+   },
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   }
+  ],
+  "time": 1796400000
+ },
+ {
+  "done": true,
+  "event": "CODM WC 26 Group Stage",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_World_Championship/2026/Group_Stage#Group_A",
+  "format": "Group A - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "One Coin",
+    "org": "",
+    "score": "3",
+    "short": "OC",
+    "won": true
+   },
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "0",
+    "short": "GodL",
+    "won": false
+   }
+  ],
+  "time": 1796420400
+ },
+ {
+  "done": true,
+  "event": "CODM WC 26 Group Stage",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_World_Championship/2026/Group_Stage#Group_A",
+  "format": "Group A - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "Diavolos",
+    "org": "",
+    "score": "0",
+    "short": "DvS",
+    "won": false
+   }
+  ],
+  "time": 1796436600
+ },
+ {
+  "done": true,
+  "event": "CODM WC 26 Playoffs",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_World_Championship/2026/Playoffs#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Wolves",
+    "org": "",
+    "score": "3",
+    "short": "WOL",
+    "won": true
+   },
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "1",
+    "short": "GodL",
+    "won": false
+   }
+  ],
+  "time": 1796495400
+ },
+ {
+  "done": true,
+  "event": "CODM WC 26 Playoffs",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_World_Championship/2026/Playoffs#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Al-Ula Club",
+    "org": "",
+    "score": "3",
+    "short": "Al-Ula",
+    "won": true
+   },
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "1",
+    "short": "GodL",
+    "won": false
+   }
+  ],
+  "time": 1796502780
+ },
+ {
+  "done": false,
+  "event": "MLMS Season 2 - Last Chance Qualifier",
+  "event_url": "https://liquipedia.net/mobilelegends/ML_Masters_Series/Season_2/Last_Chance_Qualifier#Last_Chance_Matches",
+  "format": "Last Chance Matches - Bo5",
+  "game": "mlbb",
+  "teams": [
+   {
+    "name": "Mahi Clutchers",
+    "org": "",
+    "score": "",
+    "short": "MAHI",
+    "won": false
+   },
+   {
+    "name": "Orangutan",
+    "org": "orangutan",
+    "score": "",
+    "short": "OG",
+    "won": false
+   }
+  ],
+  "time": 1796902200
+ }
+]

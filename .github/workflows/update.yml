@@ -1,0 +1,45 @@
+name: Update
+
+# Liquipedia asks for one request every 2s and one page render every 30s,
+# so a full run takes about 15 minutes; every 3 hours is plenty
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.14"
+      - name: Install Pillow
+        run: pip install pillow==13.0.0
+      - name: Check the parsers
+        run: python -m unittest discover -s tests
+      - name: Read Liquipedia
+        run: python pipeline/update.py
+      - name: Commit if anything changed
+        run: |
+          if git diff --quiet; then
+            echo "nothing new"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data
+          git commit -m "Data update"
+          git pull --rebase
+          git push

@@ -1,0 +1,49 @@
+# IGC HQ
+
+Indian esports in one place: matches, transfers, events and orgs across every title India plays.
+
+Live at **https://igc-hq.pages.dev**
+
+## Titles
+
+BGMI, Valorant, CODM, Free Fire, Pokémon Unite, CS2, Brawl Stars, Dota 2, Mobile Legends, Rocket League, Apex Legends, EA FC and fighting games. Each one maps to a Liquipedia wiki in `pipeline/titles.py`, so adding a title is one line.
+
+## Where the data comes from
+
+Everything is read from [Liquipedia](https://liquipedia.net) through its public MediaWiki API, under the [API terms of use](https://liquipedia.net/api-terms-of-use):
+
+- one request every 2 seconds, one page render every 30 seconds
+- a named User-Agent and gzip on every call
+- no scraping of rendered pages
+
+Liquipedia content is licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), so the data files in `site/data` carry the same licence and credit Liquipedia.
+
+## How each part is built
+
+**Orgs.** Every wiki has a `Category:Indian Teams` list. Each team page's infobox gives the name, start year, disbanded date and socials. Teams with the same name across wikis are merged into one org (GodLike Esports on BGMI, Valorant, CODM and so on). The name is cut down to its core ("GodLike Esports" → `godlike`) and `pipeline/aliases.json` joins brands that go by different names (Team SouL → S8UL). `pipeline/short.json` holds the tags people use, like TAG for Team Aryan.
+
+**Rosters.** Liquipedia fills its rosters at render time, so they can't be read from page text. Instead the pipeline reads every transfer row of this year and last year (one call per wiki). A player's latest move decides where they are now, and each team's roster is everyone whose last move went there.
+
+**Teams without a page.** Many Indian BGMI and Free Fire teams (RNTX, Epigrotive Gaming, Quantum Sparks) have no Liquipedia page, so they aren't in the category. A team with no page counts as Indian when its current roster has at least two Indian-flagged players and no flagged player from anywhere else.
+
+**Transfers.** Moves from the last two months where either team is an Indian org or any player carries the Indian flag.
+
+**Matches.** Liquipedia's match ticker module is expanded with a condition listing the org's teams as opponents, every tier from 1 to 5, once for upcoming and once for recent games. This is two renders per head-to-head title. Battle royale titles (BGMI, Free Fire, Apex) don't have head-to-head matches, so they show through events.
+
+**Events.** Each wiki's `Liquipedia:Tournaments` list, with country, tier and USD prize pool read from each tournament's infobox. An event counts as Indian when it's hosted in India or has India in its name.
+
+## Running it
+
+```
+python pipeline/update.py              # everything, about 15 minutes
+python pipeline/update.py --quick      # skip matches (no 30s renders)
+python pipeline/update.py bgmi valorant  # only these titles, the rest is kept
+python pipeline/pages.py               # rebuild the html pages
+python -m unittest discover -s tests
+```
+
+The `Update` workflow runs every 3 hours and commits `site/data` only when something changed. Cloudflare Pages serves the `site` folder as is, with no build step.
+
+## Not affiliated
+
+An independent, non-commercial fan project. Not associated with any team, publisher or Liquipedia.

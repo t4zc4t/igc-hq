@@ -1,0 +1,2690 @@
+[
+ {
+  "date": "2026-12-04",
+  "from": "Quantum Sparks",
+  "from_org": "",
+  "from_role": "Analyst",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Ash"
+   }
+  ],
+  "source": "",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-12-04",
+  "from": "Quantum Sparks",
+  "from_org": "",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Sc0utOP"
+   },
+   {
+    "flag": "in",
+    "name": "Yashu"
+   },
+   {
+    "flag": "in",
+    "name": "Archit"
+   },
+   {
+    "flag": "in",
+    "name": "Arjun"
+   },
+   {
+    "flag": "in",
+    "name": "Daksh"
+   }
+  ],
+  "source": "",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-12-03",
+  "from": "Epigrotive Gaming",
+  "from_org": "epigrotive",
+  "from_role": "coach",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Proxy"
+   }
+  ],
+  "source": "https://www.instagram.com/epigrotivegaming/p/Dgek9czpG_R/",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-30",
+  "from": "Saigon Phantom",
+  "from_org": "",
+  "from_role": "inactive",
+  "game": "mlbb",
+  "players": [
+   {
+    "flag": "",
+    "name": "Theo"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DgVZiaLy3-_/",
+  "to": "S8UL Esports",
+  "to_org": "s8ul",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-29",
+  "from": "Assassins Army Esports",
+  "from_org": "assassins-army",
+  "from_role": "",
+  "game": "freefire",
+  "players": [
+   {
+    "flag": "in",
+    "name": "HEMU"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DgUn9HciSCK/",
+  "to": "Sintonia",
+  "to_org": "sintonia",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-29",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "freefire",
+  "players": [
+   {
+    "flag": "in",
+    "name": "RONITH"
+   },
+   {
+    "flag": "in",
+    "name": "TARUN19"
+   },
+   {
+    "flag": "in",
+    "name": "JASS"
+   },
+   {
+    "flag": "in",
+    "name": "ADDY11"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DgUn9HciSCK/",
+  "to": "Sintonia",
+  "to_org": "sintonia",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-29",
+  "from": "Black Flag Army",
+  "from_org": "",
+  "from_role": "",
+  "game": "freefire",
+  "players": [
+   {
+    "flag": "in",
+    "name": "ASKELAD"
+   },
+   {
+    "flag": "in",
+    "name": "RYNOX14"
+   },
+   {
+    "flag": "in",
+    "name": "RODGER26"
+   },
+   {
+    "flag": "in",
+    "name": "SAM17"
+   },
+   {
+    "flag": "in",
+    "name": "EGG"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DgU9-51hrMW/",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-26",
+  "from": "Revenant Xspark",
+  "from_org": "revenant-xspark",
+  "from_role": "inactive",
+  "game": "mlbb",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Mirio"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DgNTuFxhKQq",
+  "to": "Shadow Esports (Indian team)",
+  "to_org": "shadow-indian",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-26",
+  "from": "Zutsu Esports",
+  "from_org": "",
+  "from_role": "",
+  "game": "mlbb",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Darkk"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DgMkzgpvX7q/",
+  "to": "Mahi Clutchers",
+  "to_org": "mahi-clutchers",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-26",
+  "from": "Meta Ninza",
+  "from_org": "meta-ninza",
+  "from_role": "",
+  "game": "mlbb",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Julius"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DgMkzgpvX7q/",
+  "to": "Mahi Clutchers",
+  "to_org": "mahi-clutchers",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-26",
+  "from": "Victores Sumus",
+  "from_org": "victores-sumus",
+  "from_role": "",
+  "game": "mlbb",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Viole"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DgMkzgpvX7q/",
+  "to": "Mahi Clutchers",
+  "to_org": "mahi-clutchers",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-26",
+  "from": "Higgboson Esports",
+  "from_org": "",
+  "from_role": "",
+  "game": "mlbb",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Madara"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DgMkzgpvX7q/",
+  "to": "Mahi Clutchers",
+  "to_org": "mahi-clutchers",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-26",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "mlbb",
+  "players": [
+   {
+    "flag": "in",
+    "name": "San Sin"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DgMkzgpvX7q/",
+  "to": "Mahi Clutchers",
+  "to_org": "mahi-clutchers",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-25",
+  "from": "GS Team",
+  "from_org": "",
+  "from_role": "",
+  "game": "mlbb",
+  "players": [
+   {
+    "flag": "",
+    "name": "HEADS"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DgKqbj1gDQE/",
+  "to": "GodLike Esports",
+  "to_org": "godlike",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-25",
+  "from": "Crux Requiem",
+  "from_org": "",
+  "from_role": "",
+  "game": "mlbb",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Lawm"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DgKqbj1gDQE/",
+  "to": "GodLike Esports",
+  "to_org": "godlike",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-25",
+  "from": "Xprojekt Esports",
+  "from_org": "",
+  "from_role": "",
+  "game": "mlbb",
+  "players": [
+   {
+    "flag": "",
+    "name": "BugnaYT"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DgKqbj1gDQE/",
+  "to": "GodLike Esports",
+  "to_org": "godlike",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-25",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "mlbb",
+  "players": [
+   {
+    "flag": "",
+    "name": "Giee"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DgKqbj1gDQE/",
+  "to": "GodLike Esports",
+  "to_org": "godlike",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-23",
+  "from": "Revenant Xspark",
+  "from_org": "revenant-xspark",
+  "from_role": "",
+  "game": "mlbb",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Kakarot"
+   },
+   {
+    "flag": "",
+    "name": "VVitch"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DgFVGgmTmJO/",
+  "to": "Team Apex Gaming",
+  "to_org": "apex",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-23",
+  "from": "Martial Mayhem",
+  "from_org": "",
+  "from_role": "",
+  "game": "mlbb",
+  "players": [
+   {
+    "flag": "ph",
+    "name": "Nikulet"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DgFVGgmTmJO/",
+  "to": "Team Apex Gaming",
+  "to_org": "apex",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-23",
+  "from": "True Rippers Esports",
+  "from_org": "true-rippers",
+  "from_role": "",
+  "game": "mlbb",
+  "players": [
+   {
+    "flag": "",
+    "name": "Coach Zen"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DgFVGgmTmJO/",
+  "to": "Team Apex Gaming",
+  "to_org": "apex",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-23",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "mlbb",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Default"
+   },
+   {
+    "flag": "",
+    "name": "CADENZA"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DgFVGgmTmJO/",
+  "to": "Team Apex Gaming",
+  "to_org": "apex",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-23",
+  "from": "Autobotz Esports",
+  "from_org": "autobotz",
+  "from_role": "",
+  "game": "mlbb",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Raren"
+   },
+   {
+    "flag": "in",
+    "name": "ReMx"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DgEhpqdvlrB/",
+  "to": "Shadow Esports (Indian team)",
+  "to_org": "shadow-indian",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-23",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "mlbb",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Pokkitayeng"
+   },
+   {
+    "flag": "in",
+    "name": "Laldena"
+   },
+   {
+    "flag": "in",
+    "name": "Skyzen"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DgEhpqdvlrB/",
+  "to": "Shadow Esports (Indian team)",
+  "to_org": "shadow-indian",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-23",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "freefire",
+  "players": [
+   {
+    "flag": "in",
+    "name": "ARSH"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DgElXFHRTk_/",
+  "to": "NG Pros",
+  "to_org": "ng-pros",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-22",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "valorant",
+  "players": [
+   {
+    "flag": "",
+    "name": "RvK"
+   },
+   {
+    "flag": "",
+    "name": "sayoo"
+   },
+   {
+    "flag": "",
+    "name": "azys"
+   },
+   {
+    "flag": "in",
+    "name": "samar"
+   }
+  ],
+  "source": "https://x.com/GodLike_in/status/2124507661068841197",
+  "to": "GodLike Esports",
+  "to_org": "godlike",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-22",
+  "from": "The Rad Syndicate",
+  "from_org": "the-rad-syndicate",
+  "from_role": "",
+  "game": "valorant",
+  "players": [
+   {
+    "flag": "",
+    "name": "Paradox"
+   }
+  ],
+  "source": "https://x.com/GodLike_in/status/2124507661068841197",
+  "to": "GodLike Esports",
+  "to_org": "godlike",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-22",
+  "from": "Asterisk",
+  "from_org": "asterisk",
+  "from_role": "",
+  "game": "valorant",
+  "players": [
+   {
+    "flag": "",
+    "name": "karamil"
+   }
+  ],
+  "source": "https://x.com/GodLike_in/status/2124507661068841197",
+  "to": "GodLike Esports",
+  "to_org": "godlike",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-22",
+  "from": "",
+  "from_org": "",
+  "from_role": "Retired",
+  "game": "valorant",
+  "players": [
+   {
+    "flag": "",
+    "name": "antidote"
+   }
+  ],
+  "source": "https://x.com/GodLike_in/status/2124507661068841197",
+  "to": "GodLike Esports",
+  "to_org": "godlike",
+  "to_role": "Coach"
+ },
+ {
+  "date": "2026-11-22",
+  "from": "Autobotz Esports",
+  "from_org": "autobotz",
+  "from_role": "",
+  "game": "mlbb",
+  "players": [
+   {
+    "flag": "",
+    "name": "Hybrid"
+   }
+  ],
+  "source": "https://www.instagram.com/mlbbnepalofficial/p/DgAt4AJD965/",
+  "to": "Team Aura",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-22",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "freefire",
+  "players": [
+   {
+    "flag": "in",
+    "name": "YOGI"
+   },
+   {
+    "flag": "in",
+    "name": "MARCO"
+   },
+   {
+    "flag": "in",
+    "name": "NANCY"
+   },
+   {
+    "flag": "in",
+    "name": "KRISHH"
+   },
+   {
+    "flag": "in",
+    "name": "SR"
+   }
+  ],
+  "source": "https://www.instagram.com/divinegaming.in/p/DgC17k6qwxg",
+  "to": "divine gaming",
+  "to_org": "divine",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-21",
+  "from": "ONIC Prime",
+  "from_org": "",
+  "from_role": "Inactive",
+  "game": "mlbb",
+  "players": [
+   {
+    "flag": "id",
+    "name": "Bouy"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DgAbkVrNTXy/",
+  "to": "S8UL Esports",
+  "to_org": "s8ul",
+  "to_role": "Loan"
+ },
+ {
+  "date": "2026-11-21",
+  "from": "S8UL Esports",
+  "from_org": "s8ul",
+  "from_role": "",
+  "game": "mlbb",
+  "players": [
+   {
+    "flag": "in",
+    "name": "ANTI"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DgAJdyOR2jr/",
+  "to": "Orangutan",
+  "to_org": "orangutan",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-21",
+  "from": "GodLike Esports",
+  "from_org": "godlike",
+  "from_role": "",
+  "game": "mlbb",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Vann"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DgAJdyOR2jr/",
+  "to": "Orangutan",
+  "to_org": "orangutan",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-21",
+  "from": "Crux Requiem",
+  "from_org": "",
+  "from_role": "",
+  "game": "mlbb",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Faeden"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DgAJdyOR2jr/",
+  "to": "Orangutan",
+  "to_org": "orangutan",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-21",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "mlbb",
+  "players": [
+   {
+    "flag": "",
+    "name": "Kusey"
+   },
+   {
+    "flag": "",
+    "name": "Pancake"
+   },
+   {
+    "flag": "ph",
+    "name": "Coach Hans"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DgAJdyOR2jr/",
+  "to": "Orangutan",
+  "to_org": "orangutan",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-21",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "freefire",
+  "players": [
+   {
+    "flag": "in",
+    "name": "SHANKY"
+   },
+   {
+    "flag": "in",
+    "name": "SALLU09"
+   },
+   {
+    "flag": "in",
+    "name": "HACKER"
+   },
+   {
+    "flag": "in",
+    "name": "MOKHRIA"
+   }
+  ],
+  "source": "https://www.instagram.com/rackers.gg/p/DgAV-fcMH8j/",
+  "to": "rackers esports",
+  "to_org": "rackers",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-20",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "valorant",
+  "players": [
+   {
+    "flag": "bg",
+    "name": "tonza"
+   },
+   {
+    "flag": "in",
+    "name": "sacred"
+   },
+   {
+    "flag": "kr",
+    "name": "Kess"
+   }
+  ],
+  "source": "https://x.com/FlyQuest/status/2123884163325460738",
+  "to": "flyquest",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-20",
+  "from": "Twisted Minds PH",
+  "from_org": "",
+  "from_role": "",
+  "game": "mlbb",
+  "players": [
+   {
+    "flag": "",
+    "name": "Bennyqt"
+   }
+  ],
+  "source": "https://www.instagram.com/p/Df9l9J_AZDE/",
+  "to": "S8UL Esports",
+  "to_org": "s8ul",
+  "to_role": "Loan"
+ },
+ {
+  "date": "2026-11-19",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "valorant",
+  "players": [
+   {
+    "flag": "",
+    "name": "Calamity"
+   },
+   {
+    "flag": "",
+    "name": "dynamic"
+   },
+   {
+    "flag": "in",
+    "name": "yearn"
+   },
+   {
+    "flag": "vn",
+    "name": "ExpMoe"
+   },
+   {
+    "flag": "",
+    "name": "vanitas"
+   }
+  ],
+  "source": "https://x.com/QorGaming/status/2123506848800395560",
+  "to": "QoR",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-19",
+  "from": "S8UL Esports",
+  "from_org": "s8ul",
+  "from_role": "",
+  "game": "fc",
+  "players": [
+   {
+    "flag": "",
+    "name": "Krusher"
+   },
+   {
+    "flag": "",
+    "name": "Fouma"
+   }
+  ],
+  "source": "",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-16",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "valorant",
+  "players": [
+   {
+    "flag": "india",
+    "name": "Dp"
+   },
+   {
+    "flag": "",
+    "name": "Rinsat"
+   }
+  ],
+  "source": "",
+  "to": "Kryon Esports",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-16",
+  "from": "Asterisk",
+  "from_org": "asterisk",
+  "from_role": "",
+  "game": "valorant",
+  "players": [
+   {
+    "flag": "",
+    "name": "Kohliii"
+   },
+   {
+    "flag": "",
+    "name": "r1seN"
+   },
+   {
+    "flag": "",
+    "name": "trinxty"
+   }
+  ],
+  "source": "",
+  "to": "Kryon Esports",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-12",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "valorant",
+  "players": [
+   {
+    "flag": "",
+    "name": "Lightningfast"
+   },
+   {
+    "flag": "",
+    "name": "DcRulz"
+   },
+   {
+    "flag": "",
+    "name": "hellff"
+   }
+  ],
+  "source": "https://x.com/RevenantGGWP/status/2120881674796089377",
+  "to": "Revenant XSpark",
+  "to_org": "revenant-xspark",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-12",
+  "from": "Revenant XSpark",
+  "from_org": "revenant-xspark",
+  "from_role": "",
+  "game": "valorant",
+  "players": [
+   {
+    "flag": "",
+    "name": "Techno"
+   },
+   {
+    "flag": "",
+    "name": "Rinsat"
+   }
+  ],
+  "source": "https://x.com/RevenantGGWP/status/2120881674796089377",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-12",
+  "from": "Revenant XSpark",
+  "from_org": "revenant-xspark",
+  "from_role": "",
+  "game": "valorant",
+  "players": [
+   {
+    "flag": "",
+    "name": "Madelyn"
+   }
+  ],
+  "source": "https://x.com/MadelynVLRT/status/2120770586599477374",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-12",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "freefire",
+  "players": [
+   {
+    "flag": "in",
+    "name": "AARUSH"
+   },
+   {
+    "flag": "in",
+    "name": "DRACO"
+   }
+  ],
+  "source": "https://www.instagram.com/totalgamingesports/p/DfpGvLJIjk7",
+  "to": "total gaming esports",
+  "to_org": "total",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-10",
+  "from": "Revenant XSpark",
+  "from_org": "revenant-xspark",
+  "from_role": "",
+  "game": "valorant",
+  "players": [
+   {
+    "flag": "",
+    "name": "k1ngkappa"
+   }
+  ],
+  "source": "Predator_League/2027/Indonesia",
+  "to": "Hertz Esport",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-07",
+  "from": "Total Gaming Esports",
+  "from_org": "total",
+  "from_role": "Inactive",
+  "game": "freefire",
+  "players": [
+   {
+    "flag": "in",
+    "name": "DELETE"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DfZRsZ4vjRk/",
+  "to": "Total Gaming Esports",
+  "to_org": "total",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-06",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "freefire",
+  "players": [
+   {
+    "flag": "in",
+    "name": "AZTEC"
+   },
+   {
+    "flag": "in",
+    "name": "WOTA"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DfZkwAqOKpi/",
+  "to": "Revenant XSpark",
+  "to_org": "revenant-xspark",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-04",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Hector"
+   },
+   {
+    "flag": "in",
+    "name": "Rony"
+   },
+   {
+    "flag": "in",
+    "name": "Termi"
+   },
+   {
+    "flag": "in",
+    "name": "SnowJOD"
+   },
+   {
+    "flag": "in",
+    "name": "KRSHNAJOD"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DfUJBoLT9hp/",
+  "to": "Thunder Hawks",
+  "to_org": "thunder-hawks",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-04",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "ViPER"
+   },
+   {
+    "flag": "in",
+    "name": "Beast"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DfUYU3JNRQH/",
+  "to": "K9 Esports (Indian team)",
+  "to_org": "k9",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-03",
+  "from": "godl",
+  "from_org": "godl",
+  "from_role": "Substitute",
+  "game": "codm",
+  "players": [
+   {
+    "flag": "",
+    "name": "Prevail"
+   }
+  ],
+  "source": "",
+  "to": "godl",
+  "to_org": "godl",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-03",
+  "from": "godl",
+  "from_org": "godl",
+  "from_role": "",
+  "game": "codm",
+  "players": [
+   {
+    "flag": "",
+    "name": "Flirt"
+   }
+  ],
+  "source": "https://x.com/flirtt1/status/2117655244926795989",
+  "to": "godl",
+  "to_org": "godl",
+  "to_role": "Inactive"
+ },
+ {
+  "date": "2026-11-03",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "JDGamingYT"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DfR8XSBz6DA/",
+  "to": "team outrage",
+  "to_org": "outrage",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-03",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Superb"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DfRYIVLNM9X/",
+  "to": "wyld fangs",
+  "to_org": "wyld-fangs",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-03",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Aadi"
+   },
+   {
+    "flag": "in",
+    "name": "KnowMe"
+   },
+   {
+    "flag": "in",
+    "name": "Shayaan"
+   },
+   {
+    "flag": "in",
+    "name": "RageGod"
+   },
+   {
+    "flag": "in",
+    "name": "PRATiK"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DfRrE7iSuZq/",
+  "to": "vasista esports",
+  "to_org": "vasista",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-03",
+  "from": "K9 Esports (Indian team)",
+  "from_org": "k9",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "SnowJOD"
+   },
+   {
+    "flag": "in",
+    "name": "Smoker46"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DfRU0HhRpg_/",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-03",
+  "from": "hypercatz",
+  "from_org": "",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Spiriit"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DfRRjxIphwO/",
+  "to": "epigrotive gaming",
+  "to_org": "epigrotive",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-03",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Levi"
+   },
+   {
+    "flag": "in",
+    "name": "Roman"
+   },
+   {
+    "flag": "in",
+    "name": "ProBGMI"
+   },
+   {
+    "flag": "in",
+    "name": "Fierce"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DfRRjxIphwO/",
+  "to": "epigrotive gaming",
+  "to_org": "epigrotive",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-03",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "VeNoM"
+   },
+   {
+    "flag": "in",
+    "name": "Owais"
+   },
+   {
+    "flag": "in",
+    "name": "ScaryJod"
+   },
+   {
+    "flag": "in",
+    "name": "Mafia36"
+   },
+   {
+    "flag": "in",
+    "name": "Paritosh"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DfRPY48ywgO/",
+  "to": "nebula esports",
+  "to_org": "nebula",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-03",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Shadow7"
+   },
+   {
+    "flag": "in",
+    "name": "Phoenix"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DfROEAgumhQ/",
+  "to": "rntx",
+  "to_org": "rntx",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-03",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Proxy"
+   }
+  ],
+  "source": "https://www.instagram.com/epigrotivegaming/p/DfTppuJJySn/",
+  "to": "Epigrotive Gaming",
+  "to_org": "epigrotive",
+  "to_role": "coach"
+ },
+ {
+  "date": "2026-11-02",
+  "from": "zero ark official",
+  "from_org": "",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Morty"
+   },
+   {
+    "flag": "in",
+    "name": "PainIsLive"
+   },
+   {
+    "flag": "in",
+    "name": "JatinOG"
+   },
+   {
+    "flag": "in",
+    "name": "ChandanOP"
+   },
+   {
+    "flag": "in",
+    "name": "SarwarOG"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DfOwxj3xjke/",
+  "to": "raven esports (indian team)",
+  "to_org": "raven-indian",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-02",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Truce"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DfL79zYpj6g/",
+  "to": "Genesis Esports (indian Team)",
+  "to_org": "genesis",
+  "to_role": "coach"
+ },
+ {
+  "date": "2026-11-02",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Proton"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DfPxPdshwzm/",
+  "to": "Team Tamilas",
+  "to_org": "tamilas",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-02",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "TrollOP"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DfP2RkShpu_/",
+  "to": "team tamilas",
+  "to_org": "tamilas",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-02",
+  "from": "team tamilas",
+  "from_org": "tamilas",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "MantyOP"
+   }
+  ],
+  "source": "https://www.instagram.com/stories/teamtamilas/4021646431889762155",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-02",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Arjun"
+   }
+  ],
+  "source": "https://www.instagram.com/stories/daksh_24_/4021556184846447190",
+  "to": "quantum sparks",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-02",
+  "from": "quantum sparks",
+  "from_org": "",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "MasTer"
+   }
+  ],
+  "source": "https://www.instagram.com/stories/daksh_24_/4021556184846447190",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-02",
+  "from": "santa esports",
+  "from_org": "santa",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "FoxOP"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DfPR3tkOxlO/",
+  "to": "raspator esports",
+  "to_org": "raspator",
+  "to_role": "Loan"
+ },
+ {
+  "date": "2026-11-02",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Mac"
+   },
+   {
+    "flag": "in",
+    "name": "Monster"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DfPabneShx8/",
+  "to": "Lastade Esports",
+  "to_org": "lastade",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-02",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Kaalan"
+   },
+   {
+    "flag": "in",
+    "name": "SpyOp"
+   },
+   {
+    "flag": "in",
+    "name": "AFU"
+   },
+   {
+    "flag": "in",
+    "name": "Evil"
+   }
+  ],
+  "source": "",
+  "to": "Lastade Esports",
+  "to_org": "lastade",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-02",
+  "from": "S8UL Esports",
+  "from_org": "s8ul",
+  "from_role": "Content Creator",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Mazy"
+   }
+  ],
+  "source": "https://www.instagram.com/stories/_mazys/4021521388028518055",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-02",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Areeb"
+   },
+   {
+    "flag": "in",
+    "name": "Lobster"
+   },
+   {
+    "flag": "in",
+    "name": "Ralphie"
+   }
+  ],
+  "source": "",
+  "to": "blitz esports",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-02",
+  "from": "Epigrotive Gaming",
+  "from_org": "epigrotive",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Areeb"
+   },
+   {
+    "flag": "in",
+    "name": "Lobster"
+   },
+   {
+    "flag": "in",
+    "name": "EGGY"
+   },
+   {
+    "flag": "in",
+    "name": "Ralphie"
+   },
+   {
+    "flag": "in",
+    "name": "FanOP"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DfPGVckpcJi/",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-02",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "KING"
+   },
+   {
+    "flag": "in",
+    "name": "SahilOPAF"
+   },
+   {
+    "flag": "in",
+    "name": "Flawk"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DfPT4YJND3X/",
+  "to": "Blue Army",
+  "to_org": "blue-army",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-02",
+  "from": "Learn From Past (Indian team)",
+  "from_org": "",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Honey"
+   },
+   {
+    "flag": "in",
+    "name": "MAX"
+   },
+   {
+    "flag": "in",
+    "name": "Ryu"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DfPT4YJND3X/",
+  "to": "Blue Army",
+  "to_org": "blue-army",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-01",
+  "from": "Reckoning Esports",
+  "from_org": "reckoning",
+  "from_role": "Coach",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Proxy"
+   }
+  ],
+  "source": "",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-01",
+  "from": "Reckoning Esports",
+  "from_org": "reckoning",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Roman"
+   },
+   {
+    "flag": "in",
+    "name": "Levi"
+   },
+   {
+    "flag": "in",
+    "name": "Lovish"
+   },
+   {
+    "flag": "in",
+    "name": "SahilOPAF"
+   },
+   {
+    "flag": "in",
+    "name": "ProBGMI"
+   }
+  ],
+  "source": "https://ig.me/j/AbZBVsYGBGAYdg4X/",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-11-01",
+  "from": "Elite Nova Esports",
+  "from_org": "",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Owais"
+   },
+   {
+    "flag": "in",
+    "name": "Mafia36"
+   },
+   {
+    "flag": "in",
+    "name": "VeNoM"
+   },
+   {
+    "flag": "in",
+    "name": "ScaryJod"
+   },
+   {
+    "flag": "in",
+    "name": "Paritosh"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DfMp864zHrB/",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-10-31",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "EzOL"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DfKONjQTczl/",
+  "to": "Santa Esports",
+  "to_org": "santa",
+  "to_role": ""
+ },
+ {
+  "date": "2026-10-31",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "PokoWNL"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DfJt7rkT2Y_/",
+  "to": "Santa Esports",
+  "to_org": "santa",
+  "to_role": ""
+ },
+ {
+  "date": "2026-10-31",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "DragonOP"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DfJe8dtzzUK/",
+  "to": "Santa Esports",
+  "to_org": "santa",
+  "to_role": ""
+ },
+ {
+  "date": "2026-10-31",
+  "from": "Welt Esports",
+  "from_org": "welt",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "DragonOP"
+   },
+   {
+    "flag": "in",
+    "name": "PokoWNL"
+   }
+  ],
+  "source": "https://www.instagram.com/stories/welt_esports/4019825302704033399",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-10-31",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "YuvaOP"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DfJOBrlT7Zz/",
+  "to": "Santa Esports",
+  "to_org": "santa",
+  "to_role": ""
+ },
+ {
+  "date": "2026-10-30",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "freefire",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Nonstop Gaming"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DfG715WsscU/",
+  "to": "Godlike Esports",
+  "to_org": "godlike",
+  "to_role": "Content Creator"
+ },
+ {
+  "date": "2026-10-30",
+  "from": "TSG Pros",
+  "from_org": "tsg-pros",
+  "from_role": "",
+  "game": "freefire",
+  "players": [
+   {
+    "flag": "in",
+    "name": "ARJUNN"
+   },
+   {
+    "flag": "in",
+    "name": "BLOOD14"
+   },
+   {
+    "flag": "in",
+    "name": "SOMI"
+   },
+   {
+    "flag": "in",
+    "name": "STRUGGLE"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DfG715WsscU/",
+  "to": "GodLike Esports",
+  "to_org": "godlike",
+  "to_role": ""
+ },
+ {
+  "date": "2026-10-30",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "freefire",
+  "players": [
+   {
+    "flag": "in",
+    "name": "SHANKU"
+   },
+   {
+    "flag": "in",
+    "name": "SAHILZZ"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DfG-4Wxou5W/",
+  "to": "Desi Gamers Esports",
+  "to_org": "desi-gamers",
+  "to_role": ""
+ },
+ {
+  "date": "2026-10-30",
+  "from": "LR7 Esports",
+  "from_org": "lr7",
+  "from_role": "",
+  "game": "freefire",
+  "players": [
+   {
+    "flag": "in",
+    "name": "INSANE"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DfG-4Wxou5W/",
+  "to": "Desi Gamers Esports",
+  "to_org": "desi-gamers",
+  "to_role": ""
+ },
+ {
+  "date": "2026-10-30",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "FoxOP"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DfHvetvTYq9/",
+  "to": "Santa Esports",
+  "to_org": "santa",
+  "to_role": ""
+ },
+ {
+  "date": "2026-10-30",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "BeardBaba"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DfHnJgoT6Uv/",
+  "to": "Santa Esports",
+  "to_org": "santa",
+  "to_role": ""
+ },
+ {
+  "date": "2026-10-30",
+  "from": "Rising Esports",
+  "from_org": "",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "BeardBaba"
+   },
+   {
+    "flag": "in",
+    "name": "YuvaOP"
+   },
+   {
+    "flag": "in",
+    "name": "FoxOP"
+   },
+   {
+    "flag": "in",
+    "name": "FouL619"
+   },
+   {
+    "flag": "in",
+    "name": "EzOL"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DfHkUVfTADV/",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-10-29",
+  "from": "Blue Army",
+  "from_org": "blue-army",
+  "from_role": "Coach",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Kratos"
+   }
+  ],
+  "source": "https://www.instagram.com/reel/DfFU4Vstvln/",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-10-29",
+  "from": "Blue Army",
+  "from_org": "blue-army",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Omega"
+   },
+   {
+    "flag": "in",
+    "name": "Termi"
+   },
+   {
+    "flag": "in",
+    "name": "Shayaan"
+   },
+   {
+    "flag": "in",
+    "name": "Achuk"
+   },
+   {
+    "flag": "in",
+    "name": "Punkk"
+   }
+  ],
+  "source": "https://www.instagram.com/reel/DfFU4Vstvln/",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-10-27",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "KRATOS"
+   }
+  ],
+  "source": "https://www.instagram.com/p/De_0w-hJ8go/",
+  "to": "Genesis Esports (indian Team)",
+  "to_org": "genesis",
+  "to_role": ""
+ },
+ {
+  "date": "2026-10-26",
+  "from": "Genesis Esports (indian Team)",
+  "from_org": "genesis",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "ViPER"
+   }
+  ],
+  "source": "https://www.instagram.com/reel/De9kk0AJFFc/",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-10-25",
+  "from": "Nebula Esports",
+  "from_org": "nebula",
+  "from_role": "Analyst",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Truce"
+   }
+  ],
+  "source": "https://www.instagram.com/reel/De6f4UAS7K2/",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-10-25",
+  "from": "Nebula Esports",
+  "from_org": "nebula",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Aadi"
+   },
+   {
+    "flag": "in",
+    "name": "KRATOS"
+   },
+   {
+    "flag": "in",
+    "name": "Knowme"
+   },
+   {
+    "flag": "in",
+    "name": "Phoenix"
+   },
+   {
+    "flag": "in",
+    "name": "Arjun"
+   }
+  ],
+  "source": "https://www.instagram.com/reel/De6f4UAS7K2/",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-10-24",
+  "from": "Revenant XSpark",
+  "from_org": "revenant-xspark",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Proton"
+   },
+   {
+    "flag": "in",
+    "name": "Sukuna"
+   }
+  ],
+  "source": "https://www.instagram.com/p/De4IK3FSSZz/",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-10-22",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "freefire",
+  "players": [
+   {
+    "flag": "br",
+    "name": "Frois"
+   }
+  ],
+  "source": "https://x.com/Team_ApexGaming/status/2113222214711738523?s=20",
+  "to": "Team Apex Gaming",
+  "to_org": "apex",
+  "to_role": "Coach"
+ },
+ {
+  "date": "2026-10-22",
+  "from": "Los Hermanos Esports",
+  "from_org": "los-hermanos",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "RyzenBOTX"
+   }
+  ],
+  "source": "https://www.instagram.com/stories/ryzenbotx/4013405307111558046",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-10-22",
+  "from": "Los Hermanos Esports",
+  "from_org": "los-hermanos",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "ShubhOG"
+   }
+  ],
+  "source": "https://www.instagram.com/reel/DeyW5DpxHxc/",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-10-22",
+  "from": "Learn From Past (Indian team)",
+  "from_org": "",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "JDGamingYT"
+   },
+   {
+    "flag": "in",
+    "name": "Yash18"
+   }
+  ],
+  "source": "",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-10-21",
+  "from": "Higgboson Esports",
+  "from_org": "higgboson",
+  "from_role": "Analyst",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Code"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DercaiPSxkT/",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-10-21",
+  "from": "Higgboson Esports",
+  "from_org": "higgboson",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Bunny"
+   },
+   {
+    "flag": "in",
+    "name": "HEROO"
+   },
+   {
+    "flag": "in",
+    "name": "RushBoy"
+   },
+   {
+    "flag": "in",
+    "name": "Godx"
+   },
+   {
+    "flag": "in",
+    "name": "WhiteTiger"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DercaiPSxkT/",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-10-20",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "freefire",
+  "players": [
+   {
+    "flag": "in",
+    "name": "VAIBHAV"
+   }
+  ],
+  "source": "https://www.instagram.com/p/Der9ecPhZSC/",
+  "to": "Paradox Gaming",
+  "to_org": "",
+  "to_role": "Analyst"
+ },
+ {
+  "date": "2026-10-20",
+  "from": "Wyld Fangs",
+  "from_org": "wyld-fangs",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Sam999"
+   }
+  ],
+  "source": "https://www.instagram.com/stories/sam999ftw/4012115710641770256",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-10-19",
+  "from": "S8UL Esports",
+  "from_org": "s8ul",
+  "from_role": "",
+  "game": "valorant",
+  "players": [
+   {
+    "flag": "",
+    "name": "SkRossi"
+   }
+  ],
+  "source": "",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-10-19",
+  "from": "S8UL Esports",
+  "from_org": "s8ul",
+  "from_role": "",
+  "game": "valorant",
+  "players": [
+   {
+    "flag": "",
+    "name": "Yuvi"
+   }
+  ],
+  "source": "https://x.com/viper_yuvi/status/2112148109606387902",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-10-19",
+  "from": "S8UL Esports",
+  "from_org": "s8ul",
+  "from_role": "",
+  "game": "valorant",
+  "players": [
+   {
+    "flag": "",
+    "name": "RvK"
+   }
+  ],
+  "source": "https://x.com/rishivjk/status/2112115874836672722",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-10-19",
+  "from": "S8UL Esports",
+  "from_org": "s8ul",
+  "from_role": "Coach",
+  "game": "valorant",
+  "players": [
+   {
+    "flag": "",
+    "name": "hacker"
+   }
+  ],
+  "source": "",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-10-19",
+  "from": "Global Esports",
+  "from_org": "global",
+  "from_role": "",
+  "game": "valorant",
+  "players": [
+   {
+    "flag": "",
+    "name": "Kr1stal"
+   },
+   {
+    "flag": "",
+    "name": "UdoTan"
+   },
+   {
+    "flag": "",
+    "name": "autumn"
+   },
+   {
+    "flag": "",
+    "name": "xavi8k"
+   },
+   {
+    "flag": "",
+    "name": "PatMen"
+   }
+  ],
+  "source": "https://x.com/irushi/status/2111996532014919834",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-10-19",
+  "from": "Global Esports",
+  "from_org": "global",
+  "from_role": "Inactive",
+  "game": "valorant",
+  "players": [
+   {
+    "flag": "",
+    "name": "Juv3nile"
+   }
+  ],
+  "source": "https://x.com/irushi/status/2111996532014919834",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-10-19",
+  "from": "Global Esports",
+  "from_org": "global",
+  "from_role": "General Manager",
+  "game": "valorant",
+  "players": [
+   {
+    "flag": "",
+    "name": "Taeri"
+   }
+  ],
+  "source": "https://x.com/irushi/status/2111996532014919834",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-10-19",
+  "from": "Global Esports",
+  "from_org": "global",
+  "from_role": "Analyst",
+  "game": "valorant",
+  "players": [
+   {
+    "flag": "",
+    "name": "Fields"
+   }
+  ],
+  "source": "https://x.com/irushi/status/2111996532014919834",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-10-19",
+  "from": "Global Esports",
+  "from_org": "global",
+  "from_role": "Assistant Coach",
+  "game": "valorant",
+  "players": [
+   {
+    "flag": "",
+    "name": "Aimix"
+   }
+  ],
+  "source": "https://x.com/irushi/status/2111996532014919834",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-10-19",
+  "from": "Global Esports",
+  "from_org": "global",
+  "from_role": "Head Coach",
+  "game": "valorant",
+  "players": [
+   {
+    "flag": "",
+    "name": "Platoon"
+   }
+  ],
+  "source": "https://x.com/irushi/status/2111996532014919834",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-10-19",
+  "from": "Revenant XSpark",
+  "from_org": "revenant-xspark",
+  "from_role": "",
+  "game": "mlbb",
+  "players": [
+   {
+    "flag": "",
+    "name": "Dale"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DerkrMgofQr/",
+  "to": "DNSTY",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-10-19",
+  "from": "vasista esports",
+  "from_org": "vasista",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Hector"
+   },
+   {
+    "flag": "in",
+    "name": "Rony"
+   },
+   {
+    "flag": "in",
+    "name": "Beast"
+   },
+   {
+    "flag": "in",
+    "name": "A1mbot"
+   },
+   {
+    "flag": "",
+    "name": "Dionysus"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DercaiPSxkT/",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-10-18",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "mlbb",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Correy"
+   },
+   {
+    "flag": "in",
+    "name": "Shenzu"
+   },
+   {
+    "flag": "in",
+    "name": "Doom"
+   }
+  ],
+  "source": "https://www.instagram.com/p/Den8SCORL0F/",
+  "to": "Crux Requiem",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-10-15",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "fc",
+  "players": [
+   {
+    "flag": "es",
+    "name": "AndresCYTorres7"
+   }
+  ],
+  "source": "https://x.com/GodLike_in/status/2110724876717674825",
+  "to": "GodLike Esports",
+  "to_org": "godlike",
+  "to_role": "Coach"
+ },
+ {
+  "date": "2026-10-15",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "fc",
+  "players": [
+   {
+    "flag": "ro",
+    "name": "RvPLegend"
+   }
+  ],
+  "source": "https://x.com/GodLike_in/status/2110724876717674825",
+  "to": "GodLike Esports",
+  "to_org": "godlike",
+  "to_role": ""
+ },
+ {
+  "date": "2026-10-14",
+  "from": "Madkings Esports",
+  "from_org": "madkings",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "SIMP"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DeefKQTAXi7/",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-10-11",
+  "from": "Godlike",
+  "from_org": "",
+  "from_role": "",
+  "game": "freefire",
+  "players": [
+   {
+    "flag": "in",
+    "name": "NANCY"
+   },
+   {
+    "flag": "in",
+    "name": "MARCO"
+   },
+   {
+    "flag": "in",
+    "name": "ECO"
+   },
+   {
+    "flag": "in",
+    "name": "YOGI"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DeVuj8PMqIt/",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-10-10",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "freefire",
+  "players": [
+   {
+    "flag": "in",
+    "name": "SELZER"
+   }
+  ],
+  "source": "https://www.facebook.com/100063584110511/posts/1804179025044884/",
+  "to": "Team Electro",
+  "to_org": "",
+  "to_role": "Coach"
+ },
+ {
+  "date": "2026-10-09",
+  "from": "Lastade Esports",
+  "from_org": "lastade",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Kaalan"
+   },
+   {
+    "flag": "in",
+    "name": "SpyOp"
+   },
+   {
+    "flag": "in",
+    "name": "AFU"
+   },
+   {
+    "flag": "in",
+    "name": "Evil"
+   }
+  ],
+  "source": "https://www.instagram.com/reel/DeRkB0DS-xQ/",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-10-08",
+  "from": "Desi Gamers Esports",
+  "from_org": "desi-gamers",
+  "from_role": "",
+  "game": "freefire",
+  "players": [
+   {
+    "flag": "in",
+    "name": "HASAN"
+   },
+   {
+    "flag": "in",
+    "name": "SHOKOTRIX"
+   },
+   {
+    "flag": "in",
+    "name": "KILLER"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DeO5mDViByQ/",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-10-07",
+  "from": "Lastade Esports",
+  "from_org": "lastade",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "ShaDow"
+   }
+  ],
+  "source": "https://www.instagram.com/reel/DeLoMhPu34W/",
+  "to": "",
+  "to_org": "",
+  "to_role": "Retired"
+ }
+]
