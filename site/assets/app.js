@@ -22,6 +22,7 @@ const now = () => Date.now() / 1000;
 const ago = ts => { const m = Math.round((now() - ts) / 60); return m < 60 ? m + ' min ago' : m < 1440 ? Math.round(m / 60) + ' h ago' : Math.round(m / 1440) + ' d ago'; };
 const money = n => '$' + Math.round(n).toLocaleString('en-US');
 const empty = t => `<p class="empty">${esc(t)}</p>`;
+const paint = root => $$('[data-c]', root).forEach(i => { i.style.background = i.dataset.c; });
 const fill = (key, html) => { const el = $(`[data-list="${key}"]`); if (el) el.innerHTML = html; };
 
 const gameTag = id => `<span class="game">${esc(GAMES[id] || id)}</span>`;
@@ -76,7 +77,7 @@ async function rail() {
   const r = $('[data-rail]');
   if (r) r.innerHTML = `
     <section class="box"><div class="box-head"><h2>Live & upcoming</h2><a class="more" href="/schedule">Schedule</a></div>
-      <div>${next.map(miniMatch).join('') || '<p class="empty" style="margin:10px">Nothing lined up</p>'}</div></section>
+      <div>${next.map(miniMatch).join('') || '<p class="m10 empty">Nothing lined up</p>'}</div></section>
     <section class="box"><div class="box-head"><h2>Results</h2><a class="more" href="/matches?v=done">All</a></div>
       <div>${done.map(miniMatch).join('')}</div></section>`;
   const t = $('[data-ticker]');
@@ -148,7 +149,7 @@ function moveRow(t) {
 
 function orgCard(o) {
   return `<a class="oc${o.active ? '' : ' gone'}" href="${orgHref(o.slug)}">${logo(o.slug, o.name, 'm')}
-    <div style="min-width:0"><div class="nm">${esc(o.name)}${o.short && o.short !== o.name ? ` <span class="dim">${esc(o.short)}</span>` : ''}</div>
+    <div class="min0"><div class="nm">${esc(o.name)}${o.short && o.short !== o.name ? ` <span class="dim">${esc(o.short)}</span>` : ''}</div>
     <div class="gm2">${o.games.map(g => esc(GAMES[g] || g)).join(' · ')}</div></div></a>`;
 }
 
@@ -176,7 +177,7 @@ const formStrip = f => `<span class="form">${f.map(x => `<i class="${x}">${x}</i
 function tCard(t) {
   const dates = [isoDay(t.start), isoDay(t.end)].filter(Boolean).join(' – ');
   return `<a class="tc" href="/tournament?id=${encodeURIComponent(t.id)}">
-    <div style="display:flex;gap:6px;align-items:center">${gameTag(t.game)}${t.state === 'ongoing' ? '<span class="tag live">Live</span>' : ''}${t.tier ? `<span class="tag">Tier ${esc(t.tier)}</span>` : ''}</div>
+    <div class="tagline">${gameTag(t.game)}${t.state === 'ongoing' ? '<span class="tag live">Live</span>' : ''}${t.tier ? `<span class="tag">Tier ${esc(t.tier)}</span>` : ''}</div>
     <h3>${esc(t.full || t.name)}</h3>
     <div class="facts"><span>${esc(dates)}</span>${t.prize ? `<span>${money(+t.prize)}</span>` : ''}${t.location ? `<span>${esc(t.location)}</span>` : ''}${t.teams ? `<span>${t.teams} teams</span>` : ''}</div>
     <div class="logos">${(t.orgs || []).slice(0, 12).map(s => logo(s)).join('')}</div></a>`;
@@ -246,12 +247,12 @@ async function home() {
       tbl = s.kind === 'br' ? brHtml(short) : s.kind === 'bracket' ? bracketHtml(short) : tableHtml(short);
     }
     $('[data-feature]').innerHTML = `<section class="feature">
-      <div class="feature-info"><div style="display:flex;gap:6px">${gameTag(top.game)}<span class="tag live">Live</span></div>
+      <div class="feature-info"><div class="tagline">${gameTag(top.game)}<span class="tag live">Live</span></div>
         <h2>${esc(top.full || top.name)}</h2>
         <div class="facts"><span>${esc(isoDay(top.start))} – ${esc(isoDay(top.end))}</span>${top.prize ? `<span>${money(+top.prize)}</span>` : ''}${top.location ? `<span>${esc(top.location)}</span>` : ''}<span>${top.orgs?.length || 0} Indian orgs</span></div>
-        <div class="tc" style="padding:0;background:none;border:0"><div class="logos">${(top.orgs || []).slice(0, 14).map(o => logo(o, '', 'm')).join('')}</div></div>
+        <div class="bare tc"><div class="logos">${(top.orgs || []).slice(0, 14).map(o => logo(o, '', 'm')).join('')}</div></div>
         <a class="btn" href="/tournament?id=${encodeURIComponent(top.id)}">Full standings</a></div>
-      <div class="feature-table">${tbl ? `<div class="box-head"><h2>${esc(s.title || 'Standings')}</h2></div>${tbl}` : '<p class="empty" style="margin:16px">Standings once games start</p>'}</div></section>`;
+      <div class="feature-table">${tbl ? `<div class="box-head"><h2>${esc(s.title || 'Standings')}</h2></div>${tbl}` : '<p class="empty m16">Standings once games start</p>'}</div></section>`;
   }
   fill('t-now', live.slice(0, 6).map(t => `<a class="row" href="/tournament?id=${encodeURIComponent(t.id)}">${gameTag(t.game)}<div class="grow"><div class="t1">${esc(t.full || t.name)}</div><div class="t2">${esc(isoDay(t.start))} – ${esc(isoDay(t.end))} · ${t.orgs?.length || 0} Indian orgs</div></div><div class="right"><span class="tag live">Live</span></div></a>`).join('') || empty('No live tournaments right now.'));
   fill('moves', moves.slice(0, 7).map(moveRow).join('') || empty('No transfers yet.'));
@@ -294,7 +295,7 @@ async function schedulePage() {
       const d = new Date(k + 'T00:00:00');
       const name = d.toLocaleDateString('en-IN', { weekday: 'long', day: 'numeric', month: 'long' });
       const tt = days[k].t.map(([l, t]) => `<a class="row" href="/tournament?id=${encodeURIComponent(t.id)}">${gameTag(t.game)}<div class="grow"><div class="t1">${esc(t.full || t.name)}</div></div><div class="right"><span class="tag">${l}</span></div></a>`).join('');
-      return `<section class="day"><h2>${esc(name)} <span>${days[k].m.length} matches</span></h2>${tt ? `<div class="list" style="margin-bottom:8px">${tt}</div>` : ''}<div class="cards">${days[k].m.map(matchCard).join('')}</div></section>`;
+      return `<section class="day"><h2>${esc(name)} <span>${days[k].m.length} matches</span></h2>${tt ? `<div class="mb8 list">${tt}</div>` : ''}<div class="cards">${days[k].m.map(matchCard).join('')}</div></section>`;
     }).join('') || empty('Nothing on the calendar for the next three weeks.');
   };
   const game = gameChips(used(all), draw);
@@ -329,8 +330,8 @@ async function tournamentPage() {
   const kv = [[dates, 'Dates'], [t.prize ? money(+t.prize) : '', 'Prize pool'], [t.tier ? 'Tier ' + t.tier : '', 'Tier'],
     [t.location, 'Location'], [t.organizer, 'Organizer'], [t.teams?.length || '', 'Teams'], [meta.orgs?.length || '', 'Indian orgs']].filter(x => x[0]);
   $('[data-t-head]').innerHTML = `<section class="t-head"><div>
-      <div style="display:flex;gap:6px">${gameTag(t.game)}${meta.state === 'ongoing' ? '<span class="tag live">Live</span>' : `<span class="tag">${esc(meta.state)}</span>`}</div>
-      <h1 style="margin-top:8px">${esc(t.full || t.name)}</h1>
+      <div class="tagline">${gameTag(t.game)}${meta.state === 'ongoing' ? '<span class="tag live">Live</span>' : `<span class="tag">${esc(meta.state)}</span>`}</div>
+      <h1 class="mt8">${esc(t.full || t.name)}</h1>
       <div class="kv">${kv.map(([v, k]) => `<div><b>${esc(v)}</b><span>${k}</span></div>`).join('')}</div></div>
       <div class="src">Updated ${ago(t.fetched)}<br>Source: <a href="${esc(t.url)}" rel="noopener" target="_blank">Liquipedia</a></div></section>`;
   const secs = t.sections || [];
@@ -348,7 +349,7 @@ async function tournamentPage() {
   tabs(list, tab => {
     if (tab === 'standings') {
       const pick = stand.indexOf(featureStanding(t));
-      body.innerHTML = `${stand.length > 1 ? `<div class="chips" data-stage style="margin-bottom:12px">${stand.map((s, i) => `<button class="chip${i === pick ? ' on' : ''}" type="button" data-i="${i}">${esc(s.title || 'Stage ' + (i + 1))}</button>`).join('')}</div>` : ''}<div data-stage-body>${sectionBox(stand[pick] || stand[0])}</div>`;
+      body.innerHTML = `${stand.length > 1 ? `<div class="mb12 chips" data-stage>${stand.map((s, i) => `<button class="chip${i === pick ? ' on' : ''}" type="button" data-i="${i}">${esc(s.title || 'Stage ' + (i + 1))}</button>`).join('')}</div>` : ''}<div data-stage-body>${sectionBox(stand[pick] || stand[0])}</div>`;
       $('[data-stage]')?.addEventListener('click', e => {
         const b = e.target.closest('[data-i]');
         if (!b) return;
@@ -360,7 +361,7 @@ async function tournamentPage() {
     else if (tab === 'bracket') body.innerHTML = br.map(sectionBox).join('');
     else if (tab === 'prize') body.innerHTML = prize.map(sectionBox).join('');
     else if (tab === 'more') body.innerHTML = other.map(sectionBox).join('');
-    else body.innerHTML = `<section class="box"><div class="box-head"><h2>Teams</h2></div><div class="pad teamcards">${(t.teams || []).slice().sort((a, b) => !!b.org - !!a.org).map(c => `<div class="teamcard"><div class="tm">${logo(c.org, c.team, 'm')}${named(c.org, c.team)}</div>${c.label ? `<span class="tag" style="width:fit-content">${esc(c.label)}</span>` : ''}<div class="ppl">${c.roster.map(p => `<a href="/player?g=${t.game}&id=${encodeURIComponent(p)}">${esc(p)}</a>`).join(', ')}</div></div>`).join('') || empty('Teams not announced yet.')}</div></section>`;
+    else body.innerHTML = `<section class="box"><div class="box-head"><h2>Teams</h2></div><div class="pad teamcards">${(t.teams || []).slice().sort((a, b) => !!b.org - !!a.org).map(c => `<div class="teamcard"><div class="tm">${logo(c.org, c.team, 'm')}${named(c.org, c.team)}</div>${c.label ? `<span class="fit tag">${esc(c.label)}</span>` : ''}<div class="ppl">${c.roster.map(p => `<a href="/player?g=${t.game}&id=${encodeURIComponent(p)}">${esc(p)}</a>`).join(', ')}</div></div>`).join('') || empty('Teams not announced yet.')}</div></section>`;
     $$('.box', body).forEach(b => b.style.marginBottom = '16px');
   });
 }
@@ -416,8 +417,8 @@ async function orgPage() {
           ${per.length ? `<div class="chart">${hbar(per.map(x => ({ label: GAMES[x.g], value: Math.round(x.r.rate * 100), note: `${x.r.w}-${x.r.l}` })), v => v + '%', 100)}</div>` : ''}</section>
         <section class="box"><div class="box-head"><h2>Playing now</h2></div><div class="list">${live.map(t => `<a class="row" href="/tournament?id=${encodeURIComponent(t.id)}">${gameTag(t.game)}<div class="grow"><div class="t1">${esc(t.full || t.name)}</div><div class="t2">${esc(isoDay(t.start))} – ${esc(isoDay(t.end))}</div></div>${t.state === 'ongoing' ? '<span class="tag live">Live</span>' : ''}</a>`).join('') || empty('Not in a tournament we follow right now.')}</div></section>
       </div>
-      <section class="box" style="margin-top:16px"><div class="box-head"><h2>Next and last matches</h2></div><div class="pad cards">${[...mine.filter(m => !m.done).slice(0, 3), ...mine.filter(m => m.done).slice(-6).reverse()].map(matchCard).join('') || empty('No matches yet.')}</div></section>
-      <section class="box" style="margin-top:16px"><div class="box-head"><h2>Best recent finishes</h2></div>${resultsTable(results.filter(r => r.date >= year).sort((a, b) => (parseInt(a.place) || 99) - (parseInt(b.place) || 99)).slice(0, 6))}</section>`;
+      <section class="mt16 box"><div class="box-head"><h2>Next and last matches</h2></div><div class="pad cards">${[...mine.filter(m => !m.done).slice(0, 3), ...mine.filter(m => m.done).slice(-6).reverse()].map(matchCard).join('') || empty('No matches yet.')}</div></section>
+      <section class="mt16 box"><div class="box-head"><h2>Best recent finishes</h2></div>${resultsTable(results.filter(r => r.date >= year).sort((a, b) => (parseInt(a.place) || 99) - (parseInt(b.place) || 99)).slice(0, 6))}</section>`;
     } else if (tab === 'rosters') {
       body.innerHTML = `<div class="squads">${o.teams.map((t, i) => {
         const d = docs[i];
@@ -426,8 +427,8 @@ async function orgPage() {
         const links = Object.entries(t.links || {}).filter(([k]) => LINKS[k]).map(([k, v]) => `<a href="${esc(LINKS[k](v))}" target="_blank" rel="noopener">${LINK_NAMES[k]}</a>`).join('');
         return `<section class="box"><div class="box-head">${gameTag(t.game)}<h2>${esc(t.name)}</h2>${t.disbanded ? '<span class="more">Disbanded</span>' : ''}</div>
           <div class="pad"><div class="ppl-list">${roster.map(p => `<a href="/player?g=${t.game}&id=${encodeURIComponent(p.id)}"><b>${esc(p.id)}</b><span class="dim">${esc(p.role || '')} ${p.joined ? 'since ' + esc(p.joined.slice(0, 7)) : ''}</span></a>`).join('') || '<div class="dim">No roster on record</div>'}</div>
-          ${staff.length ? `<div class="ppl-list" style="margin-top:10px">${staff.slice(0, 6).map(p => `<div><span>${esc(p.id)}</span><span class="dim">${esc(p.role)}</span></div>`).join('')}</div>` : ''}
-          ${links ? `<div class="links" style="margin-top:10px">${links}</div>` : ''}</div></section>`;
+          ${staff.length ? `<div class="mt10 ppl-list">${staff.slice(0, 6).map(p => `<div><span>${esc(p.id)}</span><span class="dim">${esc(p.role)}</span></div>`).join('')}</div>` : ''}
+          ${links ? `<div class="mt10 links">${links}</div>` : ''}</div></section>`;
       }).join('')}</div>`;
     } else if (tab === 'matches') {
       body.innerHTML = `<div class="cards">${[...mine.filter(m => !m.done), ...mine.filter(m => m.done).reverse()].map(matchCard).join('') || empty('No matches yet.')}</div>`;
@@ -500,13 +501,14 @@ async function statsPage() {
     const pod = Object.entries(stats?.podiums || {}).sort((a, b) => b[1] - a[1]).slice(0, 12);
     const per = ids.map(id => ({ label: GAMES[id], value: matches.filter(m => m.game === id && m.done).length })).filter(x => x.value).sort((a, b) => b.value - a.value);
     $('[data-charts]').innerHTML = [
-      box('Transfer market by month', series.length ? `<div class="chart">${stacked(months.map(m => new Date(m + '-01').toLocaleDateString('en-IN', { month: 'short' })), series)}</div><div class="legend">${series.map(s => `<span><i style="background:${s.color}"></i>${esc(s.label)}</span>`).join('')}</div>` : empty('No moves yet.'), 'Players moved'),
+      box('Transfer market by month', series.length ? `<div class="chart">${stacked(months.map(m => new Date(m + '-01').toLocaleDateString('en-IN', { month: 'short' })), series)}</div><div class="legend">${series.map(s => `<span><i data-c="${s.color}"></i>${esc(s.label)}</span>`).join('')}</div>` : empty('No moves yet.'), 'Players moved'),
       box('Best win rates', recs.length ? `<div class="chart">${hbar(recs.map(x => ({ label: x.o.short || x.o.name, value: Math.round(x.r.rate * 100), note: `${x.r.w}-${x.r.l}`, href: orgHref(x.o.slug) })), v => v + '%', 100)}</div>` : empty('Not enough matches yet.'), 'Min. 5 matches'),
       box('Prize money, last 12 months', prize.length ? `<div class="chart">${hbar(prize.map(([s, v]) => ({ label: name(s), value: Math.round(v), href: orgHref(s) })), money)}</div>` : empty('Prize data fills in as team pages are copied.'), 'USD'),
       box('Busiest in the market', flow.length ? `<div class="chart">${diverging(flow.map(([s, f]) => ({ label: name(s), a: f.out, b: f.in })), 'Out', 'In')}</div>` : empty('No moves yet.'), 'Last 6 months'),
       box('Most podiums', pod.length ? `<div class="chart">${hbar(pod.map(([s, v]) => ({ label: name(s), value: v, href: orgHref(s) })), v => v)}</div>` : empty('Fills in as team pages are copied.'), 'Top 3 finishes, 12 months'),
       box('Matches played by title', per.length ? `<div class="chart">${hbar(per, v => v)}</div>` : empty('No matches yet.'), 'In our data'),
     ].join('');
+    paint(document);
   };
   const game = gameChips(Object.keys(GAMES), draw);
   draw();
@@ -545,11 +547,12 @@ async function comparePage() {
       <div class="cmp-head"><div><h2>${esc(A.name)}</h2>${logo(a, '', 'l')}</div><span class="vs dim">VS</span><div>${logo(b, '', 'l')}<h2>${esc(B.name)}</h2></div></div>
       <div class="cmp">${rows.map(([k, x, y, more, u]) => `<div class="a num ${more && x > y ? 'best' : ''}">${fmt(x, u)}</div><div class="k">${k}</div><div class="num ${more && y > x ? 'best' : ''}">${fmt(y, u)}</div>`).join('')}
         <div class="a">${formStrip(ra.form)}</div><div class="k">Form</div><div>${formStrip(rb.form)}</div></div></section>
-      ${both.length ? `<section class="box" style="margin-top:16px"><div class="box-head"><h2>Win rate by shared title</h2></div><div class="chart">${hbar(both.flatMap(g => [
+      ${both.length ? `<section class="mt16 box"><div class="box-head"><h2>Win rate by shared title</h2></div><div class="chart">${hbar(both.flatMap(g => [
         { label: GAMES[g], value: Math.round(record(matches, a, g).rate * 100), note: rec2(a, g), color: 'var(--red)' },
         { label: '', value: Math.round(record(matches, b, g).rate * 100), note: rec2(b, g), color: 'var(--teal)' }]), v => v + '%', 100)}</div>
-        <div class="legend"><span><i style="background:var(--red)"></i>${esc(A.name)}</span><span><i style="background:var(--teal)"></i>${esc(B.name)}</span></div></section>` : ''}
-      <section class="box" style="margin-top:16px"><div class="box-head"><h2>Meetings</h2></div><div class="pad cards">${h2h.slice().reverse().map(matchCard).join('') || empty('They haven\'t met in our data yet.')}</div></section>`;
+        <div class="legend"><span><i data-c="var(--red)"></i>${esc(A.name)}</span><span><i data-c="var(--teal)"></i>${esc(B.name)}</span></div></section>` : ''}
+      <section class="mt16 box"><div class="box-head"><h2>Meetings</h2></div><div class="pad cards">${h2h.slice().reverse().map(matchCard).join('') || empty('They haven\'t met in our data yet.')}</div></section>`;
+    paint(document);
   };
   $('[data-a]').addEventListener('change', e => { a = e.target.value; setParam('a', a); draw(); });
   $('[data-b]').addEventListener('change', e => { b = e.target.value; setParam('b', b); draw(); });
