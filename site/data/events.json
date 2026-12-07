@@ -689,7 +689,7 @@
   "game": "freefire",
   "india": false,
   "name": "FFWS USA 2027 Winter",
-  "prize": "",
+  "prize": "50000",
   "start": "2027-01-15",
   "state": "upcoming",
   "tier": "2",
@@ -1002,7 +1002,7 @@
   "india": false,
   "name": "PGL Cluj-Napoca 2027",
   "prize": "1000000",
-  "start": "2027-02-11",
+  "start": "2027-02-13",
   "state": "upcoming",
   "tier": "S-Tier",
   "url": "https://liquipedia.net/counterstrike/PGL/2027/Cluj-Napoca"
@@ -1186,6 +1186,18 @@
   "state": "upcoming",
   "tier": "",
   "url": "https://liquipedia.net/brawlstars/Fenris_Last_Howl/2026"
+ },
+ {
+  "country": "",
+  "end": "2027-01-30",
+  "game": "brawl",
+  "india": false,
+  "name": "FNRS PSL27",
+  "prize": "",
+  "start": "2027-01-04",
+  "state": "upcoming",
+  "tier": "",
+  "url": "https://liquipedia.net/brawlstars/FNRS_PSL27/Playoff"
  },
  {
   "country": "",

@@ -1141,7 +1141,7 @@
  {
   "game": "bgmi",
   "id": "Aurum",
-  "joined": "2025-08-14",
+  "joined": "",
   "moves": [
    [
     "2025-08-14",
@@ -1160,9 +1160,9 @@
     "Coach"
    ]
   ],
-  "org": "godlike",
-  "role": "Coach",
-  "team": "GODL"
+  "org": "",
+  "role": "",
+  "team": ""
  },
  {
   "game": "bgmi",
@@ -3081,7 +3081,7 @@
  {
   "game": "bgmi",
   "id": "Godz",
-  "joined": "2025-08-14",
+  "joined": "",
   "moves": [
    [
     "2025-08-14",
@@ -3100,9 +3100,9 @@
     ""
    ]
   ],
-  "org": "godlike",
+  "org": "",
   "role": "",
-  "team": "GODL"
+  "team": ""
  },
  {
   "game": "bgmi",
@@ -5284,7 +5284,7 @@
   ],
   "org": "godlike",
   "role": "",
-  "team": "GODL"
+  "team": "GodLike Esports"
  },
  {
   "game": "bgmi",
@@ -9536,7 +9536,7 @@
   ],
   "org": "godlike",
   "role": "",
-  "team": "GODL"
+  "team": "GodLike Esports"
  },
  {
   "game": "bgmi",
@@ -12202,7 +12202,7 @@
  {
   "game": "codm",
   "id": "Anshxl",
-  "joined": "2025-09-20",
+  "joined": "",
   "moves": [
    [
     "2025-09-20",
@@ -12213,9 +12213,9 @@
     "Analyst"
    ]
   ],
-  "org": "godlike",
-  "role": "Analyst",
-  "team": "GODL"
+  "org": "",
+  "role": "",
+  "team": ""
  },
  {
   "game": "codm",
@@ -12472,7 +12472,7 @@
  {
   "game": "codm",
   "id": "Flirt",
-  "joined": "2026-11-03",
+  "joined": "",
   "moves": [
    [
     "2026-11-03",
@@ -12515,9 +12515,9 @@
     ""
    ]
   ],
-  "org": "godlike",
-  "role": "Inactive",
-  "team": "GODL"
+  "org": "",
+  "role": "",
+  "team": ""
  },
  {
   "game": "codm",
@@ -12893,7 +12893,7 @@
  {
   "game": "codm",
   "id": "Neutrino",
-  "joined": "2025-06-26",
+  "joined": "",
   "moves": [
    [
     "2025-06-26",
@@ -12920,9 +12920,9 @@
     ""
    ]
   ],
-  "org": "godlike",
-  "role": "Content Creator",
-  "team": "GODL"
+  "org": "",
+  "role": "",
+  "team": ""
  },
  {
   "game": "codm",
@@ -13103,32 +13103,6 @@
   "org": "elite-titans",
   "role": "",
   "team": "Elite Titans Esports"
- },
- {
-  "game": "codm",
-  "id": "Prevail",
-  "joined": "2026-11-03",
-  "moves": [
-   [
-    "2026-11-03",
-    "godl",
-    "godlike",
-    "godl",
-    "godlike",
-    ""
-   ],
-   [
-    "2026-09-28",
-    "godl",
-    "godlike",
-    "godl",
-    "godlike",
-    "Substitute"
-   ]
-  ],
-  "org": "godlike",
-  "role": "",
-  "team": "GODL"
  },
  {
   "game": "codm",
@@ -13483,72 +13457,6 @@
   "org": "",
   "role": "",
   "team": ""
- },
- {
-  "game": "codm",
-  "id": "VipeR",
-  "joined": "2026-09-23",
-  "moves": [
-   [
-    "2026-09-23",
-    "",
-    "",
-    "godl",
-    "godlike",
-    ""
-   ],
-   [
-    "2026-09-20",
-    "godl",
-    "godlike",
-    "",
-    "",
-    ""
-   ],
-   [
-    "2025-11-09",
-    "newgen ninjas",
-    "",
-    "godl",
-    "godlike",
-    ""
-   ],
-   [
-    "2025-11-04",
-    "godl",
-    "godlike",
-    "newgen ninjas",
-    "",
-    "Loan"
-   ],
-   [
-    "2025-03-08",
-    "",
-    "",
-    "godl",
-    "godlike",
-    ""
-   ],
-   [
-    "2025-02-18",
-    "vit m",
-    "",
-    "",
-    "",
-    ""
-   ],
-   [
-    "2025-02-18",
-    "vit m",
-    "",
-    "",
-    "",
-    ""
-   ]
-  ],
-  "org": "godlike",
-  "role": "",
-  "team": "GODL"
  },
  {
   "game": "codm",
@@ -15801,7 +15709,7 @@
   ],
   "org": "orangutan",
   "role": "",
-  "team": "Orangutan Elite"
+  "team": "Orangutan x Elite"
  },
  {
   "game": "freefire",
@@ -17110,7 +17018,7 @@
   ],
   "org": "orangutan",
   "role": "",
-  "team": "Orangutan Elite"
+  "team": "Orangutan x Elite"
  },
  {
   "game": "freefire",
@@ -18537,7 +18445,7 @@
  {
   "game": "freefire",
   "id": "NOOR",
-  "joined": "2026-08-22",
+  "joined": "",
   "moves": [
    [
     "2026-08-22",
@@ -18548,9 +18456,9 @@
     ""
    ]
   ],
-  "org": "clutza",
+  "org": "",
   "role": "",
-  "team": "Clutza Meliora"
+  "team": ""
  },
  {
   "game": "freefire",
@@ -18709,7 +18617,7 @@
   ],
   "org": "orangutan",
   "role": "",
-  "team": "Orangutan Elite"
+  "team": "Orangutan x Elite"
  },
  {
   "game": "freefire",
@@ -20639,7 +20547,7 @@
  {
   "game": "freefire",
   "id": "SNOW",
-  "joined": "2026-08-22",
+  "joined": "",
   "moves": [
    [
     "2026-08-22",
@@ -20650,9 +20558,9 @@
     ""
    ]
   ],
-  "org": "clutza",
+  "org": "",
   "role": "",
-  "team": "Clutza Meliora"
+  "team": ""
  },
  {
   "game": "freefire",
@@ -20832,7 +20740,7 @@
   ],
   "org": "orangutan",
   "role": "",
-  "team": "Orangutan Elite"
+  "team": "Orangutan x Elite"
  },
  {
   "game": "freefire",
