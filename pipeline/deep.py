@@ -228,7 +228,7 @@ def team_doc(html):
                     continue
                 out["results"].append({"date": get("date")["v"][:10], "place": get("place")["v"], "tier": get("tier")["v"],
                                        "event": get("tournament")["v"] or get("tournament").get("page", ""),
-                                       "result": " vs ".join(x for x in (r[heads.index("result") - 1]["v"] if "result" in heads and heads.index("result") >= 1 else "",
+                                       "result": " vs ".join(x for x in (r[heads.index("result") - 1]["v"] if "result" in heads and 1 <= heads.index("result") <= len(r) else "",
                                                                          get("result")["v"]) if x),
                                        "prize": get("prize")["v"]})
         elif "vs. opponent" in heads:
@@ -259,7 +259,11 @@ def teams(titles, squads, budget):
         done += 1
         state[fid(game, page)] = int(time.time())
         if html:
-            doc = team_doc(html)
+            try:
+                doc = team_doc(html)
+            except Exception as e:  # one odd page shouldn't stop the run
+                print("skip team", game, page, e, flush=True)
+                continue
             doc.update({"game": game, "page": page, "fetched": int(time.time())})
             save(os.path.join(TEAMDIR, fid(game, page) + ".json"), doc)
     save(os.path.join(DATA, "teams-fetched.json"), state)
