@@ -602,7 +602,8 @@ def merges(squads, keys_by_game):
             # only sister squads that carry the parent's name ("global-academy" under "global");
             # collabs like "Orangutan x Elite" would chain unrelated orgs together
             if other and other != s["org"] and (other.startswith(s["org"] + "-") or s["org"].startswith(other + "-")) \
-                    and "-x-" not in other and "-x-" not in s["org"]:
+                    and "-x-" not in other and "-x-" not in s["org"] \
+                    and not {other, s["org"]} & set(groups.get("retired", {})):
                 join(s["org"], other)
     joint_of = {}
     for child, info in groups.get("joint", {}).items():
