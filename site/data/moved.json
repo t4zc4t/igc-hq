@@ -7,11 +7,12 @@
  "orangutan-elite": "orangutan",
  "orangutan-x": "orangutan",
  "orangutan-x-elite": "orangutan",
- "revenant-xspark": "revenant",
+ "revenant": "revenant-xspark",
  "rising-gc": "rising",
- "rntx": "revenant",
+ "rntx": "revenant-xspark",
  "s8ul-elite": "s8ul",
  "soul": "s8ul",
  "tsg-pros": "tsg-army",
- "tsm-entity": "tsm"
+ "tsm-entity": "tsm",
+ "xspark": "revenant-xspark"
 }
