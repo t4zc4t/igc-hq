@@ -1,7 +1,7 @@
 name: Update
 
 # Liquipedia asks for one request every 2s and one page render every 30s,
-# so a full run takes about 15 minutes; every 3 hours is plenty
+# so a run with tournament and team copies takes about 30 minutes
 on:
   schedule:
     - cron: "17 */3 * * *"
@@ -17,7 +17,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 70
     permissions:
       contents: write
     steps:
@@ -25,8 +25,8 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.14"
-      - name: Install Pillow
-        run: pip install pillow==13.0.0
+      - name: Install packages
+        run: pip install pillow==13.0.0 beautifulsoup4==4.15.0
       - name: Check the parsers
         run: python -m unittest discover -s tests
       - name: Read Liquipedia

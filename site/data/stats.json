@@ -1,0 +1,442 @@
+{
+ "flow": {
+  "0-ping-merchants": {
+   "in": 5,
+   "out": 5
+  },
+  "4-ends": {
+   "in": 5,
+   "out": 0
+  },
+  "4ends": {
+   "in": 5,
+   "out": 0
+  },
+  "apex": {
+   "in": 13,
+   "out": 0
+  },
+  "assassins-army": {
+   "in": 5,
+   "out": 2
+  },
+  "asterisk": {
+   "in": 0,
+   "out": 4
+  },
+  "autobotz": {
+   "in": 0,
+   "out": 22
+  },
+  "blue-army": {
+   "in": 12,
+   "out": 6
+  },
+  "clutza": {
+   "in": 6,
+   "out": 0
+  },
+  "clutza-meliora": {
+   "in": 2,
+   "out": 0
+  },
+  "desi-gamers": {
+   "in": 9,
+   "out": 3
+  },
+  "divine": {
+   "in": 5,
+   "out": 0
+  },
+  "elite": {
+   "in": 3,
+   "out": 7
+  },
+  "elite-titans": {
+   "in": 0,
+   "out": 1
+  },
+  "epigrotive": {
+   "in": 11,
+   "out": 6
+  },
+  "ets-integrity": {
+   "in": 6,
+   "out": 0
+  },
+  "genesis": {
+   "in": 2,
+   "out": 1
+  },
+  "gladiators": {
+   "in": 6,
+   "out": 0
+  },
+  "global": {
+   "in": 2,
+   "out": 12
+  },
+  "godl": {
+   "in": 3,
+   "out": 2
+  },
+  "godlike": {
+   "in": 19,
+   "out": 10
+  },
+  "gods-reign": {
+   "in": 0,
+   "out": 6
+  },
+  "higgboson": {
+   "in": 0,
+   "out": 6
+  },
+  "hind": {
+   "in": 0,
+   "out": 5
+  },
+  "imperion-7": {
+   "in": 2,
+   "out": 3
+  },
+  "incite-indian": {
+   "in": 1,
+   "out": 1
+  },
+  "insane-power": {
+   "in": 5,
+   "out": 1
+  },
+  "iris-indian": {
+   "in": 5,
+   "out": 0
+  },
+  "k9": {
+   "in": 2,
+   "out": 2
+  },
+  "k9-indian": {
+   "in": 0,
+   "out": 1
+  },
+  "kicho": {
+   "in": 2,
+   "out": 0
+  },
+  "lastade": {
+   "in": 6,
+   "out": 5
+  },
+  "los-hermanos": {
+   "in": 0,
+   "out": 2
+  },
+  "lr7": {
+   "in": 6,
+   "out": 1
+  },
+  "madkings": {
+   "in": 0,
+   "out": 1
+  },
+  "mahi-clutchers": {
+   "in": 5,
+   "out": 0
+  },
+  "meta-ninza": {
+   "in": 6,
+   "out": 8
+  },
+  "naqsh": {
+   "in": 5,
+   "out": 1
+  },
+  "nebula": {
+   "in": 6,
+   "out": 7
+  },
+  "ng-pros": {
+   "in": 2,
+   "out": 0
+  },
+  "nkg": {
+   "in": 9,
+   "out": 2
+  },
+  "orangutan": {
+   "in": 6,
+   "out": 0
+  },
+  "orangutan-elite": {
+   "in": 5,
+   "out": 0
+  },
+  "orangutan-x-elite": {
+   "in": 1,
+   "out": 0
+  },
+  "outrage": {
+   "in": 6,
+   "out": 0
+  },
+  "pvs": {
+   "in": 6,
+   "out": 2
+  },
+  "rackers": {
+   "in": 8,
+   "out": 5
+  },
+  "raspator": {
+   "in": 7,
+   "out": 0
+  },
+  "raven-indian": {
+   "in": 5,
+   "out": 0
+  },
+  "reckoning": {
+   "in": 0,
+   "out": 6
+  },
+  "resurrection": {
+   "in": 1,
+   "out": 0
+  },
+  "revenant-xspark": {
+   "in": 14,
+   "out": 14
+  },
+  "rex": {
+   "in": 0,
+   "out": 2
+  },
+  "rising": {
+   "in": 0,
+   "out": 1
+  },
+  "rising-gc": {
+   "in": 2,
+   "out": 0
+  },
+  "rntx": {
+   "in": 2,
+   "out": 0
+  },
+  "rnx": {
+   "in": 5,
+   "out": 6
+  },
+  "s8ul": {
+   "in": 10,
+   "out": 13
+  },
+  "santa": {
+   "in": 6,
+   "out": 1
+  },
+  "sbs": {
+   "in": 4,
+   "out": 0
+  },
+  "shadow-indian": {
+   "in": 6,
+   "out": 0
+  },
+  "sintonia": {
+   "in": 5,
+   "out": 0
+  },
+  "tamilas": {
+   "in": 2,
+   "out": 4
+  },
+  "tg-tycoons": {
+   "in": 0,
+   "out": 1
+  },
+  "the-rad-syndicate": {
+   "in": 0,
+   "out": 1
+  },
+  "thunder-hawks": {
+   "in": 5,
+   "out": 0
+  },
+  "total": {
+   "in": 4,
+   "out": 0
+  },
+  "true-rippers": {
+   "in": 1,
+   "out": 11
+  },
+  "tsg-pros": {
+   "in": 5,
+   "out": 4
+  },
+  "vasista": {
+   "in": 5,
+   "out": 5
+  },
+  "victores-sumus": {
+   "in": 0,
+   "out": 6
+  },
+  "vijay": {
+   "in": 5,
+   "out": 0
+  },
+  "welt": {
+   "in": 0,
+   "out": 2
+  },
+  "wyld-fangs": {
+   "in": 1,
+   "out": 1
+  },
+  "xlr8": {
+   "in": 0,
+   "out": 5
+  },
+  "zedi": {
+   "in": 3,
+   "out": 3
+  }
+ },
+ "months": [
+  "2026-01",
+  "2026-02",
+  "2026-03",
+  "2026-04",
+  "2026-05",
+  "2026-06",
+  "2026-07",
+  "2026-08",
+  "2026-09",
+  "2026-10",
+  "2026-11",
+  "2026-12"
+ ],
+ "moves_by_month": {
+  "2026-01": {
+   "bgmi": 15,
+   "brawl": 3,
+   "codm": 1,
+   "freefire": 36,
+   "rl": 3,
+   "unite": 6,
+   "valorant": 11
+  },
+  "2026-02": {
+   "bgmi": 4,
+   "brawl": 6,
+   "codm": 16,
+   "freefire": 45,
+   "mlbb": 34,
+   "unite": 15,
+   "valorant": 11
+  },
+  "2026-03": {
+   "bgmi": 22,
+   "brawl": 1,
+   "codm": 1,
+   "cs2": 4,
+   "freefire": 45,
+   "mlbb": 28,
+   "rl": 9,
+   "unite": 1,
+   "valorant": 44
+  },
+  "2026-04": {
+   "apex": 10,
+   "bgmi": 113,
+   "brawl": 1,
+   "codm": 12,
+   "fgc": 2,
+   "freefire": 18,
+   "mlbb": 2,
+   "rl": 4,
+   "unite": 1,
+   "valorant": 10
+  },
+  "2026-05": {
+   "apex": 1,
+   "bgmi": 77,
+   "brawl": 4,
+   "codm": 22,
+   "cs2": 1,
+   "fc": 1,
+   "fgc": 7,
+   "freefire": 41,
+   "mlbb": 12,
+   "valorant": 10
+  },
+  "2026-06": {
+   "apex": 4,
+   "bgmi": 6,
+   "brawl": 10,
+   "codm": 17,
+   "freefire": 35,
+   "mlbb": 4,
+   "valorant": 14
+  },
+  "2026-07": {
+   "apex": 6,
+   "bgmi": 26,
+   "brawl": 2,
+   "codm": 1,
+   "freefire": 19,
+   "rl": 1,
+   "valorant": 4
+  },
+  "2026-08": {
+   "apex": 6,
+   "bgmi": 12,
+   "brawl": 5,
+   "fgc": 1,
+   "freefire": 58,
+   "mlbb": 5,
+   "valorant": 4
+  },
+  "2026-09": {
+   "bgmi": 39,
+   "brawl": 1,
+   "codm": 6,
+   "fgc": 1,
+   "mlbb": 9
+  },
+  "2026-10": {
+   "bgmi": 51,
+   "fc": 2,
+   "freefire": 24,
+   "mlbb": 4,
+   "valorant": 14
+  },
+  "2026-11": {
+   "bgmi": 73,
+   "codm": 2,
+   "fc": 2,
+   "freefire": 25,
+   "mlbb": 31,
+   "valorant": 27
+  },
+  "2026-12": {
+   "bgmi": 7,
+   "freefire": 1
+  }
+ },
+ "podiums": {
+  "godlike": 12
+ },
+ "prize": {
+  "godlike": {
+   "bgmi": 227638.0,
+   "fc": 11000.0,
+   "mlbb": 16362.01,
+   "unite": 11000.0,
+   "valorant": 809.23
+  }
+ }
+}

@@ -12,6 +12,7 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 import lp  # noqa: E402
 import wiki  # noqa: E402
+import deep  # noqa: E402
 from titles import TITLES  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -26,11 +27,16 @@ def log(*a):
     print(*a, flush=True)
 
 
+_COMPACT = {}
+
+
 def slug(name, aliases):
     words = re.sub(r"[^a-z0-9 ]", "", name.lower()).split()
     core = [w for w in words if w not in DROP] or words
     s = "-".join(core)
-    return aliases.get(s, s)
+    s = aliases.get(s, s)
+    # "4 Ends" and "4Ends" are the same team
+    return _COMPACT.setdefault(s.replace("-", ""), s)
 
 
 def url(t, page):
@@ -273,7 +279,7 @@ def matches(t, team_keys, pages):
         return []
     cond = " AND (" + " OR ".join("[[opponent::%s]]" % p.replace(" ", "_") for p in pages) + ")"
     cards = []
-    for kind, limit in (("upcoming", 60), ("recent", 60)):
+    for kind, limit in (("upcoming", 60), ("recent", 100)):
         cards += wiki.match_cards(lp.render(t["wiki"], TICKER % (kind, limit, cond)))
     out, seen = [], set()
     for m in cards:
@@ -329,6 +335,7 @@ def main():
     all_transfers, all_events, all_matches = keep(load("transfers.json", [])), keep(load("events.json", [])), keep(old_matches)
     squads = [dict(t, org=o["slug"]) for o in load("orgs.json", []) for t in o["teams"] if t["game"] not in done]
 
+    keys_by_game, all_rows = {}, []
     for t in run:
         log("--", t["name"])
         found = teams(t, aliases)
@@ -346,6 +353,12 @@ def main():
         team_keys = {}
         for k, s in known.items():
             team_keys[k] = s["org"]
+        keys_by_game[t["id"]] = team_keys
+        for r in rows:
+            if team_keys.get(wiki.key(r["from"])) or team_keys.get(wiki.key(r["to"])) or \
+                    any(p["flag"] in ("in", "india") for p in r["players"]):
+                all_rows.append(dict(r, from_org=team_keys.get(wiki.key(r["from"]), ""),
+                                     to_org=team_keys.get(wiki.key(r["to"]), "")))
         for s in found:
             players = now.get(wiki.key(s["page"]), []) + (now.get(wiki.key(s["name"]), []) if wiki.key(s["name"]) != wiki.key(s["page"]) else [])
             s["roster"] = sorted(players, key=lambda p: (bool(p["role"]), p["name"].lower()))
@@ -387,6 +400,81 @@ def main():
     save("transfers.json", all_transfers)
     save("events.json", all_events)
     save("matches.json", all_matches)
+
+    if not quick and not only:
+        deep.tournaments(TITLES, all_events, all_matches, keys_by_game, today,
+                         int(os.environ.get("TOURNEY_BUDGET", "16")))
+        deep.teams(TITLES, squads, int(os.environ.get("TEAM_BUDGET", "18")))
+    if not only:
+        players(orgs, all_rows)
+        stats(orgs, all_rows, today)
+
+
+def players(orgs, rows):
+    """Everyone on an Indian roster now, with their moves from our transfer logs."""
+    out = {}
+    for o in orgs.values():
+        for s in o["teams"]:
+            doc = deep.load(os.path.join(deep.TEAMDIR, deep.fid(s["game"], s["page"]) + ".json"), {}) if s.get("page") else {}
+            people = doc.get("roster") or [{"id": p["name"], "role": p["role"], "joined": p["since"]} for p in s.get("roster", [])]
+            for p in people:
+                if not p.get("id"):
+                    continue
+                key = s["game"] + "|" + p["id"].lower()
+                out[key] = {"id": p["id"], "game": s["game"], "org": o["slug"], "team": s["name"],
+                            "role": p.get("role", ""), "joined": p.get("joined", ""), "moves": []}
+    for r in rows:
+        for p in r["players"]:
+            key = r["game"] + "|" + p["name"].lower()
+            if key not in out:
+                if p["flag"] not in ("in", "india"):
+                    continue
+                out[key] = {"id": p["name"], "game": r["game"], "org": "", "team": "", "role": "", "joined": "", "moves": []}
+            out[key]["moves"].append([r["date"], r["from"], r["from_org"], r["to"], r["to_org"], r["to_role"]])
+    for p in out.values():
+        p["moves"].sort(reverse=True)
+    save("players.json", sorted(out.values(), key=lambda p: (p["game"], p["id"].lower())))
+
+
+def stats(orgs, rows, today):
+    """Numbers behind the charts."""
+    months = []
+    d = today.replace(day=1)
+    for _ in range(12):
+        months.append(d.strftime("%Y-%m"))
+        d = (d - dt.timedelta(days=1)).replace(day=1)
+    months.reverse()
+    by_month = {m: {} for m in months}
+    flow = {}
+    half = (today - dt.timedelta(days=182)).isoformat()
+    for r in rows:
+        m = r["date"][:7]
+        if m in by_month:
+            by_month[m][r["game"]] = by_month[m].get(r["game"], 0) + len(r["players"])
+        if r["date"] >= half:
+            for side, kind in (("to_org", "in"), ("from_org", "out")):
+                if r[side] and r[side] != r[("from_org" if side == "to_org" else "to_org")]:
+                    f = flow.setdefault(r[side], {"in": 0, "out": 0})
+                    f[kind] += len(r["players"])
+    year = (today - dt.timedelta(days=365)).isoformat()
+    prize, podiums = {}, {}
+    for o in orgs.values():
+        for s in o["teams"]:
+            if not s.get("page"):
+                continue
+            doc = deep.load(os.path.join(deep.TEAMDIR, deep.fid(s["game"], s["page"]) + ".json"), {})
+            for res in doc.get("results", []):
+                if res["date"] < year:
+                    continue
+                usd = re.sub(r"[^0-9.]", "", res.get("prize", "").split("₹")[0])
+                if usd:
+                    prize.setdefault(o["slug"], {}).setdefault(s["game"], 0)
+                    prize[o["slug"]][s["game"]] += float(usd)
+                place = re.match(r"(\d+)", res.get("place", ""))
+                if place and int(place.group(1)) <= 3:
+                    podiums[o["slug"]] = podiums.get(o["slug"], 0) + 1
+    save("stats.json", {"months": months, "moves_by_month": by_month, "flow": flow,
+                        "prize": prize, "podiums": podiums})
 
 
 if __name__ == "__main__":

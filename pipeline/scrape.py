@@ -1,0 +1,166 @@
+"""Turn rendered Liquipedia pages into plain data: tables, points tables, brackets, team cards."""
+import re
+
+from bs4 import BeautifulSoup
+
+HEADS = ["h2", "h3", "h4"]
+
+
+def text(el):
+    return re.sub(r"\s+", " ", el.get_text(" ", strip=True)).strip() if el else ""
+
+
+def team_of(el):
+    """Team name inside a cell, if there is one."""
+    if el is None:
+        return ""
+    full = el.select_one(".team-name")
+    if full:
+        return text(full)
+    for sel in (".team-template-text a", ".block-team .name a", ".block-team .name", ".name a"):
+        hit = el.select_one(sel)
+        if hit:
+            return hit.get("title", "").replace(" (page does not exist)", "") or text(hit)
+    return ""
+
+
+def short_of(el):
+    hit = el.select_one(".team-shortname, .team-template-team-short, .team-template-team2-short") if el else None
+    return text(hit)
+
+
+def pos(el):
+    return (el.sourceline or 0) * 100000 + (el.sourcepos or 0)
+
+
+def heading(el, heads=HEADS):
+    h = el.find_previous(heads)
+    return text(h).replace("[edit]", "").strip() if h else ""
+
+
+def inside_popup(el):
+    return el.find_parent(class_=re.compile(r"brkts-popup|navbox")) is not None
+
+
+def tables(soup):
+    """Every modern table widget: prize pools, group standings, rosters, results."""
+    out = []
+    for tb in soup.find_all("table", class_="table2__table"):
+        if inside_popup(tb):
+            continue
+        heads = []
+        head_row = tb.find("tr")
+        for th in (head_row.find_all("th") if head_row else []):
+            span = int(th.get("colspan", 1) or 1)
+            heads += [""] * (span - 1) + [text(th)]
+        rows, last = [], []
+        for tr in tb.find_all("tr"):
+            cells = tr.find_all("td")
+            if not cells:
+                continue
+            row = []
+            for td in cells:
+                team = team_of(td)
+                cell = {"v": text(td)}
+                if team:
+                    cell["team"] = team
+                    s = short_of(td)
+                    if s:
+                        cell["short"] = s
+                link = td.find("a", href=re.compile(r"^/[a-z0-9]+/"))
+                if link and not team and link.get("title"):
+                    cell["page"] = link["title"]
+                row.append(cell)
+            # places in a prize pool span several rows, carry them down
+            if heads and len(row) < len(heads) and last:
+                row = last[:len(heads) - len(row)] + row
+            last = row
+            rows.append(row)
+        if rows:
+            kind = "prize" if "prizepooltable" in tb.get("class", []) else "table"
+            out.append({"kind": kind, "title": heading(tb), "heads": heads, "rows": rows, "pos": pos(tb)})
+    return out
+
+
+def br_tables(soup):
+    """Battle royale points tables: rank, team, total and each game's placement and kills."""
+    out = []
+    for pt in soup.find_all(class_="panel-table"):
+        rows = pt.find_all(class_="panel-table__row", recursive=True)
+        head = rows[0] if rows else None
+        games = []
+        if head:
+            nav = head.find(class_=re.compile("cell--game-container"))
+            for g in (nav.find_all(class_=re.compile(r"panel-table__cell__game-head")) if nav else []):
+                games.append(text(g.find(class_=re.compile("game-title"))) or text(g)[:12])
+        teams = []
+        for r in rows[1:]:
+            rank = r.find(class_="cell--rank")
+            team = r.find(class_="cell--team")
+            pts = r.find(class_="cell--total-points")
+            if not team:
+                continue
+            per = []
+            for g in r.find_all(class_="cell--game"):
+                p = text(g.find(class_=re.compile("game-placement")))
+                k = text(g.find(class_=re.compile("game-kills")))
+                per.append([p, k])
+            teams.append({"rank": text(rank), "team": team_of(team) or text(team), "short": short_of(team),
+                          "pts": text(pts), "games": per})
+        if teams:
+            out.append({"kind": "br", "title": heading(pt, ["h2", "h3"]), "games": games, "rows": teams, "pos": pos(pt)})
+    return out
+
+
+def brackets(soup):
+    """Bracket and match list games: two sides, scores, who won."""
+    out = []
+    for box in soup.find_all(class_=re.compile(r"^brkts-(bracket|matchlist)$")):
+        if box.find_parent(class_=re.compile(r"^brkts-(bracket|matchlist)$")):
+            continue
+        rounds = [text(h).split(" ")[0] for h in box.find_all(class_="brkts-round-header")]
+        games = []
+        for m in box.find_all(class_=re.compile(r"^brkts-(match|matchlist-match)$")):
+            sides = m.find_all(class_=re.compile(r"brkts-opponent-entry|brkts-matchlist-opponent"), recursive=False) \
+                or m.find_all(class_=re.compile(r"brkts-opponent-entry|brkts-matchlist-opponent"))
+            sides = [s for s in sides if "brkts-opponent-entry-left" not in s.get("class", [])][:2]
+            if len(sides) < 2:
+                continue
+            pair = []
+            for s in sides:
+                score = s.find(class_=re.compile(r"brkts-opponent-score-inner|brkts-matchlist-score"))
+                pair.append({"team": s.get("aria-label") or team_of(s) or "TBD", "short": short_of(s),
+                             "score": text(score),
+                             "won": bool(re.search(r"font-weight:\s*bold", str(score.get("style", "")) if score else ""))
+                             or "brkts-matchlist-slot-winner" in " ".join(s.get("class", []))})
+            if pair[0]["team"] == "TBD" and pair[1]["team"] == "TBD":
+                continue
+            # winner by score when the page doesn't mark it
+            if not any(p["won"] for p in pair):
+                a, b = pair[0]["score"], pair[1]["score"]
+                if a.isdigit() and b.isdigit() and a != b:
+                    pair[int(b) > int(a)]["won"] = True
+            games.append(pair)
+        if games:
+            out.append({"kind": "bracket", "title": heading(box), "rounds": rounds, "games": games, "pos": pos(box)})
+    return out
+
+
+def team_cards(soup):
+    out = []
+    for card in soup.find_all(class_="team-participant-card"):
+        full = card.find(class_=re.compile("opponent-full")) or card
+        name = team_of(full) or text(full.find(class_=re.compile("opponent")))
+        label = text(card.find(class_=re.compile("participant-card__label")))
+        roster = [text(m) for m in card.find_all(class_=re.compile("member-name"))]
+        if name:
+            out.append({"team": name, "short": short_of(card), "label": label, "roster": roster})
+    return out
+
+
+def page(html):
+    soup = BeautifulSoup(html, "html.parser")
+    parts = sorted(tables(soup) + br_tables(soup) + brackets(soup), key=lambda p: p["pos"])
+    for p in parts:
+        del p["pos"]
+    return {"sections": parts, "teams": team_cards(soup)}

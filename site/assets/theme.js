@@ -1,18 +1,18 @@
-// two looks, Port Mafia (default) and Detective Agency, set before the page paints
+// dark (default) and light, set before the page paints
 (function () {
   const KEY = 'igc-theme';
   const THEMES = [
-    { id: 'mafia', name: 'Port Mafia', color: '#0B0909' },
-    { id: 'agency', name: 'Detective Agency', color: '#FBF7EF' },
+    { id: 'dark', name: 'Dark', color: '#0F1012' },
+    { id: 'light', name: 'Light', color: '#F2F3F5' },
   ];
   let saved = null;
   try { saved = localStorage.getItem(KEY); } catch (e) { /* storage blocked */ }
   const apply = id => {
-    if (id && id !== 'mafia') document.documentElement.dataset.theme = id;
+    if (id && id !== 'dark') document.documentElement.dataset.theme = id;
     else delete document.documentElement.dataset.theme;
   };
-  apply(THEMES.some(t => t.id === saved) ? saved : 'mafia');
-  const current = () => document.documentElement.dataset.theme || 'mafia';
+  apply(THEMES.some(t => t.id === saved) ? saved : 'dark');
+  const current = () => document.documentElement.dataset.theme || 'dark';
 
   document.addEventListener('DOMContentLoaded', () => {
     const nav = document.querySelector('header nav');

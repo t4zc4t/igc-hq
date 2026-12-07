@@ -120,6 +120,12 @@ def image_urls(names, width):
     return out
 
 
+def render_page(wiki, page):
+    """Rendered html of one page (counts as a parse)."""
+    data = call(wiki, {"action": "parse", "page": page.replace(" ", "_"), "prop": "text", "redirects": "1"}, parse=True)
+    return data.get("parse", {}).get("text", "")
+
+
 def render(wiki, text):
     """Expand wikitext on Liquipedia (counts as a parse)."""
     data = call(wiki, {"action": "parse", "title": "Liquipedia:Matches", "contentmodel": "wikitext",

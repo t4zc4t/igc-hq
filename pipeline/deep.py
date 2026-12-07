@@ -1,0 +1,260 @@
+"""Our own copies of tournament and team pages, refreshed a few at a time.
+
+Tournaments: India events plus every event an Indian team is playing now or soon.
+Teams: every active Indian team page, oldest copy first.
+"""
+import datetime as dt
+import json
+import os
+import re
+import time
+
+import lp
+import scrape
+import wiki
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA = os.path.join(ROOT, "site", "data")
+TDIR = os.path.join(DATA, "t")
+TEAMDIR = os.path.join(DATA, "teams")
+SKIP = {"Country Representation", "Broadcast Talents", "Streams", "Game Statistics", "Talents",
+        "Broadcast", "References", "Statistics", "Hero Statistics"}
+REF = re.compile(r"\s*\[\s*\d+\s*\]")
+
+
+def fid(game, page):
+    return game + "--" + re.sub(r"[^a-z0-9]+", "-", page.lower()).strip("-")
+
+
+def load(path, default):
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return default
+
+
+def save(path, data):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    new = json.dumps(data, ensure_ascii=False, separators=(",", ":"), sort_keys=True) + "\n"
+    try:
+        with open(path, encoding="utf-8") as f:
+            if f.read() == new:
+                return
+    except OSError:
+        pass
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        f.write(new)
+
+
+def clean(parts, keys):
+    """Drop noise, strip footnote marks, tag cells with our org slugs."""
+    out = []
+    for p in parts:
+        if p["title"] in SKIP or (p["kind"] in ("table", "prize") and not p["heads"]):
+            continue
+        if p["kind"] in ("table", "prize"):
+            rows = []
+            for r in p["rows"]:
+                if not any(c["v"] for c in r):
+                    continue
+                for c in r:
+                    c["v"] = REF.sub("", c["v"]).strip()
+                    if c.get("page"):
+                        c["page"] = c["page"].replace(" (page does not exist)", "")
+                    if c.get("team"):
+                        c["v"] = c["team"]
+                        org = keys.get(wiki.key(c["team"]))
+                        if org:
+                            c["org"] = org
+                rows.append(r)
+            p["rows"] = rows
+            if not rows:
+                continue
+        elif p["kind"] == "br":
+            for r in p["rows"]:
+                org = keys.get(wiki.key(r["team"]))
+                if org:
+                    r["org"] = org
+        elif p["kind"] == "bracket":
+            for g in p["games"]:
+                for s in g:
+                    org = keys.get(wiki.key(s["team"]))
+                    if org:
+                        s["org"] = org
+        out.append(p)
+    return out
+
+
+# ----- tournaments -----
+
+def candidates(events, matches, today):
+    """(game, page, state) for every event worth a copy, most urgent first."""
+    soon = today + dt.timedelta(days=21)
+    recent = today - dt.timedelta(days=5)
+    want = {}
+    for e in events:
+        page = e["url"].split("liquipedia.net/", 1)[-1].split("/", 1)[-1]
+        start = e.get("start") or ""
+        end = e.get("end") or start
+        if not e.get("india"):
+            continue
+        if e["state"] == "ongoing" or (e["state"] == "upcoming" and start <= soon.isoformat()) \
+                or (e["state"] == "completed" and end >= recent.isoformat()):
+            want[(e["game"], page)] = e["state"]
+    now = time.time()
+    for m in matches:
+        if not m.get("event_url") or not (now - 10 * 86400 < m["time"] < now + 21 * 86400):
+            continue
+        page = m["event_url"].split("#")[0].split("liquipedia.net/", 1)[-1].split("/", 1)[-1]
+        state = "ongoing" if not m["done"] and m["time"] < now + 2 * 86400 else ("upcoming" if not m["done"] else "ongoing")
+        key = (m["game"], page)
+        if want.get(key) != "ongoing":
+            want[key] = state
+    rank = {"ongoing": 0, "upcoming": 1, "completed": 2}
+    return sorted(want.items(), key=lambda kv: rank.get(kv[1], 3))
+
+
+def tournaments(titles, events, matches, keys_by_game, today, budget):
+    wikis = {t["id"]: t["wiki"] for t in titles}
+    index = {x["id"]: x for x in load(os.path.join(DATA, "tournaments.json"), [])}
+    want = candidates(events, matches, today)
+    now = time.time()
+    due = []
+    for (game, page), state in want:
+        old = index.get(fid(game, page), {})
+        age = now - old.get("fetched", 0)
+        if age > (2.5 * 3600 if state == "ongoing" else 20 * 3600):
+            due.append((game, page, state))
+    # infoboxes are cheap, read them for everything due in one go per wiki
+    boxes = {}
+    for game in {g for g, _, _ in due[:budget]}:
+        pages = [p.replace("_", " ") for g, p, _ in due[:budget] if g == game]
+        boxes[game] = lp.wikitext(wikis[game], pages)
+    for game, page, state in due[:budget]:
+        try:
+            html = lp.render_page(wikis[game], page)
+        except Exception as e:  # one bad page shouldn't stop the rest
+            print("skip", game, page, e, flush=True)
+            continue
+        if not html:
+            continue
+        got = scrape.page(html)
+        box = wiki.templates(boxes.get(game, {}).get(page.replace("_", " "), ""), "Infobox league")
+        b = box[0] if box else {}
+        name = wiki.plain(b.get("tickername") or b.get("name")) or page.replace("_", " ").split("/")[-1]
+        keys = keys_by_game.get(game, {})
+        teams = []
+        for c in got["teams"]:
+            c["org"] = keys.get(wiki.key(c["team"]), "")
+            teams.append(c)
+        doc = {
+            "id": fid(game, page), "game": game, "page": page.replace("_", " "),
+            "url": "https://liquipedia.net/{}/{}".format(wikis[game], page.replace(" ", "_")),
+            "name": name, "full": wiki.plain(b.get("name")) or name, "state": state,
+            "start": wiki.plain(b.get("sdate") or b.get("startdate"))[:10],
+            "end": wiki.plain(b.get("edate") or b.get("enddate"))[:10],
+            "tier": wiki.plain(b.get("liquipediatier")), "prize": re.sub(r"[^0-9.]", "", wiki.plain(b.get("prizepoolusd"))),
+            "prize_local": wiki.plain(b.get("localcurrency")) and wiki.plain(b.get("prizepool")),
+            "currency": wiki.plain(b.get("localcurrency")).upper(),
+            "location": wiki.plain(b.get("city") or b.get("location") or b.get("country")),
+            "organizer": wiki.plain(b.get("organizer")), "format": wiki.plain(b.get("format"))[:120],
+            "teams": teams, "sections": clean(got["sections"], keys), "fetched": int(time.time()),
+        }
+        save(os.path.join(TDIR, doc["id"] + ".json"), doc)
+        orgs = ({t["org"] for t in teams if t["org"]} |
+                      {c.get("org") for s in doc["sections"] for r in s.get("rows", []) if isinstance(r, list) for c in r if c.get("org")} |
+                      {r.get("org") for s in doc["sections"] if s["kind"] == "br" for r in s["rows"] if r.get("org")} |
+                      {s.get("org") for p in doc["sections"] if p["kind"] == "bracket" for g in p["games"] for s in g})
+        orgs.discard(None)
+        index[doc["id"]] = {k: doc[k] for k in ("id", "game", "name", "full", "state", "start", "end", "tier", "prize", "location", "fetched")}
+        index[doc["id"]]["orgs"] = sorted(o for o in orgs if o)
+        index[doc["id"]]["teams"] = len(teams)
+        print("tournament", doc["id"], len(doc["sections"]), "parts", flush=True)
+    # forget copies nobody needs any more (ended over two weeks ago)
+    cut = (today - dt.timedelta(days=14)).isoformat()
+    keep = {fid(g, p) for (g, p), _ in want}
+    for k in list(index):
+        x = index[k]
+        if k not in keep and x.get("end") and x["end"] < cut:
+            del index[k]
+            try:
+                os.remove(os.path.join(TDIR, k + ".json"))
+            except OSError:
+                pass
+    # states move on with the calendar
+    for x in index.values():
+        if x.get("start") and x.get("end"):
+            if x["end"] < today.isoformat():
+                x["state"] = "completed"
+            elif x["start"] <= today.isoformat():
+                x["state"] = "ongoing"
+    save(os.path.join(DATA, "tournaments.json"), sorted(index.values(), key=lambda x: (x.get("start") or "", x["id"])))
+
+
+# ----- teams -----
+
+def team_doc(html):
+    got = scrape.page(html)
+    parts = [p for p in got["sections"] if p["kind"] == "table"]
+    out = {"roster": [], "staff": [], "former": [], "results": [], "matches": []}
+    active_seen = 0
+    for p in parts:
+        heads = [h.lower() for h in p["heads"]]
+        rows = p["rows"]
+        if p["title"] == "Active" and "id" in heads:
+            role_col = heads.index("") if "" in heads else None
+            people = []
+            for r in rows:
+                cell = lambda name: r[heads.index(name)]["v"] if name in heads and heads.index(name) < len(r) else ""
+                people.append({"id": cell("id"), "name": cell("name"), "joined": REF.sub("", cell("join date"))[:10],
+                               "role": r[role_col]["v"] if role_col is not None and role_col < len(r) else ""})
+            out["roster" if active_seen == 0 else "staff"] += people
+            active_seen += 1
+        elif p["title"] == "Former" and "id" in heads and not out["former"]:
+            for r in rows[:15]:
+                get = lambda name: r[heads.index(name)]["v"] if name in heads and heads.index(name) < len(r) else ""
+                out["former"].append({"id": get("id"), "left": REF.sub("", get("leave date"))[:10], "to": get("new team")})
+        elif "place" in heads and "tournament" in heads:
+            for r in rows:
+                get = lambda name: r[heads.index(name)] if name in heads and heads.index(name) < len(r) else {"v": ""}
+                if not get("date")["v"]:
+                    continue
+                out["results"].append({"date": get("date")["v"][:10], "place": get("place")["v"], "tier": get("tier")["v"],
+                                       "event": get("tournament")["v"] or get("tournament").get("page", ""),
+                                       "result": " vs ".join(x for x in (r[heads.index("result") - 1]["v"] if "result" in heads and heads.index("result") >= 1 else "",
+                                                                         get("result")["v"]) if x),
+                                       "prize": get("prize")["v"]})
+        elif "vs. opponent" in heads:
+            for r in rows:
+                get = lambda name: r[heads.index(name)] if name in heads and heads.index(name) < len(r) else {"v": ""}
+                out["matches"].append({"date": get("date")["v"], "event": get("tournament")["v"],
+                                       "score": get("score")["v"], "vs": get("vs. opponent")["v"]})
+    return out
+
+
+def teams(titles, squads, budget):
+    wikis = {t["id"]: t["wiki"] for t in titles}
+    state = load(os.path.join(DATA, "teams-fetched.json"), {})
+    pages = [(s["game"], s["page"]) for s in squads if s.get("page") and not s.get("disbanded")]
+    pages.sort(key=lambda gp: state.get(fid(*gp), 0))
+    done = 0
+    for game, page in pages:
+        if done >= budget:
+            break
+        if time.time() - state.get(fid(game, page), 0) < 20 * 3600:
+            break
+        try:
+            html = lp.render_page(wikis[game], page)
+        except Exception as e:
+            print("skip team", game, page, e, flush=True)
+            state[fid(game, page)] = int(time.time())
+            continue
+        done += 1
+        state[fid(game, page)] = int(time.time())
+        if html:
+            doc = team_doc(html)
+            doc.update({"game": game, "page": page, "fetched": int(time.time())})
+            save(os.path.join(TEAMDIR, fid(game, page) + ".json"), doc)
+    save(os.path.join(DATA, "teams-fetched.json"), state)
+    print("team pages", done, flush=True)

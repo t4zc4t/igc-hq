@@ -1,6 +1,6 @@
 # IGC HQ
 
-Indian esports in one place: matches, transfers, events and orgs across every title India plays.
+Indian esports in one place: live matches, tournament standings, teams, players, transfers and stats across every title India plays.
 
 Live at **https://igc-hq.pages.dev**
 
@@ -30,12 +30,20 @@ Liquipedia content is licensed under [CC BY-SA 3.0](https://creativecommons.org/
 
 **Matches.** Liquipedia's match ticker module is expanded with a condition listing the org's teams as opponents, every tier from 1 to 5, once for upcoming and once for recent games. This is two renders per head-to-head title. Battle royale titles (BGMI, Free Fire, Apex) don't have head-to-head matches, so they show through events.
 
+**Tournament copies.** Every India event (ongoing, starting within three weeks, or finished in the last five days) and every event an Indian team has a match in from ten days back to three weeks ahead gets its own page on the site. `pipeline/deep.py` renders the Liquipedia page and `pipeline/scrape.py` reads it into plain data: battle royale points tables (rank, points, each game's placement and kills), group tables, brackets, prize pools and team cards with rosters. Live events are re-read every run, others once a day, up to 16 renders a run (`TOURNEY_BUDGET`). Copies are dropped two weeks after an event ends.
+
+**Team copies.** Every active Indian team page is rendered in turn, oldest copy first, up to 18 a run (`TEAM_BUDGET`), so each one is refreshed about every two days. A copy holds the active roster, staff, former players, placements with prize money and the last matches.
+
+**Players.** Everyone on an Indian roster plus every Indian-flagged player in the transfer logs, with their moves from the last two years.
+
+**Stats.** Transfer activity per month by title, moves in and out per org over six months, prize money and podiums over twelve months (from the team copies). Win rates, form and head to head are worked out in the browser from the match list.
+
 **Events.** Each wiki's `Liquipedia:Tournaments` list, with country, tier and USD prize pool read from each tournament's infobox. An event counts as Indian when it's hosted in India or has India in its name.
 
 ## Running it
 
 ```
-python pipeline/update.py              # everything, about 15 minutes
+python pipeline/update.py              # everything, about 30 minutes
 python pipeline/update.py --quick      # skip matches (no 30s renders)
 python pipeline/update.py bgmi valorant  # only these titles, the rest is kept
 python pipeline/pages.py               # rebuild the html pages
