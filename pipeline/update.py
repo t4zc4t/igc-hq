@@ -124,6 +124,9 @@ def logos(orgs):
             continue
         for name, slug in names.items():
             light, dark = found.get(name, ("", ""))
+            # unknown teams come back with the game's own logo or a default placeholder
+            if re.search(r"default|battlegrounds mobile india|free fire|call of duty|valorant|pok.mon|brawl stars|mobile legends|^flag of", light, re.I):
+                light = dark = ""
             icons[slug] = {"q": [game, name], "light": light, "dark": dark, "at": today}
     with open(os.path.join(LOGOS, "icons.json"), "w", encoding="utf-8", newline="\n") as f:
         json.dump(icons, f, indent=1, sort_keys=True)
@@ -146,6 +149,11 @@ def logos(orgs):
             if os.path.exists(old):
                 os.remove(old)
             seen.pop(o["slug"] + "-dark", None)
+    for o in orgs.values():
+        for k in (o["slug"], o["slug"] + "-dark"):
+            if k not in want and os.path.exists(os.path.join(LOGOS, k + ".png")):
+                os.remove(os.path.join(LOGOS, k + ".png"))  # no source any more, so no stale logo either
+                seen.pop(k, None)
     missing = {k: v for k, v in want.items() if seen.get(k) != v or not os.path.exists(os.path.join(LOGOS, k + ".png"))}
     urls = lp.image_urls(missing.values(), 128) if missing else {}
     for k, src in missing.items():
@@ -153,7 +161,15 @@ def logos(orgs):
         if not url:
             continue
         try:
-            lp.download(url, os.path.join(LOGOS, k + ".png"))
+            path = os.path.join(LOGOS, k + ".png")
+            lp.download(url, path)
+            try:
+                from PIL import Image
+                Image.open(path).verify()
+            except Exception:
+                os.remove(path)  # svg or broken file, browsers can't show it as png
+                log("bad logo", k)
+                continue
             seen[k] = src
             log("logo", k)
         except Exception as e:  # a missing logo isn't worth failing the run
@@ -537,6 +553,8 @@ def main():
     for o in orgs.values():
         o["teams"].sort(key=lambda s: order.index(s["game"]) if s["game"] in order else 99)
         # the shortest name reads best across titles ("S8UL Esports" over "S8UL Esports BGMI")
+        for s in o["teams"]:
+            s["name"] = re.sub(r"\s*\([^)]*\bteam\)$", "", s["name"], flags=re.I)
         names = [s["name"] for s in o["teams"]]
         own = [n for n in names if slug(n, {}) == o["slug"]]
         o["name"] = min(own or names, key=len)

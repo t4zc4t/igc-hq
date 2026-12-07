@@ -46,8 +46,8 @@
  },
  "7gods": {
   "at": "2026-12-07",
-  "dark": "Battlegrounds Mobile India 2022 darkmode.png",
-  "light": "Battlegrounds Mobile India 2022 lightmode.png",
+  "dark": "",
+  "light": "",
   "q": [
    "bgmi",
    "7Gods Esports"
@@ -127,8 +127,8 @@
  },
  "big-dawgs": {
   "at": "2026-12-07",
-  "dark": "Rocket League default darkmode.png",
-  "light": "Rocket League default lightmode.png",
+  "dark": "",
+  "light": "",
   "q": [
    "rl",
    "Big Dawgs"
@@ -146,7 +146,7 @@
  "black-birds": {
   "at": "2026-12-07",
   "dark": "",
-  "light": "Free_Fire_Default_Logo_July22_allmode.png",
+  "light": "",
   "q": [
    "freefire",
    "Black Birds"
@@ -370,8 +370,8 @@
  },
  "ets-integrity": {
   "at": "2026-12-07",
-  "dark": "Call of Duty Default darkmode.png",
-  "light": "Call of Duty Default lightmode.png",
+  "dark": "",
+  "light": "",
   "q": [
    "codm",
    "ETS Integrity"
@@ -388,8 +388,8 @@
  },
  "flashback": {
   "at": "2026-12-07",
-  "dark": "Counter-Strike 2 default darkmode.png",
-  "light": "Counter-Strike 2 default lightmode.png",
+  "dark": "",
+  "light": "",
   "q": [
    "cs2",
    "Flashback Gaming"
@@ -658,8 +658,8 @@
  },
  "kicho": {
   "at": "2026-12-07",
-  "dark": "Battlegrounds Mobile India 2022 darkmode.png",
-  "light": "Battlegrounds Mobile India 2022 lightmode.png",
+  "dark": "",
+  "light": "",
   "q": [
    "bgmi",
    "Kicho Esports"
@@ -884,7 +884,7 @@
  "ok": {
   "at": "2026-12-07",
   "dark": "",
-  "light": "Brawl_Stars_Default_allmode.png",
+  "light": "",
   "q": [
    "brawl",
    "Ok"
@@ -902,7 +902,7 @@
  "olympians-indian": {
   "at": "2026-12-07",
   "dark": "",
-  "light": "Free_Fire_Default_Logo_July22_allmode.png",
+  "light": "",
   "q": [
    "freefire",
    "Olympians (Indian team)"
@@ -991,8 +991,8 @@
  },
  "raspator": {
   "at": "2026-12-07",
-  "dark": "Battlegrounds Mobile India 2022 darkmode.png",
-  "light": "Battlegrounds Mobile India 2022 lightmode.png",
+  "dark": "",
+  "light": "",
   "q": [
    "bgmi",
    "Raspator Esports"
@@ -1046,7 +1046,7 @@
  "rex": {
   "at": "2026-12-07",
   "dark": "",
-  "light": "Free_Fire_Default_Logo_July22_allmode.png",
+  "light": "",
   "q": [
    "freefire",
    "Rex Esports"
@@ -1181,7 +1181,7 @@
  "team-india": {
   "at": "2026-12-07",
   "dark": "",
-  "light": "Flag of India 4 by 3.png",
+  "light": "",
   "q": [
    "bgmi",
    "Team India"
@@ -1361,7 +1361,7 @@
  "windgod-x-thw": {
   "at": "2026-12-07",
   "dark": "",
-  "light": "Free_Fire_Default_Logo_July22_allmode.png",
+  "light": "",
   "q": [
    "freefire",
    "WindGod x THW Esports"
