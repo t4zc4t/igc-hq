@@ -107,10 +107,10 @@ PAGES = {
     "stats": ("Stats", head("Stats", "Who wins, who spends, who moves")
               + wrap('    <div class="bar filters">\n' + GAMES
                      + '      <div class="seg" data-seg="p"><button data-p="3">3 months</button><button data-p="6">6 months</button><button data-p="12" class="on">12 months</button><button data-p="24">2 years</button></div>\n'
-                     + '      <label class="pick-min">Min. matches <select data-min><option>3</option><option selected>5</option><option>10</option><option>20</option></select></label>\n    </div>\n'
+                     + '      <label class="pick-min">Min. matches <select data-min><option>3</option><option selected>5</option><option>10</option><option>20</option></select></label>\n' + '      <label class="check"><input type="checkbox" data-gone> Include disbanded orgs</label>\n' + '    </div>\n'
                      + '    <div class="charts" data-charts></div>\n')),
     "compare": ("Compare", head("Compare", "Put up to three orgs side by side")
-                + wrap('    <div class="bar filters">\n      <div class="pick" data-pick></div>\n    </div>\n'
+                + wrap('    <div class="bar filters">\n      <div class="pick" data-pick></div>\n' + '      <label class="check"><input type="checkbox" data-gone> Include disbanded orgs</label>\n' + '    </div>\n'
                        + '    <div class="bar filters">\n' + GAMES
                        + '      <div class="seg" data-seg="p"><button data-p="3">3 months</button><button data-p="6">6 months</button><button data-p="12" class="on">12 months</button><button data-p="24">2 years</button></div>\n    </div>\n'
                        + '    <div data-compare></div>\n')),
@@ -156,7 +156,7 @@ def slab(o, titles):
     """The team header as the script draws it, so the page doesn't jump when the script takes over."""
     if o.get("logo"):
         dark = '<img class="l-dark" src="{}" alt="">'.format(e(o["logo_dark"])) if o.get("logo_dark") else ""
-        cls = "logo has xl" + (" two" if o.get("logo_dark") else "") + (" plate" if o.get("logo_plate") else "")
+        cls = "logo has xl" + (" two" if o.get("logo_dark") else "") + (" plate" if o.get("logo_plate") else "") + (" dim" if o.get("logo_dim") else "")
         mark = '<span class="{}"><img class="l-light" src="{}" alt="">{}</span>'.format(cls, e(o["logo"]), dark)
     else:
         mark = '<span class="logo xl">{}</span>'.format(e(o.get("short") or o["name"][:2].upper()))

@@ -8,6 +8,7 @@ import json
 import os
 import re
 import sys
+import time
 
 sys.path.insert(0, os.path.dirname(__file__))
 import lp  # noqa: E402
@@ -101,15 +102,45 @@ def logos(orgs):
     except (OSError, ValueError):
         seen = {}
     want = {}
+    pick = lambda teams: min(teams, key=lambda s: (bool(s.get("disbanded")), s["name"] != o["name"], len(s["name"])))
+    # many infoboxes leave the image empty; Liquipedia's team icon template still knows the logo
+    icons = deep.load(os.path.join(LOGOS, "icons.json"), {})
+    today = time.strftime("%Y-%m-%d")
+    ask = {}
+    for o in orgs.values():
+        if any(s.get("logo_src") and s.get("dark_src") for s in o["teams"]) or not o["teams"]:
+            continue
+        team = pick(o["teams"])
+        q = [team["game"], team.get("page") or team["name"]]
+        got = icons.get(o["slug"])
+        if not got or got["q"] != q or got["at"] < time.strftime("%Y-%m-%d", time.gmtime(time.time() - 30 * 86400)):
+            ask.setdefault(team["game"], {})[q[1]] = o["slug"]
+    wikis = {t["id"]: t["wiki"] for t in TITLES}
+    for game, names in ask.items():
+        try:
+            found = lp.icons(wikis[game], list(names))
+        except Exception as e:
+            log("no icons", game, e)
+            continue
+        for name, slug in names.items():
+            light, dark = found.get(name, ("", ""))
+            icons[slug] = {"q": [game, name], "light": light, "dark": dark, "at": today}
+    with open(os.path.join(LOGOS, "icons.json"), "w", encoding="utf-8", newline="\n") as f:
+        json.dump(icons, f, indent=1, sort_keys=True)
     for o in orgs.values():
         # main squad: carries the org's own name, still active, earliest title
         teams = [s for s in o["teams"] if s.get("logo_src")]
-        if not teams:
+        icon = icons.get(o["slug"], {})
+        team = pick(teams) if teams else None
+        if team and (team.get("dark_src") or not icon.get("dark")):
+            light, dark = team["logo_src"], team.get("dark_src", "")
+        elif icon.get("light"):
+            light, dark = icon["light"], icon.get("dark", "")
+        else:
             continue
-        team = min(teams, key=lambda s: (bool(s.get("disbanded")), s["name"] != o["name"], len(s["name"])))
-        want[o["slug"]] = team["logo_src"].replace("_", " ")
-        if team.get("dark_src"):
-            want[o["slug"] + "-dark"] = team["dark_src"].replace("_", " ")
+        want[o["slug"]] = light.replace("_", " ")
+        if dark:
+            want[o["slug"] + "-dark"] = dark.replace("_", " ")
         else:
             old = os.path.join(LOGOS, o["slug"] + "-dark.png")
             if os.path.exists(old):
@@ -133,8 +164,14 @@ def logos(orgs):
         for kind, field in (("", "logo"), ("-dark", "logo_dark")):
             if os.path.exists(os.path.join(LOGOS, o["slug"] + kind + ".png")):
                 o[field] = "/assets/logos/{}{}.png".format(o["slug"], kind)
-        if o.get("logo") and not o.get("logo_dark") and dark_logo(os.path.join(LOGOS, o["slug"] + ".png")):
-            o["logo_plate"] = True  # a dark logo vanishes on the dark theme, give it a light plate
+        o.pop("logo_plate", None)
+        o.pop("logo_dim", None)
+        if o.get("logo") and not o.get("logo_dark"):
+            light = logo_light(os.path.join(LOGOS, o["slug"] + ".png"))
+            if light < 0.18:
+                o["logo_plate"] = True  # a dark logo vanishes on the dark theme, give it a light plate
+            elif light < 0.3:
+                o["logo_dim"] = True  # dim but coloured, lift it a little on the dark theme
         if o.get("logo"):
             c = main_colour(os.path.join(LOGOS, o["slug"] + ".png"))
             if c:
@@ -174,17 +211,17 @@ def main_colour(path):
     return "#{:02X}{:02X}{:02X}".format(r // n, g // n, b // n)
 
 
-def dark_logo(path):
-    """True when most of the logo's visible pixels are dark."""
+def logo_light(path):
+    """Average brightness of the logo's visible pixels, 0 black to 1 white."""
     from PIL import Image
     try:
         im = Image.open(path).convert("RGBA").resize((32, 32))
     except OSError:
-        return False
+        return 1.0
     px = im.tobytes()
     seen = [(px[i] * 299 + px[i + 1] * 587 + px[i + 2] * 114) / 255000
             for i in range(0, len(px), 4) if px[i + 3] > 128]
-    return bool(seen) and sum(seen) / len(seen) < 0.18
+    return sum(seen) / len(seen) if seen else 1.0
 
 
 # ----- transfers and rosters -----
@@ -433,7 +470,8 @@ def main():
     remap, joint_of = merges(squads, keys_by_game)
     moved = load("moved.json", {})
     moved.update(remap)
-    save("moved.json", {k: remap.get(v, v) for k, v in moved.items() if k != remap.get(v, v)})
+    live_slugs = {remap.get(s["org"], s["org"]) for s in squads}
+    save("moved.json", {k: remap.get(v, v) for k, v in moved.items() if k != remap.get(v, v) and k not in live_slugs})
     for s in squads:
         if s["org"] in joint_of or s.get("joint_of") in joint_of:
             child = s["org"] if s["org"] in joint_of else s["joint_of"]
@@ -450,6 +488,27 @@ def main():
     for x in all_matches:
         for t in x["teams"]:
             t["org"] = m(t.get("org", ""))
+    # retired orgs (Revenant and XSpark now only play as RNTX) hand their live squads to the brand that replaced them
+    with open(os.path.join(os.path.dirname(__file__), "groups.json"), encoding="utf-8") as f:
+        retired = json.load(f).get("retired", {})
+    handed = set()
+    for s in squads:
+        if s["org"] in retired and not s.get("disbanded"):
+            handed.add((s["game"], s["org"]))
+            s["org"] = retired[s["org"]]
+    if handed:
+        for game, k in keys_by_game.items():
+            for key, v in k.items():
+                if (game, v) in handed:
+                    k[key] = retired[v]
+        for r in all_transfers + all_rows:
+            for side in ("from_org", "to_org"):
+                if (r["game"], r.get(side)) in handed:
+                    r[side] = retired[r[side]]
+        for x in all_matches:
+            for t in x["teams"]:
+                if (x["game"], t.get("org")) in handed:
+                    t["org"] = retired[t["org"]]
 
     orgs = {}
     for s in squads:
@@ -481,14 +540,18 @@ def main():
         names = [s["name"] for s in o["teams"]]
         own = [n for n in names if slug(n, {}) == o["slug"]]
         o["name"] = min(own or names, key=len)
-        o["active"] = any(not s["disbanded"] for s in o["teams"])
+        o["active"] = any(not s["disbanded"] for s in o["teams"]) and o["slug"] not in retired
+        if o["slug"] in retired:
+            o["successor"] = retired[o["slug"]]
         o["short"] = short.get(o["slug"], "")
     logos(orgs)
     for o in orgs.values():
         for s in o["teams"]:
             s.pop("logo_src", None)
             s.pop("dark_src", None)
-        o["games"] = sorted({s["game"] for s in o["teams"]}, key=lambda g: order.index(g) if g in order else 99)
+        # titles it plays now; a disbanded org keeps the titles it used to play
+        live = [s for s in o["teams"] if not s.get("disbanded")] if o["active"] else o["teams"]
+        o["games"] = sorted({s["game"] for s in live}, key=lambda g: order.index(g) if g in order else 99)
 
     all_transfers.sort(key=lambda r: (r["date"], r["game"]), reverse=True)
     all_matches.sort(key=lambda m: m["time"])

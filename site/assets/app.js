@@ -12,6 +12,7 @@ const fid = (game, page) => game + '--' + page.toLowerCase().replace(/[^a-z0-9]+
 const params = new URLSearchParams(location.search);
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 // filter and tab changes cross-fade instead of snapping
+const qp = k => new URLSearchParams(location.search).get(k);
 const smooth = fn => (...a) => document.startViewTransition && !calm ? document.startViewTransition(() => fn(...a)) : fn(...a);
 const body = document.body;
 const page = body.dataset.page;
@@ -46,7 +47,7 @@ function logo(slug, name = '', size = '') {
   const o = ORGS[slug];
   if (o?.logo) {
     const dark = o.logo_dark ? `<img class="l-dark" src="${esc(o.logo_dark)}" alt="" loading="lazy">` : '';
-    return `<span class="logo has ${size}${o.logo_dark ? ' two' : ''}${o.logo_plate ? ' plate' : ''}"><img class="l-light" src="${esc(o.logo)}" alt="" loading="lazy">${dark}</span>`;
+    return `<span class="logo has ${size}${o.logo_dark ? ' two' : ''}${o.logo_plate ? ' plate' : ''}${o.logo_dim ? ' dim' : ''}"><img class="l-light" src="${esc(o.logo)}" alt="" loading="lazy">${dark}</span>`;
   }
   return `<span class="logo ${size}"${tint(slug)}>${esc(initials(o?.name || name, o?.short))}</span>`;
 }
@@ -415,9 +416,10 @@ async function orgPage() {
   const yr = monthsBack(12);
   const results = o.teams.flatMap((t, i) => (docs[i]?.results || []).map(r => ({ ...r, game: t.game }))).sort((a, b) => b.date.localeCompare(a.date));
   const prize = sumGames(stats?.prize?.[slug], '', yr);
+  const after = o.successor && ORGS[o.successor] ? `<p class="joint">Now plays as <a href="${orgHref(o.successor)}">${esc(ORGS[o.successor].name)}</a>.</p>` : '';
   const joint = (o.joint || []).map(j => `<p class="joint">${j.home === slug ? 'Runs' : 'Co-owns'} ${esc(j.name)}${j.tag ? ` (${esc(j.tag)})` : ''} together with ${j.with.map(w => `<a href="${orgHref(j.home === slug ? w : j.home)}">${esc(ORGS[j.home === slug ? w : j.home]?.name || w)}</a>`).join(', ')}.</p>`).join('');
   $('[data-o-head]').innerHTML = `<section class="slab"${tint(slug)}><div class="slab-in">${logo(slug, o.name, 'xl')}
-    <div class="min0"><h1>${esc(o.name)}</h1><div class="facts">${o.games.map(gameTag).join('')}${o.active ? '' : '<span>Disbanded</span>'}</div>${joint}</div>
+    <div class="min0"><h1>${esc(o.name)}</h1><div class="facts">${o.games.map(gameTag).join('')}${o.active ? '' : '<span>Disbanded</span>'}</div>${after}${joint}</div>
     <div class="numbers"><div class="num"><b>${o.games.length}</b><span>titles</span></div><div class="num"><b>${players.size}</b><span>players</span></div>
       <div class="num"><b>${rec.n ? Math.round(rec.rate * 100) + '%' : '-'}</b><span>matches won, ${rec.w} of ${rec.n}</span></div><div class="num"><b>${prize ? money(prize) : '-'}</b><span>prize money, last 12 months</span></div></div></div></section>`;
   paint($('[data-o-head]'));
@@ -426,6 +428,11 @@ async function orgPage() {
   const mine = matches.filter(m => sideOf(m, slug) >= 0);
   const out = $('[data-o-body]');
   const live = topLevel(ts).filter(t => t.state !== 'completed' && t.orgs?.includes(slug));
+  out.addEventListener('change', e => {
+    if (!e.target.matches('[data-old]')) return;
+    setParam('old', e.target.checked ? '1' : '');
+    $('[data-tab="rosters"]').click();
+  });
   tabs([['overview', 'Overview'], ['rosters', 'Rosters'], ['matches', 'Matches'], ['results', 'Results'], ['transfers', 'Transfers']], tab => {
     if (tab === 'overview') {
       const per = o.games.map(g => ({ g, r: record(matches, slug, g) })).filter(x => x.r.n);
@@ -436,7 +443,9 @@ async function orgPage() {
       <section><h2 class="h2">Next and last matches</h2><div class="fixtures">${[...mine.filter(m => !m.done).slice(0, 3), ...mine.filter(m => m.done).slice(-6).reverse()].map(fixture).join('') || empty('No matches yet.')}</div></section>
       <section><h2 class="h2">Best finishes this year</h2>${resultsTable(results.filter(r => r.date >= yr + '-01').sort((a, b) => (parseInt(a.place) || 99) - (parseInt(b.place) || 99)).slice(0, 8))}</section>`;
     } else if (tab === 'rosters') {
-      out.innerHTML = `<div class="squads">${o.teams.map((t, i) => {
+      const old = o.active ? o.teams.filter(t => t.disbanded).length : 0;
+      out.innerHTML = `${old ? `<label class="check"><input type="checkbox" data-old${qp('old') ? ' checked' : ''}> Show disbanded squads (${old})</label>` : ''}<div class="squads">${o.teams.map((t, i) => {
+        if (old && t.disbanded && !qp('old')) return '';
         const d = docs[i];
         const roster = d?.roster?.length ? d.roster : (t.roster || []).map(p => ({ id: p.name, role: p.role, joined: p.since }));
         const staff = d?.staff || [];
@@ -510,17 +519,19 @@ const nameOf = s => ORGS[s]?.short || ORGS[s]?.name || s;
 
 async function statsPage() {
   const [stats, matches, orgs] = await Promise.all([get('/data/stats.json'), load('matches'), load('orgs')]);
-  const minSel = $('[data-min]');
+  const minSel = $('[data-min]'), gone = $('[data-gone]');
+  gone.checked = !!qp('gone');
+  const counts = s => ORGS[s] && (gone.checked || ORGS[s].active);
   const chart = (title, note, inner) => `<section class="chart"><h2>${esc(title)}</h2><p class="note">${esc(note)}</p>${inner}</section>`;
   const draw = () => {
     const g = game(), months = +period(), since = monthsBack(months), min = +minSel.value;
     const ids = Object.keys(GAMES).filter(id => !g || id === g);
     const ms = (stats?.months || []).filter(m => m >= since);
     const series = ids.map(id => ({ label: GAMES[id], color: PALETTE[Object.keys(GAMES).indexOf(id) % PALETTE.length], values: ms.map(m => stats.moves_by_month?.[m]?.[id] || 0) })).filter(s => s.values.some(Boolean));
-    const recs = orgs.filter(o => o.active).map(o => ({ o, r: record(matches, o.slug, g, since) })).filter(x => x.r.n >= min).sort((a, b) => b.r.rate - a.r.rate || b.r.n - a.r.n).slice(0, 12);
-    const prize = Object.keys(stats?.prize || {}).map(s => [s, sumGames(stats.prize[s], g, since)]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]).slice(0, 12);
-    const flow = Object.keys(stats?.flow || {}).map(s => [s, flowOf(stats, s, g, since)]).filter(([, f]) => f.in + f.out).sort((a, b) => (b[1].in + b[1].out) - (a[1].in + a[1].out)).slice(0, 12);
-    const pod = Object.keys(stats?.podiums || {}).map(s => [s, sumGames(stats.podiums[s], g, since)]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]).slice(0, 12);
+    const recs = orgs.filter(o => counts(o.slug)).map(o => ({ o, r: record(matches, o.slug, g, since) })).filter(x => x.r.n >= min).sort((a, b) => b.r.rate - a.r.rate || b.r.n - a.r.n).slice(0, 12);
+    const prize = Object.keys(stats?.prize || {}).filter(counts).map(s => [s, sumGames(stats.prize[s], g, since)]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]).slice(0, 12);
+    const flow = Object.keys(stats?.flow || {}).filter(counts).map(s => [s, flowOf(stats, s, g, since)]).filter(([, f]) => f.in + f.out).sort((a, b) => (b[1].in + b[1].out) - (a[1].in + a[1].out)).slice(0, 12);
+    const pod = Object.keys(stats?.podiums || {}).filter(counts).map(s => [s, sumGames(stats.podiums[s], g, since)]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]).slice(0, 12);
     const per = ids.map(id => ({ label: GAMES[id], value: matches.filter(m => m.game === id && m.done && dayKey(m.time).slice(0, 7) >= since).length, color: 'var(--gold)' })).filter(x => x.value).sort((a, b) => b.value - a.value);
     const span = months === 24 ? 'two years' : months + ' months';
     $('[data-charts]').innerHTML = [
@@ -536,15 +547,21 @@ async function statsPage() {
   const game = gameChips(Object.keys(GAMES), draw);
   const period = seg('p', draw);
   minSel.value = params.get('min') || '5';
-  minSel.addEventListener('change', () => { setParam('min', minSel.value); draw(); });
+  minSel.addEventListener('change', () => { setParam('min', minSel.value); smooth(draw)(); });
+  gone.addEventListener('change', () => { setParam('gone', gone.checked ? '1' : ''); smooth(draw)(); });
   draw();
 }
 
 async function comparePage() {
   const [orgs, matches, stats] = await Promise.all([load('orgs'), load('matches'), get('/data/stats.json')]);
-  const act = orgs.filter(o => o.active).sort((a, b) => a.name.localeCompare(b.name));
+  const gone = $('[data-gone]');
+  gone.checked = !!qp('gone');
+  let act = [];
+  const pool = () => { act = orgs.filter(o => gone.checked || o.active || picks.includes(o.slug)).sort((a, b) => a.name.localeCompare(b.name)); };
   let picks = (params.get('o') || 'godlike,s8ul').split(',').filter(s => ORGS[s]).slice(0, 3);
-  if (picks.length < 2) picks = act.slice(0, 2).map(o => o.slug);
+  pool();
+  if (picks.length < 2) picks = act.filter(o => o.active).slice(0, 2).map(o => o.slug);
+  gone.addEventListener('change', () => { setParam('gone', gone.checked ? '1' : ''); pool(); drawPick(); });
   const pickEl = $('[data-pick]');
   const drawPick = () => {
     pickEl.innerHTML = picks.map((p, i) => `<select data-slot="${i}" aria-label="Team ${i + 1}">${act.map(o => `<option value="${o.slug}"${o.slug === p ? ' selected' : ''}>${esc(o.name)}</option>`).join('')}</select>${picks.length > 2 ? `<button class="rm" type="button" data-rm="${i}">Remove</button>` : ''}`).join('')
@@ -552,7 +569,7 @@ async function comparePage() {
   };
   pickEl.addEventListener('change', e => { const s = e.target.closest('[data-slot]'); if (!s) return; picks[+s.dataset.slot] = s.value; setParam('o', picks.join(',')); draw(); });
   pickEl.addEventListener('click', e => {
-    if (e.target.closest('[data-add]')) picks.push(act.find(o => !picks.includes(o.slug)).slug);
+    if (e.target.closest('[data-add]')) picks.push(act.find(o => o.active && !picks.includes(o.slug)).slug);
     else if (e.target.closest('[data-rm]')) picks.splice(+e.target.closest('[data-rm]').dataset.rm, 1);
     else return;
     setParam('o', picks.join(',')); drawPick(); draw();

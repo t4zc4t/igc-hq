@@ -187,6 +187,11 @@ nav a[aria-current="page"]::after { transform: none; }
 .logo img { width: 100%; height: 100%; object-fit: contain; }
 .logo.has { background: none; }
 .logo.plate { background: #EEE8F8; padding: 2px; }
+:root:not([data-theme="light"]) .logo.dim img { filter: brightness(1.45) drop-shadow(0 0 1px rgba(255, 255, 255, .35)); }
+/* wide wordmarks get room to breathe instead of shrinking into a square */
+.crest .logo.l.has { width: 104px; }
+.slab .logo.xl.has { width: clamp(128px, 16vw, 200px); }
+.cmp-names .logo.l.has { width: 84px; }
 .logo.two .l-light { display: none; }
 :root[data-theme="light"] .logo.two .l-light { display: block; }
 :root[data-theme="light"] .logo.two .l-dark { display: none; }

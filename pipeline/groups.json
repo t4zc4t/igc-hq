@@ -9,9 +9,7 @@
   "clutza-meliora": "clutza",
   "rising-gc": "rising",
   "tsg-pros": "tsg-army",
-  "tsm-entity": "tsm",
-  "revenant": "revenant-xspark",
-  "xspark": "revenant-xspark"
+  "tsm-entity": "tsm"
  },
  "joint": {
   "orangutan-x-elite": {
@@ -24,5 +22,9 @@
  },
  "lead": [
   "revenant-xspark"
- ]
+ ],
+ "retired": {
+  "revenant": "revenant-xspark",
+  "xspark": "revenant-xspark"
+ }
 }

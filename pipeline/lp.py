@@ -120,6 +120,26 @@ def image_urls(names, width):
     return out
 
 
+def icons(wiki, teams):
+    """Liquipedia's own small team icons via the TeamIcon template: {team: (light, dark)} file names.
+    One expand covers every team, and counts as a parse."""
+    import re
+    out = {}
+    teams = list(dict.fromkeys(teams))
+    for i in range(0, len(teams), 120):
+        chunk = teams[i:i + 120]
+        data = call(wiki, {"action": "expandtemplates", "prop": "wikitext",
+                           "text": "\n".join("{{TeamIcon|%s}}" % t for t in chunk)}, parse=True)
+        lines = data.get("expandtemplates", {}).get("wikitext", "").split("\n")
+        for team, line in zip(chunk, lines):
+            light = re.search(r"lightmode\">\[\[File:([^|\]]+)", line)
+            dark = re.search(r"darkmode\">\[\[File:([^|\]]+)", line)
+            one = re.search(r"\[\[File:([^|\]]+)", line)
+            if light or one:
+                out[team] = ((light or one).group(1).strip(), dark.group(1).strip() if dark else "")
+    return out
+
+
 def render_page(wiki, page):
     """Rendered html of one page (counts as a parse)."""
     data = call(wiki, {"action": "parse", "page": page.replace(" ", "_"), "prop": "text", "redirects": "1"}, parse=True)
