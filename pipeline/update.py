@@ -57,7 +57,7 @@ def teams(t, aliases):
     for page in pages:
         box = wiki.templates(texts.get(page, ""), "Infobox team")
         b = box[0] if box else {}
-        name = wiki.plain(b.get("name")) or page
+        name = re.sub(r"\s*\([^)]*\bteam\)$", "", wiki.plain(b.get("name")) or page, flags=re.I)
         links = {}
         for k in ("website", "twitter", "instagram", "youtube", "discord"):
             if b.get(k):
