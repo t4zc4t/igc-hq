@@ -1,0 +1,1442 @@
+{
+ "0-ping-merchants": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "0 Ping Merchants allmode.png",
+  "q": [
+   "brawl",
+   "0 Ping Merchants"
+  ]
+ },
+ "4-button": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "4 Button allmode.png",
+  "q": [
+   "brawl",
+   "4 Button"
+  ]
+ },
+ "4-unknown": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "4 Unknown.png",
+  "q": [
+   "freefire",
+   "4 Unknown"
+  ]
+ },
+ "4ends": {
+  "at": "2026-12-07",
+  "dark": "4 ENDS darkmode.png",
+  "light": "4 ENDS lightmode.png",
+  "q": [
+   "freefire",
+   "4 ENDS"
+  ]
+ },
+ "4tr": {
+  "at": "2026-12-07",
+  "dark": "4TR Official darkmode.png",
+  "light": "4TR Official lightmode.png",
+  "q": [
+   "bgmi",
+   "4TR Official"
+  ]
+ },
+ "7gods": {
+  "at": "2026-12-07",
+  "dark": "Battlegrounds Mobile India 2022 darkmode.png",
+  "light": "Battlegrounds Mobile India 2022 lightmode.png",
+  "q": [
+   "bgmi",
+   "7Gods Esports"
+  ]
+ },
+ "7sea": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "7Sea Esports.png",
+  "q": [
+   "bgmi",
+   "7Sea Esports"
+  ]
+ },
+ "8bit": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "8bit.png",
+  "q": [
+   "bgmi",
+   "8Bit"
+  ]
+ },
+ "aerobotz": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Aerobotz Esports allmode.png",
+  "q": [
+   "freefire",
+   "Aerobotz Esports"
+  ]
+ },
+ "assassins-army": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Assassins_army.png",
+  "q": [
+   "freefire",
+   "Assassins Army Esports"
+  ]
+ },
+ "aster-army": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Aster Army.png",
+  "q": [
+   "valorant",
+   "Aster Army"
+  ]
+ },
+ "beyond-infinity": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Beyond Infinity allmode.png",
+  "q": [
+   "dota2",
+   "Beyond Infinity"
+  ]
+ },
+ "bfa-x-rackers": {
+  "at": "2026-12-07",
+  "dark": "BFA_x_Rackers_darkmode.png",
+  "light": "BFA x Rackers lightmode.png",
+  "q": [
+   "freefire",
+   "BFA x Rackers"
+  ]
+ },
+ "big-brother": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "BIG BROTHER ESPORTS.png",
+  "q": [
+   "bgmi",
+   "BIG BROTHER ESPORTS"
+  ]
+ },
+ "big-dawgs": {
+  "at": "2026-12-07",
+  "dark": "Rocket League default darkmode.png",
+  "light": "Rocket League default lightmode.png",
+  "q": [
+   "rl",
+   "Big Dawgs"
+  ]
+ },
+ "bl4ze": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "BL4ZE Esports allmode.png",
+  "q": [
+   "cs2",
+   "BL4ZE Esports"
+  ]
+ },
+ "black-birds": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Free_Fire_Default_Logo_July22_allmode.png",
+  "q": [
+   "freefire",
+   "Black Birds"
+  ]
+ },
+ "blitz": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Blitz Esports allmode.png",
+  "q": [
+   "brawl",
+   "BLITZ Esports"
+  ]
+ },
+ "blue-army": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Blue Army allmode.png",
+  "q": [
+   "bgmi",
+   "Blue Army"
+  ]
+ },
+ "boss": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Boss Official allmode.png",
+  "q": [
+   "freefire",
+   "Boss Official"
+  ]
+ },
+ "brutality": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Team Brutality.png",
+  "q": [
+   "cs2",
+   "Team Brutality"
+  ]
+ },
+ "caleb-7": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Caleb_7_allmode.png",
+  "q": [
+   "bgmi",
+   "Caleb 7"
+  ]
+ },
+ "carnival": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Carnival Gaming allmode.png",
+  "q": [
+   "bgmi",
+   "Carnival Gaming"
+  ]
+ },
+ "carpe-diem": {
+  "at": "2026-12-07",
+  "dark": "Carpe Diem darkmode.png",
+  "light": "Carpe Diem lightmode.png",
+  "q": [
+   "bgmi",
+   "Carpe Diem"
+  ]
+ },
+ "celtz": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Celtz 2020.png",
+  "q": [
+   "bgmi",
+   "Celtz"
+  ]
+ },
+ "chaos": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Team chaos ff.png",
+  "q": [
+   "freefire",
+   "Team Chaos"
+  ]
+ },
+ "chemin": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Chemin Esports allmode.png",
+  "q": [
+   "bgmi",
+   "Chemin Esports"
+  ]
+ },
+ "cincinnati-kids": {
+  "at": "2026-12-07",
+  "dark": "Cincinnati Kids darkmode.png",
+  "light": "Cincinnati Kids lightmode.png",
+  "q": [
+   "bgmi",
+   "Cincinnati Kids"
+  ]
+ },
+ "clutza": {
+  "at": "2026-12-07",
+  "dark": "Clutza Esports icon darkmode.png",
+  "light": "Clutza Esports icon lightmode.png",
+  "q": [
+   "freefire",
+   "Clutza Esports"
+  ]
+ },
+ "deluxedream": {
+  "at": "2026-12-07",
+  "dark": "DeluxeDream darkmode.png",
+  "light": "DeluxeDream lightmode.png",
+  "q": [
+   "rl",
+   "DeluxeDream"
+  ]
+ },
+ "desi-gamers": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Desi_gamers_esports.png",
+  "q": [
+   "freefire",
+   "Desi Gamers Esports"
+  ]
+ },
+ "divine": {
+  "at": "2026-12-07",
+  "dark": "Divine Gaming darkmode.png",
+  "light": "Divine Gaming lightmode.png",
+  "q": [
+   "freefire",
+   "Divine Gaming"
+  ]
+ },
+ "dot-exe": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Dot Exe Esports allmode.png",
+  "q": [
+   "valorant",
+   "DOT EXE"
+  ]
+ },
+ "dxe-game-changers": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Dot Exe Esports allmode.png",
+  "q": [
+   "valorant",
+   "DXE Game Changers"
+  ]
+ },
+ "elite": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Team Elite 2021.png",
+  "q": [
+   "freefire",
+   "Team Elite"
+  ]
+ },
+ "elite-novas": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Team Elite 2021.png",
+  "q": [
+   "freefire",
+   "Team Elite Novas"
+  ]
+ },
+ "elite-titans": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Elite Titans Esports allmode.png",
+  "q": [
+   "codm",
+   "Elite Titans Esports"
+  ]
+ },
+ "entityblue": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Entity_small.png",
+  "q": [
+   "cs2",
+   "Entity.Blue"
+  ]
+ },
+ "entitygold": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Entity_small.png",
+  "q": [
+   "cs2",
+   "Entity.Gold"
+  ]
+ },
+ "epigrotive": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Epigrotive_Gaming_allmode.png",
+  "q": [
+   "bgmi",
+   "Epigrotive Gaming"
+  ]
+ },
+ "eternal": {
+  "at": "2026-12-07",
+  "dark": "Eternal Esports darkmode.png",
+  "light": "Eternal Esports lightmode.png",
+  "q": [
+   "mlbb",
+   "Eternal Esports"
+  ]
+ },
+ "ets-integrity": {
+  "at": "2026-12-07",
+  "dark": "Call of Duty Default darkmode.png",
+  "light": "Call of Duty Default lightmode.png",
+  "q": [
+   "codm",
+   "ETS Integrity"
+  ]
+ },
+ "fangs": {
+  "at": "2026-12-07",
+  "dark": "Team FANGS darkmode.png",
+  "light": "Team FANGS lightmode.png",
+  "q": [
+   "valorant",
+   "Team FANGS"
+  ]
+ },
+ "flashback": {
+  "at": "2026-12-07",
+  "dark": "Counter-Strike 2 default darkmode.png",
+  "light": "Counter-Strike 2 default lightmode.png",
+  "q": [
+   "cs2",
+   "Flashback Gaming"
+  ]
+ },
+ "fnatic": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Fnatic 2020 allmode.png",
+  "q": [
+   "bgmi",
+   "Fnatic"
+  ]
+ },
+ "force1": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "ForceOne.png",
+  "q": [
+   "codm",
+   "Force1 Esports"
+  ]
+ },
+ "forceone-x-legstump": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "ForceOne x LegStump Esports.png",
+  "q": [
+   "valorant",
+   "ForceOne x LegStump Esports"
+  ]
+ },
+ "fs": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "FS Esports 2022 new allmode.png",
+  "q": [
+   "bgmi",
+   "FS Esports"
+  ]
+ },
+ "futurestation": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "FutureStation Esports.png",
+  "q": [
+   "bgmi",
+   "FutureStation Esports"
+  ]
+ },
+ "genesis": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Genesis Esports (India) allmode.png",
+  "q": [
+   "bgmi",
+   "Genesis Esports (indian Team)"
+  ]
+ },
+ "global": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Global_Esports_2020_allmode.png",
+  "q": [
+   "unite",
+   "Global Esports"
+  ]
+ },
+ "godl": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "GodLike 2021 allmode.png",
+  "q": [
+   "bgmi",
+   "GODL"
+  ]
+ },
+ "godlike": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "GodLike 2021 allmode.png",
+  "q": [
+   "bgmi",
+   "GodLike Esports"
+  ]
+ },
+ "gods-reign": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Gods Reign 2025 allmode.png",
+  "q": [
+   "valorant",
+   "Gods Reign"
+  ]
+ },
+ "gujarat-tigers": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Team GT.png",
+  "q": [
+   "bgmi",
+   "Gujarat Tigers"
+  ]
+ },
+ "head-hunters": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Head Hunters allmode.png",
+  "q": [
+   "freefire",
+   "Head Hunters"
+  ]
+ },
+ "heroes": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "HEROES OFFICIAL allmode.png",
+  "q": [
+   "codm",
+   "HEROES OFFICIAL"
+  ]
+ },
+ "higgboson": {
+  "at": "2026-12-07",
+  "dark": "Higgboson Esports darkmode.png",
+  "light": "Higgboson Esports lightmode.png",
+  "q": [
+   "bgmi",
+   "Higgboson Esports"
+  ]
+ },
+ "hind": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Team Hind.png",
+  "q": [
+   "freefire",
+   "Team Hind"
+  ]
+ },
+ "hyderabad-hydras": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Hyderabad Hydras.png",
+  "q": [
+   "bgmi",
+   "Hyderabad Hydras"
+  ]
+ },
+ "hydra": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Hydra_Esports_BGMI_allmode.png",
+  "q": [
+   "bgmi",
+   "Hydra"
+  ]
+ },
+ "i2k": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "I2K Esports 2022 allmode.png",
+  "q": [
+   "codm",
+   "I2K Esports"
+  ]
+ },
+ "imperion-7": {
+  "at": "2026-12-07",
+  "dark": "Imperion 7 Esports darkmode.png",
+  "light": "Imperion 7 Esports lightmode.png",
+  "q": [
+   "codm",
+   "Imperion 7"
+  ]
+ },
+ "incite-indian": {
+  "at": "2026-12-07",
+  "dark": "Incite darkmode.png",
+  "light": "Incite lightmode.png",
+  "q": [
+   "codm",
+   "Incite (indian team)"
+  ]
+ },
+ "indian-tigers": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "IndianTigers.png",
+  "q": [
+   "bgmi",
+   "INDIAN TIGERS"
+  ]
+ },
+ "infinity": {
+  "at": "2026-12-07",
+  "dark": "Infinity Esports darkmode.png",
+  "light": "Infinity Esports lightmode.png",
+  "q": [
+   "rl",
+   "Infinity Esports (Indian Organization)"
+  ]
+ },
+ "insane": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "TEAM iNSANE.png",
+  "q": [
+   "bgmi",
+   "TEAM iNSANE"
+  ]
+ },
+ "insane-power": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "INSANE POWER allmode.png",
+  "q": [
+   "freefire",
+   "Insane Power"
+  ]
+ },
+ "insidious": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Teamincidious.png",
+  "q": [
+   "bgmi",
+   "Team Insidious"
+  ]
+ },
+ "intensity": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Intensity Esports allmode.png",
+  "q": [
+   "freefire",
+   "iNTENSITY"
+  ]
+ },
+ "invictus": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "iNvictuslogo_std.png",
+  "q": [
+   "cs2",
+   "Team iNvictus"
+  ]
+ },
+ "iris-indian": {
+  "at": "2026-12-07",
+  "dark": "Iris Esports darkmode.png",
+  "light": "Iris Esports lightmode.png",
+  "q": [
+   "bgmi",
+   "Iris Esports (Indian Team)"
+  ]
+ },
+ "k9": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "K9 Esports Indian team allmode.png",
+  "q": [
+   "bgmi",
+   "K9 Esports (Indian team)"
+  ]
+ },
+ "kicho": {
+  "at": "2026-12-07",
+  "dark": "Battlegrounds Mobile India 2022 darkmode.png",
+  "light": "Battlegrounds Mobile India 2022 lightmode.png",
+  "q": [
+   "bgmi",
+   "Kicho Esports"
+  ]
+ },
+ "lastade": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Lastade Esports allmode.png",
+  "q": [
+   "bgmi",
+   "Lastade Esports"
+  ]
+ },
+ "likitha": {
+  "at": "2026-12-07",
+  "dark": "Likitha Esports darkmode.png",
+  "light": "Likitha Esports lightmode.png",
+  "q": [
+   "bgmi",
+   "Likitha Esports"
+  ]
+ },
+ "limra": {
+  "at": "2026-12-07",
+  "dark": "Team Limra darkmode.png",
+  "light": "Team Limra lightmode.png",
+  "q": [
+   "bgmi",
+   "Team Limra"
+  ]
+ },
+ "los-hermanos": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Los Hermanos Esports allmode.png",
+  "q": [
+   "bgmi",
+   "Los Hermanos Esports"
+  ]
+ },
+ "lr7": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "LR7 Esports 2026 allmode.png",
+  "q": [
+   "freefire",
+   "LR7 Esports"
+  ]
+ },
+ "madkings": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Madkings Esports allmode.png",
+  "q": [
+   "bgmi",
+   "MadKings Esports"
+  ]
+ },
+ "mahi-clutchers": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Mahi_Clutchers_allmode.png",
+  "q": [
+   "mlbb",
+   "Mahi Clutchers"
+  ]
+ },
+ "matka-believers": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Pokemon allmode.png",
+  "q": [
+   "unite",
+   "Matka Believers"
+  ]
+ },
+ "matrix": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Matrix 2020.png",
+  "q": [
+   "bgmi",
+   "Matrix (Team)"
+  ]
+ },
+ "mayhem": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Team Mayhem No Word.png",
+  "q": [
+   "codm",
+   "Team Mayhem"
+  ]
+ },
+ "medal": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Medal Esports (Indian team) allmode.png",
+  "q": [
+   "bgmi",
+   "Medal Esports"
+  ]
+ },
+ "megastars": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "MEGASTARS 2020 teamcard.png",
+  "q": [
+   "bgmi",
+   "MegaStars"
+  ]
+ },
+ "megatron": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Mobile Legends 2025 allmode.png",
+  "q": [
+   "mlbb",
+   "Megatron Esports"
+  ]
+ },
+ "meta-ninza": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Meta Ninza allmode.png",
+  "q": [
+   "unite",
+   "MetaNinza"
+  ]
+ },
+ "mogo": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "MOGO_ESPORTS_allmode.png",
+  "q": [
+   "bgmi",
+   "MOGO Esports"
+  ]
+ },
+ "monarchy": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Monarchy 2022 allmode.png",
+  "q": [
+   "brawl",
+   "Monarchy"
+  ]
+ },
+ "mysterious-4": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "MYSTERIOUS_4_allmode.png",
+  "q": [
+   "bgmi",
+   "MYSTERIOUS 4"
+  ]
+ },
+ "naqsh": {
+  "at": "2026-12-07",
+  "dark": "Naqsh Esports darkmode.png",
+  "light": "Naqsh_Esports_lightmode.png",
+  "q": [
+   "bgmi",
+   "Naqsh Esports"
+  ]
+ },
+ "nebula": {
+  "at": "2026-12-07",
+  "dark": "Nebula Esports IN new darkmode.png",
+  "light": "Nebula Esports IN new lightmode.png",
+  "q": [
+   "bgmi",
+   "Nebula Esports"
+  ]
+ },
+ "ng-pros": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "NG Pros allmode.png",
+  "q": [
+   "freefire",
+   "NG Pros"
+  ]
+ },
+ "nkg": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "NKG Esports 2026 icon allmode.png",
+  "q": [
+   "freefire",
+   "NKG Esports"
+  ]
+ },
+ "noctura": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Mobile Legends 2025 allmode.png",
+  "q": [
+   "mlbb",
+   "Noctura Esports"
+  ]
+ },
+ "nonx": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "NONX Esports allmode.png",
+  "q": [
+   "bgmi",
+   "NoNx Esports"
+  ]
+ },
+ "numen": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Numen Esports allmode.png",
+  "q": [
+   "bgmi",
+   "Numen Esports"
+  ]
+ },
+ "ok": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Brawl_Stars_Default_allmode.png",
+  "q": [
+   "brawl",
+   "Ok"
+  ]
+ },
+ "ok-sea": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "OK allmode.png",
+  "q": [
+   "brawl",
+   "OK (SEA team)"
+  ]
+ },
+ "olympians-indian": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Free_Fire_Default_Logo_July22_allmode.png",
+  "q": [
+   "freefire",
+   "Olympians (Indian team)"
+  ]
+ },
+ "onyx": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "OnyX eSports allmode.png",
+  "q": [
+   "freefire",
+   "OnyX Esports"
+  ]
+ },
+ "orangutan": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Orangutan full allmode.png",
+  "q": [
+   "bgmi",
+   "Orangutan"
+  ]
+ },
+ "oresports": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Orange Rock.png",
+  "q": [
+   "bgmi",
+   "OREsports"
+  ]
+ },
+ "outrage": {
+  "at": "2026-12-07",
+  "dark": "Team_Outrage_darkmode.png",
+  "light": "Team_Outrage_lightmode.png",
+  "q": [
+   "bgmi",
+   "Team Outrage"
+  ]
+ },
+ "overlooked-academy": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Overlooked Entertainment allmode.png",
+  "q": [
+   "rl",
+   "Overlooked Academy"
+  ]
+ },
+ "overthrow": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Overthrow allmode.png",
+  "q": [
+   "brawl",
+   "Overthrow"
+  ]
+ },
+ "phoenix": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Phoenix Esports IN allmode.png",
+  "q": [
+   "bgmi",
+   "Phoenix Esports (Indian team)"
+  ]
+ },
+ "pvs": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "PVS Gaming.png",
+  "q": [
+   "freefire",
+   "PVS Gaming"
+  ]
+ },
+ "rackers": {
+  "at": "2026-12-07",
+  "dark": "Rackers_Esports_darkmode.png",
+  "light": "Racker_Esports_lightmode.png",
+  "q": [
+   "freefire",
+   "Rackers Esports"
+  ]
+ },
+ "raspator": {
+  "at": "2026-12-07",
+  "dark": "Battlegrounds Mobile India 2022 darkmode.png",
+  "light": "Battlegrounds Mobile India 2022 lightmode.png",
+  "q": [
+   "bgmi",
+   "Raspator Esports"
+  ]
+ },
+ "raven-indian": {
+  "at": "2026-12-07",
+  "dark": "Raven Esports darkmode.png",
+  "light": "Raven Esports lightmode.png",
+  "q": [
+   "bgmi",
+   "Raven Esports (Indian Team)"
+  ]
+ },
+ "reckoning": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Reckoning Esports 2020.png",
+  "q": [
+   "valorant",
+   "Reckoning Esports"
+  ]
+ },
+ "redxross": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "REDxROSS.png",
+  "q": [
+   "bgmi",
+   "Team RedXRoss"
+  ]
+ },
+ "resurrection": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Resurrection Esports FF.png",
+  "q": [
+   "freefire",
+   "Resurrection Esports"
+  ]
+ },
+ "revenge": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "REVENGE ESPORTS.png",
+  "q": [
+   "bgmi",
+   "Revenge Esports"
+  ]
+ },
+ "rex": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Free_Fire_Default_Logo_July22_allmode.png",
+  "q": [
+   "freefire",
+   "Rex Esports"
+  ]
+ },
+ "rising": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Rising Esports allmode.png",
+  "q": [
+   "freefire",
+   "Rising Esports"
+  ]
+ },
+ "rival": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Rival Esports 2024 allmode.png",
+  "q": [
+   "valorant",
+   "RIVAL"
+  ]
+ },
+ "rivalry": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Rivalry Esports allmode notext.png",
+  "q": [
+   "bgmi",
+   "Rivalry Esports"
+  ]
+ },
+ "rnx": {
+  "at": "2026-12-07",
+  "dark": "RNX Esports allmode.png",
+  "light": "RNX Esports_allmode.png",
+  "q": [
+   "freefire",
+   "RNX Esports"
+  ]
+ },
+ "s8ul": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "S8UL allmode.png",
+  "q": [
+   "codm",
+   "S8UL Esports/Warzone"
+  ]
+ },
+ "sacred-shrine": {
+  "at": "2026-12-07",
+  "dark": "Sacred Shrine darkmode.png",
+  "light": "Sacred Shrine lightmode.png",
+  "q": [
+   "mlbb",
+   "Sacred Shrine"
+  ]
+ },
+ "santa": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Santa Esports allmode.png",
+  "q": [
+   "bgmi",
+   "Santa Esports"
+  ]
+ },
+ "sbs": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "SBS Esports allmode.png",
+  "q": [
+   "bgmi",
+   "Sbs Esports"
+  ]
+ },
+ "shadow-indian": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Shadow Esports MLBB2026 allmode.png",
+  "q": [
+   "mlbb",
+   "Shadow Esports (Indian team)"
+  ]
+ },
+ "sintonia": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Sintonia allmode.png",
+  "q": [
+   "freefire",
+   "Sintonia"
+  ]
+ },
+ "sixth-sense": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Sixth Sense FF.png",
+  "q": [
+   "freefire",
+   "Sixth Sense"
+  ]
+ },
+ "skylightz": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Skylightz Gaming New Logo.png",
+  "q": [
+   "bgmi",
+   "Skylightz Gaming (Indian team)"
+  ]
+ },
+ "synerge": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Synerge 2020 teamcard.png",
+  "q": [
+   "bgmi",
+   "SynerGE"
+  ]
+ },
+ "tamilas": {
+  "at": "2026-12-07",
+  "dark": "Team Tamilas darkmode.png",
+  "light": "Team Tamilas lightmode.png",
+  "q": [
+   "bgmi",
+   "Team Tamilas"
+  ]
+ },
+ "team-india": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Flag of India 4 by 3.png",
+  "q": [
+   "bgmi",
+   "Team India"
+  ]
+ },
+ "tg-tycoons": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "TG_TYCOONS.png",
+  "q": [
+   "freefire",
+   "TG Tycoons"
+  ]
+ },
+ "the-mafias": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "The Mafias.png",
+  "q": [
+   "freefire",
+   "The Mafia's"
+  ]
+ },
+ "the-rad-syndicate": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "The Rad Syndicate 2026 allmode.png",
+  "q": [
+   "valorant",
+   "The Rad Syndicate"
+  ]
+ },
+ "thunder-hawks": {
+  "at": "2026-12-07",
+  "dark": "Thunder Hawks darkmode.png",
+  "light": "Thunder Hawks lightmode.png",
+  "q": [
+   "bgmi",
+   "Thunder Hawks"
+  ]
+ },
+ "total": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Total Gaming 2021 Nov allmode.png",
+  "q": [
+   "freefire",
+   "Total Gaming Esports"
+  ]
+ },
+ "tsg-army": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "TSG logo 2021.png",
+  "q": [
+   "freefire",
+   "TSG Army"
+  ]
+ },
+ "twm": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "TMW Gaming allmode.png",
+  "q": [
+   "bgmi",
+   "TWM Gaming"
+  ]
+ },
+ "twob": {
+  "at": "2026-12-07",
+  "dark": "TWOB darkmode.png",
+  "light": "TWOB lightmode.png",
+  "q": [
+   "bgmi",
+   "TWOB"
+  ]
+ },
+ "umumba": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "UMumba Esports 2020 allmode.png",
+  "q": [
+   "bgmi",
+   "UMumba eSports"
+  ]
+ },
+ "valor": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Team Valor.png",
+  "q": [
+   "valorant",
+   "Team Valor"
+  ]
+ },
+ "vasista": {
+  "at": "2026-12-07",
+  "dark": "Vasista Esports darkmode.png",
+  "light": "Vasista Esports lightmode.png",
+  "q": [
+   "bgmi",
+   "Vasista Esports"
+  ]
+ },
+ "velocity": {
+  "at": "2026-12-07",
+  "dark": "Velocity Gaming 2021 darkmode.png",
+  "light": "Velocity Gaming 2021 lightmode.png",
+  "q": [
+   "bgmi",
+   "Velocity Gaming"
+  ]
+ },
+ "versatile": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Team Versatile allmode.png",
+  "q": [
+   "bgmi",
+   "Team Versatile"
+  ]
+ },
+ "victores-sumus": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Victores_Sumus_new_allmode.png",
+  "q": [
+   "mlbb",
+   "Victores Sumus"
+  ]
+ },
+ "vijay": {
+  "at": "2026-12-07",
+  "dark": "VIJAY ESPORTS darkmode.png",
+  "light": "VIJAY ESPORTS lightmode.png",
+  "q": [
+   "bgmi",
+   "Vijay Esports"
+  ]
+ },
+ "voca": {
+  "at": "2026-12-07",
+  "dark": "Team Voca darkmode.png",
+  "light": "Team Voca lightmode.png",
+  "q": [
+   "cs2",
+   "Team Voca"
+  ]
+ },
+ "vsg-crawlers": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "VSG Crawlers.png",
+  "q": [
+   "bgmi",
+   "VSG Crawlers"
+  ]
+ },
+ "welt": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Welt_Esports_allmode.png",
+  "q": [
+   "bgmi",
+   "Welt Esports"
+  ]
+ },
+ "white-walkers-indian": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "White Walkers IN allmode.png",
+  "q": [
+   "bgmi",
+   "White Walkers (Indian team)"
+  ]
+ },
+ "windgod-x-thw": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Free_Fire_Default_Logo_July22_allmode.png",
+  "q": [
+   "freefire",
+   "WindGod x THW Esports"
+  ]
+ },
+ "wsb": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "WSB Gaming allmode.png",
+  "q": [
+   "bgmi",
+   "WSB Gaming"
+  ]
+ },
+ "wyld-fangs": {
+  "at": "2026-12-07",
+  "dark": "Wyld Fangs darkmode.png",
+  "light": "Wyld Fangs lightmode.png",
+  "q": [
+   "bgmi",
+   "Wyld Fangs"
+  ]
+ },
+ "xcrew": {
+  "at": "2026-12-07",
+  "dark": "xCrew Esports darkmode.png",
+  "light": "xCrew Esports lightmode.png",
+  "q": [
+   "valorant",
+   "xCrew Esports"
+  ]
+ },
+ "xo": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Team XO allmode.png",
+  "q": [
+   "bgmi",
+   "Team XO"
+  ]
+ },
+ "xspark": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "XSpark 2020 allmode.png",
+  "q": [
+   "apex",
+   "XSpark"
+  ]
+ },
+ "xtz": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "XTZ ESPORTS.png",
+  "q": [
+   "freefire",
+   "XTZ ESPORTS"
+  ]
+ },
+ "z3st": {
+  "at": "2026-12-07",
+  "dark": "",
+  "light": "Z3ST_Esports_allmode.png",
+  "q": [
+   "valorant",
+   "Z3ST Esports"
+  ]
+ },
+ "zedi": {
+  "at": "2026-12-07",
+  "dark": "ZEDI ESPORTS darkmode.png",
+  "light": "ZEDI ESPORTS lightmode.png",
+  "q": [
+   "apex",
+   "ZEDI ESPORTS"
+  ]
+ }
+}

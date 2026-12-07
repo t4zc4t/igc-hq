@@ -24719,7 +24719,7 @@
  {
   "game": "unite",
   "id": "1Trick",
-  "joined": "2026-02-08",
+  "joined": "2025-11-15",
   "moves": [
    [
     "2026-02-08",
@@ -24738,9 +24738,9 @@
     ""
    ]
   ],
-  "org": "autobotz",
+  "org": "marcos",
   "role": "",
-  "team": "Autobotz Esports"
+  "team": "Marcos Gaming"
  },
  {
   "game": "unite",
@@ -24781,7 +24781,7 @@
  {
   "game": "unite",
   "id": "AlphaGopal",
-  "joined": "2025-11-15",
+  "joined": "",
   "moves": [
    [
     "2025-11-15",
@@ -24792,9 +24792,9 @@
     "Manager"
    ]
   ],
-  "org": "marcos",
-  "role": "Manager",
-  "team": "Marcos Gaming"
+  "org": "",
+  "role": "",
+  "team": ""
  },
  {
   "game": "unite",
@@ -25121,6 +25121,15 @@
  },
  {
   "game": "unite",
+  "id": "Ego",
+  "joined": "2024-11-09",
+  "moves": [],
+  "org": "gods-reign",
+  "role": "",
+  "team": "Gods Reign"
+ },
+ {
+  "game": "unite",
   "id": "FORTUNE",
   "joined": "2025-11-23",
   "moves": [
@@ -25343,6 +25352,15 @@
  },
  {
   "game": "unite",
+  "id": "Kamil",
+  "joined": "2024-11-09",
+  "moves": [],
+  "org": "gods-reign",
+  "role": "",
+  "team": "Gods Reign"
+ },
+ {
+  "game": "unite",
   "id": "Ketzzz",
   "joined": "2025-11-26",
   "moves": [
@@ -25412,6 +25430,15 @@
   "org": "",
   "role": "",
   "team": ""
+ },
+ {
+  "game": "unite",
+  "id": "Legion",
+  "joined": "2024-11-09",
+  "moves": [],
+  "org": "gods-reign",
+  "role": "",
+  "team": "Gods Reign"
  },
  {
   "game": "unite",
@@ -26145,6 +26172,15 @@
   "org": "autobotz",
   "role": "",
   "team": "Autobotz Esports"
+ },
+ {
+  "game": "unite",
+  "id": "TushFR",
+  "joined": "2024-11-06",
+  "moves": [],
+  "org": "marcos",
+  "role": "",
+  "team": "Marcos Gaming"
  },
  {
   "game": "unite",

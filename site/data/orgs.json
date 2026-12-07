@@ -6,10 +6,8 @@
    "bgmi",
    "valorant",
    "codm",
-   "freefire",
    "unite",
    "mlbb",
-   "apex",
    "fc",
    "fgc"
   ],
@@ -367,10 +365,8 @@
    "codm",
    "freefire",
    "unite",
-   "cs2",
    "brawl",
-   "mlbb",
-   "apex"
+   "mlbb"
   ],
   "logo": "/assets/logos/revenant-xspark.png",
   "name": "Revenant XSpark",
@@ -720,19 +716,6 @@
      }
     ],
     "url": "https://liquipedia.net/mobilelegends/Revenant_XSpark"
-   },
-   {
-    "created": "2019-09-10",
-    "disbanded": "2022-01-16",
-    "doc": false,
-    "game": "apex",
-    "links": {
-     "instagram": "teamx_spark"
-    },
-    "name": "XSpark",
-    "page": "XSpark",
-    "roster": [],
-    "url": "https://liquipedia.net/apexlegends/XSpark"
    }
   ]
  },
@@ -741,9 +724,7 @@
   "color": "#8BAA37",
   "games": [
    "bgmi",
-   "valorant",
    "codm",
-   "freefire",
    "unite",
    "mlbb",
    "apex",
@@ -1155,640 +1136,237 @@
  },
  {
   "active": true,
+  "color": "#417AB6",
   "games": [
    "bgmi",
-   "valorant",
-   "codm",
-   "unite",
-   "cs2",
-   "brawl",
+   "freefire",
    "mlbb"
   ],
-  "logo": "/assets/logos/true-rippers.png",
-  "logo_dark": "/assets/logos/true-rippers-dark.png",
-  "name": "True Rippers",
-  "short": "TR",
-  "slug": "true-rippers",
-  "teams": [
-   {
-    "created": "",
-    "disbanded": "2026-09-11",
-    "doc": false,
-    "game": "bgmi",
-    "links": {
-     "instagram": "truerippers",
-     "twitter": "truerippers",
-     "youtube": "@TrueRippersEsports"
-    },
-    "name": "True Rippers",
-    "page": "True Rippers",
-    "roster": [],
-    "url": "https://liquipedia.net/pubgmobile/True_Rippers"
-   },
-   {
-    "created": "2018-03-20",
-    "disbanded": "2024-12-13",
-    "doc": false,
-    "game": "valorant",
-    "links": {
-     "discord": "JgJtJFZGte",
-     "instagram": "truerippers",
-     "twitter": "truerippers",
-     "website": "https://truerippers.com/",
-     "youtube": "/c/TrueRippersEsports"
-    },
-    "name": "True Rippers Esports",
-    "page": "True Rippers Esports",
-    "roster": [],
-    "url": "https://liquipedia.net/valorant/True_Rippers_Esports"
-   },
-   {
-    "created": "2018-03-20",
-    "disbanded": "2022-07-06",
-    "doc": false,
-    "game": "codm",
-    "links": {
-     "discord": "JgJtJFZGte",
-     "instagram": "truerippers",
-     "twitter": "truerippers",
-     "website": "https://truerippers.com/",
-     "youtube": "/c/TrueRippersEsports"
-    },
-    "name": "True Rippers Esports",
-    "page": "True Rippers Esports",
-    "roster": [],
-    "url": "https://liquipedia.net/callofduty/True_Rippers_Esports"
-   },
-   {
-    "created": "",
-    "disbanded": "",
-    "doc": false,
-    "game": "unite",
-    "links": {},
-    "name": "True Rippers",
-    "page": "",
-    "roster": [
-     {
-      "flag": "in",
-      "name": "Daksh",
-      "role": "",
-      "since": "2025-11-26"
-     },
-     {
-      "flag": "in",
-      "name": "Ketzzz",
-      "role": "",
-      "since": "2025-11-26"
-     },
-     {
-      "flag": "in",
-      "name": "Psyduck",
-      "role": "",
-      "since": "2025-11-26"
-     },
-     {
-      "flag": "in",
-      "name": "Rykouu",
-      "role": "",
-      "since": "2025-11-26"
-     }
-    ],
-    "url": ""
-   },
-   {
-    "created": "2018-03-20",
-    "disbanded": "2024-11-18",
-    "doc": false,
-    "game": "cs2",
-    "links": {
-     "discord": "JgJtJFZGte",
-     "instagram": "truerippers",
-     "twitter": "truerippers",
-     "website": "https://truerippers.com/",
-     "youtube": "@TrueRippersEsports"
-    },
-    "name": "True Rippers Esports",
-    "page": "True Rippers Esports",
-    "roster": [],
-    "url": "https://liquipedia.net/counterstrike/True_Rippers_Esports"
-   },
-   {
-    "created": "2018-03-20",
-    "disbanded": "2023-06-10",
-    "doc": false,
-    "game": "brawl",
-    "links": {
-     "twitter": "truerippers"
-    },
-    "name": "True Rippers Esports",
-    "page": "True Rippers Esports",
-    "roster": [],
-    "url": "https://liquipedia.net/brawlstars/True_Rippers_Esports"
-   },
-   {
-    "created": "2018-03-20",
-    "disbanded": "",
-    "doc": false,
-    "game": "mlbb",
-    "links": {
-     "discord": "JgJtJFZGte",
-     "instagram": "truerippers.gg",
-     "twitter": "truerippers",
-     "website": "https://truerippers.com/",
-     "youtube": "/c/TrueRippersEsports"
-    },
-    "name": "True Rippers",
-    "page": "True Rippers Esports",
-    "roster": [
-     {
-      "flag": "in",
-      "name": "Abhi",
-      "role": "",
-      "since": "2026-03-21"
-     },
-     {
-      "flag": "id",
-      "name": "Haan",
-      "role": "",
-      "since": "2026-02-16"
-     },
-     {
-      "flag": "",
-      "name": "IYanZz",
-      "role": "",
-      "since": "2026-02-16"
-     },
-     {
-      "flag": "id",
-      "name": "Rin",
-      "role": "",
-      "since": "2026-08-20"
-     },
-     {
-      "flag": "ph",
-      "name": "Zen",
-      "role": "",
-      "since": "2026-03-06"
-     }
-    ],
-    "url": "https://liquipedia.net/mobilelegends/True_Rippers_Esports"
-   }
-  ]
- },
- {
-  "active": true,
-  "color": "#144B7C",
-  "games": [
-   "bgmi",
-   "valorant",
-   "codm",
-   "freefire",
-   "unite",
-   "dota2"
-  ],
-  "logo": "/assets/logos/reckoning.png",
-  "name": "Reckoning Esports",
+  "logo": "/assets/logos/k9.png",
+  "name": "K9 Esports",
   "short": "",
-  "slug": "reckoning",
+  "slug": "k9",
   "teams": [
    {
-    "created": "2016",
-    "disbanded": "2026-11-01",
-    "doc": false,
-    "game": "bgmi",
-    "links": {
-     "instagram": "reckoningesports",
-     "twitter": "ReckoningIndia",
-     "website": "https://www.reckoningesports.com/",
-     "youtube": "@ReckoninGEsports"
-    },
-    "name": "Reckoning Esports",
-    "page": "Reckoning Esports",
-    "roster": [],
-    "url": "https://liquipedia.net/pubgmobile/Reckoning_Esports"
-   },
-   {
-    "created": "",
+    "created": "2024-01-20",
     "disbanded": "",
     "doc": true,
-    "game": "valorant",
-    "links": {
-     "instagram": "reckoningesports/",
-     "twitter": "ReckoningIndia",
-     "website": "https://www.reckoningesports.com/",
-     "youtube": "@ReckoninGEsports"
-    },
-    "name": "Reckoning Esports",
-    "page": "Reckoning Esports",
-    "roster": [
-     {
-      "flag": "in",
-      "name": "R0meo",
-      "role": "",
-      "since": "2025-01-31"
-     }
-    ],
-    "url": "https://liquipedia.net/valorant/Reckoning_Esports"
-   },
-   {
-    "created": "2019-03-29",
-    "disbanded": "2021-02-16",
-    "doc": false,
-    "game": "codm",
-    "links": {
-     "discord": "CfUV3kAq7w",
-     "instagram": "reckoningindia",
-     "twitter": "ReckoningIndia",
-     "website": "https://reckoningesports.xyz/",
-     "youtube": "channel/UCqz8qToO12n46rNW8Gn9ImQ"
-    },
-    "name": "Reckoning Esports",
-    "page": "Reckoning Esports",
-    "roster": [],
-    "url": "https://liquipedia.net/callofduty/Reckoning_Esports"
-   },
-   {
-    "created": "2016",
-    "disbanded": "2024",
-    "doc": false,
-    "game": "freefire",
-    "links": {
-     "instagram": "reckoningesports",
-     "twitter": "ReckoningIndia",
-     "website": "https://www.reckoningesports.com/",
-     "youtube": "@ReckoninGEsports"
-    },
-    "name": "Reckoning Esports",
-    "page": "Reckoning Esports",
-    "roster": [
-     {
-      "flag": "in",
-      "name": "SPIDEY",
-      "role": "",
-      "since": "2025-08-16"
-     }
-    ],
-    "url": "https://liquipedia.net/freefire/Reckoning_Esports"
-   },
-   {
-    "created": "",
-    "disbanded": "",
-    "doc": false,
-    "game": "unite",
-    "links": {
-     "instagram": "reckoningesports",
-     "twitter": "ReckoningIndia",
-     "website": "https://www.reckoningesports.com/",
-     "youtube": "channel/UCqz8qToO12n46rNW8Gn9ImQ"
-    },
-    "name": "Reckoning Esports",
-    "page": "Reckoning eSports",
-    "roster": [
-     {
-      "flag": "in",
-      "name": "Clutchgod",
-      "role": "",
-      "since": "2025-11-22"
-     },
-     {
-      "flag": "in",
-      "name": "Doc",
-      "role": "",
-      "since": "2025-11-22"
-     },
-     {
-      "flag": "in",
-      "name": "FyurA",
-      "role": "",
-      "since": "2025-11-22"
-     },
-     {
-      "flag": "in",
-      "name": "Sadao",
-      "role": "",
-      "since": "2025-11-22"
-     },
-     {
-      "flag": "in",
-      "name": "Swifty",
-      "role": "",
-      "since": "2025-11-22"
-     }
-    ],
-    "url": "https://liquipedia.net/pokemon/Reckoning_eSports"
-   },
-   {
-    "created": "2017",
-    "disbanded": "2021-06-09",
-    "doc": false,
-    "game": "dota2",
-    "links": {
-     "discord": "n4pbgmVad4",
-     "instagram": "reckoningindia",
-     "twitter": "ReckoningIndia",
-     "website": "https://www.yuvin.co.in/",
-     "youtube": "reckoningesports"
-    },
-    "name": "Reckoning Esports",
-    "page": "Reckoning Esports",
-    "roster": [],
-    "url": "https://liquipedia.net/dota2/Reckoning_Esports"
-   }
-  ]
- },
- {
-  "active": true,
-  "color": "#C10506",
-  "games": [
-   "bgmi",
-   "freefire",
-   "unite",
-   "mlbb",
-   "apex"
-  ],
-  "logo": "/assets/logos/autobotz.png",
-  "name": "Autobotz Esports",
-  "short": "",
-  "slug": "autobotz",
-  "teams": [
-   {
-    "created": "2022",
-    "disbanded": "2026-08-07",
-    "doc": false,
     "game": "bgmi",
     "links": {
-     "instagram": "autobotz_esports",
-     "twitter": "AutobotzEsports",
-     "youtube": "@Autobotzesports"
+     "instagram": "k9squad_esports",
+     "youtube": "@K9SquadEsports"
     },
-    "name": "Autobotz Esports",
-    "page": "Autobotz Esports",
-    "roster": [],
-    "url": "https://liquipedia.net/pubgmobile/Autobotz_Esports"
-   },
-   {
-    "created": "2025-03-01",
-    "disbanded": "2025-06-27",
-    "doc": false,
-    "game": "freefire",
-    "links": {
-     "instagram": "autobotz_esports",
-     "twitter": "AutobotzEsports",
-     "youtube": "@Autobotzesports"
-    },
-    "name": "Autobotz Esports",
-    "page": "Autobotz Esports",
+    "name": "K9 Esports",
+    "page": "K9 Esports (Indian team)",
     "roster": [
      {
       "flag": "in",
-      "name": "SHEIK",
+      "name": "Beast",
       "role": "",
-      "since": "2026-01-29"
+      "since": "2026-11-04"
      },
      {
       "flag": "in",
-      "name": "SHYAMOP",
+      "name": "Saumraj",
       "role": "",
-      "since": "2026-01-29"
-     }
-    ],
-    "url": "https://liquipedia.net/freefire/Autobotz_Esports"
-   },
-   {
-    "created": "",
-    "disbanded": "",
-    "doc": true,
-    "game": "unite",
-    "links": {
-     "instagram": "autobotz_esports",
-     "twitter": "AutobotzEsports",
-     "youtube": "@Autobotzesports"
-    },
-    "name": "Autobotz Esports",
-    "page": "Autobotz Esports",
-    "roster": [
-     {
-      "flag": "in",
-      "name": "1Trick",
-      "role": "",
-      "since": "2026-02-08"
+      "since": "2026-04-26"
      },
      {
       "flag": "in",
-      "name": "Aqil",
+      "name": "Stranger",
       "role": "",
-      "since": "2026-02-08"
+      "since": "2026-04-26"
      },
      {
       "flag": "in",
-      "name": "Chipz",
+      "name": "Taurus06",
       "role": "",
-      "since": "2026-02-08"
+      "since": "2026-04-26"
      },
      {
       "flag": "in",
-      "name": "STRIX",
+      "name": "ViPER",
       "role": "",
-      "since": "2026-02-08"
+      "since": "2026-11-04"
      },
      {
       "flag": "in",
-      "name": "TH4NØS",
-      "role": "",
-      "since": "2026-02-08"
-     },
-     {
-      "flag": "in",
-      "name": "Trooper?",
-      "role": "",
-      "since": "2026-02-08"
-     }
-    ],
-    "url": "https://liquipedia.net/pokemon/Autobotz_Esports"
-   },
-   {
-    "created": "",
-    "disbanded": "",
-    "doc": false,
-    "game": "mlbb",
-    "links": {},
-    "name": "Autobotz Esports",
-    "page": "",
-    "roster": [
-     {
-      "flag": "in",
-      "name": "GodOfDeath",
-      "role": "",
-      "since": "2026-03-30"
-     },
-     {
-      "flag": "in",
-      "name": "REM",
-      "role": "",
-      "since": "2026-03-30"
-     }
-    ],
-    "url": ""
-   },
-   {
-    "created": "",
-    "disbanded": "2026-08-06",
-    "doc": false,
-    "game": "apex",
-    "links": {
-     "instagram": "autobotz_esports",
-     "twitter": "AutobotzEsports",
-     "youtube": "@Autobotzesports"
-    },
-    "name": "Autobotz eSports",
-    "page": "Autobotz eSports",
-    "roster": [
-     {
-      "flag": "",
-      "name": "iknivez",
+      "name": "Xypex",
       "role": "Coach",
-      "since": "2026-05-14"
-     },
-     {
-      "flag": "in",
-      "name": "MimicOP",
-      "role": "Manager & Analyst",
       "since": "2026-04-26"
      }
     ],
-    "url": "https://liquipedia.net/apexlegends/Autobotz_eSports"
+    "url": "https://liquipedia.net/pubgmobile/K9_Esports_(Indian_team)"
+   },
+   {
+    "created": "",
+    "disbanded": "",
+    "doc": false,
+    "game": "freefire",
+    "links": {},
+    "name": "K9 Esports (Indian Team)",
+    "page": "",
+    "roster": [
+     {
+      "flag": "in",
+      "name": "DAAFIQ",
+      "role": "",
+      "since": "2025-07-11"
+     },
+     {
+      "flag": "in",
+      "name": "ZIYAN",
+      "role": "",
+      "since": "2025-07-11"
+     }
+    ],
+    "url": ""
+   },
+   {
+    "created": "",
+    "disbanded": "",
+    "doc": false,
+    "game": "mlbb",
+    "links": {},
+    "name": "K9 Esports",
+    "page": "",
+    "roster": [
+     {
+      "flag": "in",
+      "name": "HideonBush",
+      "role": "",
+      "since": "2026-02-20"
+     },
+     {
+      "flag": "in",
+      "name": "Sara",
+      "role": "",
+      "since": "2026-02-20"
+     }
+    ],
+    "url": ""
    }
   ]
  },
  {
   "active": true,
-  "color": "#30579A",
+  "color": "#E6DF3A",
   "games": [
    "bgmi",
-   "valorant",
    "unite",
-   "cs2",
-   "dota2"
+   "mlbb"
   ],
-  "logo": "/assets/logos/global.png",
-  "name": "Global Esports",
+  "logo": "/assets/logos/meta-ninza.png",
+  "name": "MetaNinza",
   "short": "",
-  "slug": "global",
+  "slug": "meta-ninza",
   "teams": [
    {
-    "created": "2017-08",
-    "disbanded": "2025-09-17",
-    "doc": false,
+    "created": "2025-07-19",
+    "disbanded": "",
+    "doc": true,
     "game": "bgmi",
     "links": {
-     "instagram": "globalesportsin",
-     "twitter": "GlobalEsportsIn",
-     "website": "http://www.globalesports.com/",
-     "youtube": "channel/UC2yPKilnXxzpjyTIES8i28A"
+     "discord": "bNkbzwj5qc",
+     "instagram": "metaninza.esports",
+     "twitter": "metaninzaesp",
+     "website": "https://www.metaninza.com",
+     "youtube": "@MetaninzaEsports"
     },
-    "name": "Global Esports",
-    "page": "Global Esports",
-    "roster": [],
-    "url": "https://liquipedia.net/pubgmobile/Global_Esports"
+    "name": "Meta Ninza",
+    "page": "Meta Ninza",
+    "roster": [
+     {
+      "flag": "in",
+      "name": "Auxin",
+      "role": "",
+      "since": "2026-07-28"
+     },
+     {
+      "flag": "in",
+      "name": "Javin",
+      "role": "",
+      "since": "2026-07-28"
+     },
+     {
+      "flag": "in",
+      "name": "Osmium",
+      "role": "Coach",
+      "since": "2026-07-28"
+     }
+    ],
+    "url": "https://liquipedia.net/pubgmobile/Meta_Ninza"
    },
    {
-    "created": "",
-    "disbanded": "2026-10-19",
-    "doc": false,
-    "game": "valorant",
-    "links": {
-     "discord": "globalesports",
-     "instagram": "globalesportsin",
-     "twitter": "GlobalEsportsIn",
-     "website": "https://www.globalesports.com/",
-     "youtube": "channel/UC2yPKilnXxzpjyTIES8i28A"
-    },
-    "name": "Global Esports",
-    "page": "Global Esports",
-    "roster": [],
-    "url": "https://liquipedia.net/valorant/Global_Esports"
-   },
-   {
-    "created": "2025-02-04",
-    "disbanded": "2025-07-16",
-    "doc": false,
-    "game": "valorant",
-    "links": {
-     "discord": "globalesports",
-     "instagram": "globalesportsin",
-     "twitter": "GlobalEsportsIn",
-     "website": "https://www.globalesports.com/",
-     "youtube": "channel/UC2yPKilnXxzpjyTIES8i28A"
-    },
-    "name": "Global Esports Academy",
-    "page": "Global Esports Academy",
-    "roster": [],
-    "url": "https://liquipedia.net/valorant/Global_Esports_Academy"
-   },
-   {
-    "created": "",
-    "disbanded": "2023-10-30",
-    "doc": false,
-    "game": "valorant",
-    "links": {
-     "discord": "globalesports",
-     "instagram": "globalesportsin",
-     "twitter": "GlobalEsportsIn",
-     "website": "http://www.globalesports.com/",
-     "youtube": "channel/UC2yPKilnXxzpjyTIES8i28A"
-    },
-    "name": "Global Esports Phoenix",
-    "page": "Global Esports Phoenix",
-    "roster": [],
-    "url": "https://liquipedia.net/valorant/Global_Esports_Phoenix"
-   },
-   {
-    "created": "2024-11-05",
+    "created": "2025-11-13",
     "disbanded": "",
     "doc": true,
     "game": "unite",
     "links": {
-     "instagram": "globalesportsin",
-     "twitter": "GlobalEsportsIn",
-     "website": "https://gefighting.com/",
-     "youtube": "@GlobalEsportsIn"
+     "instagram": "metaninza",
+     "twitter": "metaninza",
+     "website": "https://web.metaninza.com/",
+     "youtube": "@Metaninza"
     },
-    "name": "Global Esports",
-    "page": "Global Esports",
-    "roster": [],
-    "url": "https://liquipedia.net/pokemon/Global_Esports"
+    "name": "MetaNinza",
+    "page": "MetaNinza",
+    "roster": [
+     {
+      "flag": "in",
+      "name": "Aadi",
+      "role": "",
+      "since": "2025-11-13"
+     },
+     {
+      "flag": "in",
+      "name": "Artist",
+      "role": "",
+      "since": "2025-11-13"
+     },
+     {
+      "flag": "in",
+      "name": "Genius",
+      "role": "",
+      "since": "2025-11-13"
+     },
+     {
+      "flag": "in",
+      "name": "KiD",
+      "role": "",
+      "since": "2025-11-13"
+     },
+     {
+      "flag": "in",
+      "name": "Ragnar",
+      "role": "",
+      "since": "2025-11-13"
+     }
+    ],
+    "url": "https://liquipedia.net/pokemon/MetaNinza"
    },
    {
-    "created": "2017-08",
-    "disbanded": "2020",
+    "created": "",
+    "disbanded": "",
     "doc": false,
-    "game": "cs2",
-    "links": {
-     "instagram": "globalesportsin",
-     "twitter": "GlobalEsportsIn",
-     "website": "http://www.globalesports.com/",
-     "youtube": "channel/UC2yPKilnXxzpjyTIES8i28A"
-    },
-    "name": "Global Esports",
-    "page": "Global Esports",
-    "roster": [],
-    "url": "https://liquipedia.net/counterstrike/Global_Esports"
-   },
-   {
-    "created": "2017-08",
-    "disbanded": "2019-12-15",
-    "doc": false,
-    "game": "dota2",
-    "links": {
-     "instagram": "globalesportsin",
-     "twitter": "globalesportsin",
-     "website": "https://www.globalesports.com/",
-     "youtube": "channel/UC2yPKilnXxzpjyTIES8i28A"
-    },
-    "name": "Global Esports",
-    "page": "Global Esports",
-    "roster": [],
-    "url": "https://liquipedia.net/dota2/Global_Esports"
+    "game": "mlbb",
+    "links": {},
+    "name": "Meta Ninza",
+    "page": "",
+    "roster": [
+     {
+      "flag": "in",
+      "name": "AbyssTzy",
+      "role": "",
+      "since": "2026-03-25"
+     },
+     {
+      "flag": "in",
+      "name": "Roro",
+      "role": "",
+      "since": "2026-02-25"
+     }
+    ],
+    "url": ""
    }
   ]
  },
@@ -1797,9 +1375,7 @@
   "color": "#914A20",
   "games": [
    "bgmi",
-   "valorant",
    "freefire",
-   "unite",
    "mlbb"
   ],
   "joint": [
@@ -1813,6 +1389,7 @@
    }
   ],
   "logo": "/assets/logos/orangutan.png",
+  "logo_dim": true,
   "name": "Orangutan",
   "short": "",
   "slug": "orangutan",
@@ -1997,462 +1574,6 @@
  },
  {
   "active": true,
-  "color": "#DEA34D",
-  "games": [
-   "bgmi",
-   "valorant",
-   "unite",
-   "cs2"
-  ],
-  "logo": "/assets/logos/gods-reign.png",
-  "name": "Gods Reign",
-  "short": "",
-  "slug": "gods-reign",
-  "teams": [
-   {
-    "created": "2018-04-08",
-    "disbanded": "2026-07-24",
-    "doc": false,
-    "game": "bgmi",
-    "links": {
-     "instagram": "godsreign.in",
-     "twitter": "GodsReignIN",
-     "website": "https://godsreign.in/",
-     "youtube": "channel/UCYLQQPoPFKiVW4Fv3oPbwKw"
-    },
-    "name": "Gods Reign",
-    "page": "Gods Reign",
-    "roster": [],
-    "url": "https://liquipedia.net/pubgmobile/Gods_Reign"
-   },
-   {
-    "created": "",
-    "disbanded": "",
-    "doc": true,
-    "game": "valorant",
-    "links": {
-     "instagram": "godsreign.in/",
-     "twitter": "GodsReignIn",
-     "youtube": "channel/UCYLQQPoPFKiVW4Fv3oPbwKw"
-    },
-    "name": "Gods Reign",
-    "page": "Gods Reign",
-    "roster": [],
-    "url": "https://liquipedia.net/valorant/Gods_Reign"
-   },
-   {
-    "created": "",
-    "disbanded": "",
-    "doc": false,
-    "game": "unite",
-    "links": {
-     "discord": "efXcyatEFw",
-     "instagram": "godsreign.in",
-     "twitter": "GodsReignIN",
-     "website": "https://godsreign.in/",
-     "youtube": "channel/UCYLQQPoPFKiVW4Fv3oPbwKw"
-    },
-    "name": "Gods Reign",
-    "page": "Gods Reign",
-    "roster": [],
-    "url": "https://liquipedia.net/pokemon/Gods_Reign"
-   },
-   {
-    "created": "2018-04-08",
-    "disbanded": "2025-05-01",
-    "doc": false,
-    "game": "cs2",
-    "links": {
-     "instagram": "godsreign.in/",
-     "twitter": "GodsReignIn",
-     "youtube": "channel/UCYLQQPoPFKiVW4Fv3oPbwKw"
-    },
-    "name": "Gods Reign",
-    "page": "Gods Reign",
-    "roster": [],
-    "url": "https://liquipedia.net/counterstrike/Gods_Reign"
-   }
-  ]
- },
- {
-  "active": true,
-  "games": [
-   "bgmi",
-   "unite",
-   "cs2",
-   "brawl"
-  ],
-  "logo": "/assets/logos/marcos.png",
-  "logo_dark": "/assets/logos/marcos-dark.png",
-  "name": "Marcos Gaming",
-  "short": "",
-  "slug": "marcos",
-  "teams": [
-   {
-    "created": "2019-12-26",
-    "disbanded": "",
-    "doc": true,
-    "game": "bgmi",
-    "links": {
-     "instagram": "marcosgamingofficial",
-     "twitter": "MarcosGamingIN",
-     "youtube": "channel/UCdZz-qKWwWRcCRH1xSq4WiA"
-    },
-    "name": "Marcos Gaming",
-    "page": "Marcos Gaming",
-    "roster": [
-     {
-      "flag": "us",
-      "name": "Bao",
-      "role": "",
-      "since": "2026-05-26"
-     },
-     {
-      "flag": "usa",
-      "name": "Bonz",
-      "role": "",
-      "since": "2026-05-22"
-     },
-     {
-      "flag": "ca",
-      "name": "Dyzz",
-      "role": "",
-      "since": "2026-05-22"
-     },
-     {
-      "flag": "usa",
-      "name": "Huyk",
-      "role": "",
-      "since": "2026-05-22"
-     },
-     {
-      "flag": "usa",
-      "name": "IcyyT",
-      "role": "",
-      "since": "2026-05-22"
-     },
-     {
-      "flag": "us",
-      "name": "Kubi",
-      "role": "",
-      "since": "2026-05-26"
-     }
-    ],
-    "url": "https://liquipedia.net/pubgmobile/Marcos_Gaming"
-   },
-   {
-    "created": "2022-10-05",
-    "disbanded": "",
-    "doc": false,
-    "game": "unite",
-    "links": {
-     "instagram": "marcosgamingofficial",
-     "twitter": "MarcosGamingIN",
-     "website": "https://www.marcosgaming.com/#/",
-     "youtube": "@MarcosGamingIN"
-    },
-    "name": "Marcos Gaming",
-    "page": "Marcos Gaming",
-    "roster": [
-     {
-      "flag": "in",
-      "name": "Beast",
-      "role": "",
-      "since": "2025-11-15"
-     },
-     {
-      "flag": "in",
-      "name": "GudZula",
-      "role": "",
-      "since": "2025-11-15"
-     },
-     {
-      "flag": "in",
-      "name": "SahilGod",
-      "role": "",
-      "since": "2025-11-15"
-     },
-     {
-      "flag": "in",
-      "name": "Yogi",
-      "role": "",
-      "since": "2025-11-15"
-     },
-     {
-      "flag": "in",
-      "name": "AlphaGopal",
-      "role": "Manager",
-      "since": "2025-11-15"
-     }
-    ],
-    "url": "https://liquipedia.net/pokemon/Marcos_Gaming"
-   },
-   {
-    "created": "2019-12-26",
-    "disbanded": "2024-07-20",
-    "doc": false,
-    "game": "cs2",
-    "links": {
-     "instagram": "marcosgamingofficial",
-     "twitter": "MarcosGamingIN",
-     "youtube": "channel/UCdZz-qKWwWRcCRH1xSq4WiA"
-    },
-    "name": "Marcos Gaming",
-    "page": "Marcos Gaming",
-    "roster": [],
-    "url": "https://liquipedia.net/counterstrike/Marcos_Gaming"
-   },
-   {
-    "created": "2020-01",
-    "disbanded": "2023-10-09",
-    "doc": false,
-    "game": "brawl",
-    "links": {
-     "twitter": "MarcosGamingIN"
-    },
-    "name": "Marcos Gaming",
-    "page": "Marcos Gaming",
-    "roster": [],
-    "url": "https://liquipedia.net/brawlstars/Marcos_Gaming"
-   }
-  ]
- },
- {
-  "active": true,
-  "games": [
-   "bgmi",
-   "freefire",
-   "mlbb"
-  ],
-  "name": "K9 Esports",
-  "short": "",
-  "slug": "k9",
-  "teams": [
-   {
-    "created": "2024-01-20",
-    "disbanded": "",
-    "doc": true,
-    "game": "bgmi",
-    "links": {
-     "instagram": "k9squad_esports",
-     "youtube": "@K9SquadEsports"
-    },
-    "name": "K9 Esports",
-    "page": "K9 Esports (Indian team)",
-    "roster": [
-     {
-      "flag": "in",
-      "name": "Beast",
-      "role": "",
-      "since": "2026-11-04"
-     },
-     {
-      "flag": "in",
-      "name": "Saumraj",
-      "role": "",
-      "since": "2026-04-26"
-     },
-     {
-      "flag": "in",
-      "name": "Stranger",
-      "role": "",
-      "since": "2026-04-26"
-     },
-     {
-      "flag": "in",
-      "name": "Taurus06",
-      "role": "",
-      "since": "2026-04-26"
-     },
-     {
-      "flag": "in",
-      "name": "ViPER",
-      "role": "",
-      "since": "2026-11-04"
-     },
-     {
-      "flag": "in",
-      "name": "Xypex",
-      "role": "Coach",
-      "since": "2026-04-26"
-     }
-    ],
-    "url": "https://liquipedia.net/pubgmobile/K9_Esports_(Indian_team)"
-   },
-   {
-    "created": "",
-    "disbanded": "",
-    "doc": false,
-    "game": "freefire",
-    "links": {},
-    "name": "K9 Esports (Indian Team)",
-    "page": "",
-    "roster": [
-     {
-      "flag": "in",
-      "name": "DAAFIQ",
-      "role": "",
-      "since": "2025-07-11"
-     },
-     {
-      "flag": "in",
-      "name": "ZIYAN",
-      "role": "",
-      "since": "2025-07-11"
-     }
-    ],
-    "url": ""
-   },
-   {
-    "created": "",
-    "disbanded": "",
-    "doc": false,
-    "game": "mlbb",
-    "links": {},
-    "name": "K9 Esports",
-    "page": "",
-    "roster": [
-     {
-      "flag": "in",
-      "name": "HideonBush",
-      "role": "",
-      "since": "2026-02-20"
-     },
-     {
-      "flag": "in",
-      "name": "Sara",
-      "role": "",
-      "since": "2026-02-20"
-     }
-    ],
-    "url": ""
-   }
-  ]
- },
- {
-  "active": true,
-  "color": "#E6DF3A",
-  "games": [
-   "bgmi",
-   "unite",
-   "mlbb"
-  ],
-  "logo": "/assets/logos/meta-ninza.png",
-  "name": "MetaNinza",
-  "short": "",
-  "slug": "meta-ninza",
-  "teams": [
-   {
-    "created": "2025-07-19",
-    "disbanded": "",
-    "doc": true,
-    "game": "bgmi",
-    "links": {
-     "discord": "bNkbzwj5qc",
-     "instagram": "metaninza.esports",
-     "twitter": "metaninzaesp",
-     "website": "https://www.metaninza.com",
-     "youtube": "@MetaninzaEsports"
-    },
-    "name": "Meta Ninza",
-    "page": "Meta Ninza",
-    "roster": [
-     {
-      "flag": "in",
-      "name": "Auxin",
-      "role": "",
-      "since": "2026-07-28"
-     },
-     {
-      "flag": "in",
-      "name": "Javin",
-      "role": "",
-      "since": "2026-07-28"
-     },
-     {
-      "flag": "in",
-      "name": "Osmium",
-      "role": "Coach",
-      "since": "2026-07-28"
-     }
-    ],
-    "url": "https://liquipedia.net/pubgmobile/Meta_Ninza"
-   },
-   {
-    "created": "2025-11-13",
-    "disbanded": "",
-    "doc": false,
-    "game": "unite",
-    "links": {
-     "instagram": "metaninza",
-     "twitter": "metaninza",
-     "website": "https://web.metaninza.com/",
-     "youtube": "@Metaninza"
-    },
-    "name": "MetaNinza",
-    "page": "MetaNinza",
-    "roster": [
-     {
-      "flag": "in",
-      "name": "Aadi",
-      "role": "",
-      "since": "2025-11-13"
-     },
-     {
-      "flag": "in",
-      "name": "Artist",
-      "role": "",
-      "since": "2025-11-13"
-     },
-     {
-      "flag": "in",
-      "name": "Genius",
-      "role": "",
-      "since": "2025-11-13"
-     },
-     {
-      "flag": "in",
-      "name": "KiD",
-      "role": "",
-      "since": "2025-11-13"
-     },
-     {
-      "flag": "in",
-      "name": "Ragnar",
-      "role": "",
-      "since": "2025-11-13"
-     }
-    ],
-    "url": "https://liquipedia.net/pokemon/MetaNinza"
-   },
-   {
-    "created": "",
-    "disbanded": "",
-    "doc": false,
-    "game": "mlbb",
-    "links": {},
-    "name": "Meta Ninza",
-    "page": "",
-    "roster": [
-     {
-      "flag": "in",
-      "name": "AbyssTzy",
-      "role": "",
-      "since": "2026-03-25"
-     },
-     {
-      "flag": "in",
-      "name": "Roro",
-      "role": "",
-      "since": "2026-02-25"
-     }
-    ],
-    "url": ""
-   }
-  ]
- },
- {
-  "active": true,
   "color": "#FD0507",
   "games": [
    "valorant",
@@ -2607,67 +1728,6 @@
      }
     ],
     "url": "https://liquipedia.net/rocketleague/Rising_Esports"
-   }
-  ]
- },
- {
-  "active": true,
-  "games": [
-   "bgmi",
-   "freefire",
-   "brawl"
-  ],
-  "logo": "/assets/logos/stalwart.png",
-  "logo_dark": "/assets/logos/stalwart-dark.png",
-  "name": "Stalwart Esports",
-  "short": "",
-  "slug": "stalwart",
-  "teams": [
-   {
-    "created": "2020-01-11",
-    "disbanded": "",
-    "doc": true,
-    "game": "bgmi",
-    "links": {
-     "instagram": "stalwartesports",
-     "twitter": "stalwartesports",
-     "website": "http://stalwartesports.com/"
-    },
-    "name": "Stalwart Esports",
-    "page": "Stalwart Esports",
-    "roster": [],
-    "url": "https://liquipedia.net/pubgmobile/Stalwart_Esports"
-   },
-   {
-    "created": "2020-01-10",
-    "disbanded": "2020-10-27",
-    "doc": false,
-    "game": "freefire",
-    "links": {
-     "instagram": "stalwartesports",
-     "twitter": "stalwartesports",
-     "website": "http://stalwartesports.com/"
-    },
-    "name": "Stalwart Esports",
-    "page": "Stalwart Esports",
-    "roster": [],
-    "url": "https://liquipedia.net/freefire/Stalwart_Esports"
-   },
-   {
-    "created": "2020-01-10",
-    "disbanded": "2022-12-08",
-    "doc": false,
-    "game": "brawl",
-    "links": {
-     "discord": "MGPCfzZv2E",
-     "twitter": "StalwartEsports",
-     "website": "https://www.stalwartesports.com",
-     "youtube": "c/StalwartEsports"
-    },
-    "name": "Stalwart Esports",
-    "page": "Stalwart Esports",
-    "roster": [],
-    "url": "https://liquipedia.net/brawlstars/Stalwart_Esports"
    }
   ]
  },
@@ -2850,6 +1910,8 @@
    "freefire",
    "unite"
   ],
+  "logo": "/assets/logos/tamilas.png",
+  "logo_dark": "/assets/logos/tamilas-dark.png",
   "name": "Team Tamilas",
   "short": "",
   "slug": "tamilas",
@@ -2972,79 +2034,12 @@
  },
  {
   "active": true,
-  "color": "#FE0500",
-  "games": [
-   "bgmi",
-   "cs2",
-   "mlbb"
-  ],
-  "logo": "/assets/logos/victores-sumus.png",
-  "name": "Victores Sumus",
-  "short": "",
-  "slug": "victores-sumus",
-  "teams": [
-   {
-    "created": "2024-05-23",
-    "disbanded": "2026-07-31",
-    "doc": false,
-    "game": "bgmi",
-    "links": {
-     "instagram": "https://www.instagram.com/victoressumus/",
-     "twitter": "victoressumusgg",
-     "youtube": "@Victoressumusgg"
-    },
-    "name": "Victores Sumus",
-    "page": "Victores Sumus",
-    "roster": [],
-    "url": "https://liquipedia.net/pubgmobile/Victores_Sumus"
-   },
-   {
-    "created": "2016",
-    "disbanded": "2025-08-25",
-    "doc": false,
-    "game": "cs2",
-    "links": {
-     "instagram": "victoressumus",
-     "twitter": "victoressumus",
-     "youtube": "@victoressumus"
-    },
-    "name": "Victores Sumus",
-    "page": "Victores Sumus",
-    "roster": [],
-    "url": "https://liquipedia.net/counterstrike/Victores_Sumus"
-   },
-   {
-    "created": "",
-    "disbanded": "",
-    "doc": false,
-    "game": "mlbb",
-    "links": {},
-    "name": "Victores Sumus",
-    "page": "",
-    "roster": [
-     {
-      "flag": "in",
-      "name": "Aaron",
-      "role": "",
-      "since": "2026-03-20"
-     },
-     {
-      "flag": "in",
-      "name": "Xouzen",
-      "role": "",
-      "since": "2026-03-20"
-     }
-    ],
-    "url": ""
-   }
-  ]
- },
- {
-  "active": true,
   "games": [
    "bgmi",
    "freefire"
   ],
+  "logo": "/assets/logos/4ends.png",
+  "logo_dark": "/assets/logos/4ends-dark.png",
   "name": "4 ENDS",
   "short": "",
   "slug": "4ends",
@@ -3185,57 +2180,174 @@
  },
  {
   "active": true,
-  "color": "#A91312",
+  "color": "#C10506",
   "games": [
-   "bgmi",
-   "codm"
+   "unite",
+   "mlbb"
   ],
-  "logo": "/assets/logos/blind.png",
-  "logo_plate": true,
-  "name": "Blind eSports",
+  "logo": "/assets/logos/autobotz.png",
+  "logo_dim": true,
+  "name": "Autobotz Esports",
   "short": "",
-  "slug": "blind",
+  "slug": "autobotz",
   "teams": [
    {
-    "created": "2019",
-    "disbanded": "2024-12",
+    "created": "2022",
+    "disbanded": "2026-08-07",
     "doc": false,
     "game": "bgmi",
     "links": {
-     "instagram": "blindesportsorg",
-     "twitter": "blindesportsorg",
-     "website": "https://blindesports.in/",
-     "youtube": "@blindesportsofficial9029"
+     "instagram": "autobotz_esports",
+     "twitter": "AutobotzEsports",
+     "youtube": "@Autobotzesports"
     },
-    "name": "Blind eSports",
-    "page": "Blind eSports",
+    "name": "Autobotz Esports",
+    "page": "Autobotz Esports",
     "roster": [],
-    "url": "https://liquipedia.net/pubgmobile/Blind_eSports"
+    "url": "https://liquipedia.net/pubgmobile/Autobotz_Esports"
    },
    {
-    "created": "2019-04-19",
+    "created": "2025-03-01",
+    "disbanded": "2025-06-27",
+    "doc": false,
+    "game": "freefire",
+    "links": {
+     "instagram": "autobotz_esports",
+     "twitter": "AutobotzEsports",
+     "youtube": "@Autobotzesports"
+    },
+    "name": "Autobotz Esports",
+    "page": "Autobotz Esports",
+    "roster": [
+     {
+      "flag": "in",
+      "name": "SHEIK",
+      "role": "",
+      "since": "2026-01-29"
+     },
+     {
+      "flag": "in",
+      "name": "SHYAMOP",
+      "role": "",
+      "since": "2026-01-29"
+     }
+    ],
+    "url": "https://liquipedia.net/freefire/Autobotz_Esports"
+   },
+   {
+    "created": "",
     "disbanded": "",
     "doc": true,
-    "game": "codm",
+    "game": "unite",
     "links": {
-     "discord": "wZxtVFxTS2",
-     "instagram": "blindesportsorg",
-     "twitter": "OrgBlind",
-     "youtube": "channel/UC-axls2erZt5gjFgGnZloGQ"
+     "instagram": "autobotz_esports",
+     "twitter": "AutobotzEsports",
+     "youtube": "@Autobotzesports"
     },
-    "name": "Blind eSports",
-    "page": "Blind eSports",
-    "roster": [],
-    "url": "https://liquipedia.net/callofduty/Blind_eSports"
+    "name": "Autobotz Esports",
+    "page": "Autobotz Esports",
+    "roster": [
+     {
+      "flag": "in",
+      "name": "1Trick",
+      "role": "",
+      "since": "2026-02-08"
+     },
+     {
+      "flag": "in",
+      "name": "Aqil",
+      "role": "",
+      "since": "2026-02-08"
+     },
+     {
+      "flag": "in",
+      "name": "Chipz",
+      "role": "",
+      "since": "2026-02-08"
+     },
+     {
+      "flag": "in",
+      "name": "STRIX",
+      "role": "",
+      "since": "2026-02-08"
+     },
+     {
+      "flag": "in",
+      "name": "TH4NØS",
+      "role": "",
+      "since": "2026-02-08"
+     },
+     {
+      "flag": "in",
+      "name": "Trooper?",
+      "role": "",
+      "since": "2026-02-08"
+     }
+    ],
+    "url": "https://liquipedia.net/pokemon/Autobotz_Esports"
+   },
+   {
+    "created": "",
+    "disbanded": "",
+    "doc": false,
+    "game": "mlbb",
+    "links": {},
+    "name": "Autobotz Esports",
+    "page": "",
+    "roster": [
+     {
+      "flag": "in",
+      "name": "GodOfDeath",
+      "role": "",
+      "since": "2026-03-30"
+     },
+     {
+      "flag": "in",
+      "name": "REM",
+      "role": "",
+      "since": "2026-03-30"
+     }
+    ],
+    "url": ""
+   },
+   {
+    "created": "",
+    "disbanded": "2026-08-06",
+    "doc": false,
+    "game": "apex",
+    "links": {
+     "instagram": "autobotz_esports",
+     "twitter": "AutobotzEsports",
+     "youtube": "@Autobotzesports"
+    },
+    "name": "Autobotz eSports",
+    "page": "Autobotz eSports",
+    "roster": [
+     {
+      "flag": "",
+      "name": "iknivez",
+      "role": "Coach",
+      "since": "2026-05-14"
+     },
+     {
+      "flag": "in",
+      "name": "MimicOP",
+      "role": "Manager & Analyst",
+      "since": "2026-04-26"
+     }
+    ],
+    "url": "https://liquipedia.net/apexlegends/Autobotz_eSports"
    }
   ]
  },
  {
   "active": true,
+  "color": "#E9B44B",
   "games": [
    "bgmi",
    "codm"
   ],
+  "logo": "/assets/logos/godl.png",
   "name": "GODL",
   "short": "",
   "slug": "godl",
@@ -3322,10 +2434,231 @@
  },
  {
   "active": true,
+  "color": "#DEA34D",
+  "games": [
+   "valorant",
+   "unite"
+  ],
+  "logo": "/assets/logos/gods-reign.png",
+  "name": "Gods Reign",
+  "short": "",
+  "slug": "gods-reign",
+  "teams": [
+   {
+    "created": "2018-04-08",
+    "disbanded": "2026-07-24",
+    "doc": false,
+    "game": "bgmi",
+    "links": {
+     "instagram": "godsreign.in",
+     "twitter": "GodsReignIN",
+     "website": "https://godsreign.in/",
+     "youtube": "channel/UCYLQQPoPFKiVW4Fv3oPbwKw"
+    },
+    "name": "Gods Reign",
+    "page": "Gods Reign",
+    "roster": [],
+    "url": "https://liquipedia.net/pubgmobile/Gods_Reign"
+   },
+   {
+    "created": "",
+    "disbanded": "",
+    "doc": true,
+    "game": "valorant",
+    "links": {
+     "instagram": "godsreign.in/",
+     "twitter": "GodsReignIn",
+     "youtube": "channel/UCYLQQPoPFKiVW4Fv3oPbwKw"
+    },
+    "name": "Gods Reign",
+    "page": "Gods Reign",
+    "roster": [],
+    "url": "https://liquipedia.net/valorant/Gods_Reign"
+   },
+   {
+    "created": "",
+    "disbanded": "",
+    "doc": true,
+    "game": "unite",
+    "links": {
+     "discord": "efXcyatEFw",
+     "instagram": "godsreign.in",
+     "twitter": "GodsReignIN",
+     "website": "https://godsreign.in/",
+     "youtube": "channel/UCYLQQPoPFKiVW4Fv3oPbwKw"
+    },
+    "name": "Gods Reign",
+    "page": "Gods Reign",
+    "roster": [],
+    "url": "https://liquipedia.net/pokemon/Gods_Reign"
+   },
+   {
+    "created": "2018-04-08",
+    "disbanded": "2025-05-01",
+    "doc": false,
+    "game": "cs2",
+    "links": {
+     "instagram": "godsreign.in/",
+     "twitter": "GodsReignIn",
+     "youtube": "channel/UCYLQQPoPFKiVW4Fv3oPbwKw"
+    },
+    "name": "Gods Reign",
+    "page": "Gods Reign",
+    "roster": [],
+    "url": "https://liquipedia.net/counterstrike/Gods_Reign"
+   }
+  ]
+ },
+ {
+  "active": true,
+  "games": [
+   "bgmi",
+   "unite"
+  ],
+  "logo": "/assets/logos/marcos.png",
+  "logo_dark": "/assets/logos/marcos-dark.png",
+  "name": "Marcos Gaming",
+  "short": "",
+  "slug": "marcos",
+  "teams": [
+   {
+    "created": "2019-12-26",
+    "disbanded": "",
+    "doc": true,
+    "game": "bgmi",
+    "links": {
+     "instagram": "marcosgamingofficial",
+     "twitter": "MarcosGamingIN",
+     "youtube": "channel/UCdZz-qKWwWRcCRH1xSq4WiA"
+    },
+    "name": "Marcos Gaming",
+    "page": "Marcos Gaming",
+    "roster": [
+     {
+      "flag": "us",
+      "name": "Bao",
+      "role": "",
+      "since": "2026-05-26"
+     },
+     {
+      "flag": "usa",
+      "name": "Bonz",
+      "role": "",
+      "since": "2026-05-22"
+     },
+     {
+      "flag": "ca",
+      "name": "Dyzz",
+      "role": "",
+      "since": "2026-05-22"
+     },
+     {
+      "flag": "usa",
+      "name": "Huyk",
+      "role": "",
+      "since": "2026-05-22"
+     },
+     {
+      "flag": "usa",
+      "name": "IcyyT",
+      "role": "",
+      "since": "2026-05-22"
+     },
+     {
+      "flag": "us",
+      "name": "Kubi",
+      "role": "",
+      "since": "2026-05-26"
+     }
+    ],
+    "url": "https://liquipedia.net/pubgmobile/Marcos_Gaming"
+   },
+   {
+    "created": "2022-10-05",
+    "disbanded": "",
+    "doc": true,
+    "game": "unite",
+    "links": {
+     "instagram": "marcosgamingofficial",
+     "twitter": "MarcosGamingIN",
+     "website": "https://www.marcosgaming.com/#/",
+     "youtube": "@MarcosGamingIN"
+    },
+    "name": "Marcos Gaming",
+    "page": "Marcos Gaming",
+    "roster": [
+     {
+      "flag": "in",
+      "name": "Beast",
+      "role": "",
+      "since": "2025-11-15"
+     },
+     {
+      "flag": "in",
+      "name": "GudZula",
+      "role": "",
+      "since": "2025-11-15"
+     },
+     {
+      "flag": "in",
+      "name": "SahilGod",
+      "role": "",
+      "since": "2025-11-15"
+     },
+     {
+      "flag": "in",
+      "name": "Yogi",
+      "role": "",
+      "since": "2025-11-15"
+     },
+     {
+      "flag": "in",
+      "name": "AlphaGopal",
+      "role": "Manager",
+      "since": "2025-11-15"
+     }
+    ],
+    "url": "https://liquipedia.net/pokemon/Marcos_Gaming"
+   },
+   {
+    "created": "2019-12-26",
+    "disbanded": "2024-07-20",
+    "doc": false,
+    "game": "cs2",
+    "links": {
+     "instagram": "marcosgamingofficial",
+     "twitter": "MarcosGamingIN",
+     "youtube": "channel/UCdZz-qKWwWRcCRH1xSq4WiA"
+    },
+    "name": "Marcos Gaming",
+    "page": "Marcos Gaming",
+    "roster": [],
+    "url": "https://liquipedia.net/counterstrike/Marcos_Gaming"
+   },
+   {
+    "created": "2020-01",
+    "disbanded": "2023-10-09",
+    "doc": false,
+    "game": "brawl",
+    "links": {
+     "twitter": "MarcosGamingIN"
+    },
+    "name": "Marcos Gaming",
+    "page": "Marcos Gaming",
+    "roster": [],
+    "url": "https://liquipedia.net/brawlstars/Marcos_Gaming"
+   }
+  ]
+ },
+ {
+  "active": true,
+  "color": "#8302C5",
   "games": [
    "bgmi",
    "freefire"
   ],
+  "logo": "/assets/logos/nebula.png",
+  "logo_dark": "/assets/logos/nebula-dark.png",
   "name": "Nebula Esports",
   "short": "",
   "slug": "nebula",
@@ -3429,6 +2762,163 @@
      }
     ],
     "url": ""
+   }
+  ]
+ },
+ {
+  "active": true,
+  "color": "#144B7C",
+  "games": [
+   "valorant",
+   "unite"
+  ],
+  "logo": "/assets/logos/reckoning.png",
+  "name": "Reckoning Esports",
+  "short": "",
+  "slug": "reckoning",
+  "teams": [
+   {
+    "created": "2016",
+    "disbanded": "2026-11-01",
+    "doc": false,
+    "game": "bgmi",
+    "links": {
+     "instagram": "reckoningesports",
+     "twitter": "ReckoningIndia",
+     "website": "https://www.reckoningesports.com/",
+     "youtube": "@ReckoninGEsports"
+    },
+    "name": "Reckoning Esports",
+    "page": "Reckoning Esports",
+    "roster": [],
+    "url": "https://liquipedia.net/pubgmobile/Reckoning_Esports"
+   },
+   {
+    "created": "",
+    "disbanded": "",
+    "doc": true,
+    "game": "valorant",
+    "links": {
+     "instagram": "reckoningesports/",
+     "twitter": "ReckoningIndia",
+     "website": "https://www.reckoningesports.com/",
+     "youtube": "@ReckoninGEsports"
+    },
+    "name": "Reckoning Esports",
+    "page": "Reckoning Esports",
+    "roster": [
+     {
+      "flag": "in",
+      "name": "R0meo",
+      "role": "",
+      "since": "2025-01-31"
+     }
+    ],
+    "url": "https://liquipedia.net/valorant/Reckoning_Esports"
+   },
+   {
+    "created": "2019-03-29",
+    "disbanded": "2021-02-16",
+    "doc": false,
+    "game": "codm",
+    "links": {
+     "discord": "CfUV3kAq7w",
+     "instagram": "reckoningindia",
+     "twitter": "ReckoningIndia",
+     "website": "https://reckoningesports.xyz/",
+     "youtube": "channel/UCqz8qToO12n46rNW8Gn9ImQ"
+    },
+    "name": "Reckoning Esports",
+    "page": "Reckoning Esports",
+    "roster": [],
+    "url": "https://liquipedia.net/callofduty/Reckoning_Esports"
+   },
+   {
+    "created": "2016",
+    "disbanded": "2024",
+    "doc": false,
+    "game": "freefire",
+    "links": {
+     "instagram": "reckoningesports",
+     "twitter": "ReckoningIndia",
+     "website": "https://www.reckoningesports.com/",
+     "youtube": "@ReckoninGEsports"
+    },
+    "name": "Reckoning Esports",
+    "page": "Reckoning Esports",
+    "roster": [
+     {
+      "flag": "in",
+      "name": "SPIDEY",
+      "role": "",
+      "since": "2025-08-16"
+     }
+    ],
+    "url": "https://liquipedia.net/freefire/Reckoning_Esports"
+   },
+   {
+    "created": "",
+    "disbanded": "",
+    "doc": true,
+    "game": "unite",
+    "links": {
+     "instagram": "reckoningesports",
+     "twitter": "ReckoningIndia",
+     "website": "https://www.reckoningesports.com/",
+     "youtube": "channel/UCqz8qToO12n46rNW8Gn9ImQ"
+    },
+    "name": "Reckoning Esports",
+    "page": "Reckoning eSports",
+    "roster": [
+     {
+      "flag": "in",
+      "name": "Clutchgod",
+      "role": "",
+      "since": "2025-11-22"
+     },
+     {
+      "flag": "in",
+      "name": "Doc",
+      "role": "",
+      "since": "2025-11-22"
+     },
+     {
+      "flag": "in",
+      "name": "FyurA",
+      "role": "",
+      "since": "2025-11-22"
+     },
+     {
+      "flag": "in",
+      "name": "Sadao",
+      "role": "",
+      "since": "2025-11-22"
+     },
+     {
+      "flag": "in",
+      "name": "Swifty",
+      "role": "",
+      "since": "2025-11-22"
+     }
+    ],
+    "url": "https://liquipedia.net/pokemon/Reckoning_eSports"
+   },
+   {
+    "created": "2017",
+    "disbanded": "2021-06-09",
+    "doc": false,
+    "game": "dota2",
+    "links": {
+     "discord": "n4pbgmVad4",
+     "instagram": "reckoningindia",
+     "twitter": "ReckoningIndia",
+     "website": "https://www.yuvin.co.in/",
+     "youtube": "reckoningesports"
+    },
+    "name": "Reckoning Esports",
+    "page": "Reckoning Esports",
+    "roster": [],
+    "url": "https://liquipedia.net/dota2/Reckoning_Esports"
    }
   ]
  },
@@ -3553,9 +3043,188 @@
  {
   "active": true,
   "games": [
+   "unite",
+   "mlbb"
+  ],
+  "logo": "/assets/logos/true-rippers.png",
+  "logo_dark": "/assets/logos/true-rippers-dark.png",
+  "name": "True Rippers",
+  "short": "TR",
+  "slug": "true-rippers",
+  "teams": [
+   {
+    "created": "",
+    "disbanded": "2026-09-11",
+    "doc": false,
+    "game": "bgmi",
+    "links": {
+     "instagram": "truerippers",
+     "twitter": "truerippers",
+     "youtube": "@TrueRippersEsports"
+    },
+    "name": "True Rippers",
+    "page": "True Rippers",
+    "roster": [],
+    "url": "https://liquipedia.net/pubgmobile/True_Rippers"
+   },
+   {
+    "created": "2018-03-20",
+    "disbanded": "2024-12-13",
+    "doc": false,
+    "game": "valorant",
+    "links": {
+     "discord": "JgJtJFZGte",
+     "instagram": "truerippers",
+     "twitter": "truerippers",
+     "website": "https://truerippers.com/",
+     "youtube": "/c/TrueRippersEsports"
+    },
+    "name": "True Rippers Esports",
+    "page": "True Rippers Esports",
+    "roster": [],
+    "url": "https://liquipedia.net/valorant/True_Rippers_Esports"
+   },
+   {
+    "created": "2018-03-20",
+    "disbanded": "2022-07-06",
+    "doc": false,
+    "game": "codm",
+    "links": {
+     "discord": "JgJtJFZGte",
+     "instagram": "truerippers",
+     "twitter": "truerippers",
+     "website": "https://truerippers.com/",
+     "youtube": "/c/TrueRippersEsports"
+    },
+    "name": "True Rippers Esports",
+    "page": "True Rippers Esports",
+    "roster": [],
+    "url": "https://liquipedia.net/callofduty/True_Rippers_Esports"
+   },
+   {
+    "created": "",
+    "disbanded": "",
+    "doc": false,
+    "game": "unite",
+    "links": {},
+    "name": "True Rippers",
+    "page": "",
+    "roster": [
+     {
+      "flag": "in",
+      "name": "Daksh",
+      "role": "",
+      "since": "2025-11-26"
+     },
+     {
+      "flag": "in",
+      "name": "Ketzzz",
+      "role": "",
+      "since": "2025-11-26"
+     },
+     {
+      "flag": "in",
+      "name": "Psyduck",
+      "role": "",
+      "since": "2025-11-26"
+     },
+     {
+      "flag": "in",
+      "name": "Rykouu",
+      "role": "",
+      "since": "2025-11-26"
+     }
+    ],
+    "url": ""
+   },
+   {
+    "created": "2018-03-20",
+    "disbanded": "2024-11-18",
+    "doc": false,
+    "game": "cs2",
+    "links": {
+     "discord": "JgJtJFZGte",
+     "instagram": "truerippers",
+     "twitter": "truerippers",
+     "website": "https://truerippers.com/",
+     "youtube": "@TrueRippersEsports"
+    },
+    "name": "True Rippers Esports",
+    "page": "True Rippers Esports",
+    "roster": [],
+    "url": "https://liquipedia.net/counterstrike/True_Rippers_Esports"
+   },
+   {
+    "created": "2018-03-20",
+    "disbanded": "2023-06-10",
+    "doc": false,
+    "game": "brawl",
+    "links": {
+     "twitter": "truerippers"
+    },
+    "name": "True Rippers Esports",
+    "page": "True Rippers Esports",
+    "roster": [],
+    "url": "https://liquipedia.net/brawlstars/True_Rippers_Esports"
+   },
+   {
+    "created": "2018-03-20",
+    "disbanded": "",
+    "doc": false,
+    "game": "mlbb",
+    "links": {
+     "discord": "JgJtJFZGte",
+     "instagram": "truerippers.gg",
+     "twitter": "truerippers",
+     "website": "https://truerippers.com/",
+     "youtube": "/c/TrueRippersEsports"
+    },
+    "name": "True Rippers",
+    "page": "True Rippers Esports",
+    "roster": [
+     {
+      "flag": "in",
+      "name": "Abhi",
+      "role": "",
+      "since": "2026-03-21"
+     },
+     {
+      "flag": "id",
+      "name": "Haan",
+      "role": "",
+      "since": "2026-02-16"
+     },
+     {
+      "flag": "",
+      "name": "IYanZz",
+      "role": "",
+      "since": "2026-02-16"
+     },
+     {
+      "flag": "id",
+      "name": "Rin",
+      "role": "",
+      "since": "2026-08-20"
+     },
+     {
+      "flag": "ph",
+      "name": "Zen",
+      "role": "",
+      "since": "2026-03-06"
+     }
+    ],
+    "url": "https://liquipedia.net/mobilelegends/True_Rippers_Esports"
+   }
+  ]
+ },
+ {
+  "active": true,
+  "games": [
    "bgmi",
    "freefire"
   ],
+  "logo": "/assets/logos/vasista.png",
+  "logo_dark": "/assets/logos/vasista-dark.png",
   "name": "Vasista Esports",
   "short": "",
   "slug": "vasista",
@@ -3750,6 +3419,8 @@
   "games": [
    "bgmi"
   ],
+  "logo": "/assets/logos/4tr.png",
+  "logo_dark": "/assets/logos/4tr-dark.png",
   "name": "4TR Official",
   "short": "",
   "slug": "4tr",
@@ -3794,9 +3465,12 @@
  },
  {
   "active": true,
+  "color": "#0F7403",
   "games": [
    "bgmi"
   ],
+  "logo": "/assets/logos/7gods.png",
+  "logo_dark": "/assets/logos/7gods-dark.png",
   "name": "7Gods Esports",
   "short": "",
   "slug": "7gods",
@@ -3882,9 +3556,11 @@
  },
  {
   "active": true,
+  "color": "#C02629",
   "games": [
    "freefire"
   ],
+  "logo": "/assets/logos/aerobotz.png",
   "name": "Aerobotz Esports",
   "short": "",
   "slug": "aerobotz",
@@ -3935,9 +3611,11 @@
  },
  {
   "active": true,
+  "color": "#611094",
   "games": [
    "freefire"
   ],
+  "logo": "/assets/logos/assassins-army.png",
   "name": "Assassins Army Esports",
   "short": "",
   "slug": "assassins-army",
@@ -4049,9 +3727,12 @@
  },
  {
   "active": true,
+  "color": "#FD0016",
   "games": [
    "freefire"
   ],
+  "logo": "/assets/logos/bfa-x-rackers.png",
+  "logo_dark": "/assets/logos/bfa-x-rackers-dark.png",
   "name": "BFA x Rackers",
   "short": "",
   "slug": "bfa-x-rackers",
@@ -4090,9 +3771,11 @@
  },
  {
   "active": true,
+  "color": "#FFB500",
   "games": [
    "freefire"
   ],
+  "logo": "/assets/logos/black-birds.png",
   "name": "Black Birds",
   "short": "",
   "slug": "black-birds",
@@ -4131,9 +3814,57 @@
  },
  {
   "active": true,
+  "color": "#A91312",
+  "games": [
+   "codm"
+  ],
+  "logo": "/assets/logos/blind.png",
+  "logo_plate": true,
+  "name": "Blind eSports",
+  "short": "",
+  "slug": "blind",
+  "teams": [
+   {
+    "created": "2019",
+    "disbanded": "2024-12",
+    "doc": false,
+    "game": "bgmi",
+    "links": {
+     "instagram": "blindesportsorg",
+     "twitter": "blindesportsorg",
+     "website": "https://blindesports.in/",
+     "youtube": "@blindesportsofficial9029"
+    },
+    "name": "Blind eSports",
+    "page": "Blind eSports",
+    "roster": [],
+    "url": "https://liquipedia.net/pubgmobile/Blind_eSports"
+   },
+   {
+    "created": "2019-04-19",
+    "disbanded": "",
+    "doc": true,
+    "game": "codm",
+    "links": {
+     "discord": "wZxtVFxTS2",
+     "instagram": "blindesportsorg",
+     "twitter": "OrgBlind",
+     "youtube": "channel/UC-axls2erZt5gjFgGnZloGQ"
+    },
+    "name": "Blind eSports",
+    "page": "Blind eSports",
+    "roster": [],
+    "url": "https://liquipedia.net/callofduty/Blind_eSports"
+   }
+  ]
+ },
+ {
+  "active": true,
+  "color": "#1039A4",
   "games": [
    "bgmi"
   ],
+  "logo": "/assets/logos/blue-army.png",
   "name": "Blue Army",
   "short": "",
   "slug": "blue-army",
@@ -4190,9 +3921,11 @@
  },
  {
   "active": true,
+  "color": "#46A6B3",
   "games": [
    "freefire"
   ],
+  "logo": "/assets/logos/boss.png",
   "name": "Boss Official",
   "short": "",
   "slug": "boss",
@@ -4237,9 +3970,11 @@
  },
  {
   "active": true,
+  "color": "#32E401",
   "games": [
    "bgmi"
   ],
+  "logo": "/assets/logos/caleb-7.png",
   "name": "Caleb 7",
   "short": "",
   "slug": "caleb-7",
@@ -4281,6 +4016,8 @@
   "games": [
    "bgmi"
   ],
+  "logo": "/assets/logos/carpe-diem.png",
+  "logo_dark": "/assets/logos/carpe-diem-dark.png",
   "name": "Carpe Diem",
   "short": "",
   "slug": "carpe-diem",
@@ -4305,6 +4042,8 @@
   "games": [
    "freefire"
   ],
+  "logo": "/assets/logos/clutza.png",
+  "logo_dark": "/assets/logos/clutza-dark.png",
   "name": "Clutza Esports",
   "short": "",
   "slug": "clutza",
@@ -4389,9 +4128,11 @@
  },
  {
   "active": true,
+  "color": "#01B212",
   "games": [
    "freefire"
   ],
+  "logo": "/assets/logos/desi-gamers.png",
   "name": "Desi Gamers",
   "short": "",
   "slug": "desi-gamers",
@@ -4448,6 +4189,8 @@
   "games": [
    "freefire"
   ],
+  "logo": "/assets/logos/divine.png",
+  "logo_dark": "/assets/logos/divine-dark.png",
   "name": "Divine Gaming",
   "short": "",
   "slug": "divine",
@@ -4498,9 +4241,12 @@
  },
  {
   "active": true,
+  "color": "#4A30C0",
   "games": [
    "valorant"
   ],
+  "logo": "/assets/logos/dot-exe.png",
+  "logo_dim": true,
   "name": "DOT EXE",
   "short": "",
   "slug": "dot-exe",
@@ -4551,9 +4297,12 @@
  },
  {
   "active": true,
+  "color": "#4A30C0",
   "games": [
    "valorant"
   ],
+  "logo": "/assets/logos/dxe-game-changers.png",
+  "logo_dim": true,
   "name": "DXE Game Changers",
   "short": "",
   "slug": "dxe-game-changers",
@@ -4586,9 +4335,12 @@
  },
  {
   "active": true,
+  "color": "#47396D",
   "games": [
    "codm"
   ],
+  "logo": "/assets/logos/elite-titans.png",
+  "logo_dim": true,
   "name": "Elite Titans Esports",
   "short": "",
   "slug": "elite-titans",
@@ -4657,9 +4409,11 @@
  },
  {
   "active": true,
+  "color": "#0066C5",
   "games": [
    "bgmi"
   ],
+  "logo": "/assets/logos/epigrotive.png",
   "name": "Epigrotive Gaming",
   "short": "",
   "slug": "epigrotive",
@@ -4713,6 +4467,8 @@
   "games": [
    "mlbb"
   ],
+  "logo": "/assets/logos/eternal.png",
+  "logo_dark": "/assets/logos/eternal-dark.png",
   "name": "Eternal Esports",
   "short": "",
   "slug": "eternal",
@@ -4766,6 +4522,8 @@
   "games": [
    "codm"
   ],
+  "logo": "/assets/logos/ets-integrity.png",
+  "logo_dark": "/assets/logos/ets-integrity-dark.png",
   "name": "ETS Integrity",
   "short": "",
   "slug": "ets-integrity",
@@ -4819,6 +4577,8 @@
   "games": [
    "cs2"
   ],
+  "logo": "/assets/logos/flashback.png",
+  "logo_dark": "/assets/logos/flashback-dark.png",
   "name": "Flashback Gaming",
   "short": "",
   "slug": "flashback",
@@ -4851,9 +4611,11 @@
  },
  {
   "active": true,
+  "color": "#FB6403",
   "games": [
    "bgmi"
   ],
+  "logo": "/assets/logos/genesis.png",
   "name": "Genesis Esports",
   "short": "",
   "slug": "genesis",
@@ -4972,6 +4734,134 @@
  },
  {
   "active": true,
+  "color": "#30579A",
+  "games": [
+   "unite"
+  ],
+  "logo": "/assets/logos/global.png",
+  "name": "Global Esports",
+  "short": "",
+  "slug": "global",
+  "teams": [
+   {
+    "created": "2017-08",
+    "disbanded": "2025-09-17",
+    "doc": false,
+    "game": "bgmi",
+    "links": {
+     "instagram": "globalesportsin",
+     "twitter": "GlobalEsportsIn",
+     "website": "http://www.globalesports.com/",
+     "youtube": "channel/UC2yPKilnXxzpjyTIES8i28A"
+    },
+    "name": "Global Esports",
+    "page": "Global Esports",
+    "roster": [],
+    "url": "https://liquipedia.net/pubgmobile/Global_Esports"
+   },
+   {
+    "created": "",
+    "disbanded": "2026-10-19",
+    "doc": false,
+    "game": "valorant",
+    "links": {
+     "discord": "globalesports",
+     "instagram": "globalesportsin",
+     "twitter": "GlobalEsportsIn",
+     "website": "https://www.globalesports.com/",
+     "youtube": "channel/UC2yPKilnXxzpjyTIES8i28A"
+    },
+    "name": "Global Esports",
+    "page": "Global Esports",
+    "roster": [],
+    "url": "https://liquipedia.net/valorant/Global_Esports"
+   },
+   {
+    "created": "2025-02-04",
+    "disbanded": "2025-07-16",
+    "doc": false,
+    "game": "valorant",
+    "links": {
+     "discord": "globalesports",
+     "instagram": "globalesportsin",
+     "twitter": "GlobalEsportsIn",
+     "website": "https://www.globalesports.com/",
+     "youtube": "channel/UC2yPKilnXxzpjyTIES8i28A"
+    },
+    "name": "Global Esports Academy",
+    "page": "Global Esports Academy",
+    "roster": [],
+    "url": "https://liquipedia.net/valorant/Global_Esports_Academy"
+   },
+   {
+    "created": "",
+    "disbanded": "2023-10-30",
+    "doc": false,
+    "game": "valorant",
+    "links": {
+     "discord": "globalesports",
+     "instagram": "globalesportsin",
+     "twitter": "GlobalEsportsIn",
+     "website": "http://www.globalesports.com/",
+     "youtube": "channel/UC2yPKilnXxzpjyTIES8i28A"
+    },
+    "name": "Global Esports Phoenix",
+    "page": "Global Esports Phoenix",
+    "roster": [],
+    "url": "https://liquipedia.net/valorant/Global_Esports_Phoenix"
+   },
+   {
+    "created": "2024-11-05",
+    "disbanded": "",
+    "doc": true,
+    "game": "unite",
+    "links": {
+     "instagram": "globalesportsin",
+     "twitter": "GlobalEsportsIn",
+     "website": "https://gefighting.com/",
+     "youtube": "@GlobalEsportsIn"
+    },
+    "name": "Global Esports",
+    "page": "Global Esports",
+    "roster": [],
+    "url": "https://liquipedia.net/pokemon/Global_Esports"
+   },
+   {
+    "created": "2017-08",
+    "disbanded": "2020",
+    "doc": false,
+    "game": "cs2",
+    "links": {
+     "instagram": "globalesportsin",
+     "twitter": "GlobalEsportsIn",
+     "website": "http://www.globalesports.com/",
+     "youtube": "channel/UC2yPKilnXxzpjyTIES8i28A"
+    },
+    "name": "Global Esports",
+    "page": "Global Esports",
+    "roster": [],
+    "url": "https://liquipedia.net/counterstrike/Global_Esports"
+   },
+   {
+    "created": "2017-08",
+    "disbanded": "2019-12-15",
+    "doc": false,
+    "game": "dota2",
+    "links": {
+     "instagram": "globalesportsin",
+     "twitter": "globalesportsin",
+     "website": "https://www.globalesports.com/",
+     "youtube": "channel/UC2yPKilnXxzpjyTIES8i28A"
+    },
+    "name": "Global Esports",
+    "page": "Global Esports",
+    "roster": [],
+    "url": "https://liquipedia.net/dota2/Global_Esports"
+   }
+  ]
+ },
+ {
+  "active": true,
   "color": "#ECB749",
   "games": [
    "bgmi"
@@ -5001,9 +4891,11 @@
  },
  {
   "active": true,
+  "color": "#BCB316",
   "games": [
    "freefire"
   ],
+  "logo": "/assets/logos/head-hunters.png",
   "name": "Head Hunters",
   "short": "",
   "slug": "head-hunters",
@@ -5028,6 +4920,8 @@
   "games": [
    "bgmi"
   ],
+  "logo": "/assets/logos/higgboson.png",
+  "logo_dark": "/assets/logos/higgboson-dark.png",
   "name": "Higgboson Esports",
   "short": "",
   "slug": "higgboson",
@@ -5069,6 +4963,8 @@
   "games": [
    "codm"
   ],
+  "logo": "/assets/logos/imperion-7.png",
+  "logo_dark": "/assets/logos/imperion-7-dark.png",
   "name": "Imperion 7",
   "short": "",
   "slug": "imperion-7",
@@ -5116,6 +5012,8 @@
   "games": [
    "codm"
   ],
+  "logo": "/assets/logos/incite-indian.png",
+  "logo_dark": "/assets/logos/incite-indian-dark.png",
   "name": "Incite (indian team)",
   "short": "",
   "slug": "incite-indian",
@@ -5172,9 +5070,11 @@
  },
  {
   "active": true,
+  "color": "#BB903D",
   "games": [
    "freefire"
   ],
+  "logo": "/assets/logos/insane-power.png",
   "name": "Insane Power",
   "short": "",
   "slug": "insane-power",
@@ -5219,9 +5119,11 @@
  },
  {
   "active": true,
+  "color": "#AE8D15",
   "games": [
    "freefire"
   ],
+  "logo": "/assets/logos/intensity.png",
   "name": "iNTENSITY",
   "short": "",
   "slug": "intensity",
@@ -5272,9 +5174,12 @@
  },
  {
   "active": true,
+  "color": "#DA8812",
   "games": [
    "bgmi"
   ],
+  "logo": "/assets/logos/iris-indian.png",
+  "logo_dark": "/assets/logos/iris-indian-dark.png",
   "name": "Iris Esports (Indian Team)",
   "short": "",
   "slug": "iris-indian",
@@ -5325,9 +5230,12 @@
  },
  {
   "active": true,
+  "color": "#0F7403",
   "games": [
    "bgmi"
   ],
+  "logo": "/assets/logos/kicho.png",
+  "logo_dark": "/assets/logos/kicho-dark.png",
   "name": "Kicho Esports",
   "short": "",
   "slug": "kicho",
@@ -5360,9 +5268,12 @@
  },
  {
   "active": true,
+  "color": "#B03C2B",
   "games": [
    "bgmi"
   ],
+  "logo": "/assets/logos/lastade.png",
+  "logo_dim": true,
   "name": "Lastade Esports",
   "short": "",
   "slug": "lastade",
@@ -5419,9 +5330,12 @@
  },
  {
   "active": true,
+  "color": "#066CB2",
   "games": [
    "bgmi"
   ],
+  "logo": "/assets/logos/likitha.png",
+  "logo_dark": "/assets/logos/likitha-dark.png",
   "name": "Likitha Esports",
   "short": "",
   "slug": "likitha",
@@ -5460,9 +5374,11 @@
  },
  {
   "active": true,
+  "color": "#E5AF18",
   "games": [
    "bgmi"
   ],
+  "logo": "/assets/logos/los-hermanos.png",
   "name": "Los Hermanos Esports",
   "short": "",
   "slug": "los-hermanos",
@@ -5500,6 +5416,8 @@
   "games": [
    "freefire"
   ],
+  "logo": "/assets/logos/lr7.png",
+  "logo_dim": true,
   "name": "LR7 Esports",
   "short": "",
   "slug": "lr7",
@@ -5550,9 +5468,11 @@
  },
  {
   "active": true,
+  "color": "#3F9657",
   "games": [
    "bgmi"
   ],
+  "logo": "/assets/logos/madkings.png",
   "name": "MadKings Esports",
   "short": "",
   "slug": "madkings",
@@ -5591,9 +5511,11 @@
  },
  {
   "active": true,
+  "color": "#B19C2B",
   "games": [
    "mlbb"
   ],
+  "logo": "/assets/logos/mahi-clutchers.png",
   "name": "Mahi Clutchers",
   "short": "",
   "slug": "mahi-clutchers",
@@ -5644,9 +5566,11 @@
  },
  {
   "active": true,
+  "color": "#EA3C31",
   "games": [
    "unite"
   ],
+  "logo": "/assets/logos/matka-believers.png",
   "name": "Matka Believers",
   "short": "",
   "slug": "matka-believers",
@@ -5703,9 +5627,11 @@
  },
  {
   "active": true,
+  "color": "#E78600",
   "games": [
    "mlbb"
   ],
+  "logo": "/assets/logos/megatron.png",
   "name": "Megatron Esports",
   "short": "",
   "slug": "megatron",
@@ -5762,9 +5688,11 @@
  },
  {
   "active": true,
+  "color": "#1B7ABD",
   "games": [
    "bgmi"
   ],
+  "logo": "/assets/logos/mysterious-4.png",
   "name": "MYSTERIOUS 4",
   "short": "",
   "slug": "mysterious-4",
@@ -5823,9 +5751,12 @@
  },
  {
   "active": true,
+  "color": "#00E8D6",
   "games": [
    "bgmi"
   ],
+  "logo": "/assets/logos/naqsh.png",
+  "logo_dark": "/assets/logos/naqsh-dark.png",
   "name": "Naqsh Esports",
   "short": "",
   "slug": "naqsh",
@@ -5900,9 +5831,11 @@
  },
  {
   "active": true,
+  "color": "#CC9C23",
   "games": [
    "freefire"
   ],
+  "logo": "/assets/logos/ng-pros.png",
   "name": "NG Pros",
   "short": "",
   "slug": "ng-pros",
@@ -5967,9 +5900,11 @@
  },
  {
   "active": true,
+  "color": "#E5BC1B",
   "games": [
    "freefire"
   ],
+  "logo": "/assets/logos/nkg.png",
   "name": "NKG Esports",
   "short": "",
   "slug": "nkg",
@@ -6026,9 +5961,11 @@
  },
  {
   "active": true,
+  "color": "#E78600",
   "games": [
    "mlbb"
   ],
+  "logo": "/assets/logos/noctura.png",
   "name": "Noctura Esports",
   "short": "",
   "slug": "noctura",
@@ -6066,6 +6003,7 @@
    "bgmi"
   ],
   "logo": "/assets/logos/nonx.png",
+  "logo_dim": true,
   "name": "NoNx Esports",
   "short": "",
   "slug": "nonx",
@@ -6130,9 +6068,11 @@
  },
  {
   "active": true,
+  "color": "#B29A63",
   "games": [
    "brawl"
   ],
+  "logo": "/assets/logos/ok-sea.png",
   "name": "OK (SEA team)",
   "short": "",
   "slug": "ok-sea",
@@ -6171,9 +6111,11 @@
  },
  {
   "active": true,
+  "color": "#FFB500",
   "games": [
    "freefire"
   ],
+  "logo": "/assets/logos/olympians-indian.png",
   "name": "Olympians (Indian team)",
   "short": "",
   "slug": "olympians-indian",
@@ -6206,9 +6148,11 @@
  },
  {
   "active": true,
+  "color": "#B74F14",
   "games": [
    "freefire"
   ],
+  "logo": "/assets/logos/onyx.png",
   "name": "OnyX Esports",
   "short": "",
   "slug": "onyx",
@@ -6253,9 +6197,11 @@
  },
  {
   "active": true,
+  "color": "#64008F",
   "games": [
    "rl"
   ],
+  "logo": "/assets/logos/overlooked-academy.png",
   "name": "Overlooked Academy",
   "short": "",
   "slug": "overlooked-academy",
@@ -6294,9 +6240,12 @@
  },
  {
   "active": true,
+  "color": "#8C291F",
   "games": [
    "bgmi"
   ],
+  "logo": "/assets/logos/phoenix.png",
+  "logo_dim": true,
   "name": "Phoenix Esports",
   "short": "",
   "slug": "phoenix",
@@ -6354,6 +6303,7 @@
    "freefire"
   ],
   "logo": "/assets/logos/pvs.png",
+  "logo_dim": true,
   "name": "PVS Gaming",
   "short": "",
   "slug": "pvs",
@@ -6394,9 +6344,12 @@
  },
  {
   "active": true,
+  "color": "#FF0016",
   "games": [
    "freefire"
   ],
+  "logo": "/assets/logos/rackers.png",
+  "logo_dark": "/assets/logos/rackers-dark.png",
   "name": "Rackers Esports",
   "short": "",
   "slug": "rackers",
@@ -6441,9 +6394,12 @@
  },
  {
   "active": true,
+  "color": "#0F7403",
   "games": [
    "bgmi"
   ],
+  "logo": "/assets/logos/raspator.png",
+  "logo_dark": "/assets/logos/raspator-dark.png",
   "name": "Raspator Esports",
   "short": "",
   "slug": "raspator",
@@ -6509,6 +6465,8 @@
   "games": [
    "bgmi"
   ],
+  "logo": "/assets/logos/raven-indian.png",
+  "logo_dark": "/assets/logos/raven-indian-dark.png",
   "name": "Raven Esports (Indian Team)",
   "short": "",
   "slug": "raven-indian",
@@ -6559,9 +6517,11 @@
  },
  {
   "active": true,
+  "color": "#0F439C",
   "games": [
    "freefire"
   ],
+  "logo": "/assets/logos/resurrection.png",
   "name": "Resurrection Esports",
   "short": "",
   "slug": "resurrection",
@@ -6590,9 +6550,11 @@
  },
  {
   "active": true,
+  "color": "#FFB500",
   "games": [
    "freefire"
   ],
+  "logo": "/assets/logos/rex.png",
   "name": "Rex Esports",
   "short": "",
   "slug": "rex",
@@ -6631,9 +6593,12 @@
  },
  {
   "active": true,
+  "color": "#D61A28",
   "games": [
    "freefire"
   ],
+  "logo": "/assets/logos/rnx.png",
+  "logo_dark": "/assets/logos/rnx-dark.png",
   "name": "RNX Esports",
   "short": "",
   "slug": "rnx",
@@ -6693,6 +6658,8 @@
   "games": [
    "mlbb"
   ],
+  "logo": "/assets/logos/sacred-shrine.png",
+  "logo_dark": "/assets/logos/sacred-shrine-dark.png",
   "name": "Sacred Shrine",
   "short": "",
   "slug": "sacred-shrine",
@@ -6725,9 +6692,11 @@
  },
  {
   "active": true,
+  "color": "#BE4702",
   "games": [
    "bgmi"
   ],
+  "logo": "/assets/logos/santa.png",
   "name": "Santa Esports",
   "short": "",
   "slug": "santa",
@@ -6760,9 +6729,11 @@
  },
  {
   "active": true,
+  "color": "#FACD59",
   "games": [
    "bgmi"
   ],
+  "logo": "/assets/logos/sbs.png",
   "name": "Sbs Esports",
   "short": "",
   "slug": "sbs",
@@ -6801,9 +6772,11 @@
  },
  {
   "active": true,
+  "color": "#303D59",
   "games": [
    "mlbb"
   ],
+  "logo": "/assets/logos/shadow-indian.png",
   "name": "Shadow Esports (Indian team)",
   "short": "",
   "slug": "shadow-indian",
@@ -6860,9 +6833,12 @@
  },
  {
   "active": true,
+  "color": "#2D8B82",
   "games": [
    "freefire"
   ],
+  "logo": "/assets/logos/sintonia.png",
+  "logo_dim": true,
   "name": "Sintonia",
   "short": "",
   "slug": "sintonia",
@@ -6908,6 +6884,65 @@
      }
     ],
     "url": ""
+   }
+  ]
+ },
+ {
+  "active": true,
+  "games": [
+   "bgmi"
+  ],
+  "logo": "/assets/logos/stalwart.png",
+  "logo_dark": "/assets/logos/stalwart-dark.png",
+  "name": "Stalwart Esports",
+  "short": "",
+  "slug": "stalwart",
+  "teams": [
+   {
+    "created": "2020-01-11",
+    "disbanded": "",
+    "doc": true,
+    "game": "bgmi",
+    "links": {
+     "instagram": "stalwartesports",
+     "twitter": "stalwartesports",
+     "website": "http://stalwartesports.com/"
+    },
+    "name": "Stalwart Esports",
+    "page": "Stalwart Esports",
+    "roster": [],
+    "url": "https://liquipedia.net/pubgmobile/Stalwart_Esports"
+   },
+   {
+    "created": "2020-01-10",
+    "disbanded": "2020-10-27",
+    "doc": false,
+    "game": "freefire",
+    "links": {
+     "instagram": "stalwartesports",
+     "twitter": "stalwartesports",
+     "website": "http://stalwartesports.com/"
+    },
+    "name": "Stalwart Esports",
+    "page": "Stalwart Esports",
+    "roster": [],
+    "url": "https://liquipedia.net/freefire/Stalwart_Esports"
+   },
+   {
+    "created": "2020-01-10",
+    "disbanded": "2022-12-08",
+    "doc": false,
+    "game": "brawl",
+    "links": {
+     "discord": "MGPCfzZv2E",
+     "twitter": "StalwartEsports",
+     "website": "https://www.stalwartesports.com",
+     "youtube": "c/StalwartEsports"
+    },
+    "name": "Stalwart Esports",
+    "page": "Stalwart Esports",
+    "roster": [],
+    "url": "https://liquipedia.net/brawlstars/Stalwart_Esports"
    }
   ]
  },
@@ -7054,9 +7089,11 @@
  },
  {
   "active": true,
+  "color": "#43A2CD",
   "games": [
    "freefire"
   ],
+  "logo": "/assets/logos/elite-novas.png",
   "name": "Team Elite Novas",
   "short": "",
   "slug": "elite-novas",
@@ -7107,9 +7144,12 @@
  },
  {
   "active": true,
+  "color": "#271AFC",
   "games": [
    "bgmi"
   ],
+  "logo": "/assets/logos/outrage.png",
+  "logo_dark": "/assets/logos/outrage-dark.png",
   "name": "Team Outrage",
   "short": "",
   "slug": "outrage",
@@ -7157,9 +7197,11 @@
  },
  {
   "active": true,
+  "color": "#CE4030",
   "games": [
    "bgmi"
   ],
+  "logo": "/assets/logos/redxross.png",
   "name": "Team RedXRoss",
   "short": "",
   "slug": "redxross",
@@ -7192,9 +7234,11 @@
  },
  {
   "active": true,
+  "color": "#C0A75F",
   "games": [
    "bgmi"
   ],
+  "logo": "/assets/logos/versatile.png",
   "name": "Team Versatile",
   "short": "",
   "slug": "versatile",
@@ -7257,7 +7301,7 @@
    "cs2"
   ],
   "logo": "/assets/logos/voca.png",
-  "logo_plate": true,
+  "logo_dark": "/assets/logos/voca-dark.png",
   "name": "Team Voca",
   "short": "",
   "slug": "voca",
@@ -7298,9 +7342,11 @@
  },
  {
   "active": true,
+  "color": "#A9842C",
   "games": [
    "freefire"
   ],
+  "logo": "/assets/logos/tg-tycoons.png",
   "name": "TG Tycoons",
   "short": "",
   "slug": "tg-tycoons",
@@ -7345,9 +7391,11 @@
  },
  {
   "active": true,
+  "color": "#610FEC",
   "games": [
    "valorant"
   ],
+  "logo": "/assets/logos/the-rad-syndicate.png",
   "name": "The Rad Syndicate",
   "short": "",
   "slug": "the-rad-syndicate",
@@ -7401,6 +7449,8 @@
   "games": [
    "bgmi"
   ],
+  "logo": "/assets/logos/thunder-hawks.png",
+  "logo_dark": "/assets/logos/thunder-hawks-dark.png",
   "name": "Thunder Hawks",
   "short": "",
   "slug": "thunder-hawks",
@@ -7451,9 +7501,12 @@
  },
  {
   "active": true,
+  "color": "#8A7309",
   "games": [
    "freefire"
   ],
+  "logo": "/assets/logos/total.png",
+  "logo_dim": true,
   "name": "Total Gaming Esports",
   "short": "",
   "slug": "total",
@@ -7554,9 +7607,78 @@
  },
  {
   "active": true,
+  "color": "#FE0500",
+  "games": [
+   "mlbb"
+  ],
+  "logo": "/assets/logos/victores-sumus.png",
+  "name": "Victores Sumus",
+  "short": "",
+  "slug": "victores-sumus",
+  "teams": [
+   {
+    "created": "2024-05-23",
+    "disbanded": "2026-07-31",
+    "doc": false,
+    "game": "bgmi",
+    "links": {
+     "instagram": "https://www.instagram.com/victoressumus/",
+     "twitter": "victoressumusgg",
+     "youtube": "@Victoressumusgg"
+    },
+    "name": "Victores Sumus",
+    "page": "Victores Sumus",
+    "roster": [],
+    "url": "https://liquipedia.net/pubgmobile/Victores_Sumus"
+   },
+   {
+    "created": "2016",
+    "disbanded": "2025-08-25",
+    "doc": false,
+    "game": "cs2",
+    "links": {
+     "instagram": "victoressumus",
+     "twitter": "victoressumus",
+     "youtube": "@victoressumus"
+    },
+    "name": "Victores Sumus",
+    "page": "Victores Sumus",
+    "roster": [],
+    "url": "https://liquipedia.net/counterstrike/Victores_Sumus"
+   },
+   {
+    "created": "",
+    "disbanded": "",
+    "doc": false,
+    "game": "mlbb",
+    "links": {},
+    "name": "Victores Sumus",
+    "page": "",
+    "roster": [
+     {
+      "flag": "in",
+      "name": "Aaron",
+      "role": "",
+      "since": "2026-03-20"
+     },
+     {
+      "flag": "in",
+      "name": "Xouzen",
+      "role": "",
+      "since": "2026-03-20"
+     }
+    ],
+    "url": ""
+   }
+  ]
+ },
+ {
+  "active": true,
   "games": [
    "bgmi"
   ],
+  "logo": "/assets/logos/vijay.png",
+  "logo_dark": "/assets/logos/vijay-dark.png",
   "name": "Vijay Esports",
   "short": "",
   "slug": "vijay",
@@ -7607,9 +7729,11 @@
  },
  {
   "active": true,
+  "color": "#3DA1E3",
   "games": [
    "bgmi"
   ],
+  "logo": "/assets/logos/white-walkers-indian.png",
   "name": "White Walkers (Indian team)",
   "short": "",
   "slug": "white-walkers-indian",
@@ -7660,9 +7784,11 @@
  },
  {
   "active": true,
+  "color": "#FFB500",
   "games": [
    "freefire"
   ],
+  "logo": "/assets/logos/windgod-x-thw.png",
   "name": "WindGod x THW Esports",
   "short": "",
   "slug": "windgod-x-thw",
@@ -7713,9 +7839,12 @@
  },
  {
   "active": true,
+  "color": "#CC192C",
   "games": [
    "bgmi"
   ],
+  "logo": "/assets/logos/wyld-fangs.png",
+  "logo_dark": "/assets/logos/wyld-fangs-dark.png",
   "name": "Wyld Fangs",
   "short": "",
   "slug": "wyld-fangs",
@@ -7754,6 +7883,8 @@
   "games": [
    "valorant"
   ],
+  "logo": "/assets/logos/xcrew.png",
+  "logo_dark": "/assets/logos/xcrew-dark.png",
   "name": "xCrew Esports",
   "short": "",
   "slug": "xcrew",
@@ -7832,9 +7963,11 @@
  },
  {
   "active": true,
+  "color": "#26699F",
   "games": [
    "valorant"
   ],
+  "logo": "/assets/logos/z3st.png",
   "name": "Z3ST Esports",
   "short": "",
   "slug": "z3st",
@@ -7898,6 +8031,7 @@
    "codm"
   ],
   "logo": "/assets/logos/enigma.png",
+  "logo_dim": true,
   "name": "Enigma Gaming",
   "short": "",
   "slug": "enigma",
@@ -8245,6 +8379,7 @@
    "codm"
   ],
   "logo": "/assets/logos/synerge.png",
+  "logo_dim": true,
   "name": "SynerGE",
   "short": "",
   "slug": "synerge",
@@ -8473,6 +8608,7 @@
    "valorant"
   ],
   "logo": "/assets/logos/velocity.png",
+  "logo_dark": "/assets/logos/velocity-dark.png",
   "name": "Velocity Gaming",
   "short": "",
   "slug": "velocity",
@@ -8549,6 +8685,7 @@
    "brawl"
   ],
   "logo": "/assets/logos/4-button.png",
+  "logo_dim": true,
   "name": "4 Button",
   "short": "",
   "slug": "4-button",
@@ -8573,6 +8710,7 @@
    "freefire"
   ],
   "logo": "/assets/logos/4-unknown.png",
+  "logo_dim": true,
   "name": "4 Unknown",
   "short": "",
   "slug": "4-unknown",
@@ -8674,6 +8812,7 @@
    "dota2"
   ],
   "logo": "/assets/logos/beyond-infinity.png",
+  "logo_dim": true,
   "name": "Beyond Infinity",
   "short": "",
   "slug": "beyond-infinity",
@@ -8698,6 +8837,7 @@
    "bgmi"
   ],
   "logo": "/assets/logos/big-brother.png",
+  "logo_dim": true,
   "name": "Big Brother Esports",
   "short": "",
   "slug": "big-brother",
@@ -8720,9 +8860,12 @@
  },
  {
   "active": false,
+  "color": "#0B409B",
   "games": [
    "rl"
   ],
+  "logo": "/assets/logos/big-dawgs.png",
+  "logo_dark": "/assets/logos/big-dawgs-dark.png",
   "name": "Big Dawgs",
   "short": "",
   "slug": "big-dawgs",
@@ -8861,6 +9004,8 @@
   "games": [
    "bgmi"
   ],
+  "logo": "/assets/logos/cincinnati-kids.png",
+  "logo_dark": "/assets/logos/cincinnati-kids-dark.png",
   "name": "Cincinnati Kids",
   "short": "",
   "slug": "cincinnati-kids",
@@ -8923,7 +9068,7 @@
    "rl"
   ],
   "logo": "/assets/logos/deluxedream.png",
-  "logo_plate": true,
+  "logo_dark": "/assets/logos/deluxedream-dark.png",
   "name": "DeluxeDream",
   "short": "",
   "slug": "deluxedream",
@@ -9194,6 +9339,7 @@
    "bgmi"
   ],
   "logo": "/assets/logos/hyderabad-hydras.png",
+  "logo_dim": true,
   "name": "Hyderabad Hydras",
   "short": "",
   "slug": "hyderabad-hydras",
@@ -9304,6 +9450,8 @@
   "games": [
    "rl"
   ],
+  "logo": "/assets/logos/infinity.png",
+  "logo_dark": "/assets/logos/infinity-dark.png",
   "name": "Infinity Esports",
   "short": "",
   "slug": "infinity",
@@ -9332,6 +9480,7 @@
    "bgmi"
   ],
   "logo": "/assets/logos/matrix.png",
+  "logo_dim": true,
   "name": "Matrix",
   "short": "",
   "slug": "matrix",
@@ -9361,6 +9510,7 @@
    "bgmi"
   ],
   "logo": "/assets/logos/megastars.png",
+  "logo_dim": true,
   "name": "MegaStars",
   "short": "",
   "slug": "megastars",
@@ -9412,9 +9562,11 @@
  },
  {
   "active": false,
+  "color": "#19EAEB",
   "games": [
    "bgmi"
   ],
+  "logo": "/assets/logos/mogo.png",
   "name": "MOGO Esports",
   "short": "",
   "slug": "mogo",
@@ -9495,6 +9647,7 @@
    "brawl"
   ],
   "logo": "/assets/logos/ok.png",
+  "logo_dim": true,
   "name": "Ok",
   "short": "",
   "slug": "ok",
@@ -9709,6 +9862,7 @@
    "freefire"
   ],
   "logo": "/assets/logos/sixth-sense.png",
+  "logo_dim": true,
   "name": "Sixth Sense",
   "short": "",
   "slug": "sixth-sense",
@@ -9834,7 +9988,7 @@
    "valorant"
   ],
   "logo": "/assets/logos/fangs.png",
-  "logo_plate": true,
+  "logo_dark": "/assets/logos/fangs-dark.png",
   "name": "Team FANGS",
   "short": "",
   "slug": "fangs",
@@ -9883,9 +10037,11 @@
  },
  {
   "active": false,
+  "color": "#B1773B",
   "games": [
    "freefire"
   ],
+  "logo": "/assets/logos/hind.png",
   "name": "Team Hind",
   "short": "",
   "slug": "hind",
@@ -9939,6 +10095,7 @@
    "cs2"
   ],
   "logo": "/assets/logos/invictus.png",
+  "logo_dim": true,
   "name": "Team iNvictus",
   "short": "",
   "slug": "invictus",
@@ -9958,9 +10115,12 @@
  },
  {
   "active": false,
+  "color": "#ED9E02",
   "games": [
    "bgmi"
   ],
+  "logo": "/assets/logos/limra.png",
+  "logo_dark": "/assets/logos/limra-dark.png",
   "name": "Team Limra",
   "short": "",
   "slug": "limra",
@@ -9988,6 +10148,7 @@
    "codm"
   ],
   "logo": "/assets/logos/mayhem.png",
+  "logo_dim": true,
   "name": "Team Mayhem",
   "short": "",
   "slug": "mayhem",
@@ -10038,9 +10199,11 @@
  },
  {
   "active": false,
+  "color": "#A31949",
   "games": [
    "freefire"
   ],
+  "logo": "/assets/logos/the-mafias.png",
   "name": "The Mafia's",
   "short": "",
   "slug": "the-mafias",
@@ -10090,9 +10253,11 @@
  },
  {
   "active": false,
+  "color": "#DCBD6A",
   "games": [
    "bgmi"
   ],
+  "logo": "/assets/logos/twm.png",
   "name": "TWM Gaming",
   "short": "",
   "slug": "twm",
@@ -10215,6 +10380,7 @@
    "bgmi"
   ],
   "logo": "/assets/logos/vsg-crawlers.png",
+  "logo_dim": true,
   "name": "VSG Crawlers",
   "short": "",
   "slug": "vsg-crawlers",
@@ -10237,9 +10403,11 @@
  },
  {
   "active": false,
+  "color": "#D7AF22",
   "games": [
    "bgmi"
   ],
+  "logo": "/assets/logos/wsb.png",
   "name": "WSB Gaming",
   "short": "",
   "slug": "wsb",
@@ -10257,6 +10425,33 @@
     "page": "WSB Gaming",
     "roster": [],
     "url": "https://liquipedia.net/pubgmobile/WSB_Gaming"
+   }
+  ]
+ },
+ {
+  "active": false,
+  "color": "#FCC919",
+  "games": [
+   "apex"
+  ],
+  "logo": "/assets/logos/xspark.png",
+  "name": "XSpark",
+  "short": "",
+  "slug": "xspark",
+  "successor": "revenant-xspark",
+  "teams": [
+   {
+    "created": "2019-09-10",
+    "disbanded": "2022-01-16",
+    "doc": false,
+    "game": "apex",
+    "links": {
+     "instagram": "teamx_spark"
+    },
+    "name": "XSpark",
+    "page": "XSpark",
+    "roster": [],
+    "url": "https://liquipedia.net/apexlegends/XSpark"
    }
   ]
  },
@@ -10290,9 +10485,12 @@
  },
  {
   "active": false,
+  "color": "#4CC7EB",
   "games": [
    "apex"
   ],
+  "logo": "/assets/logos/zedi.png",
+  "logo_dark": "/assets/logos/zedi-dark.png",
   "name": "ZEDI ESPORTS",
   "short": "",
   "slug": "zedi",
