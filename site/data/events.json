@@ -600,18 +600,6 @@
   "url": "https://liquipedia.net/callofduty/Call_of_Duty_Challengers/2027/Cup/2/Asia_Pacific"
  },
  {
-  "country": "Brazil",
-  "end": "2026-12-17",
-  "game": "freefire",
-  "india": false,
-  "name": "FFCM BR 2026 S2",
-  "prize": "",
-  "start": "2026-12-08",
-  "state": "upcoming",
-  "tier": "2",
-  "url": "https://liquipedia.net/freefire/Free_Fire_Clash_Masters/Brazil/2026/Split_2"
- },
- {
   "country": "Thailand",
   "end": "2026-12-20",
   "game": "freefire",
@@ -689,7 +677,7 @@
   "game": "freefire",
   "india": false,
   "name": "FFWS USA 2027 Winter",
-  "prize": "50000",
+  "prize": "",
   "start": "2027-01-15",
   "state": "upcoming",
   "tier": "2",
@@ -712,7 +700,7 @@
   "end": "2026-12-20",
   "game": "freefire",
   "india": false,
-  "name": "LAFF 2026 Split 2",
+  "name": "LAFF 2026 S2",
   "prize": "",
   "start": "2026-12-04",
   "state": "ongoing",
@@ -730,6 +718,18 @@
   "state": "ongoing",
   "tier": "3",
   "url": "https://liquipedia.net/freefire/Free_Fire_Bangladesh_Campus_Tournament/2026"
+ },
+ {
+  "country": "Brazil",
+  "end": "2026-12-17",
+  "game": "freefire",
+  "india": false,
+  "name": "FFCM BR 2026 S2",
+  "prize": "",
+  "start": "2026-12-08",
+  "state": "ongoing",
+  "tier": "2",
+  "url": "https://liquipedia.net/freefire/Free_Fire_Clash_Masters/Brazil/2026/Split_2"
  },
  {
   "country": "India",
@@ -1224,18 +1224,6 @@
   "url": "https://liquipedia.net/brawlstars/BSEN_Champions_Invitational/2026"
  },
  {
-  "country": "Europe",
-  "end": "2026-12-15",
-  "game": "dota2",
-  "india": false,
-  "name": "EPL Masters IV: Play-In",
-  "prize": "",
-  "start": "2026-12-08",
-  "state": "upcoming",
-  "tier": "3",
-  "url": "https://liquipedia.net/dota2/EPL/Masters/4/Play-In"
- },
- {
   "country": "China",
   "end": "2026-12-13",
   "game": "dota2",
@@ -1309,6 +1297,18 @@
  },
  {
   "country": "Europe",
+  "end": "2027-01-31",
+  "game": "dota2",
+  "india": false,
+  "name": "DreamLeague S31",
+  "prize": "500000",
+  "start": "2027-01-20",
+  "state": "upcoming",
+  "tier": "1",
+  "url": "https://liquipedia.net/dota2/DreamLeague/31"
+ },
+ {
+  "country": "Europe",
   "end": "2026-12-16",
   "game": "dota2",
   "india": false,
@@ -1330,6 +1330,30 @@
   "state": "ongoing",
   "tier": "1",
   "url": "https://liquipedia.net/dota2/DreamLeague/30"
+ },
+ {
+  "country": "Europe",
+  "end": "2026-12-15",
+  "game": "dota2",
+  "india": false,
+  "name": "EPL Masters IV: Play-In",
+  "prize": "",
+  "start": "2026-12-08",
+  "state": "ongoing",
+  "tier": "3",
+  "url": "https://liquipedia.net/dota2/EPL/Masters/4/Play-In"
+ },
+ {
+  "country": "Southeast Asia",
+  "end": "2026-12-27",
+  "game": "dota2",
+  "india": false,
+  "name": "EPL World SEA S21",
+  "prize": "10000",
+  "start": "2026-12-08",
+  "state": "ongoing",
+  "tier": "3",
+  "url": "https://liquipedia.net/dota2/EPL/World_Series/Southeast_Asia/21"
  },
  {
   "country": "China",
@@ -1354,30 +1378,6 @@
   "state": "completed",
   "tier": "1",
   "url": "https://liquipedia.net/dota2/BLAST/SLAM/9"
- },
- {
-  "country": "Southeast Asia",
-  "end": "2026-11-28",
-  "game": "dota2",
-  "india": false,
-  "name": "EPL World SEA S20",
-  "prize": "10000",
-  "start": "2026-11-12",
-  "state": "completed",
-  "tier": "3",
-  "url": "https://liquipedia.net/dota2/EPL/World_Series/Southeast_Asia/20"
- },
- {
-  "country": "Europe",
-  "end": "2026-11-28",
-  "game": "dota2",
-  "india": false,
-  "name": "EPL Season 41",
-  "prize": "20000",
-  "start": "2026-11-12",
-  "state": "completed",
-  "tier": "3",
-  "url": "https://liquipedia.net/dota2/European_Pro_League/41"
  },
  {
   "country": "Thailand",
@@ -1534,30 +1534,6 @@
   "state": "completed",
   "tier": "2",
   "url": "https://liquipedia.net/mobilelegends/MCT/2026/Americas/Split_2"
- },
- {
-  "country": "Indonesia",
-  "end": "2026-11-08",
-  "game": "mlbb",
-  "india": false,
-  "name": "MPL Indonesia Season 18",
-  "prize": "",
-  "start": "2026-08-14",
-  "state": "completed",
-  "tier": "2",
-  "url": "https://liquipedia.net/mobilelegends/MPL/Indonesia/Season_18"
- },
- {
-  "country": "China",
-  "end": "2026-11-08",
-  "game": "mlbb",
-  "india": false,
-  "name": "CAEC 2026",
-  "prize": "",
-  "start": "2026-11-06",
-  "state": "completed",
-  "tier": "3",
-  "url": "https://liquipedia.net/mobilelegends/China-ASEAN_Esports_Competition/2026"
  },
  {
   "country": "World",
@@ -1798,6 +1774,18 @@
   "state": "upcoming",
   "tier": "2",
   "url": "https://liquipedia.net/fighters/Capcom_Pro_Tour/2026/World_Warrior/Asia/Japan/Regional_Final"
+ },
+ {
+  "country": "China",
+  "end": "",
+  "game": "fgc",
+  "india": false,
+  "name": "GTW 2026 Finals",
+  "prize": "",
+  "start": "2026-12-12",
+  "state": "upcoming",
+  "tier": "2",
+  "url": "https://liquipedia.net/fighters/GTW/2026/Finals"
  },
  {
   "country": "United States",
