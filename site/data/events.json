@@ -55,7 +55,7 @@
   "name": "Cirkle Gaming Arena",
   "prize": "",
   "start": "2026-12-01",
-  "state": "ongoing",
+  "state": "completed",
   "tier": "3",
   "url": "https://liquipedia.net/pubgmobile/Cirkle_Gaming_Arena"
  },
@@ -67,7 +67,7 @@
   "name": "JioBLAST Gully Wars Showdown",
   "prize": "",
   "start": "2026-12-07",
-  "state": "ongoing",
+  "state": "completed",
   "tier": "3",
   "url": "https://liquipedia.net/pubgmobile/JioBLAST_Gully_Wars_Showdown/2026"
  },
@@ -94,30 +94,6 @@
   "state": "completed",
   "tier": "4",
   "url": "https://liquipedia.net/pubgmobile/PUBG_Mobile_Rising_Star/Season_2"
- },
- {
-  "country": "India",
-  "end": "2026-11-29",
-  "game": "bgmi",
-  "india": true,
-  "name": "Battlin Open Track 2",
-  "prize": "",
-  "start": "2026-11-27",
-  "state": "completed",
-  "tier": "3",
-  "url": "https://liquipedia.net/pubgmobile/Battlin_Open/Season_1/Track_2"
- },
- {
-  "country": "India",
-  "end": "2026-11-29",
-  "game": "bgmi",
-  "india": true,
-  "name": "JioBLAST Gully Wars",
-  "prize": "",
-  "start": "2026-11-27",
-  "state": "completed",
-  "tier": "3",
-  "url": "https://liquipedia.net/pubgmobile/JioBLAST_Gully_Wars"
  },
  {
   "country": "Europe",
@@ -1197,7 +1173,19 @@
   "start": "2027-01-04",
   "state": "upcoming",
   "tier": "",
-  "url": "https://liquipedia.net/brawlstars/FNRS_PSL27/Playoff"
+  "url": "https://liquipedia.net/brawlstars/FNRS_PSL27"
+ },
+ {
+  "country": "",
+  "end": "2026-12-06",
+  "game": "brawl",
+  "india": false,
+  "name": "MIM 2026",
+  "prize": "",
+  "start": "2026-12-05",
+  "state": "completed",
+  "tier": "",
+  "url": "https://liquipedia.net/brawlstars/Make_It_Mine"
  },
  {
   "country": "",
@@ -1236,18 +1224,6 @@
   "url": "https://liquipedia.net/dota2/ESL/Challenger_China/4/Open_Qualifier_2"
  },
  {
-  "country": "Europe",
-  "end": "2026-12-22",
-  "game": "dota2",
-  "india": false,
-  "name": "Asgard Championship S3",
-  "prize": "20000",
-  "start": "2026-12-11",
-  "state": "upcoming",
-  "tier": "3",
-  "url": "https://liquipedia.net/dota2/Asgard_Championship/3"
- },
- {
   "country": "Indonesia",
   "end": "2026-12-20",
   "game": "dota2",
@@ -1282,6 +1258,18 @@
   "state": "upcoming",
   "tier": "2",
   "url": "https://liquipedia.net/dota2/ESL/Challenger_China/4"
+ },
+ {
+  "country": "Europe",
+  "end": "2027-01-01",
+  "game": "dota2",
+  "india": false,
+  "name": "Asgard Championship S3",
+  "prize": "20000",
+  "start": "2027-01-01",
+  "state": "upcoming",
+  "tier": "3",
+  "url": "https://liquipedia.net/dota2/Asgard_Championship/3"
  },
  {
   "country": "Europe",
@@ -1368,30 +1356,6 @@
   "url": "https://liquipedia.net/dota2/ESL/Challenger_China/4/Open_Qualifier_1"
  },
  {
-  "country": "Europe",
-  "end": "2026-11-29",
-  "game": "dota2",
-  "india": false,
-  "name": "BLAST SLAM IX",
-  "prize": "750000",
-  "start": "2026-11-20",
-  "state": "completed",
-  "tier": "1",
-  "url": "https://liquipedia.net/dota2/BLAST/SLAM/9"
- },
- {
-  "country": "Thailand",
-  "end": "2026-12-13",
-  "game": "mlbb",
-  "india": false,
-  "name": "MCT SEA 2026",
-  "prize": "50000",
-  "start": "2026-12-09",
-  "state": "upcoming",
-  "tier": "2",
-  "url": "https://liquipedia.net/mobilelegends/MCT/2026/Southeast_Asia"
- },
- {
   "country": "Indonesia",
   "end": "2026-12-20",
   "game": "mlbb",
@@ -1462,6 +1426,18 @@
   "state": "ongoing",
   "tier": "2",
   "url": "https://liquipedia.net/mobilelegends/ML_Masters_Series/Season_2"
+ },
+ {
+  "country": "Thailand",
+  "end": "2026-12-13",
+  "game": "mlbb",
+  "india": false,
+  "name": "MCT SEA 2026",
+  "prize": "50000",
+  "start": "2026-12-09",
+  "state": "ongoing",
+  "tier": "2",
+  "url": "https://liquipedia.net/mobilelegends/MCT/2026/Southeast_Asia"
  },
  {
   "country": "cis",
@@ -1555,7 +1531,7 @@
   "name": "RLCS 2027 - Kick-Off",
   "prize": "300000",
   "start": "2026-12-09",
-  "state": "upcoming",
+  "state": "ongoing",
   "tier": "1",
   "url": "https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/Club_Championship/2027/Kick-Off"
  },
@@ -1570,18 +1546,6 @@
   "state": "completed",
   "tier": "2",
   "url": "https://liquipedia.net/apexlegends/Red_Bull/Legends_Inn/2026"
- },
- {
-  "country": "France",
-  "end": "2027-01-01",
-  "game": "fc",
-  "india": false,
-  "name": "eLigue 1 27",
-  "prize": "",
-  "start": "2026-12-09",
-  "state": "upcoming",
-  "tier": "2",
-  "url": "https://liquipedia.net/easportsfc/ELigue_1/2027"
  },
  {
   "country": "",
@@ -1740,6 +1704,18 @@
   "url": "https://liquipedia.net/easportsfc/FC_Pro_27/Open/Cups/1/Oceania"
  },
  {
+  "country": "",
+  "end": "",
+  "game": "fgc",
+  "india": false,
+  "name": "Holiday Matsuri 2026",
+  "prize": "",
+  "start": "2026-12-18",
+  "state": "upcoming",
+  "tier": "",
+  "url": "https://liquipedia.net/fighters/Holiday_Matsuri/2026"
+ },
+ {
   "country": "France",
   "end": "",
   "game": "fgc",
@@ -1782,7 +1758,7 @@
   "india": false,
   "name": "GTW 2026 Finals",
   "prize": "",
-  "start": "2026-12-12",
+  "start": "2026-12-10",
   "state": "upcoming",
   "tier": "2",
   "url": "https://liquipedia.net/fighters/GTW/2026/Finals"

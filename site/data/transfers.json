@@ -1,5 +1,39 @@
 [
  {
+  "date": "2026-12-08",
+  "from": "8bit",
+  "from_org": "8bit",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Juicy"
+   }
+  ],
+  "source": "https://www.instagram.com/reel/DgsDbw7IaFg/",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-12-07",
+  "from": "windgod esports",
+  "from_org": "",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "InfinityOP"
+   }
+  ],
+  "source": "https://www.instagram.com/p/DgqEk1thfa1/",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
   "date": "2026-12-06",
   "from": "",
   "from_org": "",
@@ -2686,22 +2720,5 @@
   "to": "",
   "to_org": "",
   "to_role": ""
- },
- {
-  "date": "2026-10-07",
-  "from": "Lastade Esports",
-  "from_org": "lastade",
-  "from_role": "",
-  "game": "bgmi",
-  "players": [
-   {
-    "flag": "in",
-    "name": "ShaDow"
-   }
-  ],
-  "source": "https://www.instagram.com/reel/DeLoMhPu34W/",
-  "to": "",
-  "to_org": "",
-  "to_role": "Retired"
  }
 ]
