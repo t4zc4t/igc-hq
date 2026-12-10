@@ -1,8 +1,8 @@
 // small hand-drawn svg charts, no library
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
-export const PALETTE = ['#E5323F', '#43C6C9', '#F2C14E', '#8B7CF6', '#3DD68C', '#F08A4B', '#4C8DF6', '#E15BB5',
-  '#9BD34C', '#C8D0DA', '#D69256', '#6BD3F0', '#B07CF6'];
+export const PALETTE = ['#E8475B', '#C8A97E', '#7FA7A0', '#B48AD0', '#A9C48A', '#E0B35A', '#7C93C9', '#D9779A',
+  '#9C8C6E', '#CFC6B8', '#C8875A', '#6FB3C4', '#8E6FB8'];
 
 // horizontal bars, one per item
 export function hbar(items, fmt = v => v, max) {
