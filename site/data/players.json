@@ -20258,11 +20258,20 @@
  {
   "game": "freefire",
   "id": "SHIV72",
-  "joined": "2026-12-01",
-  "moves": [],
-  "org": "head-hunters",
+  "joined": "",
+  "moves": [
+   [
+    "2026-12-09",
+    "Head Hunters",
+    "head-hunters",
+    "Total Gaming Esports",
+    "total",
+    ""
+   ]
+  ],
+  "org": "",
   "role": "",
-  "team": "Head Hunters"
+  "team": ""
  },
  {
   "game": "freefire",
@@ -21139,6 +21148,24 @@
   "org": "sintonia",
   "role": "",
   "team": "Sintonia"
+ },
+ {
+  "game": "freefire",
+  "id": "TAUKEER",
+  "joined": "",
+  "moves": [
+   [
+    "2026-12-09",
+    "",
+    "",
+    "Total Gaming Esports",
+    "total",
+    ""
+   ]
+  ],
+  "org": "",
+  "role": "",
+  "team": ""
  },
  {
   "game": "freefire",

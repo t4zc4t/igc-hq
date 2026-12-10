@@ -132,18 +132,6 @@
   "url": "https://liquipedia.net/valorant/VCT/2027/Americas/Kickoff/Latin_America"
  },
  {
-  "country": "United States",
-  "end": "2026-12-13",
-  "game": "valorant",
-  "india": false,
-  "name": "Red Bull Home Ground 2026",
-  "prize": "100000",
-  "start": "2026-12-10",
-  "state": "upcoming",
-  "tier": "A-Tier",
-  "url": "https://liquipedia.net/valorant/Red_Bull/Home_Ground/2026"
- },
- {
   "country": "China",
   "end": "2026-12-12",
   "game": "valorant",
@@ -166,6 +154,18 @@
   "state": "ongoing",
   "tier": "A-Tier",
   "url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/Japan"
+ },
+ {
+  "country": "United States",
+  "end": "2026-12-13",
+  "game": "valorant",
+  "india": false,
+  "name": "Red Bull Home Ground 2026",
+  "prize": "100000",
+  "start": "2026-12-10",
+  "state": "ongoing",
+  "tier": "A-Tier",
+  "url": "https://liquipedia.net/valorant/Red_Bull/Home_Ground/2026"
  },
  {
   "country": "Southeast Asia",
@@ -312,18 +312,6 @@
   "url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/Indonesia"
  },
  {
-  "country": "World",
-  "end": "",
-  "game": "codm",
-  "india": false,
-  "name": "WTF Heads Of Hajin",
-  "prize": "45000",
-  "start": "2026-12-10",
-  "state": "upcoming",
-  "tier": "3",
-  "url": "https://liquipedia.net/callofduty/Warzone_Total_Frenzy/Heads_Of_Hajin"
- },
- {
   "country": "APAC",
   "end": "2026-12-13",
   "game": "codm",
@@ -409,6 +397,18 @@
  },
  {
   "country": "World",
+  "end": "2027-01-10",
+  "game": "codm",
+  "india": false,
+  "name": "CDL '27 Minor 2",
+  "prize": "20000",
+  "start": "2027-01-08",
+  "state": "upcoming",
+  "tier": "1",
+  "url": "https://liquipedia.net/callofduty/Call_of_Duty_League/Season_8/Stage_1/Minor_2"
+ },
+ {
+  "country": "World",
   "end": "2027-07-19",
   "game": "codm",
   "india": false,
@@ -454,6 +454,18 @@
   "state": "ongoing",
   "tier": "1",
   "url": "https://liquipedia.net/callofduty/Call_of_Duty_League/Season_8/Stage_1/Minor_1"
+ },
+ {
+  "country": "World",
+  "end": "",
+  "game": "codm",
+  "india": false,
+  "name": "WTF Heads Of Hajin",
+  "prize": "30800",
+  "start": "2026-12-10",
+  "state": "ongoing",
+  "tier": "3",
+  "url": "https://liquipedia.net/callofduty/Warzone_Total_Frenzy/Heads_Of_Hajin"
  },
  {
   "country": "mx",
@@ -754,18 +766,6 @@
   "state": "completed",
   "tier": "1",
   "url": "https://liquipedia.net/freefire/Free_Fire_World_Series/2026"
- },
- {
-  "country": "Indonesia",
-  "end": "",
-  "game": "freefire",
-  "india": false,
-  "name": "GYC 2026 School",
-  "prize": "",
-  "start": "2026-10-31",
-  "state": "completed",
-  "tier": "3",
-  "url": "https://liquipedia.net/freefire/Garena_Youth_Championship/2026"
  },
  {
   "country": "south korea",
@@ -1572,8 +1572,20 @@
   "url": "https://liquipedia.net/easportsfc/FC_Pro_27/Open"
  },
  {
+  "country": "Germany",
+  "end": "2026-12-20",
+  "game": "fc",
+  "india": false,
+  "name": "VBL 26-27 Showdown #3",
+  "prize": "",
+  "start": "2026-12-10",
+  "state": "ongoing",
+  "tier": "3",
+  "url": "https://liquipedia.net/easportsfc/Virtual_Bundesliga/2026-27/Club_Championship/Showdown_3"
+ },
+ {
   "country": "England",
-  "end": "2026-12-10",
+  "end": "2026-12-12",
   "game": "fc",
   "india": false,
   "name": "UEFA eEURO 2026",

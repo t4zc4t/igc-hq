@@ -1,5 +1,39 @@
 [
  {
+  "date": "2026-12-09",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "freefire",
+  "players": [
+   {
+    "flag": "in",
+    "name": "TAUKEER"
+   }
+  ],
+  "source": "https://www.instagram.com/p/Dgu7GWzOeOW/",
+  "to": "Total Gaming Esports",
+  "to_org": "total",
+  "to_role": ""
+ },
+ {
+  "date": "2026-12-09",
+  "from": "Head Hunters",
+  "from_org": "head-hunters",
+  "from_role": "",
+  "game": "freefire",
+  "players": [
+   {
+    "flag": "in",
+    "name": "SHIV72"
+   }
+  ],
+  "source": "https://www.instagram.com/p/Dgu7GWzOeOW/",
+  "to": "Total Gaming Esports",
+  "to_org": "total",
+  "to_role": ""
+ },
+ {
   "date": "2026-12-08",
   "from": "8bit",
   "from_org": "8bit",
@@ -2692,31 +2726,6 @@
    }
   ],
   "source": "https://www.instagram.com/reel/DeRkB0DS-xQ/",
-  "to": "",
-  "to_org": "",
-  "to_role": ""
- },
- {
-  "date": "2026-10-08",
-  "from": "Desi Gamers Esports",
-  "from_org": "desi-gamers",
-  "from_role": "",
-  "game": "freefire",
-  "players": [
-   {
-    "flag": "in",
-    "name": "HASAN"
-   },
-   {
-    "flag": "in",
-    "name": "SHOKOTRIX"
-   },
-   {
-    "flag": "in",
-    "name": "KILLER"
-   }
-  ],
-  "source": "https://www.instagram.com/p/DeO5mDViByQ/",
   "to": "",
   "to_org": "",
   "to_role": ""
