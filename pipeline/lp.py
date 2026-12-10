@@ -32,7 +32,7 @@ def call(wiki, params, parse=False):
     params = dict(params, format="json", formatversion="2")
     url = BASE.format(wiki=wiki)
     body = urllib.parse.urlencode(params)
-    for attempt in range(4):
+    for attempt in range(5):
         _wait(parse)
         if len(body) > 1500:
             req = urllib.request.Request(url, data=body.encode(), headers={
@@ -47,8 +47,11 @@ def call(wiki, params, parse=False):
                     raw = gzip.decompress(raw)
                 return json.loads(raw)
         except urllib.error.HTTPError as e:
-            if e.code in (429, 500, 502, 503, 504) and attempt < 3:
-                time.sleep(60 * (attempt + 1))
+            if e.code in (429, 500, 502, 503, 504) and attempt < 4:
+                # back off harder each time; Liquipedia's Retry-After wins when it asks for longer
+                wait = max(60 * 2 ** attempt, int(e.headers.get("Retry-After", "0") or 0))
+                print("liquipedia", e.code, "waiting", min(wait, 300), "s", flush=True)
+                time.sleep(min(wait, 300))
                 continue
             raise
     return {}
