@@ -102,9 +102,31 @@ def match_cards(page):
                 "score": _text(score.group(1)) if score else "",
                 "won": o.startswith(" winner") or o.startswith(' winner'),
             })
-        if len(opps) != 2:
-            continue
         tour = re.search(r'match-ticker-card-tournament-name"><a href="([^"]+)" title="[^"]*">(.*?)</a>', card, re.S)
+        if "results-ffa" in card or len(opps) != 2:
+            # battle royale: one card per map, top three places shown
+            places = []
+            for row in card.split("results-ffa-positionrow")[1:4]:
+                link = re.search(r'<a href="[^"]*" (?:class="new" )?title="([^"]+)"', row)
+                name = re.search(r'<div class="team-name">(.*?)</div>', row)
+                short = re.search(r'<div class="team-shortname">(.*?)</div>', row)
+                title = link.group(1).replace(" (page does not exist)", "") if link else ""
+                places.append({"page": title, "name": _text(name.group(1)) if name else title,
+                               "short": _text(short.group(1)) if short else ""})
+            stage = re.search(r'match-ticker-card-tournament-game">(.*?)</span>', card, re.S)
+            m = {
+                "time": int(ts.group(1)),
+                "done": 'data-finished="finished"' in card,
+                "ffa": True,
+                "format": _text(head.group(1)) if head else "",
+                "stage": _text(stage.group(1)) if stage else "",
+                "teams": [],
+                "places": places,
+                "event": _text(tour.group(2)) if tour else "",
+                "event_url": ("https://liquipedia.net" + html.unescape(tour.group(1)).split("#")[0]) if tour else "",
+            }
+            out.append(m)
+            continue
         m = {
             "time": int(ts.group(1)),
             "done": 'data-finished="finished"' in card.split("match-ticker-card&#95;&#95;opponents")[0],

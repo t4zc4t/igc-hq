@@ -389,12 +389,29 @@ def matches(t, team_keys, pages):
     """Recent and upcoming matches of the Indian teams, every tier."""
     if not pages:
         return []
-    cond = " AND (" + " OR ".join("[[opponent::%s]]" % p.replace(" ", "_") for p in pages) + ")"
+    # Liquipedia trims the leading space and now stores opponents with spaces, not underscores
+    cond = "AND (" + " OR ".join("[[opponent::%s]]" % p.replace("_", " ") for p in pages) + ")"
     cards = []
-    for kind, limit in (("upcoming", 60), ("recent", 100)):
+    for kind, limit in (("upcoming", 80), ("recent", 200)):
         cards += wiki.match_cards(lp.render(t["wiki"], TICKER % (kind, limit, cond)))
-    out, seen = [], set()
+    out, seen, days = [], set(), {}
     for m in cards:
+        if m.get("ffa"):
+            # one row per event stage and day instead of one per map
+            ist = dt.datetime.fromtimestamp(m["time"] + 19800, dt.timezone.utc).date().isoformat()
+            stage = re.sub(r"\s*-\s*Game #\d+.*$", "", m["stage"]) or m["format"]
+            k = (m["event"], stage, ist)
+            if k not in days:
+                days[k] = dict(m, stage=stage, games=0, game=t["id"])
+                for o in m["places"]:
+                    o["org"] = team_keys.get(wiki.key(o["page"])) or team_keys.get(wiki.key(o["name"])) or ""
+                    del o["page"]
+                out.append(days[k])
+            d = days[k]
+            d["games"] += 1
+            d["done"] = d["done"] and m["done"]
+            d["time"] = min(d["time"], m["time"])
+            continue
         sig = (m["time"], m["teams"][0]["name"], m["teams"][1]["name"])
         if sig in seen:
             continue
@@ -478,7 +495,7 @@ def main():
         all_transfers += recent_moves(rows, today, team_keys)
         all_events += events(t, today)
         if t["h2h"] and not quick:
-            all_matches += matches(t, team_keys, [s["page"] for s in found if s["page"] and not s["disbanded"]])
+            all_matches += matches(t, team_keys, sorted({s["page"] or s["name"] for s in found if not s["disbanded"]}))
         else:
             all_matches += [m for m in old_matches if m["game"] == t["id"]]
         log("  teams", len(found))

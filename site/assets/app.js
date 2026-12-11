@@ -54,6 +54,7 @@ function logo(slug, name = '', size = '') {
 const bare = n => String(n ?? '').replace(/\s*\([^)]*\bteam\)$/i, '');
 const named = (slug, name) => slug && ORGS[slug] ? `<a href="${orgHref(slug)}">${esc(bare(name || ORGS[slug].name))}</a>` : esc(bare(name));
 const eventLink = m => {
+  if (m.tid) return `<a href="${tHref(m.tid)}">${esc(m.event)}</a>`;
   const pg = (m.event_url || '').split('#')[0].split('liquipedia.net/')[1]?.split('/').slice(1).join('/');
   const id = pg ? fid(m.game, decodeURIComponent(pg)) : '';
   return TIDS.has(id) ? `<a href="${tHref(id)}">${esc(m.event)}</a>` : esc(m.event);
@@ -66,13 +67,19 @@ const sideOf = (m, slug) => m.teams.findIndex(t => t.org === slug);
 
 function boardRow(m, i) {
   const live = isLive(m);
+  const st = live ? 'Live' : m.done ? 'FT' : (m.time - now() < 3600 ? 'Soon' : 'On time');
+  if (m.ffa) {
+    // battle royale day: one row for the stage, how many maps were or will be played
+    const maps = !m.games ? '' : m.games > 1 ? `${m.games} maps` : '1 map';
+    return `<div class="b-row${live ? ' live' : ''}" data-i="${i}"><span>${m.allDay ? 'Today' : clock(m.time)}</span><span class="g">${esc(GAMES[m.game] || m.game)}</span>
+    <span class="teams"><span>${esc(m.stage || m.format || 'Lobby')}</span><span class="dim">${maps}</span></span><span class="ev">${eventLink(m)}</span><span class="st">${st}</span></div>`;
+  }
   const [a, b] = m.teams;
   const team = (t, right) => {
     const bits = [`<span class="b-chip"${tint(t.org)}></span>`, logo(t.org, t.name), `<span class="${m.done ? (t.won ? 'won' : 'lost') : ''}">${named(t.org, t.short || t.name)}</span>`];
     return (right ? bits.reverse() : bits).join('');
   };
   const mid = m.done || live ? `<span class="sc">${esc(a.score || 0)}-${esc(b.score || 0)}</span>` : '<span>v</span>';
-  const st = live ? 'Live' : m.done ? 'FT' : (m.time - now() < 3600 ? 'Soon' : 'On time');
   return `<div class="b-row${live ? ' live' : ''}" data-i="${i}"><span>${clock(m.time)}</span><span class="g">${esc(GAMES[m.game] || m.game)}</span>
     <span class="teams">${team(a)} ${mid} ${team(b, true)}</span><span class="ev">${eventLink(m)}</span><span class="st">${st}</span></div>`;
 }
@@ -281,9 +288,16 @@ const panel = s => `<section class="panel"><h2>${esc(s.title || 'Table')}</h2>${
 
 async function home() {
   const [matches, moves, ts, orgs] = await Promise.all([load('matches'), load('transfers'), load('tournaments'), load('orgs')]);
-  const next = matches.filter(m => !m.done).slice(0, 10);
+  const next = matches.filter(m => !m.done).slice(0, 16);
   const recent = matches.filter(m => m.done && m.time > now() - 10 * 86400).slice(-Math.max(4, 12 - next.length));
-  mountBoard($('[data-board]'), board([...recent, ...next], { title: 'Live and next', byDay: true }));
+  // events with Indian teams that run without a match schedule (battle royale points tables) still get a live row
+  const mid = m => { const pg = (m.event_url || '').split('#')[0].split('liquipedia.net/')[1]?.split('/').slice(1).join('/'); return pg ? fid(m.game, decodeURIComponent(pg)) : ''; };
+  const ids = matches.map(mid).filter(Boolean);
+  const scheduled = t => ids.some(i => i === t.id || i.startsWith(t.id + '-') || t.id.startsWith(i));
+  const running = topLevel(ts).filter(t => t.state === 'ongoing' && t.orgs?.length && !scheduled(t))
+    .map(t => ({ ffa: true, tid: t.id, event: t.full || t.name, game: t.game, stage: `${t.orgs.length} Indian team${t.orgs.length > 1 ? 's' : ''}`, games: 0, done: false, allDay: true, time: Math.floor(now() / 3600) * 3600 }));
+  const rows = [...recent, ...next, ...running].sort((a, b) => a.time - b.time);
+  mountBoard($('[data-board]'), board(rows, { title: 'Live and next', byDay: true }));
   const live = topLevel(ts).filter(t => t.state === 'ongoing').sort((a, b) => (b.orgs?.length || 0) - (a.orgs?.length || 0));
   const top = live[0];
   if (top) {
@@ -590,7 +604,7 @@ async function comparePage() {
     ];
     const fmt = (v, u) => u === '$' ? money(v) : v + (u || '');
     const shared = Object.keys(GAMES).filter(x => (!g || x === g) && picks.every(s => ORGS[s].games.includes(x)) && picks.some(s => record(matches, s, x, since).n));
-    const meet = matches.filter(m => m.done && (!g || m.game === g) && dayKey(m.time).slice(0, 7) >= since && m.teams.every(t => picks.includes(t.org)) && m.teams[0].org !== m.teams[1].org);
+    const meet = matches.filter(m => m.done && !m.ffa && (!g || m.game === g) && dayKey(m.time).slice(0, 7) >= since && m.teams.every(t => picks.includes(t.org)) && m.teams[0].org !== m.teams[1].org);
     const prizeRows = Object.keys(GAMES).filter(x => !g || x === g)
       .filter(x => picks.some(s => sumMonths(stats?.prize?.[s]?.[x], since) > 0))
       .flatMap(x => picks.map((s, i) => ({ label: i ? '' : GAMES[x], value: Math.round(sumMonths(stats?.prize?.[s]?.[x], since)), note: nameOf(s), color: colorOf(s, i) })));
