@@ -494,7 +494,7 @@ def main():
             squads.append(dict(s, game=t["id"]))
         all_transfers += recent_moves(rows, today, team_keys)
         all_events += events(t, today)
-        if t["h2h"] and not quick:
+        if not quick:  # battle royale titles too, their lobbies come back as one row per stage and day
             all_matches += matches(t, team_keys, sorted({s["page"] or s["name"] for s in found if not s["disbanded"]}))
         else:
             all_matches += [m for m in old_matches if m["game"] == t["id"]]
