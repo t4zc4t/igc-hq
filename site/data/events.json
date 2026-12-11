@@ -12,6 +12,18 @@
   "url": "https://liquipedia.net/pubgmobile/Google_Play_Arena/2026"
  },
  {
+  "country": "Bangladesh",
+  "end": "2026-12-19",
+  "game": "bgmi",
+  "india": false,
+  "name": "A1RG Community Stars Season 1",
+  "prize": "",
+  "start": "2026-12-15",
+  "state": "upcoming",
+  "tier": "4",
+  "url": "https://liquipedia.net/pubgmobile/A1RG/Community_Stars/Season_1"
+ },
+ {
   "country": "Indonesia",
   "end": "2026-12-19",
   "game": "bgmi",
@@ -22,6 +34,30 @@
   "state": "upcoming",
   "tier": "3",
   "url": "https://liquipedia.net/pubgmobile/IESF/World_Esports_Championship/2026"
+ },
+ {
+  "country": "Bangladesh",
+  "end": "2027-01-04",
+  "game": "bgmi",
+  "india": false,
+  "name": "CMF Star Hunt",
+  "prize": "",
+  "start": "2027-01-02",
+  "state": "upcoming",
+  "tier": "4",
+  "url": "https://liquipedia.net/pubgmobile/CMF_Star_Hunt"
+ },
+ {
+  "country": "Indonesia",
+  "end": "2027-01-10",
+  "game": "bgmi",
+  "india": false,
+  "name": "PMCC ID 2026",
+  "prize": "",
+  "start": "2027-01-09",
+  "state": "upcoming",
+  "tier": "3",
+  "url": "https://liquipedia.net/pubgmobile/PUBG_Mobile_Campus_Challenge/Indonesia/2026"
  },
  {
   "country": "Turkey",
@@ -70,30 +106,6 @@
   "state": "completed",
   "tier": "3",
   "url": "https://liquipedia.net/pubgmobile/JioBLAST_Gully_Wars_Showdown/2026"
- },
- {
-  "country": "Pakistan",
-  "end": "",
-  "game": "bgmi",
-  "india": false,
-  "name": "PMCB PK 2026",
-  "prize": "",
-  "start": "2026-12-01",
-  "state": "completed",
-  "tier": "3",
-  "url": "https://liquipedia.net/pubgmobile/PUBG_Mobile_Campus_Battle/Pakistan/2026"
- },
- {
-  "country": "Bangladesh",
-  "end": "",
-  "game": "bgmi",
-  "india": false,
-  "name": "PMRS S2",
-  "prize": "",
-  "start": "2026-12-01",
-  "state": "completed",
-  "tier": "4",
-  "url": "https://liquipedia.net/pubgmobile/PUBG_Mobile_Rising_Star/Season_2"
  },
  {
   "country": "Europe",
@@ -463,7 +475,7 @@
   "name": "WTF Heads Of Hajin",
   "prize": "30800",
   "start": "2026-12-10",
-  "state": "ongoing",
+  "state": "completed",
   "tier": "3",
   "url": "https://liquipedia.net/callofduty/Warzone_Total_Frenzy/Heads_Of_Hajin"
  },
@@ -576,30 +588,6 @@
   "url": "https://liquipedia.net/callofduty/Warzone_Total_Frenzy/Crown_The_Queen_Season_4/2"
  },
  {
-  "country": "APAC",
-  "end": "2026-11-22",
-  "game": "codm",
-  "india": false,
-  "name": "CDC '27 Cup 2: AP",
-  "prize": "1500",
-  "start": "2026-11-21",
-  "state": "completed",
-  "tier": "2",
-  "url": "https://liquipedia.net/callofduty/Call_of_Duty_Challengers/2027/Cup/2/Asia_Pacific"
- },
- {
-  "country": "Thailand",
-  "end": "2026-12-20",
-  "game": "freefire",
-  "india": false,
-  "name": "FFCM TH 2027 Spring",
-  "prize": "",
-  "start": "2026-12-11",
-  "state": "upcoming",
-  "tier": "3",
-  "url": "https://liquipedia.net/freefire/Free_Fire_Clash_Masters/Thailand/2027/Spring"
- },
- {
   "country": "Nigeria",
   "end": "",
   "game": "freefire",
@@ -672,6 +660,18 @@
   "url": "https://liquipedia.net/freefire/Free_Fire_World_Series/USA/2027/Winter"
  },
  {
+  "country": "Thailand",
+  "end": "2026-12-20",
+  "game": "freefire",
+  "india": false,
+  "name": "FFCM TH 2027 Spring",
+  "prize": "",
+  "start": "2026-12-11",
+  "state": "ongoing",
+  "tier": "3",
+  "url": "https://liquipedia.net/freefire/Free_Fire_Clash_Masters/Thailand/2027/Spring"
+ },
+ {
   "country": "India",
   "end": "2026-12-20",
   "game": "freefire",
@@ -742,6 +742,18 @@
   "state": "ongoing",
   "tier": "3",
   "url": "https://liquipedia.net/freefire/Battle_of_Morocco/2026"
+ },
+ {
+  "country": "India",
+  "end": "",
+  "game": "freefire",
+  "india": true,
+  "name": "JioBLAST Breakthrough",
+  "prize": "",
+  "start": "2026-12-10",
+  "state": "completed",
+  "tier": "3",
+  "url": "https://liquipedia.net/freefire/JioBLAST/Free_Fire_India/Breakthrough/2026"
  },
  {
   "country": "Vietnam",
@@ -1212,18 +1224,6 @@
   "url": "https://liquipedia.net/brawlstars/BSEN_Champions_Invitational/2026"
  },
  {
-  "country": "China",
-  "end": "2026-12-13",
-  "game": "dota2",
-  "india": false,
-  "name": "ESL Challenger CN S4 OQ2",
-  "prize": "8000",
-  "start": "2026-12-11",
-  "state": "upcoming",
-  "tier": "2",
-  "url": "https://liquipedia.net/dota2/ESL/Challenger_China/4/Open_Qualifier_2"
- },
- {
   "country": "Indonesia",
   "end": "2026-12-20",
   "game": "dota2",
@@ -1297,15 +1297,15 @@
  },
  {
   "country": "Europe",
-  "end": "2026-12-16",
+  "end": "2027-02-28",
   "game": "dota2",
   "india": false,
-  "name": "EPC Season 4",
-  "prize": "20000",
-  "start": "2026-11-25",
-  "state": "ongoing",
-  "tier": "3",
-  "url": "https://liquipedia.net/dota2/Esports_Pro_Circuit/4"
+  "name": "BLAST SLAM X",
+  "prize": "750000",
+  "start": "2027-02-16",
+  "state": "upcoming",
+  "tier": "1",
+  "url": "https://liquipedia.net/dota2/BLAST/SLAM/10"
  },
  {
   "country": "Europe",
@@ -1342,6 +1342,18 @@
   "state": "ongoing",
   "tier": "3",
   "url": "https://liquipedia.net/dota2/EPL/World_Series/Southeast_Asia/21"
+ },
+ {
+  "country": "China",
+  "end": "2026-12-13",
+  "game": "dota2",
+  "india": false,
+  "name": "ESL Challenger CN S4 OQ2",
+  "prize": "8000",
+  "start": "2026-12-11",
+  "state": "ongoing",
+  "tier": "2",
+  "url": "https://liquipedia.net/dota2/ESL/Challenger_China/4/Open_Qualifier_2"
  },
  {
   "country": "China",
@@ -1771,7 +1783,7 @@
   "name": "GTW 2026 Finals",
   "prize": "",
   "start": "2026-12-10",
-  "state": "upcoming",
+  "state": "completed",
   "tier": "2",
   "url": "https://liquipedia.net/fighters/GTW/2026/Finals"
  },

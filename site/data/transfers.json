@@ -2700,34 +2700,5 @@
   "to": "Team Electro",
   "to_org": "",
   "to_role": "Coach"
- },
- {
-  "date": "2026-10-09",
-  "from": "Lastade Esports",
-  "from_org": "lastade",
-  "from_role": "",
-  "game": "bgmi",
-  "players": [
-   {
-    "flag": "in",
-    "name": "Kaalan"
-   },
-   {
-    "flag": "in",
-    "name": "SpyOp"
-   },
-   {
-    "flag": "in",
-    "name": "AFU"
-   },
-   {
-    "flag": "in",
-    "name": "Evil"
-   }
-  ],
-  "source": "https://www.instagram.com/reel/DeRkB0DS-xQ/",
-  "to": "",
-  "to_org": "",
-  "to_role": ""
  }
 ]

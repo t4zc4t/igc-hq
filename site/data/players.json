@@ -15628,7 +15628,7 @@
  {
   "game": "freefire",
   "id": "BUNNY",
-  "joined": "2026-06-09",
+  "joined": "",
   "moves": [
    [
     "2026-06-09",
@@ -15655,9 +15655,9 @@
     ""
    ]
   ],
-  "org": "s8ul",
+  "org": "",
   "role": "",
-  "team": "S8UL Esports"
+  "team": ""
  },
  {
   "game": "freefire",
@@ -20258,7 +20258,7 @@
  {
   "game": "freefire",
   "id": "SHIV72",
-  "joined": "",
+  "joined": "2026-12-09",
   "moves": [
    [
     "2026-12-09",
@@ -20269,9 +20269,9 @@
     ""
    ]
   ],
-  "org": "",
+  "org": "total",
   "role": "",
-  "team": ""
+  "team": "Total Gaming Esports"
  },
  {
   "game": "freefire",
@@ -21152,7 +21152,7 @@
  {
   "game": "freefire",
   "id": "TAUKEER",
-  "joined": "",
+  "joined": "2026-12-09",
   "moves": [
    [
     "2026-12-09",
@@ -21163,9 +21163,9 @@
     ""
    ]
   ],
-  "org": "",
+  "org": "total",
   "role": "",
-  "team": ""
+  "team": "Total Gaming Esports"
  },
  {
   "game": "freefire",
