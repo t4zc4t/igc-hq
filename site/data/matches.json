@@ -8833,6 +8833,35 @@
  },
  {
   "done": true,
+  "event": "ALGS: APAC South PL Split 1 2026",
+  "event_url": "https://liquipedia.net/apexlegends/Apex_Legends_Global_Series/2026/Split_1/Pro_League/APAC_South/Regular_Season",
+  "ffa": true,
+  "format": "Regular Season",
+  "game": "apex",
+  "games": 3,
+  "places": [
+   {
+    "name": "VK Gaming",
+    "org": "",
+    "short": "VKG"
+   },
+   {
+    "name": "2C1M",
+    "org": "",
+    "short": "2C1M"
+   },
+   {
+    "name": "HAVOC",
+    "org": "",
+    "short": "HVC"
+   }
+  ],
+  "stage": "Round 1: A vs B",
+  "teams": [],
+  "time": 1775280600
+ },
+ {
+  "done": true,
   "event": "PGL Bucharest 2026",
   "event_url": "https://liquipedia.net/counterstrike/PGL/2026/Bucharest#Round_1",
   "format": "Round 1 - Bo3",
@@ -8854,6 +8883,35 @@
    }
   ],
   "time": 1775297400
+ },
+ {
+  "done": true,
+  "event": "ALGS: APAC South PL Split 1 2026",
+  "event_url": "https://liquipedia.net/apexlegends/Apex_Legends_Global_Series/2026/Split_1/Pro_League/APAC_South/Regular_Season",
+  "ffa": true,
+  "format": "Regular Season",
+  "game": "apex",
+  "games": 6,
+  "places": [
+   {
+    "name": "Deep Cross Gaming",
+    "org": "",
+    "short": "DCG"
+   },
+   {
+    "name": "BearClaw Gaming",
+    "org": "",
+    "short": "BCG"
+   },
+   {
+    "name": "ARAM",
+    "org": "",
+    "short": "ARAM"
+   }
+  ],
+  "stage": "Round 1: A vs C",
+  "teams": [],
+  "time": 1775361600
  },
  {
   "done": true,
@@ -8998,6 +9056,35 @@
    }
   ],
   "time": 1775487000
+ },
+ {
+  "done": true,
+  "event": "XiaoHaiGuai Spring Showdown",
+  "event_url": "https://liquipedia.net/apexlegends/Leadjoy/XiaoHaiGuai/Spring_Showdown",
+  "ffa": true,
+  "format": "",
+  "game": "apex",
+  "games": 9,
+  "places": [
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "short": "S8UL"
+   },
+   {
+    "name": "VK Gaming",
+    "org": "",
+    "short": "VKG"
+   },
+   {
+    "name": "Peaky Blinders",
+    "org": "",
+    "short": "PLBL"
+   }
+  ],
+  "stage": "Grand Final",
+  "teams": [],
+  "time": 1775516520
  },
  {
   "done": true,
@@ -9433,6 +9520,35 @@
  },
  {
   "done": true,
+  "event": "ALGS: APAC South PL Split 1 2026",
+  "event_url": "https://liquipedia.net/apexlegends/Apex_Legends_Global_Series/2026/Split_1/Pro_League/APAC_South/Regular_Season",
+  "ffa": true,
+  "format": "Regular Season",
+  "game": "apex",
+  "games": 6,
+  "places": [
+   {
+    "name": "Team Orchid",
+    "org": "",
+    "short": "ORC"
+   },
+   {
+    "name": "Victory Esports",
+    "org": "",
+    "short": "VTR"
+   },
+   {
+    "name": "Autobotz eSports",
+    "org": "autobotz",
+    "short": "ABz"
+   }
+  ],
+  "stage": "Round 2: A vs B",
+  "teams": [],
+  "time": 1776484800
+ },
+ {
+  "done": true,
   "event": "MLMS Season 1",
   "event_url": "https://liquipedia.net/mobilelegends/ML_Masters_Series/Season_1/League_Stage#LS:_Day_4",
   "format": "LS: Day 4 - Bo3",
@@ -9622,6 +9738,35 @@
    }
   ],
   "time": 1776609300
+ },
+ {
+  "done": true,
+  "event": "ALGS: APAC South PL Split 1 2026",
+  "event_url": "https://liquipedia.net/apexlegends/Apex_Legends_Global_Series/2026/Split_1/Pro_League/APAC_South/Regular_Season",
+  "ffa": true,
+  "format": "Regular Season",
+  "game": "apex",
+  "games": 6,
+  "places": [
+   {
+    "name": "Team Orchid",
+    "org": "",
+    "short": "ORC"
+   },
+   {
+    "name": "Wolves Esports",
+    "org": "",
+    "short": "WOL"
+   },
+   {
+    "name": "Rex Regum Qeon",
+    "org": "",
+    "short": "RRQ"
+   }
+  ],
+  "stage": "Round 2: A vs C",
+  "teams": [],
+  "time": 1777089600
  },
  {
   "done": true,
@@ -10249,6 +10394,122 @@
  },
  {
   "done": true,
+  "event": "Leadjoy Battle of APAC",
+  "event_url": "https://liquipedia.net/apexlegends/Leadjoy_Invitational/Battle_of_APAC",
+  "ffa": true,
+  "format": "",
+  "game": "apex",
+  "games": 1,
+  "places": [
+   {
+    "name": "TIE",
+    "org": "",
+    "short": "TIE"
+   },
+   {
+    "name": "VK Gaming",
+    "org": "",
+    "short": "VKG"
+   },
+   {
+    "name": "GROW Gaming",
+    "org": "",
+    "short": "GROW"
+   }
+  ],
+  "stage": "Game #1 on Storm Point",
+  "teams": [],
+  "time": 1778925600
+ },
+ {
+  "done": true,
+  "event": "Leadjoy Battle of APAC",
+  "event_url": "https://liquipedia.net/apexlegends/Leadjoy_Invitational/Battle_of_APAC",
+  "ffa": true,
+  "format": "",
+  "game": "apex",
+  "games": 1,
+  "places": [
+   {
+    "name": "VK Gaming",
+    "org": "",
+    "short": "VKG"
+   },
+   {
+    "name": "TIE",
+    "org": "",
+    "short": "TIE"
+   },
+   {
+    "name": "ZETA DIVISION",
+    "org": "",
+    "short": "ZETA"
+   }
+  ],
+  "stage": "Game #2 on Olympus",
+  "teams": [],
+  "time": 1778927400
+ },
+ {
+  "done": true,
+  "event": "Leadjoy Battle of APAC",
+  "event_url": "https://liquipedia.net/apexlegends/Leadjoy_Invitational/Battle_of_APAC",
+  "ffa": true,
+  "format": "",
+  "game": "apex",
+  "games": 1,
+  "places": [
+   {
+    "name": "ZETA DIVISION",
+    "org": "",
+    "short": "ZETA"
+   },
+   {
+    "name": "Rex Regum Qeon",
+    "org": "",
+    "short": "RRQ"
+   },
+   {
+    "name": "NOEZ FOXX",
+    "org": "",
+    "short": "NFX"
+   }
+  ],
+  "stage": "Game #3 on E-District",
+  "teams": [],
+  "time": 1778929200
+ },
+ {
+  "done": true,
+  "event": "Leadjoy Battle of APAC",
+  "event_url": "https://liquipedia.net/apexlegends/Leadjoy_Invitational/Battle_of_APAC",
+  "ffa": true,
+  "format": "",
+  "game": "apex",
+  "games": 1,
+  "places": [
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "short": "S8UL"
+   },
+   {
+    "name": "Rex Regum Qeon",
+    "org": "",
+    "short": "RRQ"
+   },
+   {
+    "name": "Fnatic",
+    "org": "",
+    "short": "FNC"
+   }
+  ],
+  "stage": "Game #4 on E-District",
+  "teams": [],
+  "time": 1778931000
+ },
+ {
+  "done": true,
   "event": "BSC 26: Brawl Cup",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2026/Brawl_Cup#Group_C",
   "format": "Group C - Bo5",
@@ -10273,6 +10534,64 @@
  },
  {
   "done": true,
+  "event": "Leadjoy Battle of APAC",
+  "event_url": "https://liquipedia.net/apexlegends/Leadjoy_Invitational/Battle_of_APAC",
+  "ffa": true,
+  "format": "",
+  "game": "apex",
+  "games": 1,
+  "places": [
+   {
+    "name": "VK Gaming",
+    "org": "",
+    "short": "VKG"
+   },
+   {
+    "name": "Weibo Gaming",
+    "org": "",
+    "short": "WBG"
+   },
+   {
+    "name": "GROW Gaming",
+    "org": "",
+    "short": "GROW"
+   }
+  ],
+  "stage": "Game #5 on Olympus",
+  "teams": [],
+  "time": 1778932800
+ },
+ {
+  "done": true,
+  "event": "Leadjoy Battle of APAC",
+  "event_url": "https://liquipedia.net/apexlegends/Leadjoy_Invitational/Battle_of_APAC",
+  "ffa": true,
+  "format": "",
+  "game": "apex",
+  "games": 1,
+  "places": [
+   {
+    "name": "TIE",
+    "org": "",
+    "short": "TIE"
+   },
+   {
+    "name": "Wolves Esports",
+    "org": "",
+    "short": "WOL"
+   },
+   {
+    "name": "VK Gaming",
+    "org": "",
+    "short": "VKG"
+   }
+  ],
+  "stage": "Game #6 on Storm Point",
+  "teams": [],
+  "time": 1778934600
+ },
+ {
+  "done": true,
   "event": "BSC 26: Brawl Cup",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2026/Brawl_Cup#Group_C",
   "format": "Group C - Bo5",
@@ -10294,6 +10613,180 @@
    }
   ],
   "time": 1778936400
+ },
+ {
+  "done": true,
+  "event": "Leadjoy Battle of APAC",
+  "event_url": "https://liquipedia.net/apexlegends/Leadjoy_Invitational/Battle_of_APAC",
+  "ffa": true,
+  "format": "",
+  "game": "apex",
+  "games": 1,
+  "places": [
+   {
+    "name": "ENTER FORCE.36",
+    "org": "",
+    "short": "E36"
+   },
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "short": "S8UL"
+   },
+   {
+    "name": "VK Gaming",
+    "org": "",
+    "short": "VKG"
+   }
+  ],
+  "stage": "Game #7 on Storm Point",
+  "teams": [],
+  "time": 1778936400
+ },
+ {
+  "done": true,
+  "event": "Leadjoy Battle of APAC",
+  "event_url": "https://liquipedia.net/apexlegends/Leadjoy_Invitational/Battle_of_APAC",
+  "ffa": true,
+  "format": "",
+  "game": "apex",
+  "games": 1,
+  "places": [
+   {
+    "name": "GROW Gaming",
+    "org": "",
+    "short": "GROW"
+   },
+   {
+    "name": "Weibo Gaming",
+    "org": "",
+    "short": "WBG"
+   },
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "short": "S8UL"
+   }
+  ],
+  "stage": "Game #8 on Olympus",
+  "teams": [],
+  "time": 1778938200
+ },
+ {
+  "done": true,
+  "event": "Leadjoy Battle of APAC",
+  "event_url": "https://liquipedia.net/apexlegends/Leadjoy_Invitational/Battle_of_APAC",
+  "ffa": true,
+  "format": "",
+  "game": "apex",
+  "games": 1,
+  "places": [
+   {
+    "name": "BearClaw Gaming",
+    "org": "",
+    "short": "BCG"
+   },
+   {
+    "name": "ZETA DIVISION",
+    "org": "",
+    "short": "ZETA"
+   },
+   {
+    "name": "UNLIMIT",
+    "org": "",
+    "short": "UNL"
+   }
+  ],
+  "stage": "Game #9 on E-District",
+  "teams": [],
+  "time": 1778940000
+ },
+ {
+  "done": true,
+  "event": "Leadjoy Battle of APAC",
+  "event_url": "https://liquipedia.net/apexlegends/Leadjoy_Invitational/Battle_of_APAC",
+  "ffa": true,
+  "format": "",
+  "game": "apex",
+  "games": 1,
+  "places": [
+   {
+    "name": "NOEZ FOXX",
+    "org": "",
+    "short": "NFX"
+   },
+   {
+    "name": "REJECT",
+    "org": "",
+    "short": "RC"
+   },
+   {
+    "name": "Titan Esports Club",
+    "org": "",
+    "short": "TEC"
+   }
+  ],
+  "stage": "Game #10 on E-District",
+  "teams": [],
+  "time": 1778941500
+ },
+ {
+  "done": true,
+  "event": "Leadjoy Battle of APAC",
+  "event_url": "https://liquipedia.net/apexlegends/Leadjoy_Invitational/Battle_of_APAC",
+  "ffa": true,
+  "format": "",
+  "game": "apex",
+  "games": 1,
+  "places": [
+   {
+    "name": "Gen.G Esports",
+    "org": "",
+    "short": "GEN"
+   },
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "short": "S8UL"
+   },
+   {
+    "name": "Fnatic",
+    "org": "",
+    "short": "FNC"
+   }
+  ],
+  "stage": "Game #11 on Olympus",
+  "teams": [],
+  "time": 1778943000
+ },
+ {
+  "done": true,
+  "event": "Leadjoy Battle of APAC",
+  "event_url": "https://liquipedia.net/apexlegends/Leadjoy_Invitational/Battle_of_APAC",
+  "ffa": true,
+  "format": "",
+  "game": "apex",
+  "games": 1,
+  "places": [
+   {
+    "name": "VK Gaming",
+    "org": "",
+    "short": "VKG"
+   },
+   {
+    "name": "BearClaw Gaming",
+    "org": "",
+    "short": "BCG"
+   },
+   {
+    "name": "Titan Esports Club",
+    "org": "",
+    "short": "TEC"
+   }
+  ],
+  "stage": "Game #12 on Storm Point",
+  "teams": [],
+  "time": 1778944200
  },
  {
   "done": true,
@@ -10393,6 +10886,35 @@
  },
  {
   "done": true,
+  "event": "ALGS: APAC South PL Split 1 2026",
+  "event_url": "https://liquipedia.net/apexlegends/Apex_Legends_Global_Series/2026/Split_1/Pro_League/APAC_South/Regular_Season",
+  "ffa": true,
+  "format": "Regular Season",
+  "game": "apex",
+  "games": 6,
+  "places": [
+   {
+    "name": "BearClaw Gaming",
+    "org": "",
+    "short": "BCG"
+   },
+   {
+    "name": "2C1M",
+    "org": "",
+    "short": "2C1M"
+   },
+   {
+    "name": "ARAM",
+    "org": "",
+    "short": "ARAM"
+   }
+  ],
+  "stage": "Round 3: A vs B",
+  "teams": [],
+  "time": 1779508800
+ },
+ {
+  "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_3_&_4",
   "format": "Day 3 & 4 - Bo3",
@@ -10438,6 +10960,35 @@
    }
   ],
   "time": 1779539400
+ },
+ {
+  "done": true,
+  "event": "ALGS: APAC South PL Split 1 2026",
+  "event_url": "https://liquipedia.net/apexlegends/Apex_Legends_Global_Series/2026/Split_1/Pro_League/APAC_South/Regular_Season",
+  "ffa": true,
+  "format": "Regular Season",
+  "game": "apex",
+  "games": 6,
+  "places": [
+   {
+    "name": "HABNW",
+    "org": "",
+    "short": "HAB"
+   },
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "short": "S8UL"
+   },
+   {
+    "name": "Deep Cross Gaming",
+    "org": "",
+    "short": "DCG"
+   }
+  ],
+  "stage": "Round 3: A vs C",
+  "teams": [],
+  "time": 1779595200
  },
  {
   "done": true,
@@ -10657,6 +11208,35 @@
  },
  {
   "done": true,
+  "event": "Dream Ez Cup #1",
+  "event_url": "https://liquipedia.net/apexlegends/Dream_Ez/Cup_1",
+  "ffa": true,
+  "format": "",
+  "game": "apex",
+  "games": 9,
+  "places": [
+   {
+    "name": "Rex Regum Qeon",
+    "org": "",
+    "short": "RRQ"
+   },
+   {
+    "name": "Gen.G Esports",
+    "org": "",
+    "short": "GEN"
+   },
+   {
+    "name": "GoaT",
+    "org": "",
+    "short": "GT"
+   }
+  ],
+  "stage": "Grand Final",
+  "teams": [],
+  "time": 1780217340
+ },
+ {
+  "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_9_&_10",
   "format": "Day 9 & 10 - Bo3",
@@ -10798,6 +11378,35 @@
    }
   ],
   "time": 1780658100
+ },
+ {
+  "done": true,
+  "event": "ALGS: APAC South PL Split 1 2026",
+  "event_url": "https://liquipedia.net/apexlegends/Apex_Legends_Global_Series/2026/Split_1/Pro_League/APAC_South/Final",
+  "ffa": true,
+  "format": "Finals",
+  "game": "apex",
+  "games": 8,
+  "places": [
+   {
+    "name": "Deep Cross Gaming",
+    "org": "",
+    "short": "DCG"
+   },
+   {
+    "name": "Dogred",
+    "org": "",
+    "short": "DOG"
+   },
+   {
+    "name": "Pork Xiaolongbao Xpert",
+    "org": "",
+    "short": "PXX"
+   }
+  ],
+  "stage": "Grand Final",
+  "teams": [],
+  "time": 1780718400
  },
  {
   "done": true,
@@ -12913,6 +13522,35 @@
  },
  {
   "done": true,
+  "event": "ALGS: 2026 S1 Playoffs",
+  "event_url": "https://liquipedia.net/apexlegends/Apex_Legends_Global_Series/2026/Split_1/Playoffs/Group_Stage",
+  "ffa": true,
+  "format": "Group Stage",
+  "game": "apex",
+  "games": 6,
+  "places": [
+   {
+    "name": "Elite Esports Europe",
+    "org": "",
+    "short": "EE.EU"
+   },
+   {
+    "name": "REJECT",
+    "org": "",
+    "short": "RC"
+   },
+   {
+    "name": "VK Gaming",
+    "org": "",
+    "short": "VKG"
+   }
+  ],
+  "stage": "C vs D",
+  "teams": [],
+  "time": 1783436400
+ },
+ {
+  "done": true,
   "event": "Mythic Showdown Season 3",
   "event_url": "https://liquipedia.net/mobilelegends/Mythic_Showdown/Season_3/Regular_Season#Regular_Season",
   "format": "Regular Season - Bo3",
@@ -12934,6 +13572,35 @@
    }
   ],
   "time": 1783441800
+ },
+ {
+  "done": true,
+  "event": "ALGS: 2026 S1 Playoffs",
+  "event_url": "https://liquipedia.net/apexlegends/Apex_Legends_Global_Series/2026/Split_1/Playoffs/Group_Stage",
+  "ffa": true,
+  "format": "Group Stage",
+  "game": "apex",
+  "games": 6,
+  "places": [
+   {
+    "name": "Shopify Rebellion",
+    "org": "",
+    "short": "SR"
+   },
+   {
+    "name": "Team Vision",
+    "org": "",
+    "short": "VSN"
+   },
+   {
+    "name": "Virtus.pro",
+    "org": "",
+    "short": "VP"
+   }
+  ],
+  "stage": "B vs D",
+  "teams": [],
+  "time": 1783508400
  },
  {
   "done": true,
@@ -13081,6 +13748,35 @@
  },
  {
   "done": true,
+  "event": "ALGS: 2026 S1 Playoffs",
+  "event_url": "https://liquipedia.net/apexlegends/Apex_Legends_Global_Series/2026/Split_1/Playoffs/Group_Stage",
+  "ffa": true,
+  "format": "Group Stage",
+  "game": "apex",
+  "games": 5,
+  "places": [
+   {
+    "name": "Team Vision",
+    "org": "",
+    "short": "VSN"
+   },
+   {
+    "name": "Team Liquid",
+    "org": "",
+    "short": "TL"
+   },
+   {
+    "name": "Aurora Gaming",
+    "org": "",
+    "short": "AUR"
+   }
+  ],
+  "stage": "A vs D",
+  "teams": [],
+  "time": 1783612800
+ },
+ {
+  "done": true,
   "event": "Mythic Showdown Season 3",
   "event_url": "https://liquipedia.net/mobilelegends/Mythic_Showdown/Season_3/Regular_Season#Regular_Season",
   "format": "Regular Season - Bo3",
@@ -13102,6 +13798,35 @@
    }
   ],
   "time": 1783614600
+ },
+ {
+  "done": true,
+  "event": "ALGS: 2026 S1 Playoffs",
+  "event_url": "https://liquipedia.net/apexlegends/Apex_Legends_Global_Series/2026/Split_1/Playoffs/Group_Stage",
+  "ffa": true,
+  "format": "Group Stage",
+  "game": "apex",
+  "games": 1,
+  "places": [
+   {
+    "name": "ZETA DIVISION",
+    "org": "",
+    "short": "ZETA"
+   },
+   {
+    "name": "Team Liquid",
+    "org": "",
+    "short": "TL"
+   },
+   {
+    "name": "ENTER FORCE.36",
+    "org": "",
+    "short": "E36"
+   }
+  ],
+  "stage": "A vs D",
+  "teams": [],
+  "time": 1783621800
  },
  {
   "done": true,
@@ -13657,6 +14382,35 @@
  },
  {
   "done": true,
+  "event": "ALGS: 2026 S1 Playoffs",
+  "event_url": "https://liquipedia.net/apexlegends/Apex_Legends_Global_Series/2026/Split_1/Playoffs/Finals",
+  "ffa": true,
+  "format": "Finals",
+  "game": "apex",
+  "games": 9,
+  "places": [
+   {
+    "name": "UNLIMIT",
+    "org": "",
+    "short": "UNL"
+   },
+   {
+    "name": "All Gamers Global",
+    "org": "",
+    "short": "AGG"
+   },
+   {
+    "name": "Team Nemesis",
+    "org": "",
+    "short": "NEM"
+   }
+  ],
+  "stage": "Grand Final",
+  "teams": [],
+  "time": 1783778400
+ },
+ {
+  "done": true,
   "event": "Points Major 26' IN",
   "event_url": "https://liquipedia.net/callofduty/CODM/Points_Major/2026/India#Playoffs",
   "format": "Playoffs - Bo5",
@@ -13798,6 +14552,35 @@
    }
   ],
   "time": 1783791000
+ },
+ {
+  "done": true,
+  "event": "ALGS: 2026 S1 Playoffs",
+  "event_url": "https://liquipedia.net/apexlegends/Apex_Legends_Global_Series/2026/Split_1/Playoffs/Finals",
+  "ffa": true,
+  "format": "Finals",
+  "game": "apex",
+  "games": 1,
+  "places": [
+   {
+    "name": "UNLIMIT",
+    "org": "",
+    "short": "UNL"
+   },
+   {
+    "name": "ZETA DIVISION",
+    "org": "",
+    "short": "ZETA"
+   },
+   {
+    "name": "Wolves Esports",
+    "org": "",
+    "short": "WOL"
+   }
+  ],
+  "stage": "Grand Final",
+  "teams": [],
+  "time": 1783794600
  },
  {
   "done": true,
@@ -15861,6 +16644,64 @@
  },
  {
   "done": true,
+  "event": "Reignite Cup #11",
+  "event_url": "https://liquipedia.net/apexlegends/Reignite_Cup/11",
+  "ffa": true,
+  "format": "",
+  "game": "apex",
+  "games": 9,
+  "places": [
+   {
+    "name": "Rex Regum Qeon",
+    "org": "",
+    "short": "RRQ"
+   },
+   {
+    "name": "RIDDLE",
+    "org": "",
+    "short": "RID"
+   },
+   {
+    "name": "Gen.G Esports",
+    "org": "",
+    "short": "GEN"
+   }
+  ],
+  "stage": "Grand Final",
+  "teams": [],
+  "time": 1786860000
+ },
+ {
+  "done": true,
+  "event": "ALGS: APAC South PL Split 2 2026",
+  "event_url": "https://liquipedia.net/apexlegends/Apex_Legends_Global_Series/2026/Split_2/Pro_League/APAC_South/Regular_Season",
+  "ffa": true,
+  "format": "Regular Season",
+  "game": "apex",
+  "games": 6,
+  "places": [
+   {
+    "name": "Gen.G Esports",
+    "org": "",
+    "short": "GEN"
+   },
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "short": "S8UL"
+   },
+   {
+    "name": "2C1M",
+    "org": "",
+    "short": "2C1M"
+   }
+  ],
+  "stage": "Round 1: A vs B",
+  "teams": [],
+  "time": 1787310000
+ },
+ {
+  "done": true,
   "event": "Fall Open Qual. 3 '26 IN",
   "event_url": "https://liquipedia.net/callofduty/CODM_Fall_Split/2026/Qualifier_3/India#Results",
   "format": "Bo5",
@@ -16197,6 +17038,35 @@
  },
  {
   "done": true,
+  "event": "ALGS: APAC South PL Split 2 2026",
+  "event_url": "https://liquipedia.net/apexlegends/Apex_Legends_Global_Series/2026/Split_2/Pro_League/APAC_South/Regular_Season",
+  "ffa": true,
+  "format": "Regular Season",
+  "game": "apex",
+  "games": 6,
+  "places": [
+   {
+    "name": "Deep Cross Gaming",
+    "org": "",
+    "short": "DCG"
+   },
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "short": "S8UL"
+   },
+   {
+    "name": "Rex Regum Qeon",
+    "org": "",
+    "short": "RRQ"
+   }
+  ],
+  "stage": "Round 1: B vs C",
+  "teams": [],
+  "time": 1787457600
+ },
+ {
+  "done": true,
   "event": "Fall Open Qual. 3 '26 IN",
   "event_url": "https://liquipedia.net/callofduty/CODM_Fall_Split/2026/Qualifier_3/India#Results",
   "format": "Bo5",
@@ -16389,6 +17259,35 @@
  },
  {
   "done": true,
+  "event": "ALGS: APAC South PL Split 2 2026",
+  "event_url": "https://liquipedia.net/apexlegends/Apex_Legends_Global_Series/2026/Split_2/Pro_League/APAC_South/Regular_Season",
+  "ffa": true,
+  "format": "Regular Season",
+  "game": "apex",
+  "games": 6,
+  "places": [
+   {
+    "name": "Pork Xiaolongbao Xpert",
+    "org": "",
+    "short": "PXX"
+   },
+   {
+    "name": "TuBoShu",
+    "org": "",
+    "short": "TBS"
+   },
+   {
+    "name": "Kirisame",
+    "org": "",
+    "short": "KS"
+   }
+  ],
+  "stage": "Round 2: A vs B",
+  "teams": [],
+  "time": 1787914800
+ },
+ {
+  "done": true,
   "event": "ECL Season 52: NA Cup #1",
   "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_52/North_America/Cup_1#Results",
   "format": "Bo3",
@@ -16410,6 +17309,35 @@
    }
   ],
   "time": 1787965200
+ },
+ {
+  "done": true,
+  "event": "ALGS: APAC South PL Split 2 2026",
+  "event_url": "https://liquipedia.net/apexlegends/Apex_Legends_Global_Series/2026/Split_2/Pro_League/APAC_South/Regular_Season",
+  "ffa": true,
+  "format": "Regular Season",
+  "game": "apex",
+  "games": 6,
+  "places": [
+   {
+    "name": "Deep Cross Gaming",
+    "org": "",
+    "short": "DCG"
+   },
+   {
+    "name": "Dogred",
+    "org": "",
+    "short": "DOG"
+   },
+   {
+    "name": "Orange",
+    "org": "",
+    "short": "ORA"
+   }
+  ],
+  "stage": "Round 2: B vs C",
+  "teams": [],
+  "time": 1788062400
  },
  {
   "done": true,
@@ -16437,6 +17365,35 @@
  },
  {
   "done": true,
+  "event": "BGMS S5",
+  "event_url": "https://liquipedia.net/pubgmobile/BGMI_Masters_Series/Season_5",
+  "ffa": true,
+  "format": "Playoffs",
+  "game": "bgmi",
+  "games": 2,
+  "places": [
+   {
+    "name": "Epigrotive Gaming",
+    "org": "epigrotive",
+    "short": "EG"
+   },
+   {
+    "name": "GodLike Esports",
+    "org": "godlike",
+    "short": "GodL"
+   },
+   {
+    "name": "Genesis Esports",
+    "org": "genesis",
+    "short": "GEN"
+   }
+  ],
+  "stage": "Playoffs",
+  "teams": [],
+  "time": 1788268200
+ },
+ {
+  "done": true,
   "event": "ECL Season 52: NA Cup #1",
   "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_52/North_America/Cup_1#Results",
   "format": "Bo3",
@@ -16458,6 +17415,122 @@
    }
   ],
   "time": 1788310800
+ },
+ {
+  "done": true,
+  "event": "BGMS S5",
+  "event_url": "https://liquipedia.net/pubgmobile/BGMI_Masters_Series/Season_5",
+  "ffa": true,
+  "format": "Playoffs",
+  "game": "bgmi",
+  "games": 6,
+  "places": [
+   {
+    "name": "Team Outrage",
+    "org": "outrage",
+    "short": "OR"
+   },
+   {
+    "name": "K9 Esports",
+    "org": "k9",
+    "short": "K9"
+   },
+   {
+    "name": "Team Apex Gaming",
+    "org": "apex",
+    "short": "TAG"
+   }
+  ],
+  "stage": "Playoffs",
+  "teams": [],
+  "time": 1788345000
+ },
+ {
+  "done": true,
+  "event": "VK Cash Cup",
+  "event_url": "https://liquipedia.net/apexlegends/VK_Cash_Cup/2026",
+  "ffa": true,
+  "format": "",
+  "game": "apex",
+  "games": 7,
+  "places": [
+   {
+    "name": "Rex Regum Qeon",
+    "org": "",
+    "short": "RRQ"
+   },
+   {
+    "name": "DaBing SaWeiQi",
+    "org": "",
+    "short": "SWQ"
+   },
+   {
+    "name": "Dogred",
+    "org": "",
+    "short": "DOG"
+   }
+  ],
+  "stage": "Grand Final",
+  "teams": [],
+  "time": 1788408480
+ },
+ {
+  "done": true,
+  "event": "BGMS S5",
+  "event_url": "https://liquipedia.net/pubgmobile/BGMI_Masters_Series/Season_5",
+  "ffa": true,
+  "format": "Grand Finals",
+  "game": "bgmi",
+  "games": 6,
+  "places": [
+   {
+    "name": "Team Tamilas",
+    "org": "tamilas",
+    "short": "TT"
+   },
+   {
+    "name": "Wyld Fangs",
+    "org": "wyld-fangs",
+    "short": "WF"
+   },
+   {
+    "name": "Nebula Esports",
+    "org": "nebula",
+    "short": "NBE"
+   }
+  ],
+  "stage": "Grand Finals",
+  "teams": [],
+  "time": 1788517800
+ },
+ {
+  "done": true,
+  "event": "ALGS: APAC South PL Split 2 2026",
+  "event_url": "https://liquipedia.net/apexlegends/Apex_Legends_Global_Series/2026/Split_2/Pro_League/APAC_South/Regular_Season",
+  "ffa": true,
+  "format": "Regular Season",
+  "game": "apex",
+  "games": 6,
+  "places": [
+   {
+    "name": "Black Hole",
+    "org": "",
+    "short": "BH"
+   },
+   {
+    "name": "UBI CILEMBU",
+    "org": "",
+    "short": "UBIC"
+   },
+   {
+    "name": "Finishers Esports",
+    "org": "",
+    "short": "FIN"
+   }
+  ],
+  "stage": "Round 3: A vs B",
+  "teams": [],
+  "time": 1788519600
  },
  {
   "done": true,
@@ -16650,6 +17723,35 @@
    }
   ],
   "time": 1788539400
+ },
+ {
+  "done": true,
+  "event": "BGMS S5",
+  "event_url": "https://liquipedia.net/pubgmobile/BGMI_Masters_Series/Season_5",
+  "ffa": true,
+  "format": "Grand Finals",
+  "game": "bgmi",
+  "games": 6,
+  "places": [
+   {
+    "name": "Gladiators Esports",
+    "org": "gladiators",
+    "short": "GDR"
+   },
+   {
+    "name": "Rapid Chaos Esports",
+    "org": "",
+    "short": "RCE"
+   },
+   {
+    "name": "Team SouL",
+    "org": "s8ul",
+    "short": "SouL"
+   }
+  ],
+  "stage": "Grand Finals",
+  "teams": [],
+  "time": 1788604200
  },
  {
   "done": true,
@@ -16917,6 +18019,35 @@
  },
  {
   "done": true,
+  "event": "ALGS: APAC South PL Split 2 2026",
+  "event_url": "https://liquipedia.net/apexlegends/Apex_Legends_Global_Series/2026/Split_2/Pro_League/APAC_South/Regular_Season",
+  "ffa": true,
+  "format": "Regular Season",
+  "game": "apex",
+  "games": 6,
+  "places": [
+   {
+    "name": "SMP",
+    "org": "",
+    "short": "SMP"
+   },
+   {
+    "name": "Rex Regum Qeon",
+    "org": "",
+    "short": "RRQ"
+   },
+   {
+    "name": "Daylight Savings",
+    "org": "",
+    "short": "DAYS"
+   }
+  ],
+  "stage": "Round 3: B vs C",
+  "teams": [],
+  "time": 1788667200
+ },
+ {
+  "done": true,
   "event": "Regional Finals 26' IN",
   "event_url": "https://liquipedia.net/callofduty/CODM/Regional_Championship/2026/India#Playoffs",
   "format": "Playoffs - Bo5",
@@ -16962,6 +18093,35 @@
    }
   ],
   "time": 1788688800
+ },
+ {
+  "done": true,
+  "event": "BGMS S5",
+  "event_url": "https://liquipedia.net/pubgmobile/BGMI_Masters_Series/Season_5",
+  "ffa": true,
+  "format": "Grand Finals",
+  "game": "bgmi",
+  "games": 6,
+  "places": [
+   {
+    "name": "Gladiators Esports",
+    "org": "gladiators",
+    "short": "GDR"
+   },
+   {
+    "name": "Reckoning Esports",
+    "org": "reckoning",
+    "short": "RGE"
+   },
+   {
+    "name": "Orangutan",
+    "org": "orangutan",
+    "short": "OG"
+   }
+  ],
+  "stage": "Grand Finals",
+  "teams": [],
+  "time": 1788690600
  },
  {
   "done": true,
@@ -17013,6 +18173,35 @@
  },
  {
   "done": true,
+  "event": "Battlegrounds Regionals Scrims Cup",
+  "event_url": "https://liquipedia.net/apexlegends/Battlegrounds/Regional_Scrims_Cup/1",
+  "ffa": true,
+  "format": "",
+  "game": "apex",
+  "games": 6,
+  "places": [
+   {
+    "name": "VK Gaming",
+    "org": "",
+    "short": "VKG"
+   },
+   {
+    "name": "Kirisame",
+    "org": "",
+    "short": "KS"
+   },
+   {
+    "name": "2C1M",
+    "org": "",
+    "short": "2C1M"
+   }
+  ],
+  "stage": "Grand Final",
+  "teams": [],
+  "time": 1788941160
+ },
+ {
+  "done": true,
   "event": "PGL Masters 2026: NA Qual",
   "event_url": "https://liquipedia.net/counterstrike/PGL/2026/Masters/North_America#Results",
   "format": "Bo3",
@@ -17061,6 +18250,35 @@
  },
  {
   "done": true,
+  "event": "Battlegrounds Regionals Scrims Cup 3",
+  "event_url": "https://liquipedia.net/apexlegends/Battlegrounds/Regional_Scrims_Cup/3",
+  "ffa": true,
+  "format": "",
+  "game": "apex",
+  "games": 7,
+  "places": [
+   {
+    "name": "Wolves Esports",
+    "org": "",
+    "short": "WOL"
+   },
+   {
+    "name": "Kirisame",
+    "org": "",
+    "short": "KS"
+   },
+   {
+    "name": "Daylight Savings",
+    "org": "",
+    "short": "DAYS"
+   }
+  ],
+  "stage": "Grand Final",
+  "teams": [],
+  "time": 1789113900
+ },
+ {
+  "done": true,
   "event": "PGL Masters 2026: NA Qual",
   "event_url": "https://liquipedia.net/counterstrike/PGL/2026/Masters/North_America#Results",
   "format": "Bo3",
@@ -17106,6 +18324,35 @@
    }
   ],
   "time": 1789178400
+ },
+ {
+  "done": true,
+  "event": "ALGS: APAC South PL Split 2 2026",
+  "event_url": "https://liquipedia.net/apexlegends/Apex_Legends_Global_Series/2026/Split_2/Pro_League/APAC_South/Final",
+  "ffa": true,
+  "format": "Finals",
+  "game": "apex",
+  "games": 9,
+  "places": [
+   {
+    "name": "Rex Regum Qeon",
+    "org": "",
+    "short": "RRQ"
+   },
+   {
+    "name": "SMP",
+    "org": "",
+    "short": "SMP"
+   },
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "short": "S8UL"
+   }
+  ],
+  "stage": "Grand Final",
+  "teams": [],
+  "time": 1789185600
  },
  {
   "done": true,
@@ -17181,6 +18428,238 @@
  },
  {
   "done": true,
+  "event": "BMSD 2026",
+  "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Qualifiers",
+  "ffa": true,
+  "format": "Week 1 Group A",
+  "game": "bgmi",
+  "games": 3,
+  "places": [
+   {
+    "name": "Reckoning Esports",
+    "org": "reckoning",
+    "short": "RGE"
+   },
+   {
+    "name": "Orangutan",
+    "org": "orangutan",
+    "short": "OG"
+   },
+   {
+    "name": "Gladiators Esports",
+    "org": "gladiators",
+    "short": "GDR"
+   }
+  ],
+  "stage": "Week 1 Group A",
+  "teams": [],
+  "time": 1790065800
+ },
+ {
+  "done": true,
+  "event": "BMSD 2026",
+  "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Qualifiers",
+  "ffa": true,
+  "format": "Week 1 Group B",
+  "game": "bgmi",
+  "games": 3,
+  "places": [
+   {
+    "name": "Higgboson Esports",
+    "org": "higgboson",
+    "short": "HB"
+   },
+   {
+    "name": "White Walkers",
+    "org": "white-walkers-indian",
+    "short": "WW"
+   },
+   {
+    "name": "Welt Esports",
+    "org": "welt",
+    "short": "Welt"
+   }
+  ],
+  "stage": "Week 1 Group B",
+  "teams": [],
+  "time": 1790075400
+ },
+ {
+  "done": true,
+  "event": "BMSD 2026",
+  "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Qualifiers",
+  "ffa": true,
+  "format": "Week 1 Group C",
+  "game": "bgmi",
+  "games": 3,
+  "places": [
+   {
+    "name": "GENxFM Esports",
+    "org": "",
+    "short": "GFM"
+   },
+   {
+    "name": "Raspator Esports",
+    "org": "raspator",
+    "short": "RSPT"
+   },
+   {
+    "name": "K9 Esports",
+    "org": "k9",
+    "short": "K9"
+   }
+  ],
+  "stage": "Week 1 Group C",
+  "teams": [],
+  "time": 1790151360
+ },
+ {
+  "done": true,
+  "event": "BMSD 2026",
+  "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Qualifiers",
+  "ffa": true,
+  "format": "Week 1 Group A",
+  "game": "bgmi",
+  "games": 3,
+  "places": [
+   {
+    "name": "Gladiators Esports",
+    "org": "gladiators",
+    "short": "GDR"
+   },
+   {
+    "name": "Orangutan",
+    "org": "orangutan",
+    "short": "OG"
+   },
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "short": "RNTX"
+   }
+  ],
+  "stage": "Week 1 Group A",
+  "teams": [],
+  "time": 1790160000
+ },
+ {
+  "done": true,
+  "event": "BMSD 2026",
+  "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Qualifiers",
+  "ffa": true,
+  "format": "Week 1 Group B",
+  "game": "bgmi",
+  "games": 3,
+  "places": [
+   {
+    "name": "Rapid Chaos Esports",
+    "org": "",
+    "short": "RCE"
+   },
+   {
+    "name": "Cultrex Esports x Zero Ark",
+    "org": "",
+    "short": "CLZA"
+   },
+   {
+    "name": "Higgboson Esports",
+    "org": "higgboson",
+    "short": "HB"
+   }
+  ],
+  "stage": "Week 1 Group B",
+  "teams": [],
+  "time": 1790238600
+ },
+ {
+  "done": true,
+  "event": "BMSD 2026",
+  "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Qualifiers",
+  "ffa": true,
+  "format": "Week 1 Group C",
+  "game": "bgmi",
+  "games": 3,
+  "places": [
+   {
+    "name": "Quantum Sparks",
+    "org": "",
+    "short": "QS"
+   },
+   {
+    "name": "GENxFM Esports",
+    "org": "",
+    "short": "GFM"
+   },
+   {
+    "name": "Naqsh Esports",
+    "org": "naqsh",
+    "short": "NAQSH"
+   }
+  ],
+  "stage": "Week 1 Group C",
+  "teams": [],
+  "time": 1790245800
+ },
+ {
+  "done": true,
+  "event": "BiliBili Stellar Cup S8",
+  "event_url": "https://liquipedia.net/apexlegends/BiliBili/Stellar_Cup/Season_8/Group_Stage",
+  "ffa": true,
+  "format": "Group Stage",
+  "game": "apex",
+  "games": 6,
+  "places": [
+   {
+    "name": "CMG",
+    "org": "",
+    "short": "CMG"
+   },
+   {
+    "name": "Wolves Esports",
+    "org": "",
+    "short": "WOL"
+   },
+   {
+    "name": "DreamFire",
+    "org": "",
+    "short": "DF"
+   }
+  ],
+  "stage": "A vs B",
+  "teams": [],
+  "time": 1790323980
+ },
+ {
+  "done": true,
+  "event": "BMSD 2026",
+  "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Qualifiers",
+  "ffa": true,
+  "format": "Week 2 Group C",
+  "game": "bgmi",
+  "games": 6,
+  "places": [
+   {
+    "name": "Iris Esports",
+    "org": "iris-indian",
+    "short": "Iris"
+   },
+   {
+    "name": "Cultrex Esports x Zero Ark",
+    "org": "",
+    "short": "CLZA"
+   },
+   {
+    "name": "MYSTERIOUS 4",
+    "org": "mysterious-4",
+    "short": "M4"
+   }
+  ],
+  "stage": "Week 2 Group C",
+  "teams": [],
+  "time": 1790325000
+ },
+ {
+  "done": true,
   "event": "iBUYPOWER Masters FML 2026",
   "event_url": "https://liquipedia.net/counterstrike/IBUYPOWER/Masters/2026/Fl0m%27s_Mythical_LAN#Group_B",
   "format": "Group B - Bo3",
@@ -17229,6 +18708,64 @@
  },
  {
   "done": true,
+  "event": "BMSD 2026",
+  "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Qualifiers",
+  "ffa": true,
+  "format": "Week 2 Group B",
+  "game": "bgmi",
+  "games": 6,
+  "places": [
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "short": "RNTX"
+   },
+   {
+    "name": "Team Apex Gaming",
+    "org": "apex",
+    "short": "TAG"
+   },
+   {
+    "name": "SBS Esports",
+    "org": "sbs",
+    "short": "SBS"
+   }
+  ],
+  "stage": "Week 2 Group B",
+  "teams": [],
+  "time": 1790409600
+ },
+ {
+  "done": true,
+  "event": "BiliBili Stellar Cup S8",
+  "event_url": "https://liquipedia.net/apexlegends/BiliBili/Stellar_Cup/Season_8/Group_Stage",
+  "ffa": true,
+  "format": "Group Stage",
+  "game": "apex",
+  "games": 6,
+  "places": [
+   {
+    "name": "Titan Esports Club Academy",
+    "org": "",
+    "short": "TEC.A"
+   },
+   {
+    "name": "Wolves Esports",
+    "org": "",
+    "short": "WOL"
+   },
+   {
+    "name": "Titan Esports Club",
+    "org": "",
+    "short": "TEC"
+   }
+  ],
+  "stage": "B vs C",
+  "teams": [],
+  "time": 1790410500
+ },
+ {
+  "done": true,
   "event": "iBUYPOWER Masters FML 2026",
   "event_url": "https://liquipedia.net/counterstrike/IBUYPOWER/Masters/2026/Fl0m%27s_Mythical_LAN#Group_B",
   "format": "Group B - Bo3",
@@ -17250,6 +18787,180 @@
    }
   ],
   "time": 1790442000
+ },
+ {
+  "done": true,
+  "event": "BMSD 2026",
+  "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Qualifiers",
+  "ffa": true,
+  "format": "Week 2 Group A",
+  "game": "bgmi",
+  "games": 6,
+  "places": [
+   {
+    "name": "Welt Esports",
+    "org": "welt",
+    "short": "Welt"
+   },
+   {
+    "name": "Vasista Esports",
+    "org": "vasista",
+    "short": "VE"
+   },
+   {
+    "name": "Wyld Fangs",
+    "org": "wyld-fangs",
+    "short": "WF"
+   }
+  ],
+  "stage": "Week 2 Group A",
+  "teams": [],
+  "time": 1790496000
+ },
+ {
+  "done": true,
+  "event": "BMSD 2026",
+  "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Qualifiers",
+  "ffa": true,
+  "format": "Week 3 Group C",
+  "game": "bgmi",
+  "games": 6,
+  "places": [
+   {
+    "name": "Team H4K",
+    "org": "",
+    "short": "H4K"
+   },
+   {
+    "name": "Nebula Esports",
+    "org": "nebula",
+    "short": "NBE"
+   },
+   {
+    "name": "4TR Official",
+    "org": "4tr",
+    "short": "4TR"
+   }
+  ],
+  "stage": "Week 3 Group C",
+  "teams": [],
+  "time": 1790583000
+ },
+ {
+  "done": true,
+  "event": "BMSD 2026",
+  "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Qualifiers",
+  "ffa": true,
+  "format": "Week 3 Group B",
+  "game": "bgmi",
+  "games": 6,
+  "places": [
+   {
+    "name": "Cultrex Esports x Zero Ark",
+    "org": "",
+    "short": "CLZA"
+   },
+   {
+    "name": "Orangutan",
+    "org": "orangutan",
+    "short": "OG"
+   },
+   {
+    "name": "Rapid Chaos Esports",
+    "org": "",
+    "short": "RCE"
+   }
+  ],
+  "stage": "Week 3 Group B",
+  "teams": [],
+  "time": 1790669400
+ },
+ {
+  "done": true,
+  "event": "BMSD 2026",
+  "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Qualifiers",
+  "ffa": true,
+  "format": "Week 3 Group A",
+  "game": "bgmi",
+  "games": 6,
+  "places": [
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "short": "RNTX"
+   },
+   {
+    "name": "Team SouL",
+    "org": "s8ul",
+    "short": "SouL"
+   },
+   {
+    "name": "Myth Official",
+    "org": "",
+    "short": "Myth"
+   }
+  ],
+  "stage": "Week 3 Group A",
+  "teams": [],
+  "time": 1790755800
+ },
+ {
+  "done": true,
+  "event": "BMSD 2026",
+  "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Upper_Bracket",
+  "ffa": true,
+  "format": "Upper Bracket",
+  "game": "bgmi",
+  "games": 6,
+  "places": [
+   {
+    "name": "Higgboson Esports",
+    "org": "higgboson",
+    "short": "HB"
+   },
+   {
+    "name": "Iris Esports",
+    "org": "iris-indian",
+    "short": "Iris"
+   },
+   {
+    "name": "K9 Esports",
+    "org": "k9",
+    "short": "K9"
+   }
+  ],
+  "stage": "Upper Bracket",
+  "teams": [],
+  "time": 1790842980
+ },
+ {
+  "done": true,
+  "event": "BMSD 2026",
+  "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Upper_Bracket",
+  "ffa": true,
+  "format": "Upper Bracket",
+  "game": "bgmi",
+  "games": 6,
+  "places": [
+   {
+    "name": "Orangutan",
+    "org": "orangutan",
+    "short": "OG"
+   },
+   {
+    "name": "Blue Army",
+    "org": "blue-army",
+    "short": "BA"
+   },
+   {
+    "name": "K9 Esports",
+    "org": "k9",
+    "short": "K9"
+   }
+  ],
+  "stage": "Upper Bracket",
+  "teams": [],
+  "time": 1790929800
  },
  {
   "done": true,
@@ -17397,6 +19108,354 @@
  },
  {
   "done": true,
+  "event": "BMSD 2026",
+  "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Upper_Bracket",
+  "ffa": true,
+  "format": "Upper Bracket",
+  "game": "bgmi",
+  "games": 6,
+  "places": [
+   {
+    "name": "Team Apex Gaming",
+    "org": "apex",
+    "short": "TAG"
+   },
+   {
+    "name": "Team Outrage",
+    "org": "outrage",
+    "short": "OR"
+   },
+   {
+    "name": "Madkings Esports",
+    "org": "madkings",
+    "short": "MAD"
+   }
+  ],
+  "stage": "Upper Bracket",
+  "teams": [],
+  "time": 1791014400
+ },
+ {
+  "done": true,
+  "event": "BiliBili Stellar Cup S8",
+  "event_url": "https://liquipedia.net/apexlegends/BiliBili/Stellar_Cup/Season_8/Knockout_Stage",
+  "ffa": true,
+  "format": "Knockout Stage",
+  "game": "apex",
+  "games": 6,
+  "places": [
+   {
+    "name": "Steel ball run",
+    "org": "",
+    "short": "SBR"
+   },
+   {
+    "name": "Dogred",
+    "org": "",
+    "short": "DOG"
+   },
+   {
+    "name": "HABNW",
+    "org": "",
+    "short": "HAB"
+   }
+  ],
+  "stage": "Grand Final",
+  "teams": [],
+  "time": 1791027000
+ },
+ {
+  "done": true,
+  "event": "BMSD 2026",
+  "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Lower_Bracket",
+  "ffa": true,
+  "format": "Lower Bracket",
+  "game": "bgmi",
+  "games": 6,
+  "places": [
+   {
+    "name": "Reckoning Esports",
+    "org": "reckoning",
+    "short": "RGE"
+   },
+   {
+    "name": "MYSTERIOUS 4",
+    "org": "mysterious-4",
+    "short": "M4"
+   },
+   {
+    "name": "Higgboson Esports",
+    "org": "higgboson",
+    "short": "HB"
+   }
+  ],
+  "stage": "Lower Bracket",
+  "teams": [],
+  "time": 1791100800
+ },
+ {
+  "done": true,
+  "event": "BiliBili Stellar Cup S8",
+  "event_url": "https://liquipedia.net/apexlegends/BiliBili/Stellar_Cup/Season_8/Finals",
+  "ffa": true,
+  "format": "Grand Finals",
+  "game": "apex",
+  "games": 9,
+  "places": [
+   {
+    "name": "Rex Regum Qeon",
+    "org": "",
+    "short": "RRQ"
+   },
+   {
+    "name": "Dogred",
+    "org": "",
+    "short": "DOG"
+   },
+   {
+    "name": "Gen.G Esports",
+    "org": "",
+    "short": "GEN"
+   }
+  ],
+  "stage": "Grand Final",
+  "teams": [],
+  "time": 1791108360
+ },
+ {
+  "done": true,
+  "event": "BMSD 2026",
+  "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Lower_Bracket",
+  "ffa": true,
+  "format": "Lower Bracket",
+  "game": "bgmi",
+  "games": 6,
+  "places": [
+   {
+    "name": "Higgboson Esports",
+    "org": "higgboson",
+    "short": "HB"
+   },
+   {
+    "name": "Vasista Esports",
+    "org": "vasista",
+    "short": "VE"
+   },
+   {
+    "name": "Carpe Diem",
+    "org": "carpe-diem",
+    "short": "CD"
+   }
+  ],
+  "stage": "Lower Bracket",
+  "teams": [],
+  "time": 1791187200
+ },
+ {
+  "done": true,
+  "event": "BMSD 2026",
+  "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Lower_Bracket",
+  "ffa": true,
+  "format": "Lower Bracket",
+  "game": "bgmi",
+  "games": 6,
+  "places": [
+   {
+    "name": "Vasista Esports",
+    "org": "vasista",
+    "short": "VE"
+   },
+   {
+    "name": "The Knight Mobs",
+    "org": "",
+    "short": "TKM"
+   },
+   {
+    "name": "Raspator Esports",
+    "org": "raspator",
+    "short": "RSPT"
+   }
+  ],
+  "stage": "Lower Bracket",
+  "teams": [],
+  "time": 1791273600
+ },
+ {
+  "done": true,
+  "event": "BMSD 2026",
+  "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Semi_Finals",
+  "ffa": true,
+  "format": "Semi Finals",
+  "game": "bgmi",
+  "games": 6,
+  "places": [
+   {
+    "name": "Team Apex Gaming",
+    "org": "apex",
+    "short": "TAG"
+   },
+   {
+    "name": "7Gods Esports",
+    "org": "7gods",
+    "short": "7GS"
+   },
+   {
+    "name": "Gladiators Esports",
+    "org": "gladiators",
+    "short": "GDR"
+   }
+  ],
+  "stage": "Semi Finals",
+  "teams": [],
+  "time": 1791446400
+ },
+ {
+  "done": true,
+  "event": "BMSD 2026",
+  "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Semi_Finals",
+  "ffa": true,
+  "format": "Semi Finals",
+  "game": "bgmi",
+  "games": 6,
+  "places": [
+   {
+    "name": "GodLike Esports",
+    "org": "godlike",
+    "short": "GodL"
+   },
+   {
+    "name": "Team Tamilas",
+    "org": "tamilas",
+    "short": "TT"
+   },
+   {
+    "name": "Cultrex Esports x Zero Ark",
+    "org": "",
+    "short": "CLZA"
+   }
+  ],
+  "stage": "Semi Finals",
+  "teams": [],
+  "time": 1791533400
+ },
+ {
+  "done": true,
+  "event": "BMSD 2026",
+  "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Semi_Finals",
+  "ffa": true,
+  "format": "Semi Finals",
+  "game": "bgmi",
+  "games": 6,
+  "places": [
+   {
+    "name": "Welt Esports",
+    "org": "welt",
+    "short": "Welt"
+   },
+   {
+    "name": "Nebula Esports",
+    "org": "nebula",
+    "short": "NBE"
+   },
+   {
+    "name": "Team SouL",
+    "org": "s8ul",
+    "short": "SouL"
+   }
+  ],
+  "stage": "Semi Finals",
+  "teams": [],
+  "time": 1791619200
+ },
+ {
+  "done": true,
+  "event": "BMSD 2026",
+  "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Semi_Finals",
+  "ffa": true,
+  "format": "Semi Finals",
+  "game": "bgmi",
+  "games": 6,
+  "places": [
+   {
+    "name": "Team SouL",
+    "org": "s8ul",
+    "short": "SouL"
+   },
+   {
+    "name": "Madkings Esports",
+    "org": "madkings",
+    "short": "MAD"
+   },
+   {
+    "name": "Genesis Esports",
+    "org": "genesis",
+    "short": "GEN"
+   }
+  ],
+  "stage": "Semi Finals",
+  "teams": [],
+  "time": 1791705600
+ },
+ {
+  "done": true,
+  "event": "BMSD 2026",
+  "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Last_Chance",
+  "ffa": true,
+  "format": "Last Chance",
+  "game": "bgmi",
+  "games": 6,
+  "places": [
+   {
+    "name": "Elite Nova Esports",
+    "org": "",
+    "short": "EN"
+   },
+   {
+    "name": "Welt Esports",
+    "org": "welt",
+    "short": "Welt"
+   },
+   {
+    "name": "Cultrex Esports x Zero Ark",
+    "org": "",
+    "short": "CLZA"
+   }
+  ],
+  "stage": "Last Chance",
+  "teams": [],
+  "time": 1791792000
+ },
+ {
+  "done": true,
+  "event": "BMSD 2026",
+  "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Last_Chance",
+  "ffa": true,
+  "format": "Last Chance",
+  "game": "bgmi",
+  "games": 6,
+  "places": [
+   {
+    "name": "Genesis Esports",
+    "org": "genesis",
+    "short": "GEN"
+   },
+   {
+    "name": "Team Aryan",
+    "org": "aryan",
+    "short": "Ax"
+   },
+   {
+    "name": "Vasista Esports",
+    "org": "vasista",
+    "short": "VE"
+   }
+  ],
+  "stage": "Last Chance",
+  "teams": [],
+  "time": 1791878400
+ },
+ {
+  "done": true,
   "event": "Elisa BreakOut Series #2",
   "event_url": "https://liquipedia.net/counterstrike/Elisa/BreakOut_Series/2#Group_B",
   "format": "Group B - Bo1",
@@ -17418,6 +19477,35 @@
    }
   ],
   "time": 1792137600
+ },
+ {
+  "done": true,
+  "event": "BMSD 2026",
+  "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Grand_Finals",
+  "ffa": true,
+  "format": "Grand Finals",
+  "game": "bgmi",
+  "games": 6,
+  "places": [
+   {
+    "name": "8Bit",
+    "org": "8bit",
+    "short": "8Bit"
+   },
+   {
+    "name": "Blue Army",
+    "org": "blue-army",
+    "short": "BA"
+   },
+   {
+    "name": "Nebula Esports",
+    "org": "nebula",
+    "short": "NBE"
+   }
+  ],
+  "stage": "Grand Finals",
+  "teams": [],
+  "time": 1792138500
  },
  {
   "done": true,
@@ -17469,6 +19557,64 @@
  },
  {
   "done": true,
+  "event": "BMSD 2026",
+  "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Grand_Finals",
+  "ffa": true,
+  "format": "Grand Finals",
+  "game": "bgmi",
+  "games": 6,
+  "places": [
+   {
+    "name": "Team SouL",
+    "org": "s8ul",
+    "short": "SouL"
+   },
+   {
+    "name": "Gladiators Esports",
+    "org": "gladiators",
+    "short": "GDR"
+   },
+   {
+    "name": "K9 Esports",
+    "org": "k9",
+    "short": "K9"
+   }
+  ],
+  "stage": "Grand Finals",
+  "teams": [],
+  "time": 1792224900
+ },
+ {
+  "done": true,
+  "event": "BMSD 2026",
+  "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Grand_Finals",
+  "ffa": true,
+  "format": "Grand Finals",
+  "game": "bgmi",
+  "games": 6,
+  "places": [
+   {
+    "name": "Blue Army",
+    "org": "blue-army",
+    "short": "BA"
+   },
+   {
+    "name": "Blitz Epigrotive Gaming",
+    "org": "",
+    "short": "BLEG"
+   },
+   {
+    "name": "8Bit",
+    "org": "8bit",
+    "short": "8Bit"
+   }
+  ],
+  "stage": "Grand Finals",
+  "teams": [],
+  "time": 1792311600
+ },
+ {
+  "done": true,
   "event": "CCT NA 2026 Cup #1",
   "event_url": "https://liquipedia.net/counterstrike/CCT/2026/North_America/Cup_1#Results",
   "format": "Bo3",
@@ -17490,6 +19636,35 @@
    }
   ],
   "time": 1792873800
+ },
+ {
+  "done": true,
+  "event": "FFMAI 2026 Fall",
+  "event_url": "https://liquipedia.net/freefire/Free_Fire_MAX_Asia_Invitational/2026/Fall",
+  "ffa": true,
+  "format": "Grand Finals",
+  "game": "freefire",
+  "games": 8,
+  "places": [
+   {
+    "name": "GOW",
+    "org": "",
+    "short": "GOW"
+   },
+   {
+    "name": "Clutza Esports",
+    "org": "clutza",
+    "short": "CTZ"
+   },
+   {
+    "name": "Team Rage",
+    "org": "",
+    "short": "RGE"
+   }
+  ],
+  "stage": "Grand Finals",
+  "teams": [],
+  "time": 1792930500
  },
  {
   "done": true,
@@ -17538,6 +19713,383 @@
    }
   ],
   "time": 1792970100
+ },
+ {
+  "done": true,
+  "event": "Super Liga GG S1",
+  "event_url": "https://liquipedia.net/freefire/Super_Liga_GG/Season_1",
+  "ffa": true,
+  "format": "Grand Final",
+  "game": "freefire",
+  "games": 2,
+  "places": [
+   {
+    "name": "Xtreme",
+    "org": "",
+    "short": "XT"
+   },
+   {
+    "name": "Charruas Gaming",
+    "org": "",
+    "short": "CG"
+   },
+   {
+    "name": "Clear Vision Esports",
+    "org": "",
+    "short": "CLVS"
+   }
+  ],
+  "stage": "Grand Final",
+  "teams": [],
+  "time": 1793210520
+ },
+ {
+  "done": true,
+  "event": "Super Liga GG S1",
+  "event_url": "https://liquipedia.net/freefire/Super_Liga_GG/Season_1",
+  "ffa": true,
+  "format": "Grand Final",
+  "game": "freefire",
+  "games": 7,
+  "places": [
+   {
+    "name": "Zero Squad",
+    "org": "",
+    "short": "ZS"
+   },
+   {
+    "name": "Joko Force",
+    "org": "",
+    "short": "JF"
+   },
+   {
+    "name": "Charruas Gaming",
+    "org": "",
+    "short": "CG"
+   }
+  ],
+  "stage": "Grand Final",
+  "teams": [],
+  "time": 1793213160
+ },
+ {
+  "done": true,
+  "event": "SFCC S1",
+  "event_url": "https://liquipedia.net/freefire/Sprawler/Free_Fire_Max_Community_Cup/Season_1",
+  "ffa": true,
+  "format": "",
+  "game": "freefire",
+  "games": 6,
+  "places": [
+   {
+    "name": "Total Gaming Esports",
+    "org": "total",
+    "short": "TG"
+   },
+   {
+    "name": "Desi Gamers Esports",
+    "org": "desi-gamers",
+    "short": "DG"
+   },
+   {
+    "name": "Team Vision",
+    "org": "",
+    "short": "VIS"
+   }
+  ],
+  "stage": "Grand Finals",
+  "teams": [],
+  "time": 1793254800
+ },
+ {
+  "done": true,
+  "event": "SFCC S1",
+  "event_url": "https://liquipedia.net/freefire/Sprawler/Free_Fire_Max_Community_Cup/Season_1",
+  "ffa": true,
+  "format": "",
+  "game": "freefire",
+  "games": 5,
+  "places": [
+   {
+    "name": "Desi Gamers Esports",
+    "org": "desi-gamers",
+    "short": "DG"
+   },
+   {
+    "name": "RTX Esports",
+    "org": "",
+    "short": "RTX"
+   },
+   {
+    "name": "Arrow Gaming",
+    "org": "",
+    "short": "ARW"
+   }
+  ],
+  "stage": "Grand Finals",
+  "teams": [],
+  "time": 1793341200
+ },
+ {
+  "done": true,
+  "event": "BMIC 2026",
+  "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_International_Cup/2026",
+  "ffa": true,
+  "format": "",
+  "game": "bgmi",
+  "games": 6,
+  "places": [
+   {
+    "name": "DRX",
+    "org": "",
+    "short": "KRX"
+   },
+   {
+    "name": "Nongshim RedForce",
+    "org": "",
+    "short": "NSR"
+   },
+   {
+    "name": "KINOTROPE gaming",
+    "org": "",
+    "short": "KN"
+   }
+  ],
+  "stage": "Grand Finals",
+  "teams": [],
+  "time": 1793348220
+ },
+ {
+  "done": true,
+  "event": "BMIC 2026",
+  "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_International_Cup/2026",
+  "ffa": true,
+  "format": "",
+  "game": "bgmi",
+  "games": 6,
+  "places": [
+   {
+    "name": "Nongshim RedForce",
+    "org": "",
+    "short": "NSR"
+   },
+   {
+    "name": "Team SouL",
+    "org": "s8ul",
+    "short": "SouL"
+   },
+   {
+    "name": "DRX",
+    "org": "",
+    "short": "KRX"
+   }
+  ],
+  "stage": "Grand Finals",
+  "teams": [],
+  "time": 1793433600
+ },
+ {
+  "done": true,
+  "event": "BMIC 2026",
+  "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_International_Cup/2026",
+  "ffa": true,
+  "format": "",
+  "game": "bgmi",
+  "games": 6,
+  "places": [
+   {
+    "name": "Nongshim RedForce",
+    "org": "",
+    "short": "NSR"
+   },
+   {
+    "name": "Blitz Epigrotive Gaming",
+    "org": "",
+    "short": "BLEG"
+   },
+   {
+    "name": "K9 Esports",
+    "org": "k9",
+    "short": "K9"
+   }
+  ],
+  "stage": "Grand Finals",
+  "teams": [],
+  "time": 1793520180
+ },
+ {
+  "done": true,
+  "event": "Aqua Series S3",
+  "event_url": "https://liquipedia.net/freefire/Liquid_Esports_Official/Aqua_Series/Season_3",
+  "ffa": true,
+  "format": "Last Chance Qualifier",
+  "game": "freefire",
+  "games": 5,
+  "places": [
+   {
+    "name": "NKG Esports",
+    "org": "nkg",
+    "short": "NKG"
+   },
+   {
+    "name": "Team SMR",
+    "org": "",
+    "short": "SMR"
+   },
+   {
+    "name": "Adzuipts",
+    "org": "",
+    "short": "ADZ"
+   }
+  ],
+  "stage": "Grand Final",
+  "teams": [],
+  "time": 1793614800
+ },
+ {
+  "done": true,
+  "event": "FFWS Global Finals 2026: Knockout P1 W1",
+  "event_url": "https://liquipedia.net/freefire/Free_Fire_World_Series/2026/Knockout_Stage/Phase_1/Week_1",
+  "ffa": true,
+  "format": "",
+  "game": "freefire",
+  "games": 6,
+  "places": [
+   {
+    "name": "Team Flash",
+    "org": "",
+    "short": "FL"
+   },
+   {
+    "name": "Fluxo W7M",
+    "org": "",
+    "short": "FX"
+   },
+   {
+    "name": "Bigetron by Vitality",
+    "org": "",
+    "short": "BTR"
+   }
+  ],
+  "stage": "Day 1 Session 2: CxD",
+  "teams": [],
+  "time": 1793967300
+ },
+ {
+  "done": true,
+  "event": "FFWS Global Finals 2026: Knockout P1 W1",
+  "event_url": "https://liquipedia.net/freefire/Free_Fire_World_Series/2026/Knockout_Stage/Phase_1/Week_1",
+  "ffa": true,
+  "format": "",
+  "game": "freefire",
+  "games": 6,
+  "places": [
+   {
+    "name": "TSG Pros",
+    "org": "tsg-pros",
+    "short": "TSG"
+   },
+   {
+    "name": "Resurrection Esports",
+    "org": "resurrection",
+    "short": "RES"
+   },
+   {
+    "name": "Stellar Esport",
+    "org": "",
+    "short": "STL"
+   }
+  ],
+  "stage": "Day 2 Session 1: AxC",
+  "teams": [],
+  "time": 1794035700
+ },
+ {
+  "done": true,
+  "event": "FFWS Global Finals 2026: Knockout P1 W1",
+  "event_url": "https://liquipedia.net/freefire/Free_Fire_World_Series/2026/Knockout_Stage/Phase_1/Week_1",
+  "ffa": true,
+  "format": "",
+  "game": "freefire",
+  "games": 6,
+  "places": [
+   {
+    "name": "All Gamers Global",
+    "org": "",
+    "short": "AG"
+   },
+   {
+    "name": "RRQ Kazu",
+    "org": "",
+    "short": "RRQ"
+   },
+   {
+    "name": "Horaa Esports",
+    "org": "",
+    "short": "HORA"
+   }
+  ],
+  "stage": "Day 2 Session 2: BxD",
+  "teams": [],
+  "time": 1794053700
+ },
+ {
+  "done": true,
+  "event": "FFWS Global Finals 2026: Knockout P1 W1",
+  "event_url": "https://liquipedia.net/freefire/Free_Fire_World_Series/2026/Knockout_Stage/Phase_1/Week_1",
+  "ffa": true,
+  "format": "",
+  "game": "freefire",
+  "games": 6,
+  "places": [
+   {
+    "name": "Team Apex Gaming",
+    "org": "apex",
+    "short": "TAG"
+   },
+   {
+    "name": "All Gamers Global",
+    "org": "",
+    "short": "AG"
+   },
+   {
+    "name": "ONIC Olympus",
+    "org": "",
+    "short": "ONIC"
+   }
+  ],
+  "stage": "Day 3 Session 1: AxD",
+  "teams": [],
+  "time": 1794122100
+ },
+ {
+  "done": true,
+  "event": "FFWS Global Finals 2026: Knockout P1 W1",
+  "event_url": "https://liquipedia.net/freefire/Free_Fire_World_Series/2026/Knockout_Stage/Phase_1/Week_1",
+  "ffa": true,
+  "format": "",
+  "game": "freefire",
+  "games": 6,
+  "places": [
+   {
+    "name": "RRQ Kazu",
+    "org": "",
+    "short": "RRQ"
+   },
+   {
+    "name": "GOW",
+    "org": "",
+    "short": "GOW"
+   },
+   {
+    "name": "Bigetron by Vitality",
+    "org": "",
+    "short": "BTR"
+   }
+  ],
+  "stage": "Day 3 Session 2: BxC",
+  "teams": [],
+  "time": 1794140100
  },
  {
   "done": true,
@@ -17781,6 +20333,93 @@
  },
  {
   "done": true,
+  "event": "FFWS Global Finals 2026: Knockout P1 W2",
+  "event_url": "https://liquipedia.net/freefire/Free_Fire_World_Series/2026/Knockout_Stage/Phase_1/Week_2",
+  "ffa": true,
+  "format": "",
+  "game": "freefire",
+  "games": 6,
+  "places": [
+   {
+    "name": "Resurrection Esports",
+    "org": "resurrection",
+    "short": "RES"
+   },
+   {
+    "name": "Fluxo W7M",
+    "org": "",
+    "short": "FX"
+   },
+   {
+    "name": "Team Infinity",
+    "org": "",
+    "short": "INF"
+   }
+  ],
+  "stage": "Day 1 Session 1: CxD",
+  "teams": [],
+  "time": 1794554100
+ },
+ {
+  "done": true,
+  "event": "FFWS Global Finals 2026: Knockout P1 W2",
+  "event_url": "https://liquipedia.net/freefire/Free_Fire_World_Series/2026/Knockout_Stage/Phase_1/Week_2",
+  "ffa": true,
+  "format": "",
+  "game": "freefire",
+  "games": 6,
+  "places": [
+   {
+    "name": "GOW",
+    "org": "",
+    "short": "GOW"
+   },
+   {
+    "name": "Team Apex Gaming",
+    "org": "apex",
+    "short": "TAG"
+   },
+   {
+    "name": "xProjekt",
+    "org": "",
+    "short": "XP"
+   }
+  ],
+  "stage": "Day 2 Session 1: BxD",
+  "teams": [],
+  "time": 1794640500
+ },
+ {
+  "done": true,
+  "event": "FFWS Global Finals 2026: Knockout P1 W2",
+  "event_url": "https://liquipedia.net/freefire/Free_Fire_World_Series/2026/Knockout_Stage/Phase_1/Week_2",
+  "ffa": true,
+  "format": "",
+  "game": "freefire",
+  "games": 6,
+  "places": [
+   {
+    "name": "P Esports",
+    "org": "",
+    "short": "PE"
+   },
+   {
+    "name": "GunDynasty",
+    "org": "",
+    "short": "GD"
+   },
+   {
+    "name": "ONIC Olympus",
+    "org": "",
+    "short": "ONIC"
+   }
+  ],
+  "stage": "Day 2 Session 2: AxC",
+  "teams": [],
+  "time": 1794658500
+ },
+ {
+  "done": true,
   "event": "Austin LAN 2026",
   "event_url": "https://liquipedia.net/counterstrike/Austin_LAN/2026#Results",
   "format": "Bo3",
@@ -17802,6 +20441,64 @@
    }
   ],
   "time": 1794707100
+ },
+ {
+  "done": true,
+  "event": "FFWS Global Finals 2026: Knockout P1 W2",
+  "event_url": "https://liquipedia.net/freefire/Free_Fire_World_Series/2026/Knockout_Stage/Phase_1/Week_2",
+  "ffa": true,
+  "format": "",
+  "game": "freefire",
+  "games": 6,
+  "places": [
+   {
+    "name": "Resurrection Esports",
+    "org": "resurrection",
+    "short": "RES"
+   },
+   {
+    "name": "P Esports",
+    "org": "",
+    "short": "PE"
+   },
+   {
+    "name": "Horaa Esports",
+    "org": "",
+    "short": "HORA"
+   }
+  ],
+  "stage": "Day 3 Session 1: BxC",
+  "teams": [],
+  "time": 1794727200
+ },
+ {
+  "done": true,
+  "event": "FFWS Global Finals 2026: Knockout P1 W2",
+  "event_url": "https://liquipedia.net/freefire/Free_Fire_World_Series/2026/Knockout_Stage/Phase_1/Week_2",
+  "ffa": true,
+  "format": "",
+  "game": "freefire",
+  "games": 6,
+  "places": [
+   {
+    "name": "Stellar Esport",
+    "org": "",
+    "short": "STL"
+   },
+   {
+    "name": "GunDynasty",
+    "org": "",
+    "short": "GD"
+   },
+   {
+    "name": "TSG Pros",
+    "org": "tsg-pros",
+    "short": "TSG"
+   }
+  ],
+  "stage": "Day 3 Session 2: AxD",
+  "teams": [],
+  "time": 1794744900
  },
  {
   "done": true,
@@ -18237,6 +20934,35 @@
  },
  {
   "done": true,
+  "event": "FFWS Global Finals 2026: Knockout P2",
+  "event_url": "https://liquipedia.net/freefire/Free_Fire_World_Series/2026/Knockout_Stage/Phase_2",
+  "ffa": true,
+  "format": "",
+  "game": "freefire",
+  "games": 6,
+  "places": [
+   {
+    "name": "LOUD",
+    "org": "",
+    "short": "LOUD"
+   },
+   {
+    "name": "GunDynasty",
+    "org": "",
+    "short": "GD"
+   },
+   {
+    "name": "RRQ Kazu",
+    "org": "",
+    "short": "RRQ"
+   }
+  ],
+  "stage": "Week 3 Day 2",
+  "teams": [],
+  "time": 1795176900
+ },
+ {
+  "done": true,
   "event": "Predator League India",
   "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India#Playoffs",
   "format": "Playoffs - Bo3",
@@ -18285,6 +21011,35 @@
  },
  {
   "done": true,
+  "event": "FFWS Global Finals 2026: Knockout P2",
+  "event_url": "https://liquipedia.net/freefire/Free_Fire_World_Series/2026/Knockout_Stage/Phase_2",
+  "ffa": true,
+  "format": "",
+  "game": "freefire",
+  "games": 6,
+  "places": [
+   {
+    "name": "LOS",
+    "org": "",
+    "short": "LOS"
+   },
+   {
+    "name": "LYON",
+    "org": "",
+    "short": "LYON"
+   },
+   {
+    "name": "Buriram United Esports",
+    "org": "",
+    "short": "BRU"
+   }
+  ],
+  "stage": "Week 3 Day 3",
+  "teams": [],
+  "time": 1795263300
+ },
+ {
+  "done": true,
   "event": "Predator League India",
   "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India#Playoffs",
   "format": "Playoffs - Bo3",
@@ -18330,6 +21085,35 @@
    }
   ],
   "time": 1795330800
+ },
+ {
+  "done": true,
+  "event": "FFWS Global Finals 2026: Knockout P2",
+  "event_url": "https://liquipedia.net/freefire/Free_Fire_World_Series/2026/Knockout_Stage/Phase_2",
+  "ffa": true,
+  "format": "",
+  "game": "freefire",
+  "games": 6,
+  "places": [
+   {
+    "name": "Buriram United Esports",
+    "org": "",
+    "short": "BRU"
+   },
+   {
+    "name": "Resurrection Esports",
+    "org": "resurrection",
+    "short": "RES"
+   },
+   {
+    "name": "LOS",
+    "org": "",
+    "short": "LOS"
+   }
+  ],
+  "stage": "Week 3 Day 4",
+  "teams": [],
+  "time": 1795349700
  },
  {
   "done": true,
@@ -18429,6 +21213,35 @@
  },
  {
   "done": true,
+  "event": "PMGC 2026",
+  "event_url": "https://liquipedia.net/pubgmobile/PUBG_Mobile_Global_Championship/2026/The_Gauntlet",
+  "ffa": true,
+  "format": "The Gauntlet",
+  "game": "bgmi",
+  "games": 6,
+  "places": [
+   {
+    "name": "Sharper Esports",
+    "org": "",
+    "short": "Sharper"
+   },
+   {
+    "name": "S2G Esports",
+    "org": "",
+    "short": "S2G"
+   },
+   {
+    "name": "4Thrives Esports",
+    "org": "",
+    "short": "4T"
+   }
+  ],
+  "stage": "The Gauntlet",
+  "teams": [],
+  "time": 1795694400
+ },
+ {
+  "done": true,
   "event": "MLMS Season 2 - Group Stage",
   "event_url": "https://liquipedia.net/mobilelegends/ML_Masters_Series/Season_2/Group_Stage#Group_A",
   "format": "Group A - Bo3",
@@ -18453,6 +21266,35 @@
  },
  {
   "done": true,
+  "event": "FFWS Global Finals 2026",
+  "event_url": "https://liquipedia.net/freefire/Free_Fire_World_Series/2026",
+  "ffa": true,
+  "format": "Last Chance",
+  "game": "freefire",
+  "games": 10,
+  "places": [
+   {
+    "name": "Resurrection Esports",
+    "org": "resurrection",
+    "short": "RES"
+   },
+   {
+    "name": "ONIC Olympus",
+    "org": "",
+    "short": "ONIC"
+   },
+   {
+    "name": "Blue Cheese",
+    "org": "",
+    "short": "BC"
+   }
+  ],
+  "stage": "Last Chance",
+  "teams": [],
+  "time": 1795774500
+ },
+ {
+  "done": true,
   "event": "MLMS Season 2 - Group Stage",
   "event_url": "https://liquipedia.net/mobilelegends/ML_Masters_Series/Season_2/Group_Stage#Group_A",
   "format": "Group A - Bo3",
@@ -18474,6 +21316,35 @@
    }
   ],
   "time": 1795777200
+ },
+ {
+  "done": true,
+  "event": "PMGC 2026",
+  "event_url": "https://liquipedia.net/pubgmobile/PUBG_Mobile_Global_Championship/2026/The_Gauntlet",
+  "ffa": true,
+  "format": "The Gauntlet",
+  "game": "bgmi",
+  "games": 6,
+  "places": [
+   {
+    "name": "Hustler Crew",
+    "org": "",
+    "short": "HC"
+   },
+   {
+    "name": "AK Gold Esports",
+    "org": "",
+    "short": "AKG"
+   },
+   {
+    "name": "S2G Esports",
+    "org": "",
+    "short": "S2G"
+   }
+  ],
+  "stage": "The Gauntlet",
+  "teams": [],
+  "time": 1795781400
  },
  {
   "done": true,
@@ -18570,6 +21441,35 @@
    }
   ],
   "time": 1795858200
+ },
+ {
+  "done": true,
+  "event": "FFWS Global Finals 2026",
+  "event_url": "https://liquipedia.net/freefire/Free_Fire_World_Series/2026",
+  "ffa": true,
+  "format": "Grand Finals",
+  "game": "freefire",
+  "games": 10,
+  "places": [
+   {
+    "name": "Fluxo W7M",
+    "org": "",
+    "short": "FX"
+   },
+   {
+    "name": "Bigetron by Vitality",
+    "org": "",
+    "short": "BTR"
+   },
+   {
+    "name": "P Esports",
+    "org": "",
+    "short": "PE"
+   }
+  ],
+  "stage": "Grand Finals",
+  "teams": [],
+  "time": 1795861800
  },
  {
   "done": true,
@@ -18789,6 +21689,64 @@
  },
  {
   "done": true,
+  "event": "Zero Hour V1",
+  "event_url": "https://liquipedia.net/freefire/Liquid_Esports_Official/Zero_Hour/Volume_1",
+  "ffa": true,
+  "format": "",
+  "game": "freefire",
+  "games": 5,
+  "places": [
+   {
+    "name": "TSG Army",
+    "org": "tsg-army",
+    "short": "TSG"
+   },
+   {
+    "name": "Arrow Gaming",
+    "org": "",
+    "short": "ARW"
+   },
+   {
+    "name": "TG Tycoons",
+    "org": "tg-tycoons",
+    "short": "TGT"
+   }
+  ],
+  "stage": "Grand Finals",
+  "teams": [],
+  "time": 1796280000
+ },
+ {
+  "done": true,
+  "event": "GPA 2026",
+  "event_url": "https://liquipedia.net/freefire/Google_Play_Arena/2026",
+  "ffa": true,
+  "format": "Closed Qualifiers",
+  "game": "freefire",
+  "games": 6,
+  "places": [
+   {
+    "name": "Vasiyo Esports",
+    "org": "",
+    "short": "VE"
+   },
+   {
+    "name": "Desi Gamers Esports",
+    "org": "desi-gamers",
+    "short": "DG"
+   },
+   {
+    "name": "Black Flag Army",
+    "org": "",
+    "short": "BFA"
+   }
+  ],
+  "stage": "Closed Qualifiers",
+  "teams": [],
+  "time": 1796290500
+ },
+ {
+  "done": true,
   "event": "ECL Season 52: NA Cup #4",
   "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_52/North_America/Cup_4#Results",
   "format": "Bo3",
@@ -18810,6 +21768,64 @@
    }
   ],
   "time": 1796349600
+ },
+ {
+  "done": true,
+  "event": "Zero Hour V1",
+  "event_url": "https://liquipedia.net/freefire/Liquid_Esports_Official/Zero_Hour/Volume_1",
+  "ffa": true,
+  "format": "",
+  "game": "freefire",
+  "games": 7,
+  "places": [
+   {
+    "name": "GodLike Esports",
+    "org": "godlike",
+    "short": "GODL"
+   },
+   {
+    "name": "TG Tycoons",
+    "org": "tg-tycoons",
+    "short": "TGT"
+   },
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "short": "RNTX"
+   }
+  ],
+  "stage": "Grand Finals",
+  "teams": [],
+  "time": 1796366400
+ },
+ {
+  "done": true,
+  "event": "GPA 2026",
+  "event_url": "https://liquipedia.net/freefire/Google_Play_Arena/2026",
+  "ffa": true,
+  "format": "Closed Qualifiers",
+  "game": "freefire",
+  "games": 6,
+  "places": [
+   {
+    "name": "Clutza Esports",
+    "org": "clutza",
+    "short": "CTZ"
+   },
+   {
+    "name": "NG Pros",
+    "org": "ng-pros",
+    "short": "NG"
+   },
+   {
+    "name": "Head Hunters",
+    "org": "head-hunters",
+    "short": "HH"
+   }
+  ],
+  "stage": "Closed Qualifiers",
+  "teams": [],
+  "time": 1796376900
  },
  {
   "done": true,
@@ -18957,6 +21973,48 @@
  },
  {
   "done": true,
+  "event": "Aqua Series S3",
+  "event_url": "https://liquipedia.net/freefire/Liquid_Esports_Official/Aqua_Series/Season_3",
+  "ffa": true,
+  "format": "Champion Rush",
+  "game": "freefire",
+  "games": 7,
+  "places": [
+   {
+    "name": "NG Pros",
+    "org": "ng-pros",
+    "short": "NG"
+   },
+   {
+    "name": "Team Apex Gaming",
+    "org": "apex",
+    "short": "TAG"
+   },
+   {
+    "name": "Inevitable",
+    "org": "",
+    "short": "INEV"
+   }
+  ],
+  "stage": "Champion Rush",
+  "teams": [],
+  "time": 1796551200
+ },
+ {
+  "done": true,
+  "event": "Triple R Asian League: Group",
+  "event_url": "https://liquipedia.net/freefire/Mr_Triple_R/Asian_League:_7M_Edition/2026/Group_Stage",
+  "ffa": true,
+  "format": "",
+  "game": "freefire",
+  "games": 2,
+  "places": [],
+  "stage": "Day 1: A vs B",
+  "teams": [],
+  "time": 1796571000
+ },
+ {
+  "done": true,
   "event": "ECL Season 52: NA Cup #4",
   "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_52/North_America/Cup_4#Results",
   "format": "Bo3",
@@ -18978,6 +22036,93 @@
    }
   ],
   "time": 1796608800
+ },
+ {
+  "done": true,
+  "event": "Triple R Asian League: Group",
+  "event_url": "https://liquipedia.net/freefire/Mr_Triple_R/Asian_League:_7M_Edition/2026/Group_Stage",
+  "ffa": true,
+  "format": "",
+  "game": "freefire",
+  "games": 4,
+  "places": [
+   {
+    "name": "Shadow Esports",
+    "org": "",
+    "short": "SE"
+   },
+   {
+    "name": "TSG Army",
+    "org": "tsg-army",
+    "short": "TSG"
+   },
+   {
+    "name": "Xenesis XIVIT",
+    "org": "",
+    "short": "XX"
+   }
+  ],
+  "stage": "Day 1: A vs B",
+  "teams": [],
+  "time": 1796641800
+ },
+ {
+  "done": true,
+  "event": "Triple R Asian League: Group",
+  "event_url": "https://liquipedia.net/freefire/Mr_Triple_R/Asian_League:_7M_Edition/2026/Group_Stage",
+  "ffa": true,
+  "format": "",
+  "game": "freefire",
+  "games": 6,
+  "places": [
+   {
+    "name": "Falcons Academy",
+    "org": "",
+    "short": "FAL"
+   },
+   {
+    "name": "Team Infinity",
+    "org": "",
+    "short": "INF"
+   },
+   {
+    "name": "Total Winner Esports",
+    "org": "",
+    "short": "TW"
+   }
+  ],
+  "stage": "Day 2: C vs D",
+  "teams": [],
+  "time": 1796657400
+ },
+ {
+  "done": true,
+  "event": "Triple R Asian League: Group",
+  "event_url": "https://liquipedia.net/freefire/Mr_Triple_R/Asian_League:_7M_Edition/2026/Group_Stage",
+  "ffa": true,
+  "format": "",
+  "game": "freefire",
+  "games": 6,
+  "places": [
+   {
+    "name": "Falcons Academy",
+    "org": "",
+    "short": "FAL"
+   },
+   {
+    "name": "A1 Esports",
+    "org": "",
+    "short": "A1"
+   },
+   {
+    "name": "EVOS Divine",
+    "org": "",
+    "short": "EVOS"
+   }
+  ],
+  "stage": "Day 3: A vs C",
+  "teams": [],
+  "time": 1796743800
  },
  {
   "done": true,
@@ -19005,6 +22150,35 @@
  },
  {
   "done": true,
+  "event": "Triple R Asian League: Group",
+  "event_url": "https://liquipedia.net/freefire/Mr_Triple_R/Asian_League:_7M_Edition/2026/Group_Stage",
+  "ffa": true,
+  "format": "",
+  "game": "freefire",
+  "games": 6,
+  "places": [
+   {
+    "name": "Total Winner Esports",
+    "org": "",
+    "short": "TW"
+   },
+   {
+    "name": "Team Akkee",
+    "org": "",
+    "short": "AK"
+   },
+   {
+    "name": "Team Infinity",
+    "org": "",
+    "short": "INF"
+   }
+  ],
+  "stage": "Day 4: B vs D",
+  "teams": [],
+  "time": 1796830200
+ },
+ {
+  "done": true,
   "event": "ECL Season 52: NA Cup #4",
   "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_52/North_America/Cup_4#Results",
   "format": "Bo3",
@@ -19026,6 +22200,35 @@
    }
   ],
   "time": 1796868000
+ },
+ {
+  "done": true,
+  "event": "JioBLAST Breakthrough",
+  "event_url": "https://liquipedia.net/freefire/JioBLAST/Free_Fire_India/Breakthrough/2026",
+  "ffa": true,
+  "format": "",
+  "game": "freefire",
+  "games": 8,
+  "places": [
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "short": "S8UL"
+   },
+   {
+    "name": "GodLike Esports",
+    "org": "godlike",
+    "short": "GODL"
+   },
+   {
+    "name": "Rackers Esports",
+    "org": "rackers",
+    "short": "RACS"
+   }
+  ],
+  "stage": "Grand Final",
+  "teams": [],
+  "time": 1796895000
  },
  {
   "done": true,
@@ -19077,6 +22280,35 @@
  },
  {
   "done": true,
+  "event": "Triple R Asian League: Group",
+  "event_url": "https://liquipedia.net/freefire/Mr_Triple_R/Asian_League:_7M_Edition/2026/Group_Stage",
+  "ffa": true,
+  "format": "",
+  "game": "freefire",
+  "games": 6,
+  "places": [
+   {
+    "name": "Secret WAG",
+    "org": "",
+    "short": "WAG"
+   },
+   {
+    "name": "Orangutan x Elite",
+    "org": "orangutan-x-elite",
+    "short": "OG"
+   },
+   {
+    "name": "A1 Esports",
+    "org": "",
+    "short": "A1"
+   }
+  ],
+  "stage": "Day 5: A vs D",
+  "teams": [],
+  "time": 1796916600
+ },
+ {
+  "done": true,
   "event": "ECL Season 52: NA Cup #4",
   "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_52/North_America/Cup_4#Results",
   "format": "Bo3",
@@ -19098,5 +22330,109 @@
    }
   ],
   "time": 1796954400
+ },
+ {
+  "done": false,
+  "event": "PMGC 2026",
+  "event_url": "https://liquipedia.net/pubgmobile/PUBG_Mobile_Global_Championship/2026/Grand_Finals",
+  "ffa": true,
+  "format": "Grand Finals",
+  "game": "bgmi",
+  "games": 6,
+  "places": [],
+  "stage": "Grand Finals",
+  "teams": [],
+  "time": 1796992200
+ },
+ {
+  "done": false,
+  "event": "Triple R Asian League: Group",
+  "event_url": "https://liquipedia.net/freefire/Mr_Triple_R/Asian_League:_7M_Edition/2026/Group_Stage",
+  "ffa": true,
+  "format": "",
+  "game": "freefire",
+  "games": 6,
+  "places": [],
+  "stage": "Day 6: B vs C",
+  "teams": [],
+  "time": 1797003000
+ },
+ {
+  "done": false,
+  "event": "PMGC 2026",
+  "event_url": "https://liquipedia.net/pubgmobile/PUBG_Mobile_Global_Championship/2026/Grand_Finals",
+  "ffa": true,
+  "format": "Grand Finals",
+  "game": "bgmi",
+  "games": 6,
+  "places": [],
+  "stage": "Grand Finals",
+  "teams": [],
+  "time": 1797076800
+ },
+ {
+  "done": false,
+  "event": "PMGC 2026",
+  "event_url": "https://liquipedia.net/pubgmobile/PUBG_Mobile_Global_Championship/2026/Grand_Finals",
+  "ffa": true,
+  "format": "Grand Finals",
+  "game": "bgmi",
+  "games": 6,
+  "places": [],
+  "stage": "Grand Finals",
+  "teams": [],
+  "time": 1797155100
+ },
+ {
+  "done": false,
+  "event": "GPA 2026",
+  "event_url": "https://liquipedia.net/freefire/Google_Play_Arena/2026",
+  "ffa": true,
+  "format": "Champion Rush",
+  "game": "freefire",
+  "games": 6,
+  "places": [],
+  "stage": "Champion Rush",
+  "teams": [],
+  "time": 1797759300
+ },
+ {
+  "done": false,
+  "event": "ALGS: 2027 Championship",
+  "event_url": "https://liquipedia.net/apexlegends/Apex_Legends_Global_Series/2027/Championship/Group_Stage",
+  "ffa": true,
+  "format": "Group Stage",
+  "game": "apex",
+  "games": 6,
+  "places": [],
+  "stage": "C vs D",
+  "teams": [],
+  "time": 1801108800
+ },
+ {
+  "done": false,
+  "event": "ALGS: 2027 Championship",
+  "event_url": "https://liquipedia.net/apexlegends/Apex_Legends_Global_Series/2027/Championship/Group_Stage",
+  "ffa": true,
+  "format": "Group Stage",
+  "game": "apex",
+  "games": 6,
+  "places": [],
+  "stage": "A vs C",
+  "teams": [],
+  "time": 1801123200
+ },
+ {
+  "done": false,
+  "event": "ALGS: 2027 Championship",
+  "event_url": "https://liquipedia.net/apexlegends/Apex_Legends_Global_Series/2027/Championship/Group_Stage",
+  "ffa": true,
+  "format": "Group Stage",
+  "game": "apex",
+  "games": 6,
+  "places": [],
+  "stage": "B vs C",
+  "teams": [],
+  "time": 1801195200
  }
 ]
