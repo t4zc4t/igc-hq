@@ -19644,7 +19644,7 @@
   "ffa": true,
   "format": "Grand Finals",
   "game": "freefire",
-  "games": 8,
+  "games": 2,
   "places": [
    {
     "name": "GOW",
@@ -19664,7 +19664,7 @@
   ],
   "stage": "Grand Finals",
   "teams": [],
-  "time": 1792930500
+  "time": 1792941900
  },
  {
   "done": true,
@@ -22204,7 +22204,7 @@
  {
   "done": true,
   "event": "JioBLAST Breakthrough",
-  "event_url": "https://liquipedia.net/freefire/JioBLAST/Free_Fire_India/Breakthrough/2026",
+  "event_url": "https://liquipedia.net/freefire/JioBLAST/Free_Fire_India/Breakthrough",
   "ffa": true,
   "format": "",
   "game": "freefire",
@@ -22332,30 +22332,46 @@
   "time": 1796954400
  },
  {
-  "done": false,
-  "event": "PMGC 2026",
-  "event_url": "https://liquipedia.net/pubgmobile/PUBG_Mobile_Global_Championship/2026/Grand_Finals",
-  "ffa": true,
-  "format": "Grand Finals",
-  "game": "bgmi",
-  "games": 6,
-  "places": [],
-  "stage": "Grand Finals",
-  "teams": [],
-  "time": 1796992200
- },
- {
-  "done": false,
+  "done": true,
   "event": "Triple R Asian League: Group",
   "event_url": "https://liquipedia.net/freefire/Mr_Triple_R/Asian_League:_7M_Edition/2026/Group_Stage",
   "ffa": true,
   "format": "",
   "game": "freefire",
   "games": 6,
-  "places": [],
+  "places": [
+   {
+    "name": "Xenesis XIVIT",
+    "org": "",
+    "short": "XX"
+   },
+   {
+    "name": "Acrux",
+    "org": "",
+    "short": "ACUX"
+   },
+   {
+    "name": "Team Flash",
+    "org": "",
+    "short": "FL"
+   }
+  ],
   "stage": "Day 6: B vs C",
   "teams": [],
   "time": 1797003000
+ },
+ {
+  "done": false,
+  "event": "GPA 2026",
+  "event_url": "https://liquipedia.net/freefire/Google_Play_Arena/2026",
+  "ffa": true,
+  "format": "Point Rush",
+  "game": "freefire",
+  "games": 6,
+  "places": [],
+  "stage": "Point Rush",
+  "teams": [],
+  "time": 1797075000
  },
  {
   "done": false,
@@ -22372,6 +22388,19 @@
  },
  {
   "done": false,
+  "event": "Triple R Asian League: Knockout",
+  "event_url": "https://liquipedia.net/freefire/Mr_Triple_R/Asian_League:_7M_Edition/2026/Knockout_Stage",
+  "ffa": true,
+  "format": "",
+  "game": "freefire",
+  "games": 6,
+  "places": [],
+  "stage": "Day 1",
+  "teams": [],
+  "time": 1797089400
+ },
+ {
+  "done": false,
   "event": "PMGC 2026",
   "event_url": "https://liquipedia.net/pubgmobile/PUBG_Mobile_Global_Championship/2026/Grand_Finals",
   "ffa": true,
@@ -22382,6 +22411,32 @@
   "stage": "Grand Finals",
   "teams": [],
   "time": 1797155100
+ },
+ {
+  "done": false,
+  "event": "GPA 2026",
+  "event_url": "https://liquipedia.net/freefire/Google_Play_Arena/2026",
+  "ffa": true,
+  "format": "Point Rush",
+  "game": "freefire",
+  "games": 6,
+  "places": [],
+  "stage": "Point Rush",
+  "teams": [],
+  "time": 1797161400
+ },
+ {
+  "done": false,
+  "event": "Triple R Asian League: Knockout",
+  "event_url": "https://liquipedia.net/freefire/Mr_Triple_R/Asian_League:_7M_Edition/2026/Knockout_Stage",
+  "ffa": true,
+  "format": "",
+  "game": "freefire",
+  "games": 6,
+  "places": [],
+  "stage": "Day 3",
+  "teams": [],
+  "time": 1797262200
  },
  {
   "done": false,

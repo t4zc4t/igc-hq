@@ -2683,22 +2683,5 @@
   "to": "",
   "to_org": "",
   "to_role": ""
- },
- {
-  "date": "2026-10-10",
-  "from": "",
-  "from_org": "",
-  "from_role": "",
-  "game": "freefire",
-  "players": [
-   {
-    "flag": "in",
-    "name": "SELZER"
-   }
-  ],
-  "source": "https://www.facebook.com/100063584110511/posts/1804179025044884/",
-  "to": "Team Electro",
-  "to_org": "",
-  "to_role": "Coach"
  }
 ]

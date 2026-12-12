@@ -128,7 +128,7 @@
   "prize": "",
   "start": "2026-12-17",
   "state": "upcoming",
-  "tier": "B-Tier",
+  "tier": "A-Tier",
   "url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/Last_Chance_Qualifier"
  },
  {
@@ -324,78 +324,6 @@
   "url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/Indonesia"
  },
  {
-  "country": "APAC",
-  "end": "2026-12-13",
-  "game": "codm",
-  "india": false,
-  "name": "CDC '27 Cup 4: AP",
-  "prize": "1500",
-  "start": "2026-12-12",
-  "state": "upcoming",
-  "tier": "2",
-  "url": "https://liquipedia.net/callofduty/Call_of_Duty_Challengers/2027/Cup/4/Asia_Pacific"
- },
- {
-  "country": "EU",
-  "end": "2026-12-13",
-  "game": "codm",
-  "india": false,
-  "name": "CDC '27 Cup 4: EU",
-  "prize": "2500",
-  "start": "2026-12-12",
-  "state": "upcoming",
-  "tier": "2",
-  "url": "https://liquipedia.net/callofduty/Call_of_Duty_Challengers/2027/Cup/4/Europe"
- },
- {
-  "country": "LATAM",
-  "end": "2026-12-13",
-  "game": "codm",
-  "india": false,
-  "name": "CDC '27 Cup 4: LA",
-  "prize": "1500",
-  "start": "2026-12-12",
-  "state": "upcoming",
-  "tier": "2",
-  "url": "https://liquipedia.net/callofduty/Call_of_Duty_Challengers/2027/Cup/4/Latin_America"
- },
- {
-  "country": "MENA",
-  "end": "2026-12-13",
-  "game": "codm",
-  "india": false,
-  "name": "CDC '27 Cup 4: ME",
-  "prize": "1500",
-  "start": "2026-12-12",
-  "state": "upcoming",
-  "tier": "2",
-  "url": "https://liquipedia.net/callofduty/Call_of_Duty_Challengers/2027/Cup/4/Middle_East_North_Africa"
- },
- {
-  "country": "north america",
-  "end": "2026-12-13",
-  "game": "codm",
-  "india": false,
-  "name": "CDC '27 Cup 4: NA",
-  "prize": "2500",
-  "start": "2026-12-12",
-  "state": "upcoming",
-  "tier": "2",
-  "url": "https://liquipedia.net/callofduty/Call_of_Duty_Challengers/2027/Cup/4/North_America"
- },
- {
-  "country": "Taiwan",
-  "end": "2026-12-19",
-  "game": "codm",
-  "india": false,
-  "name": "Taiwan CODM 7th Anniversary Birthday Cup",
-  "prize": "",
-  "start": "2026-12-12",
-  "state": "upcoming",
-  "tier": "3",
-  "url": "https://liquipedia.net/callofduty/Taiwan_CODM_7th_Anniversary_Birthday_Cup"
- },
- {
   "country": "World",
   "end": "",
   "game": "codm",
@@ -456,6 +384,18 @@
   "url": "https://liquipedia.net/callofduty/Call_of_Duty_Challengers/2027"
  },
  {
+  "country": "Taiwan",
+  "end": "2026-12-19",
+  "game": "codm",
+  "india": false,
+  "name": "Taiwan CODM 7th Anniversary Birthday Cup",
+  "prize": "",
+  "start": "2026-12-12",
+  "state": "ongoing",
+  "tier": "3",
+  "url": "https://liquipedia.net/callofduty/Taiwan_CODM_7th_Anniversary_Birthday_Cup"
+ },
+ {
   "country": "World",
   "end": "2026-12-13",
   "game": "codm",
@@ -466,6 +406,66 @@
   "state": "ongoing",
   "tier": "1",
   "url": "https://liquipedia.net/callofduty/Call_of_Duty_League/Season_8/Stage_1/Minor_1"
+ },
+ {
+  "country": "APAC",
+  "end": "2026-12-13",
+  "game": "codm",
+  "india": false,
+  "name": "CDC '27 Cup 4: AP",
+  "prize": "1500",
+  "start": "2026-12-12",
+  "state": "ongoing",
+  "tier": "2",
+  "url": "https://liquipedia.net/callofduty/Call_of_Duty_Challengers/2027/Cup/4/Asia_Pacific"
+ },
+ {
+  "country": "EU",
+  "end": "2026-12-13",
+  "game": "codm",
+  "india": false,
+  "name": "CDC '27 Cup 4: EU",
+  "prize": "2500",
+  "start": "2026-12-12",
+  "state": "ongoing",
+  "tier": "2",
+  "url": "https://liquipedia.net/callofduty/Call_of_Duty_Challengers/2027/Cup/4/Europe"
+ },
+ {
+  "country": "LATAM",
+  "end": "2026-12-13",
+  "game": "codm",
+  "india": false,
+  "name": "CDC '27 Cup 4: LA",
+  "prize": "1500",
+  "start": "2026-12-12",
+  "state": "ongoing",
+  "tier": "2",
+  "url": "https://liquipedia.net/callofduty/Call_of_Duty_Challengers/2027/Cup/4/Latin_America"
+ },
+ {
+  "country": "MENA",
+  "end": "2026-12-13",
+  "game": "codm",
+  "india": false,
+  "name": "CDC '27 Cup 4: ME",
+  "prize": "1500",
+  "start": "2026-12-12",
+  "state": "ongoing",
+  "tier": "2",
+  "url": "https://liquipedia.net/callofduty/Call_of_Duty_Challengers/2027/Cup/4/Middle_East_North_Africa"
+ },
+ {
+  "country": "north america",
+  "end": "2026-12-13",
+  "game": "codm",
+  "india": false,
+  "name": "CDC '27 Cup 4: NA",
+  "prize": "2500",
+  "start": "2026-12-12",
+  "state": "ongoing",
+  "tier": "2",
+  "url": "https://liquipedia.net/callofduty/Call_of_Duty_Challengers/2027/Cup/4/North_America"
  },
  {
   "country": "World",
@@ -648,6 +648,18 @@
   "url": "https://liquipedia.net/freefire/Free_Fire_Bangladesh_Pro_League/Season_5"
  },
  {
+  "country": "Nepal",
+  "end": "2027-01-17",
+  "game": "freefire",
+  "india": false,
+  "name": "Xtreme Nepal Series",
+  "prize": "",
+  "start": "2027-01-01",
+  "state": "upcoming",
+  "tier": "3",
+  "url": "https://liquipedia.net/freefire/Xtreme/Free_Fire_Nepal_Series"
+ },
+ {
   "country": "USA",
   "end": "2027-01-31",
   "game": "freefire",
@@ -753,7 +765,7 @@
   "start": "2026-12-10",
   "state": "completed",
   "tier": "3",
-  "url": "https://liquipedia.net/freefire/JioBLAST/Free_Fire_India/Breakthrough/2026"
+  "url": "https://liquipedia.net/freefire/JioBLAST/Free_Fire_India/Breakthrough"
  },
  {
   "country": "Vietnam",
@@ -804,30 +816,6 @@
   "url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Aeos_Crown/2027/Taiwan_&_Hong_Kong"
  },
  {
-  "country": "Indonesia",
-  "end": "2026-12-13",
-  "game": "unite",
-  "india": false,
-  "name": "Aeos Crown: Korea",
-  "prize": "31250",
-  "start": "2026-12-12",
-  "state": "upcoming",
-  "tier": "1",
-  "url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Aeos_Crown/2027/Indonesia"
- },
- {
-  "country": "Philippines",
-  "end": "2026-12-13",
-  "game": "unite",
-  "india": false,
-  "name": "Aeos Crown: Philippines",
-  "prize": "31250",
-  "start": "2026-12-12",
-  "state": "upcoming",
-  "tier": "1",
-  "url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Aeos_Crown/2027/Philippines"
- },
- {
   "country": "brazil",
   "end": "2026-12-13",
   "game": "unite",
@@ -850,6 +838,18 @@
   "state": "ongoing",
   "tier": "1",
   "url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Aeos_Crown/2027/Europe"
+ },
+ {
+  "country": "Indonesia",
+  "end": "2026-12-13",
+  "game": "unite",
+  "india": false,
+  "name": "Aeos Crown: Korea",
+  "prize": "31250",
+  "start": "2026-12-12",
+  "state": "ongoing",
+  "tier": "1",
+  "url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Aeos_Crown/2027/Indonesia"
  },
  {
   "country": "latin america north",
@@ -898,6 +898,18 @@
   "state": "ongoing",
   "tier": "1",
   "url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Aeos_Crown/2027/Oceania"
+ },
+ {
+  "country": "Philippines",
+  "end": "2026-12-13",
+  "game": "unite",
+  "india": false,
+  "name": "Aeos Crown: Philippines",
+  "prize": "31250",
+  "start": "2026-12-12",
+  "state": "ongoing",
+  "tier": "1",
+  "url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Aeos_Crown/2027/Philippines"
  },
  {
   "country": "India",
@@ -970,18 +982,6 @@
   "state": "completed",
   "tier": "2",
   "url": "https://liquipedia.net/pokemon/Pokemon_Championships/Regional/Las_Vegas/2027/VGC"
- },
- {
-  "country": "World",
-  "end": "2026-12-02",
-  "game": "unite",
-  "india": false,
-  "name": "GBL: Twilight Trails",
-  "prize": "0",
-  "start": "2026-09-09",
-  "state": "completed",
-  "tier": "2",
-  "url": "https://liquipedia.net/pokemon/Pokemon_Championships/GO_Battle_League_Leaderboard_Challenge/2027/Twilight_Trails"
  },
  {
   "country": "Romania",
@@ -1152,18 +1152,6 @@
   "url": "https://liquipedia.net/counterstrike/Stake_Ranked/Episode_4"
  },
  {
-  "country": "Serbia",
-  "end": "2026-09-28",
-  "game": "cs2",
-  "india": false,
-  "name": "1win Private Club #1",
-  "prize": "100000",
-  "start": "2026-09-25",
-  "state": "completed",
-  "tier": "A-Tier",
-  "url": "https://liquipedia.net/counterstrike/1win_Private_Club/1"
- },
- {
   "country": "",
   "end": "",
   "game": "brawl",
@@ -1236,6 +1224,18 @@
   "url": "https://liquipedia.net/dota2/IESF_World_Championship/2026"
  },
  {
+  "country": "CIS",
+  "end": "2026-12-22",
+  "game": "dota2",
+  "india": false,
+  "name": "1w Streamers League 4",
+  "prize": "60000",
+  "start": "2026-12-16",
+  "state": "upcoming",
+  "tier": "3",
+  "url": "https://liquipedia.net/dota2/1win_Streamers_League/4"
+ },
+ {
   "country": "Europe",
   "end": "2026-12-28",
   "game": "dota2",
@@ -1294,18 +1294,6 @@
   "state": "upcoming",
   "tier": "1",
   "url": "https://liquipedia.net/dota2/DreamLeague/31"
- },
- {
-  "country": "Europe",
-  "end": "2027-02-28",
-  "game": "dota2",
-  "india": false,
-  "name": "BLAST SLAM X",
-  "prize": "750000",
-  "start": "2027-02-16",
-  "state": "upcoming",
-  "tier": "1",
-  "url": "https://liquipedia.net/dota2/BLAST/SLAM/10"
  },
  {
   "country": "Europe",
@@ -1546,6 +1534,18 @@
   "state": "ongoing",
   "tier": "1",
   "url": "https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/Club_Championship/2027/Kick-Off"
+ },
+ {
+  "country": "England",
+  "end": "",
+  "game": "rl",
+  "india": false,
+  "name": "RLCS 2027 - Kick-Off Showmatch",
+  "prize": "",
+  "start": "2026-12-12",
+  "state": "ongoing",
+  "tier": "1",
+  "url": "https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/Club_Championship/2027/Kick-Off/Honor_Duel_Showmatch"
  },
  {
   "country": "United States",
