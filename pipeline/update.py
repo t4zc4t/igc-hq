@@ -448,7 +448,39 @@ def load(name, default):
         return default
 
 
+def live_matches():
+    """Only the match feed, from the squads already on file; the live loop runs this between full updates."""
+    orgs = load("orgs.json", [])
+    out = []
+    for t in TITLES:
+        keys, names = {}, set()
+        for o in orgs:
+            for s in o["teams"]:
+                if s["game"] != t["id"]:
+                    continue
+                for k in (s["name"], s.get("page") or ""):
+                    if k:
+                        keys[wiki.key(k)] = o["slug"]
+                if not s.get("disbanded"):
+                    names.add(s.get("page") or s["name"])
+        if not names:
+            continue
+        try:
+            got = matches(t, keys, sorted(names))
+        except Exception as e:  # keep what we had for this title
+            log("matches failed", t["id"], e)
+            if "429" in str(e) and not out:
+                sys.exit(3)  # Liquipedia is turning this machine away, nothing to gain here
+            got = [m for m in load("matches.json", []) if m["game"] == t["id"]]
+        log(t["id"], len(got))
+        out += got
+    out.sort(key=lambda m: m["time"])
+    save("matches.json", out)
+
+
 def main():
+    if "--matches" in sys.argv:
+        return live_matches()
     quick = "--quick" in sys.argv
     only = [a for a in sys.argv[1:] if not a.startswith("--")]
     today = dt.datetime.now(dt.timezone.utc).date()

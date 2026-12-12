@@ -3,6 +3,7 @@
 One request every 2 seconds, one parse every 30, a named User-Agent and gzip.
 """
 import gzip
+import os
 import json
 import time
 import urllib.parse
@@ -32,7 +33,8 @@ def call(wiki, params, parse=False):
     params = dict(params, format="json", formatversion="2")
     url = BASE.format(wiki=wiki)
     body = urllib.parse.urlencode(params)
-    for attempt in range(5):
+    tries = int(os.environ.get("LP_TRIES", "5"))  # the live loop gives up sooner and moves to a fresh runner
+    for attempt in range(tries):
         _wait(parse)
         if len(body) > 1500:
             req = urllib.request.Request(url, data=body.encode(), headers={
@@ -47,7 +49,7 @@ def call(wiki, params, parse=False):
                     raw = gzip.decompress(raw)
                 return json.loads(raw)
         except urllib.error.HTTPError as e:
-            if e.code in (429, 500, 502, 503, 504) and attempt < 4:
+            if e.code in (429, 500, 502, 503, 504) and attempt < tries - 1:
                 # back off harder each time; Liquipedia's Retry-After wins when it asks for longer
                 wait = max(60 * 2 ** attempt, int(e.headers.get("Retry-After", "0") or 0))
                 print("liquipedia", e.code, "waiting", min(wait, 300), "s", flush=True)

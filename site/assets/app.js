@@ -6,7 +6,10 @@ const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const cache = {};
 const get = path => cache[path] ??= fetch(path).then(r => r.ok ? r.json() : null).catch(() => null);
-const load = name => get('/data/' + name + '.json').then(d => d || []);
+// matches refresh between site builds, so they come straight from the repo and fall back to the built copy
+const LIVE = 'https://raw.githubusercontent.com/t4zc4t/igc-hq/main/site/data/';
+const load = name => (name === 'matches' ? get(LIVE + 'matches.json') : Promise.resolve(null))
+  .then(d => d || get('/data/' + name + '.json')).then(d => d || []);
 const fid = (game, page) => game + '--' + page.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 const params = new URLSearchParams(location.search);
