@@ -22362,19 +22362,6 @@
  },
  {
   "done": false,
-  "event": "Triple R Asian League: Knockout",
-  "event_url": "https://liquipedia.net/freefire/Mr_Triple_R/Asian_League:_7M_Edition/2026/Knockout_Stage",
-  "ffa": true,
-  "format": "",
-  "game": "freefire",
-  "games": 6,
-  "places": [],
-  "stage": "Day 1",
-  "teams": [],
-  "time": 1797089400
- },
- {
-  "done": false,
   "event": "PMGC 2026",
   "event_url": "https://liquipedia.net/pubgmobile/PUBG_Mobile_Global_Championship/2026/Grand_Finals",
   "ffa": true,
@@ -22408,7 +22395,20 @@
   "game": "freefire",
   "games": 6,
   "places": [],
-  "stage": "Day 3",
+  "stage": "Day 1",
+  "teams": [],
+  "time": 1797175800
+ },
+ {
+  "done": false,
+  "event": "Triple R Asian League: Knockout",
+  "event_url": "https://liquipedia.net/freefire/Mr_Triple_R/Asian_League:_7M_Edition/2026/Knockout_Stage",
+  "ffa": true,
+  "format": "",
+  "game": "freefire",
+  "games": 6,
+  "places": [],
+  "stage": "Day 2",
   "teams": [],
   "time": 1797262200
  },
