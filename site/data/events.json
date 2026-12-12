@@ -1212,6 +1212,18 @@
   "url": "https://liquipedia.net/brawlstars/BSEN_Champions_Invitational/2026"
  },
  {
+  "country": "CIS",
+  "end": "2026-12-29",
+  "game": "dota2",
+  "india": false,
+  "name": "CIS Battle 5",
+  "prize": "20000",
+  "start": "2026-12-14",
+  "state": "upcoming",
+  "tier": "3",
+  "url": "https://liquipedia.net/dota2/NarodCast/CIS_Battle/5"
+ },
+ {
   "country": "Indonesia",
   "end": "2026-12-20",
   "game": "dota2",
@@ -1282,18 +1294,6 @@
   "state": "upcoming",
   "tier": "3",
   "url": "https://liquipedia.net/dota2/DreamLeague/Division_2/6"
- },
- {
-  "country": "Europe",
-  "end": "2027-01-31",
-  "game": "dota2",
-  "india": false,
-  "name": "DreamLeague S31",
-  "prize": "500000",
-  "start": "2027-01-20",
-  "state": "upcoming",
-  "tier": "1",
-  "url": "https://liquipedia.net/dota2/DreamLeague/31"
  },
  {
   "country": "Europe",
@@ -1534,18 +1534,6 @@
   "state": "ongoing",
   "tier": "1",
   "url": "https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/Club_Championship/2027/Kick-Off"
- },
- {
-  "country": "England",
-  "end": "",
-  "game": "rl",
-  "india": false,
-  "name": "RLCS 2027 - Kick-Off Showmatch",
-  "prize": "",
-  "start": "2026-12-12",
-  "state": "ongoing",
-  "tier": "1",
-  "url": "https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/Club_Championship/2027/Kick-Off/Honor_Duel_Showmatch"
  },
  {
   "country": "United States",
