@@ -14,6 +14,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 import lp  # noqa: E402
 import wiki  # noqa: E402
 import deep  # noqa: E402
+import panda  # noqa: E402
 from titles import TITLES  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -492,6 +493,18 @@ def read_title(t, aliases, today, quick, old_matches):
     return found, team_keys, kept, recent_moves(rows, today, team_keys), events(t, today), ms
 
 
+def with_panda(rows, orgs):
+    """PandaScore's fixtures and live scores on top of Liquipedia's; Liquipedia alone if it fails."""
+    try:
+        got = panda.matches(orgs, dt.datetime.now(dt.timezone.utc).date())
+        if got:
+            log("pandascore", len(got))
+        return panda.merge(rows, got)
+    except Exception as e:
+        log("pandascore skipped:", e)
+        return rows
+
+
 def live_matches():
     """Only the match feed, from the squads already on file; the live loop runs this between full updates."""
     orgs = load("orgs.json", [])
@@ -519,7 +532,7 @@ def live_matches():
         log(t["id"], len(got))
         out += got
     out.sort(key=lambda m: m["time"])
-    save("matches.json", out)
+    save("matches.json", with_panda(out, orgs))
 
 
 def main():
@@ -671,7 +684,7 @@ def main():
     save("orgs.json", sorted(orgs.values(), key=lambda o: (not o["active"], -len(o["games"]), o["name"].lower())))
     save("transfers.json", all_transfers)
     save("events.json", all_events)
-    save("matches.json", all_matches)
+    save("matches.json", with_panda(all_matches, list(orgs.values())))
 
     if not quick and not only:
         # page copies are extras: if Liquipedia stops answering, the rest of the run still lands

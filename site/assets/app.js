@@ -65,7 +65,7 @@ const eventLink = m => {
 
 // ----- the board -----
 
-const isLive = m => !m.done && m.time <= now() && now() - m.time < 6 * 3600;
+const isLive = m => !m.done && (m.live || (m.time <= now() && now() - m.time < 6 * 3600));
 const sideOf = (m, slug) => m.teams.findIndex(t => t.org === slug);
 
 function boardRow(m, i) {

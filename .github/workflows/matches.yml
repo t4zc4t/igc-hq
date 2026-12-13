@@ -33,6 +33,7 @@ jobs:
       - name: Refresh the match feed every 15 minutes
         env:
           LP_TRIES: "2"
+          PANDASCORE_TOKEN: ${{ secrets.PANDASCORE_TOKEN }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -46,7 +47,7 @@ jobs:
             # 3: Liquipedia is turning this runner away, the next slot gets a new one
             [ "$rc" = 3 ] && exit 0
             if [ -n "$(git status --porcelain site/data/matches.json)" ]; then
-              git add site/data/matches.json
+              git add site/data/matches.json site/data/panda-teams.json 2>/dev/null || git add site/data/matches.json
               git commit -qm "Match update [skip ci]"
               git pull -q --rebase -X theirs && git push -q || git reset -q --hard origin/main
             fi

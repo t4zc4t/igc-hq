@@ -30,6 +30,8 @@ jobs:
       - name: Check the parsers
         run: python -m unittest discover -s tests
       - name: Read Liquipedia
+        env:
+          PANDASCORE_TOKEN: ${{ secrets.PANDASCORE_TOKEN }}
         run: python pipeline/update.py
       - name: Write the pages
         run: python pipeline/pages.py
