@@ -1264,12 +1264,6 @@
       "name": "Javin",
       "role": "",
       "since": "2026-07-28"
-     },
-     {
-      "flag": "in",
-      "name": "Osmium",
-      "role": "Coach",
-      "since": "2026-07-28"
      }
     ],
     "url": "https://liquipedia.net/pubgmobile/Meta_Ninza"
@@ -1701,39 +1695,9 @@
     "roster": [
      {
       "flag": "in",
-      "name": "Harsh",
-      "role": "",
-      "since": "2026-04-29"
-     },
-     {
-      "flag": "in",
-      "name": "Hydro",
-      "role": "",
-      "since": "2026-04-29"
-     },
-     {
-      "flag": "in",
-      "name": "Jelly",
-      "role": "",
-      "since": "2026-04-29"
-     },
-     {
-      "flag": "in",
       "name": "JONATHAN",
       "role": "",
       "since": "2026-04-29"
-     },
-     {
-      "flag": "in",
-      "name": "KioLmao",
-      "role": "",
-      "since": "2026-04-29"
-     },
-     {
-      "flag": "in",
-      "name": "Satyam",
-      "role": "Coach",
-      "since": "2026-05-05"
      },
      {
       "flag": "in",
@@ -4266,9 +4230,9 @@
      },
      {
       "flag": "in",
-      "name": "Spiriit",
-      "role": "",
-      "since": "2026-11-03"
+      "name": "Osmium",
+      "role": "coach",
+      "since": "2026-12-11"
      }
     ],
     "url": ""
@@ -6817,18 +6781,6 @@
       "name": "Manas4u",
       "role": "",
       "since": "2025-07-07"
-     },
-     {
-      "flag": "in",
-      "name": "PRO",
-      "role": "",
-      "since": "2026-04-29"
-     },
-     {
-      "flag": "in",
-      "name": "Raiden",
-      "role": "",
-      "since": "2026-04-29"
      },
      {
       "flag": "in",

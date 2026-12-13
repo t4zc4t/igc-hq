@@ -1913,6 +1913,14 @@
   "joined": "2025-11-26",
   "moves": [
    [
+    "2026-12-13",
+    "team aryan",
+    "aryan",
+    "",
+    "",
+    ""
+   ],
+   [
     "2025-11-25",
     "rising esports",
     "",
@@ -3314,6 +3322,14 @@
   "joined": "2026-04-29",
   "moves": [
    [
+    "2026-12-13",
+    "team apex gaming",
+    "apex",
+    "",
+    "",
+    ""
+   ],
+   [
     "2026-04-29",
     "",
     "",
@@ -3714,6 +3730,14 @@
   "joined": "2026-04-29",
   "moves": [
    [
+    "2026-12-13",
+    "team apex gaming",
+    "apex",
+    "",
+    "",
+    ""
+   ],
+   [
     "2026-04-29",
     "",
     "",
@@ -4109,6 +4133,14 @@
   "id": "Jelly",
   "joined": "2026-04-29",
   "moves": [
+   [
+    "2026-12-13",
+    "team apex gaming",
+    "apex",
+    "",
+    "",
+    ""
+   ],
    [
     "2026-04-29",
     "",
@@ -4507,6 +4539,14 @@
   "id": "KioLmao",
   "joined": "2026-04-29",
   "moves": [
+   [
+    "2026-12-13",
+    "team apex gaming",
+    "apex",
+    "",
+    "",
+    ""
+   ],
    [
     "2026-04-29",
     "",
@@ -6326,8 +6366,16 @@
  {
   "game": "bgmi",
   "id": "Osmium",
-  "joined": "",
+  "joined": "2026-12-11",
   "moves": [
+   [
+    "2026-12-11",
+    "",
+    "",
+    "Epigrotive Gaming",
+    "epigrotive",
+    "coach"
+   ],
    [
     "2026-07-28",
     "",
@@ -6369,9 +6417,9 @@
     ""
    ]
   ],
-  "org": "",
-  "role": "",
-  "team": ""
+  "org": "epigrotive",
+  "role": "coach",
+  "team": "Epigrotive Gaming"
  },
  {
   "game": "bgmi",
@@ -6841,6 +6889,14 @@
   "joined": "2026-04-29",
   "moves": [
    [
+    "2026-12-13",
+    "team aryan",
+    "aryan",
+    "",
+    "",
+    ""
+   ],
+   [
     "2026-04-29",
     "",
     "",
@@ -7242,6 +7298,14 @@
   "id": "Raiden",
   "joined": "2026-04-29",
   "moves": [
+   [
+    "2026-12-13",
+    "team aryan",
+    "aryan",
+    "",
+    "",
+    ""
+   ],
    [
     "2026-04-29",
     "",
@@ -8194,6 +8258,14 @@
   "id": "Satyam",
   "joined": "",
   "moves": [
+   [
+    "2026-12-13",
+    "Team Apex Gaming",
+    "apex",
+    "",
+    "",
+    ""
+   ],
    [
     "2026-05-05",
     "",
@@ -9497,8 +9569,16 @@
  {
   "game": "bgmi",
   "id": "Spiriit",
-  "joined": "2026-11-03",
+  "joined": "",
   "moves": [
+   [
+    "2026-12-13",
+    "Epigrotive Gaming",
+    "epigrotive",
+    "",
+    "",
+    ""
+   ],
    [
     "2026-11-03",
     "hypercatz",
@@ -9508,9 +9588,9 @@
     ""
    ]
   ],
-  "org": "epigrotive",
+  "org": "",
   "role": "",
-  "team": "Epigrotive Gaming"
+  "team": ""
  },
  {
   "game": "bgmi",

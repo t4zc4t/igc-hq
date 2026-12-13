@@ -1,5 +1,110 @@
 [
  {
+  "date": "2026-12-13",
+  "from": "Team Apex Gaming",
+  "from_org": "apex",
+  "from_role": "coach",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Satyam"
+   }
+  ],
+  "source": "https://www.instagram.com/reel/Dg46dw-zOPi/",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-12-13",
+  "from": "team apex gaming",
+  "from_org": "apex",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Jelly"
+   },
+   {
+    "flag": "in",
+    "name": "Hydro"
+   },
+   {
+    "flag": "in",
+    "name": "Harsh"
+   },
+   {
+    "flag": "in",
+    "name": "KioLmao"
+   }
+  ],
+  "source": "https://www.instagram.com/reel/Dg46dw-zOPi/",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-12-13",
+  "from": "Epigrotive Gaming",
+  "from_org": "epigrotive",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Spiriit"
+   }
+  ],
+  "source": "https://www.instagram.com/p/Dg4Jd9Vot10/",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-12-13",
+  "from": "team aryan",
+  "from_org": "aryan",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Devotee"
+   },
+   {
+    "flag": "in",
+    "name": "Raiden"
+   },
+   {
+    "flag": "in",
+    "name": "PRO"
+   }
+  ],
+  "source": "https://www.instagram.com/p/Dg4O9t0S7j_/?hvrq=cWhmaTJnbzdvbmwx",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-12-11",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Osmium"
+   }
+  ],
+  "source": "https://www.instagram.com/p/Dgy71x3Ojgt/",
+  "to": "Epigrotive Gaming",
+  "to_org": "epigrotive",
+  "to_role": "coach"
+ },
+ {
   "date": "2026-12-09",
   "from": "",
   "from_org": "",
@@ -2651,35 +2756,6 @@
    }
   ],
   "source": "https://www.instagram.com/p/DeefKQTAXi7/",
-  "to": "",
-  "to_org": "",
-  "to_role": ""
- },
- {
-  "date": "2026-10-11",
-  "from": "Godlike",
-  "from_org": "",
-  "from_role": "",
-  "game": "freefire",
-  "players": [
-   {
-    "flag": "in",
-    "name": "NANCY"
-   },
-   {
-    "flag": "in",
-    "name": "MARCO"
-   },
-   {
-    "flag": "in",
-    "name": "ECO"
-   },
-   {
-    "flag": "in",
-    "name": "YOGI"
-   }
-  ],
-  "source": "https://www.instagram.com/p/DeVuj8PMqIt/",
   "to": "",
   "to_org": "",
   "to_role": ""

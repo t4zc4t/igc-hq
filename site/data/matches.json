@@ -17365,35 +17365,6 @@
  },
  {
   "done": true,
-  "event": "BGMS S5",
-  "event_url": "https://liquipedia.net/pubgmobile/BGMI_Masters_Series/Season_5",
-  "ffa": true,
-  "format": "Playoffs",
-  "game": "bgmi",
-  "games": 2,
-  "places": [
-   {
-    "name": "Epigrotive Gaming",
-    "org": "epigrotive",
-    "short": "EG"
-   },
-   {
-    "name": "GodLike Esports",
-    "org": "godlike",
-    "short": "GodL"
-   },
-   {
-    "name": "Genesis Esports",
-    "org": "genesis",
-    "short": "GEN"
-   }
-  ],
-  "stage": "Playoffs",
-  "teams": [],
-  "time": 1788268200
- },
- {
-  "done": true,
   "event": "ECL Season 52: NA Cup #1",
   "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_52/North_America/Cup_1#Results",
   "format": "Bo3",
@@ -17415,35 +17386,6 @@
    }
   ],
   "time": 1788310800
- },
- {
-  "done": true,
-  "event": "BGMS S5",
-  "event_url": "https://liquipedia.net/pubgmobile/BGMI_Masters_Series/Season_5",
-  "ffa": true,
-  "format": "Playoffs",
-  "game": "bgmi",
-  "games": 6,
-  "places": [
-   {
-    "name": "Team Outrage",
-    "org": "outrage",
-    "short": "OR"
-   },
-   {
-    "name": "K9 Esports",
-    "org": "k9",
-    "short": "K9"
-   },
-   {
-    "name": "Team Apex Gaming",
-    "org": "apex",
-    "short": "TAG"
-   }
-  ],
-  "stage": "Playoffs",
-  "teams": [],
-  "time": 1788345000
  },
  {
   "done": true,
@@ -17473,35 +17415,6 @@
   "stage": "Grand Final",
   "teams": [],
   "time": 1788408480
- },
- {
-  "done": true,
-  "event": "BGMS S5",
-  "event_url": "https://liquipedia.net/pubgmobile/BGMI_Masters_Series/Season_5",
-  "ffa": true,
-  "format": "Grand Finals",
-  "game": "bgmi",
-  "games": 6,
-  "places": [
-   {
-    "name": "Team Tamilas",
-    "org": "tamilas",
-    "short": "TT"
-   },
-   {
-    "name": "Wyld Fangs",
-    "org": "wyld-fangs",
-    "short": "WF"
-   },
-   {
-    "name": "Nebula Esports",
-    "org": "nebula",
-    "short": "NBE"
-   }
-  ],
-  "stage": "Grand Finals",
-  "teams": [],
-  "time": 1788517800
  },
  {
   "done": true,
@@ -17726,35 +17639,6 @@
  },
  {
   "done": true,
-  "event": "BGMS S5",
-  "event_url": "https://liquipedia.net/pubgmobile/BGMI_Masters_Series/Season_5",
-  "ffa": true,
-  "format": "Grand Finals",
-  "game": "bgmi",
-  "games": 6,
-  "places": [
-   {
-    "name": "Gladiators Esports",
-    "org": "gladiators",
-    "short": "GDR"
-   },
-   {
-    "name": "Rapid Chaos Esports",
-    "org": "",
-    "short": "RCE"
-   },
-   {
-    "name": "Team SouL",
-    "org": "s8ul",
-    "short": "SouL"
-   }
-  ],
-  "stage": "Grand Finals",
-  "teams": [],
-  "time": 1788604200
- },
- {
-  "done": true,
   "event": "BS Chal: Finals",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Challengers/Finals#Group_B",
   "format": "Group B - Bo5",
@@ -17872,6 +17756,35 @@
    }
   ],
   "time": 1788615000
+ },
+ {
+  "done": true,
+  "event": "BGMS S5",
+  "event_url": "https://liquipedia.net/pubgmobile/BGMI_Masters_Series/Season_5",
+  "ffa": true,
+  "format": "Grand Finals",
+  "game": "bgmi",
+  "games": 1,
+  "places": [
+   {
+    "name": "Gladiators Esports",
+    "org": "gladiators",
+    "short": "GDR"
+   },
+   {
+    "name": "Rapid Chaos Esports",
+    "org": "",
+    "short": "RCE"
+   },
+   {
+    "name": "Team SouL",
+    "org": "s8ul",
+    "short": "SouL"
+   }
+  ],
+  "stage": "Grand Finals",
+  "teams": [],
+  "time": 1788616200
  },
  {
   "done": true,
@@ -22333,6 +22246,35 @@
  },
  {
   "done": true,
+  "event": "CEGC 2026",
+  "event_url": "https://liquipedia.net/pubgmobile/Chennai_Esports_Global_Championship/2026",
+  "ffa": true,
+  "format": "Grand Finals 2",
+  "game": "bgmi",
+  "games": 6,
+  "places": [
+   {
+    "name": "4TR Official",
+    "org": "4tr",
+    "short": "4TR"
+   },
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "short": "RNTX"
+   },
+   {
+    "name": "Team Tamilas",
+    "org": "tamilas",
+    "short": "TT"
+   }
+  ],
+  "stage": "Grand Finals 2",
+  "teams": [],
+  "time": 1796974200
+ },
+ {
+  "done": true,
   "event": "Triple R Asian League: Group",
   "event_url": "https://liquipedia.net/freefire/Mr_Triple_R/Asian_League:_7M_Edition/2026/Group_Stage",
   "ffa": true,
@@ -22361,17 +22303,91 @@
   "time": 1797003000
  },
  {
-  "done": false,
-  "event": "PMGC 2026",
-  "event_url": "https://liquipedia.net/pubgmobile/PUBG_Mobile_Global_Championship/2026/Grand_Finals",
+  "done": true,
+  "event": "CEGC 2026",
+  "event_url": "https://liquipedia.net/pubgmobile/Chennai_Esports_Global_Championship/2026",
   "ffa": true,
-  "format": "Grand Finals",
+  "format": "Grand Finals 2",
   "game": "bgmi",
   "games": 6,
-  "places": [],
-  "stage": "Grand Finals",
+  "places": [
+   {
+    "name": "Gladiators Esports",
+    "org": "gladiators",
+    "short": "GDR"
+   },
+   {
+    "name": "MYSTERIOUS 4",
+    "org": "mysterious-4",
+    "short": "M4"
+   },
+   {
+    "name": "Nebula Esports",
+    "org": "nebula",
+    "short": "NBE"
+   }
+  ],
+  "stage": "Grand Finals 2",
   "teams": [],
-  "time": 1797155100
+  "time": 1797060600
+ },
+ {
+  "done": true,
+  "event": "PMGC 2026",
+  "event_url": "https://liquipedia.net/pubgmobile/PUBG_Mobile_Global_Championship/2026",
+  "ffa": true,
+  "format": "Showmatch",
+  "game": "bgmi",
+  "games": 1,
+  "places": [
+   {
+    "name": "ULF Esports",
+    "org": "",
+    "short": "ULF"
+   },
+   {
+    "name": "All Gamers",
+    "org": "",
+    "short": "AG"
+   },
+   {
+    "name": "eArena",
+    "org": "",
+    "short": "EA"
+   }
+  ],
+  "stage": "Showmatch",
+  "teams": [],
+  "time": 1797141000
+ },
+ {
+  "done": true,
+  "event": "CEGC 2026",
+  "event_url": "https://liquipedia.net/pubgmobile/Chennai_Esports_Global_Championship/2026",
+  "ffa": true,
+  "format": "Grand Finals 2",
+  "game": "bgmi",
+  "games": 6,
+  "places": [
+   {
+    "name": "GodLike Esports",
+    "org": "godlike",
+    "short": "GodL"
+   },
+   {
+    "name": "Team Outrage",
+    "org": "outrage",
+    "short": "OR"
+   },
+   {
+    "name": "K9 Esports",
+    "org": "k9",
+    "short": "K9"
+   }
+  ],
+  "stage": "Grand Finals 2",
+  "teams": [],
+  "time": 1797147000
  },
  {
   "done": false,
@@ -22385,6 +22401,19 @@
   "stage": "Grand Finals",
   "teams": [],
   "time": 1797161400
+ },
+ {
+  "done": false,
+  "event": "PMGC 2026",
+  "event_url": "https://liquipedia.net/pubgmobile/PUBG_Mobile_Global_Championship/2026/Grand_Finals",
+  "ffa": true,
+  "format": "Grand Finals",
+  "game": "bgmi",
+  "games": 2,
+  "places": [],
+  "stage": "Grand Finals",
+  "teams": [],
+  "time": 1797169200
  },
  {
   "done": false,
@@ -22411,6 +22440,30 @@
   "stage": "Day 2",
   "teams": [],
   "time": 1797262200
+ },
+ {
+  "done": false,
+  "event": "ECL Season 52: North America",
+  "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_52/North_America#Results",
+  "format": "Bo3",
+  "game": "cs2",
+  "teams": [
+   {
+    "name": "Team Voca",
+    "org": "voca",
+    "score": "",
+    "short": "Voca",
+    "won": false
+   },
+   {
+    "name": "Chicken Coop Esports",
+    "org": "",
+    "score": "",
+    "short": "CCoop",
+    "won": false
+   }
+  ],
+  "time": 1797472800
  },
  {
   "done": false,

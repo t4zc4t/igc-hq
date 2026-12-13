@@ -144,30 +144,6 @@
   "url": "https://liquipedia.net/valorant/VCT/2027/Americas/Kickoff/Latin_America"
  },
  {
-  "country": "China",
-  "end": "2026-12-12",
-  "game": "valorant",
-  "india": false,
-  "name": "Radiant Intl. Invitational",
-  "prize": "",
-  "start": "2026-12-06",
-  "state": "ongoing",
-  "tier": "A-Tier",
-  "url": "https://liquipedia.net/valorant/VALORANT_Radiant_International_Invitational/2026"
- },
- {
-  "country": "Japan",
-  "end": "2026-12-12",
-  "game": "valorant",
-  "india": false,
-  "name": "VCT Pacific: Kickoff - Japan",
-  "prize": "",
-  "start": "2026-12-02",
-  "state": "ongoing",
-  "tier": "A-Tier",
-  "url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/Japan"
- },
- {
   "country": "United States",
   "end": "2026-12-13",
   "game": "valorant",
@@ -202,6 +178,30 @@
   "state": "ongoing",
   "tier": "2",
   "url": "https://liquipedia.net/valorant/China_National_Tournament/2026/Omega"
+ },
+ {
+  "country": "China",
+  "end": "2026-12-12",
+  "game": "valorant",
+  "india": false,
+  "name": "Radiant Intl. Invitational",
+  "prize": "",
+  "start": "2026-12-06",
+  "state": "completed",
+  "tier": "A-Tier",
+  "url": "https://liquipedia.net/valorant/VALORANT_Radiant_International_Invitational/2026"
+ },
+ {
+  "country": "Japan",
+  "end": "2026-12-12",
+  "game": "valorant",
+  "india": false,
+  "name": "VCT Pacific: Kickoff - Japan",
+  "prize": "",
+  "start": "2026-12-02",
+  "state": "completed",
+  "tier": "A-Tier",
+  "url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/Japan"
  },
  {
   "country": "China",
@@ -298,30 +298,6 @@
   "state": "completed",
   "tier": "B-Tier",
   "url": "https://liquipedia.net/valorant/VCT/2027/Americas/Kickoff/Latin_America/South"
- },
- {
-  "country": "Europe",
-  "end": "2026-12-05",
-  "game": "valorant",
-  "india": false,
-  "name": "VCT EMEA: Kickoff EU",
-  "prize": "",
-  "start": "2026-11-25",
-  "state": "completed",
-  "tier": "A-Tier",
-  "url": "https://liquipedia.net/valorant/VCT/2027/EMEA/Kickoff/Europe"
- },
- {
-  "country": "Indonesia",
-  "end": "2026-12-05",
-  "game": "valorant",
-  "india": false,
-  "name": "VCT Pacific: Kickoff ID",
-  "prize": "",
-  "start": "2026-12-03",
-  "state": "completed",
-  "tier": "B-Tier",
-  "url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/Indonesia"
  },
  {
   "country": "World",
@@ -751,7 +727,7 @@
   "name": "BOM 2026",
   "prize": "",
   "start": "2026-12-04",
-  "state": "ongoing",
+  "state": "completed",
   "tier": "3",
   "url": "https://liquipedia.net/freefire/Battle_of_Morocco/2026"
  },
@@ -844,7 +820,7 @@
   "end": "2026-12-13",
   "game": "unite",
   "india": false,
-  "name": "Aeos Crown: Korea",
+  "name": "Aeos Crown: Indonesia",
   "prize": "31250",
   "start": "2026-12-12",
   "state": "ongoing",
@@ -852,19 +828,7 @@
   "url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Aeos_Crown/2027/Indonesia"
  },
  {
-  "country": "latin america north",
-  "end": "2026-12-13",
-  "game": "unite",
-  "india": false,
-  "name": "Aeos Crown: LATAM North",
-  "prize": "31250",
-  "start": "2026-12-05",
-  "state": "ongoing",
-  "tier": "1",
-  "url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Aeos_Crown/2027/Latin_America_South"
- },
- {
-  "country": "latin america south",
+  "country": "latin america North",
   "end": "2026-12-13",
   "game": "unite",
   "india": false,
@@ -874,6 +838,18 @@
   "state": "ongoing",
   "tier": "1",
   "url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Aeos_Crown/2027/Latin_America_North"
+ },
+ {
+  "country": "latin america South",
+  "end": "2026-12-13",
+  "game": "unite",
+  "india": false,
+  "name": "Aeos Crown: LATAM South",
+  "prize": "31250",
+  "start": "2026-12-05",
+  "state": "ongoing",
+  "tier": "1",
+  "url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Aeos_Crown/2027/Latin_America_South"
  },
  {
   "country": "north america",
@@ -1518,8 +1494,8 @@
   "india": false,
   "name": "RLCS CC 2027: Club Points",
   "prize": "1500000",
-  "start": "2026-12-13",
-  "state": "upcoming",
+  "start": "2026-12-09",
+  "state": "ongoing",
   "tier": "1",
   "url": "https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/Club_Championship/2027/Club_Points"
  },
@@ -1591,7 +1567,7 @@
   "name": "UEFA eEURO 2026",
   "prize": "100000",
   "start": "2026-10-17",
-  "state": "ongoing",
+  "state": "completed",
   "tier": "1",
   "url": "https://liquipedia.net/easportsfc/UEFA_eEuro/2026"
  },
@@ -1702,18 +1678,6 @@
   "state": "completed",
   "tier": "2",
   "url": "https://liquipedia.net/easportsfc/FC_Pro_27/Open/Cups/1/North_America"
- },
- {
-  "country": "Oceania",
-  "end": "2026-11-22",
-  "game": "fc",
-  "india": false,
-  "name": "FCP 27 Open Cup : OCE",
-  "prize": "2500",
-  "start": "2026-11-21",
-  "state": "completed",
-  "tier": "2",
-  "url": "https://liquipedia.net/easportsfc/FC_Pro_27/Open/Cups/1/Oceania"
  },
  {
   "country": "",
