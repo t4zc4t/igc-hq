@@ -44,12 +44,12 @@ jobs:
             python pipeline/update.py --matches
             rc=$?
             set -e
-            # 3: Liquipedia is turning this runner away, the next slot gets a new one
-            [ "$rc" = 3 ] && exit 0
             if [ -n "$(git status --porcelain site/data/matches.json site/data/panda-teams.json)" ]; then
               git add site/data/matches.json site/data/panda-teams.json 2>/dev/null || git add site/data/matches.json
               git commit -qm "Match update [skip ci]"
               git pull -q --rebase -X theirs && git push -q || git reset -q --hard origin/main
             fi
+            # 3: Liquipedia is turning this runner away, the next slot gets a new one
+            [ "$rc" = 3 ] && exit 0
             sleep 900
           done

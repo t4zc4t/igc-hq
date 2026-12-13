@@ -526,9 +526,12 @@ def live_matches():
             got = matches(t, keys, sorted(names))
         except Exception as e:  # keep what we had for this title
             log("matches failed", t["id"], e)
+            old = [m for m in load("matches.json", []) if m.get("source") != "pandascore"]
             if "429" in str(e) and not out:
-                sys.exit(3)  # Liquipedia is turning this machine away, nothing to gain here
-            got = [m for m in load("matches.json", []) if m["game"] == t["id"]]
+                # Liquipedia is turning this machine away, PandaScore can still freshen what we have
+                save("matches.json", with_panda(old, orgs))
+                sys.exit(3)
+            got = [m for m in old if m["game"] == t["id"]]
         log(t["id"], len(got))
         out += got
     out.sort(key=lambda m: m["time"])
