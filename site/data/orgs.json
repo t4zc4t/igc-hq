@@ -2737,10 +2737,12 @@
  },
  {
   "active": true,
+  "color": "#3D980F",
   "games": [
    "bgmi",
    "cs2"
   ],
+  "logo": "/assets/logos/team-india.png",
   "name": "Team India",
   "short": "",
   "slug": "team-india",
@@ -3277,9 +3279,11 @@
  },
  {
   "active": true,
+  "color": "#C29146",
   "games": [
    "bgmi"
   ],
+  "logo": "/assets/logos/extra/7gods.png",
   "name": "7Gods Esports",
   "short": "",
   "slug": "7gods",
@@ -6154,6 +6158,7 @@
   "games": [
    "bgmi"
   ],
+  "logo": "/assets/logos/extra/raspator.png",
   "name": "Raspator Esports",
   "short": "",
   "slug": "raspator",
@@ -6219,6 +6224,8 @@
   "games": [
    "bgmi"
   ],
+  "logo": "/assets/logos/raven-indian.png",
+  "logo_dark": "/assets/logos/raven-indian-dark.png",
   "name": "Raven Esports",
   "short": "",
   "slug": "raven-indian",

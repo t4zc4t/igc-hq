@@ -130,6 +130,9 @@ def logos(orgs):
             icons[slug] = {"q": [game, name], "light": light, "dark": dark, "at": today}
     with open(os.path.join(LOGOS, "icons.json"), "w", encoding="utf-8", newline="\n") as f:
         json.dump(icons, f, indent=1, sort_keys=True)
+    # logos Liquipedia has under another name, picked by hand
+    with open(os.path.join(os.path.dirname(__file__), "logo_files.json"), encoding="utf-8") as f:
+        picked = json.load(f)
     for o in orgs.values():
         # main squad: carries the org's own name, still active, earliest title
         teams = [s for s in o["teams"] if s.get("logo_src")]
@@ -139,6 +142,8 @@ def logos(orgs):
             light, dark = team["logo_src"], team.get("dark_src", "")
         elif icon.get("light"):
             light, dark = icon["light"], icon.get("dark", "")
+        elif o["slug"] in picked:
+            light, dark = picked[o["slug"]]
         else:
             continue
         want[o["slug"]] = light.replace("_", " ")
@@ -185,16 +190,19 @@ def logo_fields(orgs):
         for kind, field in (("", "logo"), ("-dark", "logo_dark")):
             if os.path.exists(os.path.join(LOGOS, o["slug"] + kind + ".png")):
                 o[field] = "/assets/logos/{}{}.png".format(o["slug"], kind)
+        # teams with no logo anywhere on Liquipedia: their own logo, saved by hand in logos/extra
+        if not o.get("logo") and os.path.exists(os.path.join(LOGOS, "extra", o["slug"] + ".png")):
+            o["logo"] = "/assets/logos/extra/{}.png".format(o["slug"])
         o.pop("logo_plate", None)
         o.pop("logo_dim", None)
         if o.get("logo") and not o.get("logo_dark"):
-            light = logo_light(os.path.join(LOGOS, o["slug"] + ".png"))
+            light = logo_light(os.path.join(LOGOS, o["logo"].split("/assets/logos/", 1)[1]))
             if light < 0.18:
                 o["logo_plate"] = True  # a dark logo vanishes on the dark theme, give it a light plate
             elif light < 0.3:
                 o["logo_dim"] = True  # dim but coloured, lift it a little on the dark theme
         if o.get("logo"):
-            c = main_colour(os.path.join(LOGOS, o["slug"] + ".png"))
+            c = main_colour(os.path.join(LOGOS, o["logo"].split("/assets/logos/", 1)[1]))
             if c:
                 o["color"] = c
     # black and white logos have no colour to take, so these orgs get their brand colour by hand
