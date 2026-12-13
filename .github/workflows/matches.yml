@@ -1,11 +1,13 @@
 name: Matches
 
-# Only the match feed, so it can run often between the full updates.
-# GitHub skips some scheduled runs when it's busy, hence two slots an hour.
-# These commits skip the site build; the site reads matches.json from the repo.
+# Only the match feed, between the full updates. GitHub skips a lot of
+# scheduled slots, so one run keeps refreshing for most of six hours and
+# any slot that does fire starts the next stretch. These commits skip the
+# site build; the site reads matches.json from the repo.
 on:
   schedule:
-    - cron: "7,37 * * * *"
+    - cron: "7 */2 * * *"
+    - cron: "37 1-23/2 * * *"
   workflow_dispatch:
 
 permissions:
@@ -18,7 +20,7 @@ concurrency:
 jobs:
   matches:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 350
     permissions:
       contents: write
     steps:
@@ -28,20 +30,25 @@ jobs:
           python-version: "3.14"
       - name: Install packages
         run: pip install pillow==13.0.0 beautifulsoup4==4.15.0
-      - name: Read the match feed
+      - name: Refresh the match feed every 15 minutes
         env:
           LP_TRIES: "2"
-        # exit code 3: Liquipedia turned this runner away, the next slot will try again
-        run: python pipeline/update.py --matches || [ $? = 3 ]
-      - name: Commit if anything changed
         run: |
-          if [ -z "$(git status --porcelain site/data/matches.json)" ]; then
-            echo "nothing new"
-            exit 0
-          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add site/data/matches.json
-          git commit -m "Match update [skip ci]"
-          git pull --rebase -X theirs
-          git push
+          stop=$(( $(date +%s) + 320 * 60 ))
+          while [ "$(date +%s)" -lt "$stop" ]; do
+            git pull -q --rebase || { git rebase --abort; git reset -q --hard origin/main; }
+            set +e
+            python pipeline/update.py --matches
+            rc=$?
+            set -e
+            # 3: Liquipedia is turning this runner away, the next slot gets a new one
+            [ "$rc" = 3 ] && exit 0
+            if [ -n "$(git status --porcelain site/data/matches.json)" ]; then
+              git add site/data/matches.json
+              git commit -qm "Match update [skip ci]"
+              git pull -q --rebase -X theirs && git push -q || git reset -q --hard origin/main
+            fi
+            sleep 900
+          done

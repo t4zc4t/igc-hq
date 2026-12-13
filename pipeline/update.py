@@ -69,7 +69,7 @@ def teams(t, aliases):
                 if k.startswith("name"):
                     family += re.findall(r"\{\{\s*[Tt]eam\s*\|\s*([^}|]+)", v) + re.findall(r"\[\[([^\]|]+)", v)
         logo = re.sub(r"<!--.*?(-->|$)", "", b.get("image") or "", flags=re.S).strip()
-        dark = re.sub(r"<!--.*?(-->|$)", "", b.get("imagedark") or "", flags=re.S).strip()
+        dark = re.sub(r"<!--.*?(-->|$)", "", b.get("imagedark") or b.get("imagedarkmode") or "", flags=re.S).strip()
         if slug(name, {}) == "india":
             continue  # national teams aren't orgs
         out.append({
@@ -176,6 +176,11 @@ def logos(orgs):
             log("no logo", k, e)
     with open(seen_path, "w", encoding="utf-8", newline="\n") as f:
         json.dump(seen, f, indent=1, sort_keys=True)
+    logo_fields(orgs)
+
+
+def logo_fields(orgs):
+    """Point each org at the logo files on disk and work out plate, dim and colour."""
     for o in orgs.values():
         for kind, field in (("", "logo"), ("-dark", "logo_dark")):
             if os.path.exists(os.path.join(LOGOS, o["slug"] + kind + ".png")):
@@ -448,6 +453,37 @@ def load(name, default):
         return default
 
 
+def read_title(t, aliases, today, quick, old_matches):
+    """Everything one title needs from Liquipedia, so a failure leaves nothing half added."""
+    found = teams(t, aliases)
+    rows = transfer_rows(t, today)
+    now = rosters(rows)
+    known = {}
+    for s in found:
+        known[wiki.key(s["page"])] = s
+        known[wiki.key(s["name"])] = s
+    for k, name in pageless(rows, now, known).items():
+        s = {"org": slug(name, aliases), "name": name, "page": "", "url": "", "created": "",
+             "disbanded": "", "links": {}}
+        found.append(s)
+        known[k] = s
+    team_keys = {k: s["org"] for k, s in known.items()}
+    kept = []
+    for r in rows:
+        if team_keys.get(wiki.key(r["from"])) or team_keys.get(wiki.key(r["to"])) or \
+                any(p["flag"] in ("in", "india") for p in r["players"]):
+            kept.append(dict(r, from_org=team_keys.get(wiki.key(r["from"]), ""),
+                             to_org=team_keys.get(wiki.key(r["to"]), "")))
+    for s in found:
+        people = now.get(wiki.key(s["page"]), []) + (now.get(wiki.key(s["name"]), []) if wiki.key(s["name"]) != wiki.key(s["page"]) else [])
+        s["roster"] = sorted(people, key=lambda p: (bool(p["role"]), p["name"].lower()))
+    if not quick:  # battle royale titles too, their lobbies come back as one row per stage and day
+        ms = matches(t, team_keys, sorted({s["page"] or s["name"] for s in found if not s["disbanded"]}))
+    else:
+        ms = [m for m in old_matches if m["game"] == t["id"]]
+    return found, team_keys, kept, recent_moves(rows, today, team_keys), events(t, today), ms
+
+
 def live_matches():
     """Only the match feed, from the squads already on file; the live loop runs this between full updates."""
     orgs = load("orgs.json", [])
@@ -496,41 +532,38 @@ def main():
     all_transfers, all_events, all_matches = keep(load("transfers.json", [])), keep(load("events.json", [])), keep(old_matches)
     squads = [dict(t, org=o["slug"]) for o in load("orgs.json", []) for t in o["teams"] if t["game"] not in done]
 
-    keys_by_game, all_rows = {}, []
+    keys_by_game, all_rows, failed = {}, [], set()
+    old_squads = [dict(t, org=o["slug"]) for o in load("orgs.json", []) for t in o["teams"]]
     for t in run:
         log("--", t["name"])
-        found = teams(t, aliases)
-        rows = transfer_rows(t, today)
-        now = rosters(rows)
-        known = {}
-        for s in found:
-            known[wiki.key(s["page"])] = s
-            known[wiki.key(s["name"])] = s
-        for k, name in pageless(rows, now, known).items():
-            s = {"org": slug(name, aliases), "name": name, "page": "", "url": "", "created": "",
-                 "disbanded": "", "links": {}}
-            found.append(s)
-            known[k] = s
-        team_keys = {}
-        for k, s in known.items():
-            team_keys[k] = s["org"]
+        try:
+            got = read_title(t, aliases, today, quick, old_matches)
+        except Exception as e:
+            # Liquipedia turned us away mid-run: this title keeps what it had and the rest carry on
+            log("  kept old data for", t["id"], "-", e)
+            failed.add(t["id"])
+            mine = [s for s in old_squads if s["game"] == t["id"]]
+            squads += mine
+            keys = {}
+            for sq in mine:
+                for k in (sq["name"], sq.get("page") or ""):
+                    if k:
+                        keys[wiki.key(k)] = sq["org"]
+            keys_by_game[t["id"]] = keys
+            for name, rows in (("transfers.json", all_transfers), ("events.json", all_events), ("matches.json", all_matches)):
+                rows += [r for r in load(name, []) if r["game"] == t["id"]]
+            continue
+        found, team_keys, rows, transfers, evs, ms = got
         keys_by_game[t["id"]] = team_keys
-        for r in rows:
-            if team_keys.get(wiki.key(r["from"])) or team_keys.get(wiki.key(r["to"])) or \
-                    any(p["flag"] in ("in", "india") for p in r["players"]):
-                all_rows.append(dict(r, from_org=team_keys.get(wiki.key(r["from"]), ""),
-                                     to_org=team_keys.get(wiki.key(r["to"]), "")))
-        for s in found:
-            people = now.get(wiki.key(s["page"]), []) + (now.get(wiki.key(s["name"]), []) if wiki.key(s["name"]) != wiki.key(s["page"]) else [])
-            s["roster"] = sorted(people, key=lambda p: (bool(p["role"]), p["name"].lower()))
-            squads.append(dict(s, game=t["id"]))
-        all_transfers += recent_moves(rows, today, team_keys)
-        all_events += events(t, today)
-        if not quick:  # battle royale titles too, their lobbies come back as one row per stage and day
-            all_matches += matches(t, team_keys, sorted({s["page"] or s["name"] for s in found if not s["disbanded"]}))
-        else:
-            all_matches += [m for m in old_matches if m["game"] == t["id"]]
+        all_rows += rows
+        squads += [dict(sq, game=t["id"]) for sq in found]
+        all_transfers += transfers
+        all_events += evs
+        all_matches += ms
         log("  teams", len(found))
+    if run and failed == done:
+        log("Liquipedia refused every title, nothing written")
+        sys.exit(0)
 
     remap, joint_of = merges(squads, keys_by_game)
     moved = load("moved.json", {})
@@ -611,7 +644,11 @@ def main():
         if o["slug"] in retired:
             o["successor"] = retired[o["slug"]]
         o["short"] = short.get(o["slug"], "")
-    logos(orgs)
+    try:
+        logos(orgs)
+    except Exception as e:
+        log("logos stopped, keeping the ones on file:", e)
+        logo_fields(orgs)
     for o in orgs.values():
         for s in o["teams"]:
             s.pop("logo_src", None)
@@ -629,9 +666,14 @@ def main():
     save("matches.json", all_matches)
 
     if not quick and not only:
-        deep.tournaments(TITLES, all_events, all_matches, keys_by_game, today,
-                         int(os.environ.get("TOURNEY_BUDGET", "16")))
-        deep.teams(TITLES, squads, int(os.environ.get("TEAM_BUDGET", "18")))
+        # page copies are extras: if Liquipedia stops answering, the rest of the run still lands
+        for step in (lambda: deep.tournaments(TITLES, all_events, all_matches, keys_by_game, today,
+                                              int(os.environ.get("TOURNEY_BUDGET", "16"))),
+                     lambda: deep.teams(TITLES, squads, int(os.environ.get("TEAM_BUDGET", "18")))):
+            try:
+                step()
+            except Exception as e:
+                log("page copies stopped:", e)
     # Mark squads whose full team copy exists so the site only asks for files it has
     for o in orgs.values():
         for t in o["teams"]:
@@ -640,7 +682,7 @@ def main():
     save("orgs.json", sorted(orgs.values(), key=lambda o: (not o["active"], -len(o["games"]), o["name"].lower())))
     if not only:
         players(orgs, all_rows)
-        stats(orgs, all_rows, today)
+        stats(orgs, all_rows, today, failed)
 
 
 def merges(squads, keys_by_game):
@@ -739,7 +781,7 @@ def players(orgs, rows):
     save("players.json", sorted(out.values(), key=lambda p: (p["game"], p["id"].lower())))
 
 
-def stats(orgs, rows, today):
+def stats(orgs, rows, today, failed=()):
     """Numbers behind the charts, kept per month so the page can filter by period."""
     months = []
     d = today.replace(day=1)
@@ -779,6 +821,15 @@ def stats(orgs, rows, today):
                 if place and int(place.group(1)) <= 3:
                     g = podiums.setdefault(o["slug"], {}).setdefault(s["game"], {})
                     g[mo] = g.get(mo, 0) + 1
+    # titles Liquipedia refused this run keep last run's transfer counts
+    old = load("stats.json", {})
+    for game in failed:
+        for mo, games in old.get("moves_by_month", {}).items():
+            if mo in by_month and game in games:
+                by_month[mo][game] = games[game]
+        for org, games in old.get("flow", {}).items():
+            if game in games:
+                flow.setdefault(org, {})[game] = games[game]
     save("stats.json", {"months": months, "moves_by_month": by_month, "flow": flow,
                         "prize": prize, "podiums": podiums})
 
