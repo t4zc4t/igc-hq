@@ -1,0 +1,177 @@
+{
+ "cs2:Flashback Gaming": {
+  "at": "2026-12-13",
+  "id": 0,
+  "org": "flashback"
+ },
+ "cs2:Team India": {
+  "at": "2026-12-13",
+  "id": 0,
+  "org": "team-india"
+ },
+ "cs2:Team Voca": {
+  "at": "2026-12-13",
+  "id": 0,
+  "org": "voca"
+ },
+ "fc:GodLike Esports": {
+  "at": "2026-12-13",
+  "id": 0,
+  "org": "godlike"
+ },
+ "fc:S8UL Esports": {
+  "at": "2026-12-13",
+  "id": 0,
+  "org": "s8ul"
+ },
+ "mlbb:Autobotz Esports": {
+  "at": "2026-12-13",
+  "id": 0,
+  "org": "autobotz"
+ },
+ "mlbb:Eternal Esports": {
+  "at": "2026-12-13",
+  "id": 0,
+  "org": "eternal"
+ },
+ "mlbb:GodLike Esports": {
+  "at": "2026-12-13",
+  "id": 0,
+  "org": "godlike"
+ },
+ "mlbb:K9 Esports": {
+  "at": "2026-12-13",
+  "id": 0,
+  "org": "k9"
+ },
+ "mlbb:Mahi Clutchers": {
+  "at": "2026-12-13",
+  "id": 0,
+  "org": "mahi-clutchers"
+ },
+ "mlbb:Megatron Esports": {
+  "at": "2026-12-13",
+  "id": 0,
+  "org": "megatron"
+ },
+ "mlbb:Meta Ninza": {
+  "at": "2026-12-13",
+  "id": 0,
+  "org": "meta-ninza"
+ },
+ "mlbb:Noctura Esports": {
+  "at": "2026-12-13",
+  "id": 0,
+  "org": "noctura"
+ },
+ "mlbb:Orangutan": {
+  "at": "2026-12-13",
+  "id": 0,
+  "org": "orangutan"
+ },
+ "mlbb:Revenant XSpark": {
+  "at": "2026-12-13",
+  "id": 0,
+  "org": "revenant-xspark"
+ },
+ "mlbb:S8UL Esports": {
+  "at": "2026-12-13",
+  "id": 139627,
+  "org": "s8ul"
+ },
+ "mlbb:Sacred Shrine": {
+  "at": "2026-12-13",
+  "id": 0,
+  "org": "sacred-shrine"
+ },
+ "mlbb:Shadow Esports": {
+  "at": "2026-12-13",
+  "id": 0,
+  "org": "shadow-indian"
+ },
+ "mlbb:Team Apex Gaming": {
+  "at": "2026-12-13",
+  "id": 0,
+  "org": "apex"
+ },
+ "mlbb:True Rippers": {
+  "at": "2026-12-13",
+  "id": 138901,
+  "org": "true-rippers"
+ },
+ "mlbb:Victores Sumus": {
+  "at": "2026-12-13",
+  "id": 0,
+  "org": "victores-sumus"
+ },
+ "rl:Overlooked Academy": {
+  "at": "2026-12-13",
+  "id": 0,
+  "org": "overlooked-academy"
+ },
+ "rl:Rising Esports": {
+  "at": "2026-12-13",
+  "id": 0,
+  "org": "rising"
+ },
+ "valorant:Asterisk": {
+  "at": "2026-12-13",
+  "id": 135605,
+  "org": "asterisk"
+ },
+ "valorant:DOT EXE": {
+  "at": "2026-12-13",
+  "id": 136894,
+  "org": "dot-exe"
+ },
+ "valorant:DXE Game Changers": {
+  "at": "2026-12-13",
+  "id": 0,
+  "org": "dxe-game-changers"
+ },
+ "valorant:GodLike Esports": {
+  "at": "2026-12-13",
+  "id": 129535,
+  "org": "godlike"
+ },
+ "valorant:Gods Reign": {
+  "at": "2026-12-13",
+  "id": 131914,
+  "org": "gods-reign"
+ },
+ "valorant:Reckoning Esports": {
+  "at": "2026-12-13",
+  "id": 130129,
+  "org": "reckoning"
+ },
+ "valorant:Revenant XSpark": {
+  "at": "2026-12-13",
+  "id": 136893,
+  "org": "revenant-xspark"
+ },
+ "valorant:Rising Esports GC": {
+  "at": "2026-12-13",
+  "id": 137288,
+  "org": "rising"
+ },
+ "valorant:Team 69": {
+  "at": "2026-12-13",
+  "id": 0,
+  "org": "69"
+ },
+ "valorant:The Rad Syndicate": {
+  "at": "2026-12-13",
+  "id": 138300,
+  "org": "the-rad-syndicate"
+ },
+ "valorant:Z3ST Esports": {
+  "at": "2026-12-13",
+  "id": 0,
+  "org": "z3st"
+ },
+ "valorant:xCrew Esports": {
+  "at": "2026-12-13",
+  "id": 138299,
+  "org": "xcrew"
+ }
+}
