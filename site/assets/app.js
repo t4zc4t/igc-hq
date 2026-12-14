@@ -339,9 +339,9 @@ async function home() {
     mountBoard($('[data-board]'), board(rows, { title: 'Live and next', byDay: true }));
   };
   drawBoard(saved);
-  const fresh = async () => drawBoard(await withValo(saved));
-  fresh();
-  every(30000, fresh);
+  const refresh = async () => drawBoard(await withValo(saved));
+  refresh();
+  every(30000, refresh);
   const live = topLevel(ts).filter(t => t.state === 'ongoing').sort((a, b) => (b.orgs?.length || 0) - (a.orgs?.length || 0));
   const top = live[0];
   if (top) {
@@ -373,9 +373,9 @@ async function matchesPage() {
   const game = gameChips(used(all), draw);
   const when = seg('v', draw);
   draw();
-  const fresh = async () => { all = await withValo(saved); draw(); };
-  fresh();
-  every(30000, fresh);
+  const refresh = async () => { all = await withValo(saved); draw(); };
+  refresh();
+  every(30000, refresh);
 }
 
 async function tournamentsPage() {
