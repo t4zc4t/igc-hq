@@ -16,6 +16,7 @@ import wiki  # noqa: E402
 import deep  # noqa: E402
 import panda  # noqa: E402
 import vlr  # noqa: E402
+import ratings  # noqa: E402
 from titles import TITLES  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -776,6 +777,10 @@ def main():
     if not only:
         players(orgs, all_rows)
         stats(orgs, all_rows, today, failed)
+    try:
+        ratings.build(list(orgs.values()), lambda g, pg: deep.load(os.path.join(deep.TEAMDIR, deep.fid(g, pg) + ".json"), {}), today)
+    except Exception as e:  # ratings are extra, the rest of the data still goes out
+        log("ratings skipped:", e)
 
 
 def merges(squads, keys_by_game):

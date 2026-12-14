@@ -12,7 +12,7 @@ NAME = "IGC HQ"
 DESC = "Indian esports in one place: live matches, tournament standings, teams, players and transfers across BGMI, Valorant, CODM and more."
 
 NAV = [("/matches", "Matches"), ("/tournaments", "Tournaments"), ("/orgs", "Teams"), ("/players", "Players"),
-       ("/transfers", "Transfers"), ("/stats", "Stats"), ("/compare", "Compare")]
+       ("/transfers", "Transfers"), ("/stats", "Stats"), ("/international", "International"), ("/compare", "Compare")]
 
 SHELL = """<!doctype html>
 <html lang="en">
@@ -111,13 +111,20 @@ PAGES = {
     "stats": ("Stats", head("Stats")
               + wrap('    <div class="bar filters">\n' + GAMES
                      + '      <div class="seg" data-seg="p"><button data-p="3">3 months</button><button data-p="6">6 months</button><button data-p="12" class="on">12 months</button><button data-p="24">2 years</button></div>\n'
+                     + '      <label class="pick-min">Tier <select data-tier><option value="5">All tiers</option><option value="1">S-tier</option><option value="2">S and A</option><option value="3">S to B</option><option value="4">S to C</option></select></label>\n'
                      + '      <label class="pick-min">Min. matches <select data-min><option>3</option><option selected>5</option><option>10</option><option>20</option></select></label>\n' + '      <label class="check"><input type="checkbox" data-gone> Include disbanded orgs</label>\n' + '    </div>\n'
                      + '    <div class="charts" data-charts></div>\n')),
     "compare": ("Compare", head("Compare", "Up to three teams")
                 + wrap('    <div class="bar filters">\n      <div class="pick" data-pick></div>\n' + '      <label class="check"><input type="checkbox" data-gone> Include disbanded orgs</label>\n' + '    </div>\n'
                        + '    <div class="bar filters">\n' + GAMES
-                       + '      <div class="seg" data-seg="p"><button data-p="3">3 months</button><button data-p="6">6 months</button><button data-p="12" class="on">12 months</button><button data-p="24">2 years</button></div>\n    </div>\n'
+                       + '      <div class="seg" data-seg="p"><button data-p="3">3 months</button><button data-p="6">6 months</button><button data-p="12" class="on">12 months</button><button data-p="24">2 years</button></div>\n'
+                       + '      <label class="pick-min">Tier <select data-tier><option value="5">All tiers</option><option value="1">S-tier</option><option value="2">S and A</option><option value="3">S to B</option><option value="4">S to C</option></select></label>\n    </div>\n'
                        + '    <div data-compare></div>\n')),
+    "international": ("India at international events", head("International", "India away from home")
+                      + wrap('    <div class="bar filters">\n' + GAMES
+                             + '      <div class="seg" data-seg="s"><button data-s="all" class="on">All</button><button data-s="world">Global</button><button data-s="asia">Regional</button></div>\n'
+                             + '      <div class="seg" data-seg="y"><button data-y="1">1 year</button><button data-y="2" class="on">2 years</button><button data-y="10">All time</button></div>\n    </div>\n'
+                             + '    <div data-intl></div>\n')),
     "404": ("Not found", head("Page not found")
             + wrap('    <a class="btn" href="/">Home</a>\n')),
 }
@@ -130,7 +137,7 @@ def nav_for(path):
 
 def write(path, page, title, body, url, desc=DESC, ld=None, attrs="", image=""):
     ld = ld or {"@context": "https://schema.org", "@type": "WebSite", "name": NAME, "url": BASE + "/", "description": DESC}
-    need = {"stats": ["stats.json"], "compare": ["stats.json", "matches.json"], "tournaments": ["tournaments.json", "events.json"],
+    need = {"stats": ["stats.json", "ratings.json"], "international": ["intl.json", "ratings.json"], "compare": ["stats.json", "matches.json", "ratings.json"], "tournaments": ["tournaments.json", "events.json"],
             "transfers": ["transfers.json"], "players": ["players.json"]}.get(page, [])
     preload = "".join('\n<link rel="preload" href="/data/{}" as="fetch" crossorigin>'.format(f) for f in need)
     out = SHELL.format(title=e(title), desc=e(desc), url=url, name=NAME, page=page, attrs=attrs, preload=preload,

@@ -235,3 +235,39 @@ def merge(liquipedia, vlr):
     out += vlr
     out.sort(key=lambda m: m["time"])
     return out
+
+
+def _side(cell):
+    m = re.search(r'<span class="side mod-both[^"]*">(.*?)</span>', cell or "", re.S)
+    return text(m.group(1)) if m else ""
+
+
+def _num(v):
+    try:
+        return float(re.sub(r"[^0-9.\-]", "", v) or 0)
+    except ValueError:
+        return 0.0
+
+
+def match_players(vid):
+    """Each player's numbers over the whole match (VLR's 'all maps' table), plus how many maps were played."""
+    s = page("/%d" % vid)
+    maps = len([g for g in re.findall(r'class="vm-stats-game(?: [^"]*)?"\s*data-game-id="([^"]+)"', s) if g != "all"]) or 1
+    at = re.search(r'class="vm-stats-game(?: [^"]*)?"\s*data-game-id="all"', s)
+    block = re.split(r'class="vm-stats-game(?: [^"]*)?"\s*data-game-id=', s[at.end():], maxsplit=1)[0] if at else ""
+    out = []
+    for row in block.split('<div class="ovw-row">')[1:]:
+        name = text((re.findall(r'ovw-player-name[^>]*>(.*?)</div>', row, re.S) or [""])[0])
+        if not name:
+            continue
+
+        def col(c):
+            m = re.search(r'data-col="%s">(.*?)</span></span>' % c, row, re.S)
+            return _num(_side(m.group(1) + "</span>")) if m else 0.0
+        kda = [text(x) for x in re.findall(r'<span class="side mod-both[^"]*">(.*?)</span>',
+                                           (re.findall(r'stats-sq mod-kda">(.*?)</span>\s*</div>', row, re.S) or [""])[0], re.S)]
+        kda = [_num(x) for x in kda] + [0, 0, 0]
+        out.append({"name": name, "team": text((re.findall(r'ovw-player-tag[^>]*>(.*?)</div>', row, re.S) or [""])[0]),
+                    "maps": maps, "r": col("rating2"), "acs": col("acs"), "kast": col("kast"), "adr": col("adr"),
+                    "k": int(kda[0]), "d": int(kda[1]), "fk": int(col("fb")), "fd": int(col("fd"))})
+    return out

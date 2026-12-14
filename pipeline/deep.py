@@ -194,8 +194,6 @@ def tournaments(titles, events, matches, keys_by_game, today, budget):
         if e and e.get("start"):
             x["start"], x["end"] = e["start"], e.get("end", "")
             continue
-        def of(m):
-            return fid(m["game"], m["event_url"].split("#")[0].split("liquipedia.net/", 1)[-1].split("/", 1)[-1]) if m.get("event_url") else ""
         when = sorted(m["time"] for m in matches if of(m) and (k.startswith(of(m)) or of(m).startswith(k)))
         if when:
             day = lambda t: dt.datetime.fromtimestamp(t + 19800, dt.timezone.utc).date().isoformat()
@@ -211,7 +209,16 @@ def tournaments(titles, events, matches, keys_by_game, today, budget):
                 os.remove(os.path.join(TDIR, k + ".json"))
             except OSError:
                 pass
-    # states move on with the calendar
+    # states move on with the calendar; an event with no dates at all counts as over once
+    # nothing of it has been played for a week
+    week = 7 * 86400
+    now = time.time()
+    for k, x in index.items():
+        if not x.get("start") and x.get("state") != "completed":
+            near = [m for m in matches if m.get("event_url") and abs(m["time"] - now) < week
+                    and (k.startswith(of(m)) or of(m).startswith(k))]
+            if not near:
+                x["state"] = "completed"
     for x in index.values():
         if x.get("start") and x.get("end"):
             if x["end"] < today.isoformat():
@@ -220,6 +227,11 @@ def tournaments(titles, events, matches, keys_by_game, today, budget):
                 x["state"] = "ongoing"
     save(os.path.join(DATA, "tournaments.json"), sorted(index.values(), key=lambda x: (x.get("start") or "", x["id"])))
     placings(index, today)
+
+
+def of(m):
+    """Copy id of the event a match row was played in."""
+    return fid(m["game"], m["event_url"].split("#")[0].split("liquipedia.net/", 1)[-1].split("/", 1)[-1]) if m.get("event_url") else ""
 
 
 def nth(p):
