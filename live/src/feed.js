@@ -1,7 +1,8 @@
 // Feed: the one object that keeps the match board current.
 // It holds the next three weeks of matches (and the last three days) in its own SQLite,
-// asks Liquipedia what changed before reading anything, reads VLR while Valorant is on,
-// and pushes every change to the open pages. It wakes itself with alarms, faster when
+// takes the GitHub job's Liquipedia file every two minutes, reads VLR while Valorant is on,
+// and pushes every change to the open pages. It can read Liquipedia itself (LP_READS=on),
+// asking what changed first, but Liquipedia turns away Cloudflare's shared addresses. It wakes itself with alarms, faster when
 // something is live, and does nothing when nothing moves.
 import { DurableObject } from 'cloudflare:workers';
 import * as lp from './lp.js';
@@ -74,7 +75,8 @@ export class Feed extends DurableObject {
       next = await this.pass();
     } catch (e) {
       console.log('pass failed', e.message);
-      if (e.busy) next = Math.min(e.busy, 900) * 1000;
+      // turned away: leave Liquipedia alone for six hours
+      if (e.busy) this.put('lp_off', now() + 6 * 3600);
     }
     this.put('lp_render', lp.lastRenderAt());
     await this.ctx.storage.setAlarm(Date.now() + next);
@@ -86,7 +88,7 @@ export class Feed extends DurableObject {
     const c = this.mem[name] ?? this.get('site_' + name, null);
     if (c && Date.now() - c.at < ttl) return (this.mem[name] = c).data;
     try {
-      const r = await fetch(FILE + name, { cf: { cacheTtl: 120 } });
+      const r = await fetch(FILE + name, { cf: { cacheTtl: 60 } });
       if (!r.ok) throw new Error(r.status);
       const data = shrink(await r.json());
       this.mem[name] = { at: Date.now(), data };
@@ -113,13 +115,17 @@ export class Feed extends DurableObject {
     const t = now();
     const squads = await this.site('orgs.json', 6 * 3600e3, o => this.squads(o)) || {};
     // the daily file: PandaScore rows and anything this object hasn't read itself, only the live window
-    const file = await this.site('matches.json', 30 * 60e3, l => l.filter(m => m.time >= now() - BACK - 86400 && m.time <= now() + AHEAD + 86400)) || [];
+    const file = await this.site('matches.json', 2 * 60e3, l => l.filter(m => m.time >= now() - BACK - 86400 && m.time <= now() + AHEAD + 86400)) || [];
     const events = await this.site('events.json', 6 * 3600e3, l => l.filter(e => e.orgs?.length && e.state !== 'completed').map(e => ({ game: e.game, url: e.url, orgs: 1 }))) || [];
     const queue = this.get('queue', []);
     const state = this.get('titles', {});
 
+    // Liquipedia turns away Cloudflare's shared addresses, so by default the GitHub job reads it
+    // (asking the change list first) and this object picks up its file every two minutes
+    const reads = this.env.LP_READS === 'on' && t >= this.get('lp_off', 0);
+
     // 1. one render per wake-up: the next title waiting to be read
-    if (queue.length && lp.readyForRender()) {
+    if (reads && queue.length && lp.readyForRender()) {
       const [game, kind] = queue.shift();
       await this.read(game, kind, squads[game], t);
       if (kind === 'recent') (state[game] ??= {}).read = t;
@@ -127,7 +133,7 @@ export class Feed extends DurableObject {
     }
 
     // 2. what needs reading: ask Liquipedia what changed (cheap) every few minutes
-    if (!queue.length && t - this.get('asked', 0) >= 240) {
+    if (reads && !queue.length && t - this.get('asked', 0) >= 240) {
       const mine = this.rows('lp');
       for (const game of Object.keys(WIKI)) {
         if (!squads[game]?.names.length) continue;
@@ -154,7 +160,7 @@ export class Feed extends DurableObject {
     this.publish(file, squads, t);
 
     const busy = this.live(t, file);
-    if (queue.length) return Math.max(lp.RENDER_GAP - (Date.now() - lp.lastRenderAt()), 2000) + 500;
+    if (reads && queue.length) return Math.max(lp.RENDER_GAP - (Date.now() - lp.lastRenderAt()), 2000) + 500;
     return busy ? BUSY : QUIET;
   }
 

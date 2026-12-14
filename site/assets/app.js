@@ -103,30 +103,61 @@ async function withValo(list) {
 // keep a board fresh while the tab is open
 const every = (ms, fn) => setInterval(() => { if (!document.hidden) fn(); }, ms);
 
-// one match list for the whole site: GitHub's fresh copy (the site's own as fallback) with VLR's live
-// Valorant on top. Every page reads it from here and redraws when it changes, nothing fetches its own.
+// one match list for the whole site: the saved file for history, the live feed for the next three
+// weeks and last three days (pushed over a socket the moment a score moves). If the feed is down,
+// GitHub's fresh copy with VLR on top, as before. Every page reads it from here and redraws on change.
+const FEED = 'https://igc-hq-live.nyxaroth-vt.workers.dev';
 const Matches = (() => {
-  let list = null, sig = '', ticking = false;
+  let base = null, win = null, list = null, sig = '', ws = null, tries = 0, poll = null, started = false;
   const subs = new Set();
-  const stamp = l => l.length + ':' + l.reduce((a, m) => a + (m.done ? 1 : 0) + (+(m.teams?.[0]?.score) || 0) + (+(m.teams?.[1]?.score) || 0) + (m.live ? 7 : 0), 0) + ':' + (l.at(-1)?.time || 0);
-  async function pull(fresh) {
-    const base = fresh
-      ? await fetch(LIVE + 'matches.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).catch(() => null) || await load('matches')
-      : await load('matches', true);
-    const next = await withValo(base);
+  const stamp = l => l.length + ':' + l.reduce((a, m) => a + (m.done ? 1 : 0) + (+(m.teams?.[0]?.score) || 0) + (+(m.teams?.[1]?.score) || 0) + (m.live ? 7 : 0) + (m.games || 0), 0) + ':' + (l.at(-1)?.time || 0);
+  const join = () => win ? [...base.filter(m => m.time < win.from || m.time > win.to), ...win.rows].sort((a, b) => a.time - b.time) : base;
+  function set(next, tell) {
     const s2 = stamp(next);
     const changed = s2 !== sig;
     list = next; sig = s2;
-    if (changed && fresh) subs.forEach(fn => fn(list));
+    if (changed && tell) subs.forEach(fn => fn(list));
     return list;
   }
+  const take = (d, tell) => { if (d?.rows) { win = d; set(join(), tell); return true; } return false; };
+  // the old way, only when the live feed can't be reached
+  async function fallback(tell) {
+    const fresh = await fetch(LIVE + 'matches.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).catch(() => null) || base;
+    return set(await withValo(fresh), tell);
+  }
+  async function pull(tell) {
+    const d = await fetch(FEED + '/matches').then(r => r.ok ? r.json() : null).catch(() => null);
+    return take(d, tell) ? list : fallback(tell);
+  }
+  function connect() {
+    if (ws || document.hidden) return;
+    try { ws = new WebSocket(FEED.replace(/^http/, 'ws') + '/socket'); } catch { ws = null; return startPoll(); }
+    let ping = null;
+    ws.onopen = () => { tries = 0; stopPoll(); ping = setInterval(() => ws?.readyState === 1 && ws.send('ping'), 50000); };
+    ws.onmessage = e => { if (e.data !== 'pong') try { take(JSON.parse(e.data), true); } catch { /* bad frame */ } };
+    ws.onclose = () => {
+      clearInterval(ping); ws = null;
+      if (document.hidden) return;
+      tries++;
+      if (tries >= 3) startPoll();
+      setTimeout(connect, Math.min(60000, 3000 * 2 ** tries));
+    };
+  }
+  const startPoll = () => { if (!poll) poll = every(60000, () => pull(true)); };
+  const stopPoll = () => { clearInterval(poll); poll = null; };
+  // a hidden tab lets go of the socket and catches up when it's back
+  document.addEventListener('visibilitychange', () => {
+    if (!started) return;
+    if (document.hidden) { ws?.close(); return; }
+    pull(true).then(connect);
+  });
   let first = null;
   return {
-    get: () => first ??= pull(false),
+    get: () => first ??= (async () => { base = await load('matches') || []; return pull(false); })(),
     // pages hand over their redraw; it runs whenever new scores or fixtures land
     watch(fn) {
       subs.add(fn);
-      if (!ticking) { ticking = true; every(30000, () => pull(true)); }
+      if (!started) { started = true; (first || this.get()).then(connect); }
     },
   };
 })();
