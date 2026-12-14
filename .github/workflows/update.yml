@@ -1,10 +1,14 @@
 name: Update
 
 # Liquipedia asks for one request every 2s and one page render every 30s,
-# so a run with tournament and team copies takes about 30 minutes
+# so a run with tournament and team copies takes about 30 minutes.
+# Once a day at night India time. GitHub skips scheduled starts now and then, so there are
+# backup slots that do nothing if today's run already landed. The live board doesn't wait on this.
 on:
   schedule:
-    - cron: "17 */3 * * *"
+    - cron: "17 21 * * *"
+    - cron: "47 23 * * *"
+    - cron: "17 2 * * *"
   workflow_dispatch:
 
 permissions:
@@ -22,22 +26,38 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 50
+      - name: Skip if today's run already landed
+        id: done
+        if: github.event_name == 'schedule'
+        run: |
+          if [ -n "$(git log -1 --since='20 hours ago' --grep='^Data update$' --format=%H)" ]; then
+            echo "skip=1" >> "$GITHUB_OUTPUT"
+          fi
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        if: steps.done.outputs.skip != '1'
         with:
           python-version: "3.14"
       - name: Install packages
+        if: steps.done.outputs.skip != '1'
         run: pip install pillow==13.0.0 beautifulsoup4==4.15.0
       - name: Check the parsers
+        if: steps.done.outputs.skip != '1'
         run: python -m unittest discover -s tests
       - name: Read Liquipedia
+        if: steps.done.outputs.skip != '1'
         env:
           PANDASCORE_TOKEN: ${{ secrets.PANDASCORE_TOKEN }}
         run: python pipeline/update.py
       - name: Write the pages
+        if: steps.done.outputs.skip != '1'
         run: python pipeline/pages.py
       - name: Look for gaps
+        if: steps.done.outputs.skip != '1'
         run: python pipeline/audit.py
       - name: Commit if anything changed
+        if: steps.done.outputs.skip != '1'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
