@@ -138,11 +138,11 @@ nav a[aria-current="page"]::after { transform: none; }
 .b-row .t { font: 600 14px var(--mono); color: var(--sand); font-variant-numeric: tabular-nums; }
 .b-row .g { justify-self: start; font: 600 11px var(--mono); letter-spacing: .04em; color: var(--soft); padding: 2px 6px; border: 1px solid var(--line-2); border-radius: 3px; }
 .b-row .mid { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
-.b-row .teams { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: 12px; color: var(--text); font-weight: 600; }
+.b-row .teams { display: flex; align-items: center; gap: 12px; color: var(--text); font-weight: 600; min-width: 0; }
 .b-row .teams.br { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .b-row .side { display: flex; align-items: center; gap: 8px; min-width: 0; }
 .b-row .side > span:last-child, .b-row .side.r > span:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.b-row .side.r { justify-content: flex-end; text-align: right; }
+.b-row .side { max-width: 42%; }
 .b-row .teams a:hover { color: var(--gold-hi); }
 .b-row .sc { font: 600 15px var(--mono); color: var(--on-gold); padding: 1px 10px; background: var(--gold-lo); border-radius: 3px; font-variant-numeric: tabular-nums; }
 .b-row .sc i { font-style: normal; opacity: .6; margin: 0 3px; }

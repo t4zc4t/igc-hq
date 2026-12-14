@@ -341,7 +341,7 @@ const panel = s => `<section class="panel"><h2>${esc(s.title || 'Table')}</h2>${
 async function home() {
   const [saved, moves, ts, orgs, vev] = await Promise.all([load('matches'), load('transfers'), load('tournaments'), load('orgs'), get('/data/vlr-events.json')]);
   const drawBoard = matches => {
-    const next = matches.filter(m => !m.done).slice(0, 10);
+    const next = matches.filter(m => !m.done && m.time < now() + 14 * 86400).slice(0, 10);
     const recent = matches.filter(m => m.done && m.time > now() - 2 * 86400).slice(-6);
     // events with Indian teams that run without a match schedule (battle royale points tables) still get a live row
     const mid = evId;
