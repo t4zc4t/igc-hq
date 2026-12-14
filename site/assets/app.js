@@ -111,35 +111,40 @@ function finishes(teamRows, extra, slug) {
 const isLive = m => !m.done && (m.live || (m.time <= now() && now() - m.time < 6 * 3600));
 const sideOf = (m, slug) => m.teams.findIndex(t => t.org === slug);
 
+const SHORT = { bgmi: 'BGMI', valorant: 'VAL', codm: 'CODM', freefire: 'FF', unite: 'UNITE', cs2: 'CS2', brawl: 'BS', dota2: 'DOTA', mlbb: 'MLBB', rl: 'RL', apex: 'APEX', fc: 'FC', fgc: 'FGC' };
+// event names lose the year and the "VCT 2027:" style lead, the board only needs a hint
+const evShort = n => String(n || '').replace(/\b20\d\d\b:?\s*/g, '').replace(/\s{2,}/g, ' ').trim();
+
 function boardRow(m, i) {
   const live = isLive(m);
-  const st = live ? 'Live' : m.done ? 'FT' : (m.time - now() < 3600 ? 'Soon' : 'On time');
+  const st = live ? '<span class="pill">Live</span>' : m.done ? '<span class="ft">FT</span>' : '';
+  const when = m.allDay ? '' : clock(m.time);
+  const game = `<span class="g" title="${esc(GAMES[m.game] || m.game)}">${esc(SHORT[m.game] || m.game)}</span>`;
+  const ev = m.tid || m.event_url ? eventLink({ ...m, event: evShort(m.event) }) : esc(evShort(m.event));
   if (m.ffa) {
-    // battle royale day: one row for the stage, how many maps were or will be played
-    const maps = !m.games ? '' : m.games > 1 ? `${m.games} maps` : '1 map';
-    return `<div class="b-row${live ? ' live' : ''}" data-i="${i}"><span>${m.allDay ? 'Today' : clock(m.time)}</span><span class="g">${esc(GAMES[m.game] || m.game)}</span>
-    <span class="teams"><span>${esc(m.stage || m.format || 'Lobby')}</span><span class="dim">${maps}</span></span><span class="ev">${eventLink(m)}</span><span class="st">${st}</span></div>`;
+    const what = m.allDay ? ev : `${esc(m.stage || m.format || 'Lobby')}`;
+    return `<div class="b-row${live ? ' live' : ''}" data-i="${i}"><span class="t">${when}</span>${game}
+    <span class="mid"><span class="teams br">${what}</span>${m.allDay ? '' : `<span class="ev">${ev}</span>`}</span><span class="st">${st}</span></div>`;
   }
   const [a, b] = m.teams;
   const team = (t, right) => {
-    const bits = [`<span class="b-chip"${tint(t.org)}></span>`, logo(t.org, t.name), `<span class="${m.done ? (t.won ? 'won' : 'lost') : ''}">${named(t.org, t.short || t.name)}</span>`];
-    return (right ? bits.reverse() : bits).join('');
+    const bits = [logo(t.org, t.name), `<span class="${m.done ? (t.won ? 'won' : 'lost') : ''}">${named(t.org, t.short || t.name)}</span>`];
+    return `<span class="side${right ? ' r' : ''}">${(right ? bits.reverse() : bits).join('')}</span>`;
   };
-  const inner = m.done || live ? `<span class="sc">${esc(a.score || 0)}-${esc(b.score || 0)}</span>` : '<span>v</span>';
+  const inner = m.done || live ? `<span class="sc">${esc(a.score || 0)}<i>:</i>${esc(b.score || 0)}</span>` : '<span class="vs">vs</span>';
   const mid = m.vlr ? `<a class="mlink" href="${mHref(m)}" aria-label="Match details">${inner}</a>` : inner;
-  return `<div class="b-row${live ? ' live' : ''}" data-i="${i}"><span>${clock(m.time)}</span><span class="g">${esc(GAMES[m.game] || m.game)}</span>
-    <span class="teams">${team(a)} ${mid} ${team(b, true)}</span><span class="ev">${eventLink(m)}</span><span class="st">${st}</span></div>`;
+  return `<div class="b-row${live ? ' live' : ''}" data-i="${i}"><span class="t">${when}</span>${game}
+    <span class="mid"><span class="teams">${team(a)}${mid}${team(b, true)}</span><span class="ev">${ev}</span></span><span class="st">${st}</span></div>`;
 }
 
 function board(list, { title = '', byDay = false } = {}) {
-  const head = `<div class="b-head"><span>Time</span><span class="g">Game</span><span>Match</span><span class="e">Event</span><span class="st">Status</span></div>`;
   let rows = '', last = '', i = 0;
   for (const m of list) {
     if (byDay && dayKey(m.time) !== last) { last = dayKey(m.time); rows += `<div class="b-day">${esc(dayName(last))}</div>`; }
     rows += boardRow(m, i++);
   }
   const top = title ? `<div class="board-top"><h2>${esc(title)}</h2><span class="clock" data-clock></span></div>` : '';
-  return top + head + (rows || '<p class="empty">Nothing on the board right now.</p>');
+  return top + (rows || '<p class="empty">Nothing on right now.</p>');
 }
 
 let ticking = null;
@@ -336,14 +341,14 @@ const panel = s => `<section class="panel"><h2>${esc(s.title || 'Table')}</h2>${
 async function home() {
   const [saved, moves, ts, orgs, vev] = await Promise.all([load('matches'), load('transfers'), load('tournaments'), load('orgs'), get('/data/vlr-events.json')]);
   const drawBoard = matches => {
-    const next = matches.filter(m => !m.done).slice(0, 16);
-    const recent = matches.filter(m => m.done && m.time > now() - 10 * 86400).slice(-Math.max(4, 12 - next.length));
+    const next = matches.filter(m => !m.done).slice(0, 10);
+    const recent = matches.filter(m => m.done && m.time > now() - 2 * 86400).slice(-6);
     // events with Indian teams that run without a match schedule (battle royale points tables) still get a live row
     const mid = evId;
     const ids = matches.map(mid).filter(Boolean);
     const scheduled = t => ids.some(i => i === t.id || i.startsWith(t.id + '-') || t.id.startsWith(i));
     const running = topLevel(ts).filter(t => t.state === 'ongoing' && t.orgs?.length && !scheduled(t))
-      .map(t => ({ ffa: true, tid: t.id, event: t.full || t.name, game: t.game, stage: `${t.orgs.length} Indian team${t.orgs.length > 1 ? 's' : ''}`, games: 0, done: false, allDay: true, time: Math.floor(now() / 3600) * 3600 }));
+      .map(t => ({ ffa: true, tid: t.id, event: t.full || t.name, game: t.game, stage: '', games: 0, done: false, allDay: true, time: Math.floor(now() / 3600) * 3600 }));
     // a Valorant event with our teams in it but no fixtures yet (bracket not seeded) still shows up
     const soon = (vev || []).filter(e => e.start && e.start < now() + 7 * 86400 && e.start > now() - 86400
       && !matches.some(m => m.game === 'valorant' && !m.done && m.event === e.name))
@@ -369,7 +374,7 @@ async function home() {
   const week = new Date(Date.now() - 7 * 86400000).toISOString().slice(0, 10);
   const fresh = moves.filter(t => t.date >= week);
   fill('moves', (fresh.length >= 4 ? fresh : moves).slice(0, 7).map(moveRow).join('') || empty('No transfers yet.'));
-  fill('t-now', live.slice(0, 6).map(t => evRow(t)).join('') || empty('No tournaments running right now.'));
+  fill('t-now', live.slice(0, 6).map(t => evRow(t)).join('') || empty('Nothing running.'));
   fill('orgs', orgs.filter(o => o.active).slice(0, 18).map(crest).join(''));
 }
 
@@ -397,7 +402,7 @@ async function tournamentsPage() {
     const g = game(), s = state();
     const list = topLevel(ts).filter(t => (!g || t.game === g) && t.state === s)
       .sort((a, b) => s === 'completed' ? (b.end || '').localeCompare(a.end || '') : (b.orgs?.length || 0) - (a.orgs?.length || 0));
-    fill('tournaments', list.map(t => evRow(t)).join('') || empty('Nothing in this list right now.'));
+    fill('tournaments', list.map(t => evRow(t)).join('') || empty('Nothing here.'));
     const copied = new Set(ts.flatMap(t => [t.full, t.name]));
     const more = events.filter(e => (!g || e.game === g) && e.state === s && !copied.has(e.name))
       .sort((a, b) => (b.india - a.india) || (a.start || '').localeCompare(b.start || '')).slice(0, 30);
@@ -512,11 +517,11 @@ async function orgPage() {
     if (tab === 'overview') {
       const per = o.games.map(g => ({ g, r: record(matches, slug, g) })).filter(x => x.r.n);
       out.innerHTML = `<div class="two-col">
-        <section class="chart"><h2>Form</h2><p class="note">Last ten finished matches, newest on the right</p>${formStrip(rec.form)}
+        <section class="chart"><h2>Form</h2>${formStrip(rec.form)}
           ${per.length ? `<div class="mt16">${hbar(per.map(x => ({ label: GAMES[x.g], value: Math.round(x.r.rate * 100), note: `${x.r.w}-${x.r.l}`, color: o.color || 'var(--gold)' })), v => v + '%', 100)}</div>` : ''}</section>
-        <section><h2 class="h2">Playing now</h2><div class="events">${live.map(t => evRow(t)).join('') || empty('Not in a tournament we follow right now.')}</div></section></div>
-      <section><h2 class="h2">Next and last matches</h2><div class="fixtures">${[...mine.filter(m => !m.ffa && !m.done).slice(0, 3), ...mine.filter(m => !m.ffa && m.done).slice(-6).reverse()].map(fixture).join('') || empty('No matches yet.')}</div></section>
-      <section><h2 class="h2">Best finishes this year</h2>${resultsTable(results.filter(r => r.date >= yr + '-01').sort((a, b) => (parseInt(a.place) || 99) - (parseInt(b.place) || 99)).slice(0, 8))}</section>`;
+        <section><h2 class="h2">Playing now</h2><div class="events">${live.map(t => evRow(t)).join('') || empty('Not playing right now.')}</div></section></div>
+      <section><h2 class="h2">Matches</h2><div class="fixtures">${[...mine.filter(m => !m.ffa && !m.done).slice(0, 3), ...mine.filter(m => !m.ffa && m.done).slice(-6).reverse()].map(fixture).join('') || empty('No matches yet.')}</div></section>
+      <section><h2 class="h2">Best finishes</h2>${resultsTable(results.filter(r => r.date >= yr + '-01').sort((a, b) => (parseInt(a.place) || 99) - (parseInt(b.place) || 99)).slice(0, 8))}</section>`;
     } else if (tab === 'rosters') {
       const old = o.active ? o.teams.filter(t => t.disbanded).length : 0;
       out.innerHTML = `${old ? `<label class="check"><input type="checkbox" data-old${qp('old') ? ' checked' : ''}> Show disbanded squads (${old})</label>` : ''}<div class="squads">${o.teams.map((t, i) => {
@@ -536,14 +541,14 @@ async function orgPage() {
     } else if (tab === 'results') {
       out.innerHTML = resultsTable(results);
     } else {
-      out.innerHTML = `<div class="moves">${moves.filter(t => t.from_org === slug || t.to_org === slug).map(moveRow).join('') || empty('No moves in the last two months.')}</div>`;
+      out.innerHTML = `<div class="moves">${moves.filter(t => t.from_org === slug || t.to_org === slug).map(moveRow).join('') || empty('No moves.')}</div>`;
     }
     paint(out);
   });
 }
 
 function resultsTable(rows) {
-  if (!rows.length) return empty('No results on record yet.');
+  if (!rows.length) return empty('No results yet.');
   return `<div class="table-wrap"><table class="t"><thead><tr><th>Date</th><th>Title</th><th>Place</th><th>Tournament</th><th>Tier</th><th>Result</th><th>Prize</th></tr></thead><tbody>${rows.map(r => {
     const n = parseInt(r.place);
     return `<tr><td>${esc(isoDay(r.date))}</td><td>${gameTag(r.game)}</td><td class="rk ${n <= 3 ? 'p' + n : ''}">${esc(r.place)}</td><td>${esc(r.event)}</td><td>${esc(r.tier)}</td><td>${esc(r.result)}</td><td class="n">${esc(r.prize === '-' ? '' : r.prize)}</td></tr>`;
@@ -597,7 +602,7 @@ async function statsPage() {
   const minSel = $('[data-min]'), gone = $('[data-gone]');
   gone.checked = !!qp('gone');
   const counts = s => ORGS[s] && (gone.checked || ORGS[s].active);
-  const chart = (title, note, inner) => `<section class="chart"><h2>${esc(title)}</h2><p class="note">${esc(note)}</p>${inner}</section>`;
+  const chart = (title, note, inner) => `<section class="chart"><h2>${esc(title)}</h2>${note ? `<p class="note">${esc(note)}</p>` : ''}${inner}</section>`;
   const draw = () => {
     const g = game(), months = +period(), since = monthsBack(months), min = +minSel.value;
     const ids = Object.keys(GAMES).filter(id => !g || id === g);
@@ -610,12 +615,12 @@ async function statsPage() {
     const per = ids.map(id => ({ label: GAMES[id], value: matches.filter(m => m.game === id && m.done && dayKey(m.time).slice(0, 7) >= since).length, color: 'var(--gold)' })).filter(x => x.value).sort((a, b) => b.value - a.value);
     const span = months === 24 ? 'two years' : months + ' months';
     $('[data-charts]').innerHTML = [
-      chart('Transfer market', `Players moving each month, last ${span}`, series.length ? `${stacked(ms.map(m => new Date(m + '-01').toLocaleDateString('en-IN', { month: 'short' })), series)}<div class="legend">${series.map(s => `<span><i data-c="${s.color}"></i>${esc(s.label)}</span>`).join('')}</div>` : empty('No moves in this period.')),
-      chart('Best win rates', `At least ${min} finished matches in the last ${span}`, recs.length ? hbar(recs.map((x, i) => ({ label: x.o.short || x.o.name, value: Math.round(x.r.rate * 100), note: `${x.r.w}-${x.r.l}`, href: orgHref(x.o.slug), color: colorOf(x.o.slug, i) })), v => v + '%', 100) : empty('Not enough matches in this period. Try a lower minimum.')),
-      chart('Prize money won', `USD, last ${span}`, prize.length ? hbar(prize.map(([s, v], i) => ({ label: nameOf(s), value: Math.round(v), href: orgHref(s), color: colorOf(s, i) })), money) : empty('No prize money recorded in this period yet.')),
-      chart('Busiest in the market', `Players out (left) and in (right), last ${span}`, flow.length ? diverging(flow.map(([s, f]) => ({ label: nameOf(s), a: f.out, b: f.in })), 'Out', 'In') : empty('No moves in this period.')),
-      chart('Top three finishes', `Podiums in the last ${span}`, pod.length ? hbar(pod.map(([s, v], i) => ({ label: nameOf(s), value: v, href: orgHref(s), color: colorOf(s, i) })), v => v) : empty('No podiums recorded in this period yet.')),
-      chart('Matches played', `Finished matches of Indian teams per title, last ${span}`, per.length ? hbar(per, v => v) : empty('No matches in this period.')),
+      chart('Transfers', 'Players per month', series.length ? `${stacked(ms.map(m => new Date(m + '-01').toLocaleDateString('en-IN', { month: 'short' })), series)}<div class="legend">${series.map(s => `<span><i data-c="${s.color}"></i>${esc(s.label)}</span>`).join('')}</div>` : empty('No moves in this period.')),
+      chart('Win rate', `Min. ${min} matches`, recs.length ? hbar(recs.map((x, i) => ({ label: x.o.short || x.o.name, value: Math.round(x.r.rate * 100), note: `${x.r.w}-${x.r.l}`, href: orgHref(x.o.slug), color: colorOf(x.o.slug, i) })), v => v + '%', 100) : empty('Not enough matches.')),
+      chart('Prize money', 'USD', prize.length ? hbar(prize.map(([s, v], i) => ({ label: nameOf(s), value: Math.round(v), href: orgHref(s), color: colorOf(s, i) })), money) : empty('No prize money.')),
+      chart('Most moves', 'Out / in', flow.length ? diverging(flow.map(([s, f]) => ({ label: nameOf(s), a: f.out, b: f.in })), 'Out', 'In') : empty('No moves in this period.')),
+      chart('Podiums', '', pod.length ? hbar(pod.map(([s, v], i) => ({ label: nameOf(s), value: v, href: orgHref(s), color: colorOf(s, i) })), v => v) : empty('No podiums.')),
+      chart('Matches played', '', per.length ? hbar(per, v => v) : empty('No matches in this period.')),
     ].join('');
     paint($('[data-charts]'));
   };
@@ -674,10 +679,10 @@ async function comparePage() {
       ${rows.map(([k, vals, more, u]) => { const best = Math.max(...vals); return `<tr><td>${k}</td>${vals.map(v => `<td class="${more && v === best && vals.filter(x => x === best).length === 1 ? 'best' : ''}">${fmt(v, u)}</td>`).join('')}</tr>`; }).join('')}
       <tr><td>Form</td>${recs.map(r => `<td>${formStrip(r.form)}</td>`).join('')}</tr></tbody></table></div>
       <div class="two-col mt16">
-        <section class="chart"><h2>Win rate by title</h2><p class="note">Titles all of them play, last ${span}</p>${shared.length ? hbar(shared.flatMap(x => picks.map((s, i) => { const r = record(matches, s, x, since); return { label: i ? '' : GAMES[x], value: Math.round(r.rate * 100), note: `${nameOf(s)} ${r.w}-${r.l}`, color: colorOf(s, i) }; })), v => v + '%', 100) : empty('No shared title with matches in this period.')}</section>
-        <section class="chart"><h2>Prize money by title</h2><p class="note">USD, last ${span}</p>${prizeRows.length ? hbar(prizeRows, money) : empty('No prize money recorded in this period.')}</section>
+        <section class="chart"><h2>Win rate by title</h2>${shared.length ? hbar(shared.flatMap(x => picks.map((s, i) => { const r = record(matches, s, x, since); return { label: i ? '' : GAMES[x], value: Math.round(r.rate * 100), note: `${nameOf(s)} ${r.w}-${r.l}`, color: colorOf(s, i) }; })), v => v + '%', 100) : empty('No shared title.')}</section>
+        <section class="chart"><h2>Prize money by title</h2><p class="note">USD</p>${prizeRows.length ? hbar(prizeRows, money) : empty('No prize money.')}</section>
       </div>
-      <section class="mt16"><h2 class="h2">When they met</h2>${meet.length ? `<div class="fixtures">${meet.slice().reverse().map(fixture).join('')}</div>` : empty('They have not played each other in this period.')}</section>`;
+      <section class="mt16"><h2 class="h2">When they met</h2>${meet.length ? `<div class="fixtures">${meet.slice().reverse().map(fixture).join('')}</div>` : empty('No meetings.')}</section>`;
     paint($('[data-compare]'));
   };
   drawPick();

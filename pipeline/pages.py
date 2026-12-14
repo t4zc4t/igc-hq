@@ -78,45 +78,45 @@ PAGES = {
     "index": ("Indian esports in one place",
               '  <section class="board-wrap"><div class="wrap"><div class="board" data-board aria-label="Live and next matches"></div></div></section>\n'
               + wrap('    <div class="split">\n      <section data-feature class="feature-slot"></section>\n'
-                     '      <section><h2 class="h2">Transfers this week</h2><div class="moves" data-list="moves"></div><a class="more" href="/transfers">All transfers</a></section>\n    </div>\n'
-                     '    <section><h2 class="h2">Tournaments running now</h2><div class="events" data-list="t-now"></div></section>\n'
-                     '    <section><h2 class="h2">Indian orgs</h2><div class="crests" data-list="orgs"></div><a class="more" href="/orgs">Every team</a></section>\n')),
-    "matches": ("Matches", head("Matches", "Every match of an Indian team, all tiers, times in IST")
+                     '      <section><h2 class="h2">Transfers</h2><div class="moves" data-list="moves"></div><a class="more" href="/transfers">All transfers</a></section>\n    </div>\n'
+                     '    <section><h2 class="h2">Running now</h2><div class="events" data-list="t-now"></div></section>\n'
+                     '    <section><h2 class="h2">Teams</h2><div class="crests" data-list="orgs"></div><a class="more" href="/orgs">All teams</a></section>\n')),
+    "matches": ("Matches", head("Matches", "Times in IST")
                 + wrap('    <div class="bar">\n' + GAMES
                        + '      <div class="seg" data-seg="v"><button data-v="next" class="on">Coming up</button><button data-v="done">Results</button></div>\n    </div>\n'
                        + '    <div class="board tall" data-list="matches"></div>\n')),
-    "tournaments": ("Tournaments", head("Tournaments", "Standings, brackets and prize pools for every event Indian teams play")
+    "tournaments": ("Tournaments", head("Tournaments")
                     + wrap('    <div class="bar">\n' + GAMES
                            + '      <div class="seg" data-seg="s"><button data-s="ongoing" class="on">Running</button><button data-s="upcoming">Coming up</button><button data-s="completed">Finished</button></div>\n    </div>\n'
                            + '    <div class="events big" data-list="tournaments"></div>\n'
-                           + '    <section><h2 class="h2">Other events on the calendar</h2><div class="events quiet" data-list="events"></div></section>\n')),
+                           + '    <section><h2 class="h2">More events</h2><div class="events quiet" data-list="events"></div></section>\n')),
     "tournament": ("Tournament", '  <div data-t-head></div>\n' + wrap('    <div class="tabs" data-tabs></div>\n    <div data-t-body></div>\n')),
-    "orgs": ("Teams", head("Teams", "Every Indian org, with all of its squads across titles")
+    "orgs": ("Teams", head("Teams")
              + wrap('    <div class="bar">\n' + GAMES
                     + '      <input class="search" type="search" placeholder="Search a team or tag" aria-label="Search teams" data-search>\n    </div>\n'
                     + '    <div class="crests big" data-list="orgs-all"></div>\n'
                     + '    <label class="check"><input type="checkbox" data-gone> Show disbanded orgs</label>\n')),
     "org": ("Team", '  <div data-o-head></div>\n' + wrap('    <div class="tabs" data-tabs></div>\n    <div data-o-body></div>\n')),
-    "players": ("Players", head("Players", "Indian rosters and where everyone moved")
+    "players": ("Players", head("Players")
                 + wrap('    <div class="bar">\n' + GAMES
                        + '      <input class="search" type="search" placeholder="Search a player" aria-label="Search players" data-search>\n    </div>\n'
                        + '    <div class="roll" data-list="players"></div>\n')),
     "player": ("Player", '  <div data-p-head></div>\n' + wrap('    <div data-p-body></div>\n')),
     "match": ("Match", '  <div data-m-head></div>\n' + wrap('    <div data-m-body></div>\n')),
-    "transfers": ("Transfers", head("Transfers", "Signings and exits from the last two months")
+    "transfers": ("Transfers", head("Transfers", "Last two months")
                   + wrap('    <div class="bar">\n' + GAMES + '    </div>\n    <div class="moves" data-list="transfers"></div>\n')),
-    "stats": ("Stats", head("Stats", "Who wins, who spends, who moves")
+    "stats": ("Stats", head("Stats")
               + wrap('    <div class="bar filters">\n' + GAMES
                      + '      <div class="seg" data-seg="p"><button data-p="3">3 months</button><button data-p="6">6 months</button><button data-p="12" class="on">12 months</button><button data-p="24">2 years</button></div>\n'
                      + '      <label class="pick-min">Min. matches <select data-min><option>3</option><option selected>5</option><option>10</option><option>20</option></select></label>\n' + '      <label class="check"><input type="checkbox" data-gone> Include disbanded orgs</label>\n' + '    </div>\n'
                      + '    <div class="charts" data-charts></div>\n')),
-    "compare": ("Compare", head("Compare", "Put up to three orgs side by side")
+    "compare": ("Compare", head("Compare", "Up to three teams")
                 + wrap('    <div class="bar filters">\n      <div class="pick" data-pick></div>\n' + '      <label class="check"><input type="checkbox" data-gone> Include disbanded orgs</label>\n' + '    </div>\n'
                        + '    <div class="bar filters">\n' + GAMES
                        + '      <div class="seg" data-seg="p"><button data-p="3">3 months</button><button data-p="6">6 months</button><button data-p="12" class="on">12 months</button><button data-p="24">2 years</button></div>\n    </div>\n'
                        + '    <div data-compare></div>\n')),
-    "404": ("Not found", head("This page isn't here", "It may have moved. The homepage has everything the site covers.")
-            + wrap('    <a class="btn" href="/">Go to the homepage</a>\n')),
+    "404": ("Not found", head("Page not found")
+            + wrap('    <a class="btn" href="/">Home</a>\n')),
 }
 
 
