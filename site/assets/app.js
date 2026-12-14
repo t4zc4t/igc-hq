@@ -884,6 +884,7 @@ async function matchPage() {
     boom: ['Spike detonated', '<path d="M8 .6 9.7 5.6 12.6 3.4 11.9 8 15.2 6.6 13 11 15.4 15.4H11L9.4 11.8 8 15.4 6.6 11.8 5 15.4H.6L3 11 .8 6.6 4.1 8 3.4 3.4 6.3 5.6z"/>', 'fill'],
     time: ['Time ran out', '<path fill-rule="evenodd" d="M2 1.2h12L8.7 7.8H7.3zM5.3 3.1h5.4L8 6.4z"/><path d="M7.3 8.2h1.4L14 14.8H2z"/>', 'fill'],
   };
+  const SWAP = '<svg class="line" viewBox="0 0 16 16" aria-hidden="true"><path d="M12.6 6A4.9 4.9 0 0 0 3.9 4.5M3.4 10a4.9 4.9 0 0 0 8.7 1.5M3.9 1.9v2.8h2.8M12.1 14.1v-2.8H9.3"/></svg>';
   const icon = how => HOW[how] ? `<svg class="${HOW[how][2]}" viewBox="0 0 16 16" aria-hidden="true">${HOW[how][1]}</svg>` : '';
   const rounds = (mp, m) => {
     if (!mp.rounds.length) return '';
