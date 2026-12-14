@@ -1,29 +1,5 @@
 [
  {
-  "country": "India",
-  "end": "2026-12-20",
-  "game": "bgmi",
-  "india": true,
-  "name": "GPA BGMI 2026",
-  "prize": "",
-  "start": "2026-12-14",
-  "state": "upcoming",
-  "tier": "3",
-  "url": "https://liquipedia.net/pubgmobile/Google_Play_Arena/2026"
- },
- {
-  "country": "Bangladesh",
-  "end": "2026-12-19",
-  "game": "bgmi",
-  "india": false,
-  "name": "A1RG Community Stars Season 1",
-  "prize": "",
-  "start": "2026-12-15",
-  "state": "upcoming",
-  "tier": "4",
-  "url": "https://liquipedia.net/pubgmobile/A1RG/Community_Stars/Season_1"
- },
- {
   "country": "Indonesia",
   "end": "2026-12-19",
   "game": "bgmi",
@@ -34,18 +10,6 @@
   "state": "upcoming",
   "tier": "3",
   "url": "https://liquipedia.net/pubgmobile/IESF/World_Esports_Championship/2026"
- },
- {
-  "country": "Bangladesh",
-  "end": "2027-01-04",
-  "game": "bgmi",
-  "india": false,
-  "name": "CMF Star Hunt",
-  "prize": "",
-  "start": "2027-01-02",
-  "state": "upcoming",
-  "tier": "4",
-  "url": "https://liquipedia.net/pubgmobile/CMF_Star_Hunt"
  },
  {
   "country": "Indonesia",
@@ -60,6 +24,18 @@
   "url": "https://liquipedia.net/pubgmobile/PUBG_Mobile_Campus_Challenge/Indonesia/2026"
  },
  {
+  "country": "India",
+  "end": "2026-12-20",
+  "game": "bgmi",
+  "india": true,
+  "name": "GPA BGMI 2026",
+  "prize": "",
+  "start": "2026-12-14",
+  "state": "ongoing",
+  "tier": "3",
+  "url": "https://liquipedia.net/pubgmobile/Google_Play_Arena/2026"
+ },
+ {
   "country": "Turkey",
   "end": "2026-12-13",
   "game": "bgmi",
@@ -67,7 +43,7 @@
   "name": "PMGC 2026",
   "prize": "3000000",
   "start": "2026-11-26",
-  "state": "ongoing",
+  "state": "completed",
   "tier": "1",
   "url": "https://liquipedia.net/pubgmobile/PUBG_Mobile_Global_Championship/2026"
  },
@@ -79,7 +55,7 @@
   "name": "CEGC 2026",
   "prize": "",
   "start": "2026-11-03",
-  "state": "ongoing",
+  "state": "completed",
   "tier": "3",
   "url": "https://liquipedia.net/pubgmobile/Chennai_Esports_Global_Championship/2026"
  },
@@ -120,6 +96,18 @@
   "url": "https://liquipedia.net/valorant/Project_Blender/2026/Phase_3"
  },
  {
+  "country": "Brazil",
+  "end": "2026-12-18",
+  "game": "valorant",
+  "india": false,
+  "name": "VCT Americas: Kickoff LCQ",
+  "prize": "",
+  "start": "2026-12-17",
+  "state": "upcoming",
+  "tier": "A-Tier",
+  "url": "https://liquipedia.net/valorant/VCT/2027/Americas/Kickoff/Last_Chance_Qualifier"
+ },
+ {
   "country": "Indonesia",
   "end": "2026-12-20",
   "game": "valorant",
@@ -144,6 +132,18 @@
   "url": "https://liquipedia.net/valorant/VCT/2027/Americas/Kickoff/Latin_America"
  },
  {
+  "country": "China",
+  "end": "2026-12-20",
+  "game": "valorant",
+  "india": false,
+  "name": "CN Nationals '26 Omega",
+  "prize": "",
+  "start": "2026-12-01",
+  "state": "ongoing",
+  "tier": "2",
+  "url": "https://liquipedia.net/valorant/China_National_Tournament/2026/Omega"
+ },
+ {
   "country": "United States",
   "end": "2026-12-13",
   "game": "valorant",
@@ -151,7 +151,7 @@
   "name": "Red Bull Home Ground 2026",
   "prize": "100000",
   "start": "2026-12-10",
-  "state": "ongoing",
+  "state": "completed",
   "tier": "A-Tier",
   "url": "https://liquipedia.net/valorant/Red_Bull/Home_Ground/2026"
  },
@@ -163,21 +163,9 @@
   "name": "VCT Pacific: Kickoff - SEA",
   "prize": "",
   "start": "2026-12-07",
-  "state": "ongoing",
+  "state": "completed",
   "tier": "A-Tier",
   "url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/Southeast_Asia"
- },
- {
-  "country": "China",
-  "end": "2026-12-20",
-  "game": "valorant",
-  "india": false,
-  "name": "CN Nationals '26 Omega",
-  "prize": "",
-  "start": "2026-12-01",
-  "state": "ongoing",
-  "tier": "2",
-  "url": "https://liquipedia.net/valorant/China_National_Tournament/2026/Omega"
  },
  {
   "country": "China",
@@ -276,30 +264,6 @@
   "url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/Korea"
  },
  {
-  "country": "Latin America North",
-  "end": "2026-12-06",
-  "game": "valorant",
-  "india": false,
-  "name": "VCT Americas: Kickoff LAN",
-  "prize": "",
-  "start": "2026-11-20",
-  "state": "completed",
-  "tier": "B-Tier",
-  "url": "https://liquipedia.net/valorant/VCT/2027/Americas/Kickoff/Latin_America/North"
- },
- {
-  "country": "Latin America South",
-  "end": "2026-12-06",
-  "game": "valorant",
-  "india": false,
-  "name": "VCT Americas: Kickoff LAS",
-  "prize": "",
-  "start": "2026-11-21",
-  "state": "completed",
-  "tier": "B-Tier",
-  "url": "https://liquipedia.net/valorant/VCT/2027/Americas/Kickoff/Latin_America/South"
- },
- {
   "country": "World",
   "end": "",
   "game": "codm",
@@ -379,7 +343,7 @@
   "name": "CDL '27 Kickoff Classic",
   "prize": "20000",
   "start": "2026-12-04",
-  "state": "ongoing",
+  "state": "completed",
   "tier": "1",
   "url": "https://liquipedia.net/callofduty/Call_of_Duty_League/Season_8/Stage_1/Minor_1"
  },
@@ -391,7 +355,7 @@
   "name": "CDC '27 Cup 4: AP",
   "prize": "1500",
   "start": "2026-12-12",
-  "state": "ongoing",
+  "state": "completed",
   "tier": "2",
   "url": "https://liquipedia.net/callofduty/Call_of_Duty_Challengers/2027/Cup/4/Asia_Pacific"
  },
@@ -403,7 +367,7 @@
   "name": "CDC '27 Cup 4: EU",
   "prize": "2500",
   "start": "2026-12-12",
-  "state": "ongoing",
+  "state": "completed",
   "tier": "2",
   "url": "https://liquipedia.net/callofduty/Call_of_Duty_Challengers/2027/Cup/4/Europe"
  },
@@ -415,7 +379,7 @@
   "name": "CDC '27 Cup 4: LA",
   "prize": "1500",
   "start": "2026-12-12",
-  "state": "ongoing",
+  "state": "completed",
   "tier": "2",
   "url": "https://liquipedia.net/callofduty/Call_of_Duty_Challengers/2027/Cup/4/Latin_America"
  },
@@ -427,7 +391,7 @@
   "name": "CDC '27 Cup 4: ME",
   "prize": "1500",
   "start": "2026-12-12",
-  "state": "ongoing",
+  "state": "completed",
   "tier": "2",
   "url": "https://liquipedia.net/callofduty/Call_of_Duty_Challengers/2027/Cup/4/Middle_East_North_Africa"
  },
@@ -439,7 +403,7 @@
   "name": "CDC '27 Cup 4: NA",
   "prize": "2500",
   "start": "2026-12-12",
-  "state": "ongoing",
+  "state": "completed",
   "tier": "2",
   "url": "https://liquipedia.net/callofduty/Call_of_Duty_Challengers/2027/Cup/4/North_America"
  },
@@ -490,78 +454,6 @@
   "state": "completed",
   "tier": "2",
   "url": "https://liquipedia.net/callofduty/Call_of_Duty_Challengers/2027/Cup/3/Europe"
- },
- {
-  "country": "LATAM",
-  "end": "2026-12-06",
-  "game": "codm",
-  "india": false,
-  "name": "CDC '27 Cup 3: LA",
-  "prize": "1500",
-  "start": "2026-12-05",
-  "state": "completed",
-  "tier": "2",
-  "url": "https://liquipedia.net/callofduty/Call_of_Duty_Challengers/2027/Cup/3/Latin_America"
- },
- {
-  "country": "MENA",
-  "end": "2026-12-06",
-  "game": "codm",
-  "india": false,
-  "name": "CDC '27 Cup 3: ME",
-  "prize": "1500",
-  "start": "2026-12-05",
-  "state": "completed",
-  "tier": "2",
-  "url": "https://liquipedia.net/callofduty/Call_of_Duty_Challengers/2027/Cup/3/Middle_East_North_Africa"
- },
- {
-  "country": "north america",
-  "end": "2026-12-06",
-  "game": "codm",
-  "india": false,
-  "name": "CDC '27 Cup 3: NA",
-  "prize": "2500",
-  "start": "2026-12-05",
-  "state": "completed",
-  "tier": "2",
-  "url": "https://liquipedia.net/callofduty/Call_of_Duty_Challengers/2027/Cup/3/North_America"
- },
- {
-  "country": "World",
-  "end": "",
-  "game": "codm",
-  "india": false,
-  "name": "WTF Crown The Queen Season 4 #3",
-  "prize": "10000",
-  "start": "2026-11-24",
-  "state": "completed",
-  "tier": "3",
-  "url": "https://liquipedia.net/callofduty/Warzone_Total_Frenzy/Crown_The_Queen_Season_4/3"
- },
- {
-  "country": "Japan",
-  "end": "2026-11-23",
-  "game": "codm",
-  "india": false,
-  "name": "Japan CODM 7th Anniversary Autumn Cup",
-  "prize": "",
-  "start": "2026-11-22",
-  "state": "completed",
-  "tier": "3",
-  "url": "https://liquipedia.net/callofduty/Japan_CODM_7th_Anniversary_Autumn_Cup"
- },
- {
-  "country": "World",
-  "end": "",
-  "game": "codm",
-  "india": false,
-  "name": "WTF Crown The Queen Season 4 #2",
-  "prize": "10000",
-  "start": "2026-11-23",
-  "state": "completed",
-  "tier": "3",
-  "url": "https://liquipedia.net/callofduty/Warzone_Total_Frenzy/Crown_The_Queen_Season_4/2"
  },
  {
   "country": "Nigeria",
@@ -715,7 +607,7 @@
   "name": "FFICC S2",
   "prize": "",
   "start": "2026-11-10",
-  "state": "ongoing",
+  "state": "completed",
   "tier": "3",
   "url": "https://liquipedia.net/freefire/Free_Fire_India_Campus_Cup/Season_2"
  },
@@ -799,7 +691,7 @@
   "name": "Aeos Crown: Brazil",
   "prize": "31250",
   "start": "2026-12-05",
-  "state": "ongoing",
+  "state": "completed",
   "tier": "1",
   "url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Aeos_Crown/2027/Brazil"
  },
@@ -811,7 +703,7 @@
   "name": "Aeos Crown: Europe",
   "prize": "31250",
   "start": "2026-12-05",
-  "state": "ongoing",
+  "state": "completed",
   "tier": "1",
   "url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Aeos_Crown/2027/Europe"
  },
@@ -823,7 +715,7 @@
   "name": "Aeos Crown: Indonesia",
   "prize": "31250",
   "start": "2026-12-12",
-  "state": "ongoing",
+  "state": "completed",
   "tier": "1",
   "url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Aeos_Crown/2027/Indonesia"
  },
@@ -835,7 +727,7 @@
   "name": "Aeos Crown: LATAM North",
   "prize": "31250",
   "start": "2026-12-05",
-  "state": "ongoing",
+  "state": "completed",
   "tier": "1",
   "url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Aeos_Crown/2027/Latin_America_North"
  },
@@ -847,7 +739,7 @@
   "name": "Aeos Crown: LATAM South",
   "prize": "31250",
   "start": "2026-12-05",
-  "state": "ongoing",
+  "state": "completed",
   "tier": "1",
   "url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Aeos_Crown/2027/Latin_America_South"
  },
@@ -859,7 +751,7 @@
   "name": "Aeos Crown: North America",
   "prize": "31250",
   "start": "2026-12-05",
-  "state": "ongoing",
+  "state": "completed",
   "tier": "1",
   "url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Aeos_Crown/2027/North_America"
  },
@@ -871,93 +763,9 @@
   "name": "Aeos Crown: Oceania",
   "prize": "31250",
   "start": "2026-12-05",
-  "state": "ongoing",
+  "state": "completed",
   "tier": "1",
   "url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Aeos_Crown/2027/Oceania"
- },
- {
-  "country": "Philippines",
-  "end": "2026-12-13",
-  "game": "unite",
-  "india": false,
-  "name": "Aeos Crown: Philippines",
-  "prize": "31250",
-  "start": "2026-12-12",
-  "state": "ongoing",
-  "tier": "1",
-  "url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Aeos_Crown/2027/Philippines"
- },
- {
-  "country": "India",
-  "end": "2026-12-06",
-  "game": "unite",
-  "india": true,
-  "name": "Aeos Crown: India",
-  "prize": "31250",
-  "start": "2026-12-05",
-  "state": "completed",
-  "tier": "1",
-  "url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Aeos_Crown/2027/India"
- },
- {
-  "country": "malaysia",
-  "end": "2026-12-06",
-  "game": "unite",
-  "india": false,
-  "name": "Aeos Crown: MY & SG",
-  "prize": "31250",
-  "start": "2026-12-05",
-  "state": "completed",
-  "tier": "1",
-  "url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Aeos_Crown/2027/Malaysia_&_Singapore"
- },
- {
-  "country": "Thailand",
-  "end": "2026-12-06",
-  "game": "unite",
-  "india": false,
-  "name": "Aeos Crown: Thailand",
-  "prize": "31250",
-  "start": "2026-12-05",
-  "state": "completed",
-  "tier": "1",
-  "url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Aeos_Crown/2027/Thailand"
- },
- {
-  "country": "United States",
-  "end": "2026-12-06",
-  "game": "unite",
-  "india": false,
-  "name": "2027 Las Vegas Regionals - GO",
-  "prize": "10700",
-  "start": "2026-12-05",
-  "state": "completed",
-  "tier": "2",
-  "url": "https://liquipedia.net/pokemon/Pokemon_Championships/Regional/Las_Vegas/2027/Pokemon_Go"
- },
- {
-  "country": "United States",
-  "end": "2026-12-06",
-  "game": "unite",
-  "india": false,
-  "name": "2027 Las Vegas Regionals - TCG",
-  "prize": "71000",
-  "start": "2026-12-05",
-  "state": "completed",
-  "tier": "2",
-  "url": "https://liquipedia.net/pokemon/Pokemon_Championships/Regional/Las_Vegas/2027/TCG"
- },
- {
-  "country": "United States",
-  "end": "2026-12-06",
-  "game": "unite",
-  "india": false,
-  "name": "2027 Las Vegas Regionals - VGC",
-  "prize": "24000",
-  "start": "2026-12-05",
-  "state": "completed",
-  "tier": "2",
-  "url": "https://liquipedia.net/pokemon/Pokemon_Championships/Regional/Las_Vegas/2027/VGC"
  },
  {
   "country": "Romania",
@@ -1015,7 +823,7 @@
   "name": "PGL Major Singapore 2026",
   "prize": "1250000",
   "start": "2026-11-24",
-  "state": "ongoing",
+  "state": "completed",
   "tier": "S-Tier",
   "url": "https://liquipedia.net/counterstrike/PGL/2026/Singapore"
  },
@@ -1188,18 +996,6 @@
   "url": "https://liquipedia.net/brawlstars/BSEN_Champions_Invitational/2026"
  },
  {
-  "country": "CIS",
-  "end": "2026-12-29",
-  "game": "dota2",
-  "india": false,
-  "name": "CIS Battle 5",
-  "prize": "20000",
-  "start": "2026-12-14",
-  "state": "upcoming",
-  "tier": "3",
-  "url": "https://liquipedia.net/dota2/NarodCast/CIS_Battle/5"
- },
- {
   "country": "Indonesia",
   "end": "2026-12-20",
   "game": "dota2",
@@ -1273,15 +1069,15 @@
  },
  {
   "country": "Europe",
-  "end": "2026-12-13",
+  "end": "2027-01-31",
   "game": "dota2",
   "india": false,
-  "name": "DreamLeague S30",
-  "prize": "750000",
-  "start": "2026-12-02",
-  "state": "ongoing",
+  "name": "DreamLeague S31",
+  "prize": "500000",
+  "start": "2027-01-20",
+  "state": "upcoming",
   "tier": "1",
-  "url": "https://liquipedia.net/dota2/DreamLeague/30"
+  "url": "https://liquipedia.net/dota2/DreamLeague/31"
  },
  {
   "country": "Europe",
@@ -1308,6 +1104,30 @@
   "url": "https://liquipedia.net/dota2/EPL/World_Series/Southeast_Asia/21"
  },
  {
+  "country": "CIS",
+  "end": "2026-12-29",
+  "game": "dota2",
+  "india": false,
+  "name": "CIS Battle 5",
+  "prize": "20000",
+  "start": "2026-12-14",
+  "state": "ongoing",
+  "tier": "3",
+  "url": "https://liquipedia.net/dota2/NarodCast/CIS_Battle/5"
+ },
+ {
+  "country": "Europe",
+  "end": "2026-12-13",
+  "game": "dota2",
+  "india": false,
+  "name": "DreamLeague S30",
+  "prize": "750000",
+  "start": "2026-12-02",
+  "state": "completed",
+  "tier": "1",
+  "url": "https://liquipedia.net/dota2/DreamLeague/30"
+ },
+ {
   "country": "China",
   "end": "2026-12-13",
   "game": "dota2",
@@ -1315,7 +1135,7 @@
   "name": "ESL Challenger CN S4 OQ2",
   "prize": "8000",
   "start": "2026-12-11",
-  "state": "ongoing",
+  "state": "completed",
   "tier": "2",
   "url": "https://liquipedia.net/dota2/ESL/Challenger_China/4/Open_Qualifier_2"
  },
@@ -1411,7 +1231,7 @@
   "name": "MCT SEA 2026",
   "prize": "50000",
   "start": "2026-12-09",
-  "state": "ongoing",
+  "state": "completed",
   "tier": "2",
   "url": "https://liquipedia.net/mobilelegends/MCT/2026/Southeast_Asia"
  },
@@ -1476,18 +1296,6 @@
   "url": "https://liquipedia.net/mobilelegends/Mahar_Invitational_Cup/2026/Season_3"
  },
  {
-  "country": "Brazil",
-  "end": "2026-11-14",
-  "game": "mlbb",
-  "india": false,
-  "name": "MCT AMER 2026 - Split 2",
-  "prize": "50000",
-  "start": "2026-09-11",
-  "state": "completed",
-  "tier": "2",
-  "url": "https://liquipedia.net/mobilelegends/MCT/2026/Americas/Split_2"
- },
- {
   "country": "World",
   "end": "2027-01-01",
   "game": "rl",
@@ -1507,21 +1315,9 @@
   "name": "RLCS 2027 - Kick-Off",
   "prize": "300000",
   "start": "2026-12-09",
-  "state": "ongoing",
+  "state": "completed",
   "tier": "1",
   "url": "https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/Club_Championship/2027/Kick-Off"
- },
- {
-  "country": "United States",
-  "end": "",
-  "game": "apex",
-  "india": false,
-  "name": "Red Bull Legends Inn 2026",
-  "prize": "27500",
-  "start": "2026-12-04",
-  "state": "completed",
-  "tier": "2",
-  "url": "https://liquipedia.net/apexlegends/Red_Bull/Legends_Inn/2026"
  },
  {
   "country": "",
@@ -1692,18 +1488,6 @@
   "url": "https://liquipedia.net/fighters/Holiday_Matsuri/2026"
  },
  {
-  "country": "France",
-  "end": "",
-  "game": "fgc",
-  "india": false,
-  "name": "CPT 2026 WW: France-Monaco Regional Final",
-  "prize": "",
-  "start": "2026-12-13",
-  "state": "upcoming",
-  "tier": "2",
-  "url": "https://liquipedia.net/fighters/Capcom_Pro_Tour/2026/World_Warrior/Europe/France-Monaco/Regional_Final"
- },
- {
   "country": "United States",
   "end": "",
   "game": "fgc",
@@ -1711,9 +1495,21 @@
   "name": "CPT 2026 WW: US-Canada East Regional Final",
   "prize": "",
   "start": "2026-12-13",
-  "state": "upcoming",
+  "state": "completed",
   "tier": "2",
   "url": "https://liquipedia.net/fighters/Capcom_Pro_Tour/2026/World_Warrior/North_America/US-Canada_East/Regional_Final"
+ },
+ {
+  "country": "France",
+  "end": "",
+  "game": "fgc",
+  "india": false,
+  "name": "CPT 2026 WW: France-Monaco Regional Final",
+  "prize": "",
+  "start": "2026-12-13",
+  "state": "completed",
+  "tier": "2",
+  "url": "https://liquipedia.net/fighters/Capcom_Pro_Tour/2026/World_Warrior/Europe/France-Monaco/Regional_Final"
  },
  {
   "country": "Japan",
@@ -1723,7 +1519,7 @@
   "name": "CPT 2026 WW: Japan Regional Final",
   "prize": "",
   "start": "2026-12-13",
-  "state": "upcoming",
+  "state": "completed",
   "tier": "2",
   "url": "https://liquipedia.net/fighters/Capcom_Pro_Tour/2026/World_Warrior/Asia/Japan/Regional_Final"
  },
@@ -1846,89 +1642,5 @@
   "state": "completed",
   "tier": "2",
   "url": "https://liquipedia.net/fighters/Dueling_Dragons_Dojo/2026"
- },
- {
-  "country": "United States",
-  "end": "",
-  "game": "fgc",
-  "india": false,
-  "name": "CPT 2026 WW: US-Canada West Regional Final",
-  "prize": "",
-  "start": "2026-11-15",
-  "state": "completed",
-  "tier": "2",
-  "url": "https://liquipedia.net/fighters/Capcom_Pro_Tour/2026/World_Warrior/North_America/US-Canada_West/Regional_Final"
- },
- {
-  "country": "",
-  "end": "",
-  "game": "fgc",
-  "india": false,
-  "name": "Midwest Mixfest '26",
-  "prize": "",
-  "start": "2026-11-13",
-  "state": "completed",
-  "tier": "",
-  "url": "https://liquipedia.net/fighters/Midwest_Mixfest/2026"
- },
- {
-  "country": "",
-  "end": "",
-  "game": "fgc",
-  "india": false,
-  "name": "Astral Finish 2026",
-  "prize": "",
-  "start": "2026-11-13",
-  "state": "completed",
-  "tier": "",
-  "url": "https://liquipedia.net/fighters/Astral_Finish/2026"
- },
- {
-  "country": "Middle East",
-  "end": "",
-  "game": "fgc",
-  "india": false,
-  "name": "CPT 2026 WW: Middle East Regional Final",
-  "prize": "",
-  "start": "2026-11-14",
-  "state": "completed",
-  "tier": "2",
-  "url": "https://liquipedia.net/fighters/Capcom_Pro_Tour/2026/World_Warrior/Asia/Middle_East/Regional_Final"
- },
- {
-  "country": "",
-  "end": "",
-  "game": "fgc",
-  "india": false,
-  "name": "Thaiger Uppercut 2026",
-  "prize": "",
-  "start": "2026-11-13",
-  "state": "completed",
-  "tier": "",
-  "url": "https://liquipedia.net/fighters/Thaiger_Uppercut/2026"
- },
- {
-  "country": "",
-  "end": "",
-  "game": "fgc",
-  "india": false,
-  "name": "SoCal Knockout 2026",
-  "prize": "",
-  "start": "2026-11-07",
-  "state": "completed",
-  "tier": "",
-  "url": "https://liquipedia.net/fighters/SoCal_Knockout/2026"
- },
- {
-  "country": "",
-  "end": "",
-  "game": "fgc",
-  "india": false,
-  "name": "Headstomper 2026",
-  "prize": "",
-  "start": "2026-11-06",
-  "state": "completed",
-  "tier": "",
-  "url": "https://liquipedia.net/fighters/Headstomper/2026"
  }
 ]

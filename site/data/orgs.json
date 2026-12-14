@@ -2737,12 +2737,10 @@
  },
  {
   "active": true,
-  "color": "#3D980F",
   "games": [
    "bgmi",
    "cs2"
   ],
-  "logo": "/assets/logos/team-india.png",
   "name": "Team India",
   "short": "",
   "slug": "team-india",
