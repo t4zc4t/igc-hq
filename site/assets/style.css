@@ -570,3 +570,18 @@ i.na { background: var(--line-2); }
 .form-pair { display: flex; flex-direction: column; gap: 12px; }
 .form-pair > div { display: flex; align-items: center; gap: 14px; }
 .form-pair > div > span { min-width: 110px; font-weight: 600; }
+/* loading: nothing shows for the first moment, so quick pages never flash it */
+.top { position: sticky; }
+.loadbar { position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; overflow: hidden; opacity: 0; pointer-events: none; transition: opacity .25s; }
+.loadbar::after { content: ""; position: absolute; top: 0; bottom: 0; width: 34%; background: linear-gradient(90deg, transparent, var(--gold), var(--gold-hi, #E8475B), transparent); animation: sweep 1.1s cubic-bezier(.45, 0, .55, 1) infinite; }
+body.loading .loadbar { animation: appear .25s .35s forwards; }
+.loadmark { position: fixed; left: 50%; top: 52%; z-index: 20; display: grid; place-items: center; width: 74px; height: 74px; margin: -37px 0 0 -37px; opacity: 0; visibility: hidden; pointer-events: none; }
+.loadmark::before { content: ""; position: absolute; inset: 0; border-radius: 50%; border: 2px solid color-mix(in srgb, var(--gold) 25%, transparent); border-top-color: var(--gold); animation: turn 1s linear infinite; }
+.loadmark span { padding: 4px 6px; font: 700 13px var(--head); color: #fff; background: var(--gold); border-radius: 3px; transform: rotate(-8deg); animation: breathe 1.6s ease-in-out infinite; }
+body.loading .loadmark { visibility: visible; animation: appear .3s .6s forwards; }
+body:not(.loading) .loadbar, body:not(.loading) .loadmark { display: none; }
+@keyframes sweep { from { left: -34%; } to { left: 100%; } }
+@keyframes turn { to { transform: rotate(360deg); } }
+@keyframes breathe { 50% { transform: rotate(-8deg) scale(1.08); opacity: .8; } }
+@keyframes appear { to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .loadbar::after, .loadmark::before, .loadmark span { animation: none; } .loadbar::after { left: 0; width: 100%; opacity: .5; } }

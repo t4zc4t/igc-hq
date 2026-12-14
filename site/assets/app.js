@@ -970,5 +970,6 @@ if (header) addEventListener('scroll', () => header.classList.toggle('scrolled',
   document.addEventListener('keydown', open);
   const run = { international: intlPage, index: home, matches: matchesPage, tournaments: tournamentsPage, tournament: tournamentPage,
     orgs: orgsPage, org: orgPage, players: playersPage, player: playerPage, match: matchPage, transfers: transfersPage, stats: statsPage, compare: comparePage }[page];
-  if (run) run();
+  // the loader shows only if this takes a while (css waits before showing it)
+  try { if (run) await run(); } finally { document.body.classList.remove('loading'); }
 })();

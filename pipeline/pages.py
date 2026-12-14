@@ -39,7 +39,7 @@ SHELL = """<!doctype html>
 <meta property="og:url" content="{url}">{image}
 <script type="application/ld+json">{ld}</script>
 </head>
-<body data-page="{page}"{attrs}>
+<body class="loading" data-page="{page}"{attrs}>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <div class="top-in">
@@ -48,9 +48,11 @@ SHELL = """<!doctype html>
 {nav}
     </nav>
   </div>
+  <div class="loadbar" aria-hidden="true"></div>
 </header>
 <main id="main" tabindex="-1">
 {body}
+<div class="loadmark" aria-hidden="true"><span lang="ja">本部</span></div>
 </main>
 <footer>
   <div class="foot-in">
