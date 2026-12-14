@@ -152,7 +152,7 @@ const json = (data, ttl) => new Response(JSON.stringify(data), {
 export async function onRequestGet({ params, request, waitUntil }) {
   const bits = [].concat(params.path || []);
   const cache = globalThis.caches?.default;
-  const key = new Request(new URL(request.url).origin + '/api/valo/' + bits.join('/'));
+  const key = new Request(new URL(request.url).origin + '/api/valo/v2/' + bits.join('/'));
   try {
     const hit = cache && await cache.match(key);
     if (hit) return hit;

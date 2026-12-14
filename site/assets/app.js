@@ -933,7 +933,7 @@ async function matchPage() {
     show();
   };
   const pull = async () => {
-    const m = await fetch('/api/valo/match/' + id).then(r => r.ok ? r.json() : null).catch(() => null);
+    const m = await fetch('/api/valo/match/' + id + '?v=2').then(r => r.ok ? r.json() : null).catch(() => null);
     if (!m || m.error) { if (!last) headEl.innerHTML = `<div class="wrap page-head"><h1>Match</h1><p>VLR isn't answering right now, try again in a bit.</p></div>`; return; }
     last = m;
     draw(m);
