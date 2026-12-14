@@ -1,5 +1,5 @@
 // every page reads the same json files and draws from them
-import { hbar, stacked, diverging, PALETTE, wire, size } from './charts.js?v=d7009597';
+import { hbar, stacked, diverging, PALETTE, wire, size } from './charts.js?v=a2c6b993';
 
 const $ = (sel, root = document) => root.querySelector(sel);
 const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
@@ -102,6 +102,34 @@ async function withValo(list) {
 }
 // keep a board fresh while the tab is open
 const every = (ms, fn) => setInterval(() => { if (!document.hidden) fn(); }, ms);
+
+// one match list for the whole site: GitHub's fresh copy (the site's own as fallback) with VLR's live
+// Valorant on top. Every page reads it from here and redraws when it changes, nothing fetches its own.
+const Matches = (() => {
+  let list = null, sig = '', ticking = false;
+  const subs = new Set();
+  const stamp = l => l.length + ':' + l.reduce((a, m) => a + (m.done ? 1 : 0) + (+(m.teams?.[0]?.score) || 0) + (+(m.teams?.[1]?.score) || 0) + (m.live ? 7 : 0), 0) + ':' + (l.at(-1)?.time || 0);
+  async function pull(fresh) {
+    const base = fresh
+      ? await fetch(LIVE + 'matches.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).catch(() => null) || await load('matches')
+      : await load('matches', true);
+    const next = await withValo(base);
+    const s2 = stamp(next);
+    const changed = s2 !== sig;
+    list = next; sig = s2;
+    if (changed && fresh) subs.forEach(fn => fn(list));
+    return list;
+  }
+  let first = null;
+  return {
+    get: () => first ??= pull(false),
+    // pages hand over their redraw; it runs whenever new scores or fixtures land
+    watch(fn) {
+      subs.add(fn);
+      if (!ticking) { ticking = true; every(30000, () => pull(true)); }
+    },
+  };
+})();
 const slugOf = n => String(n || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const mKey = m => [m.game, m.time, ...m.teams.map(t => slugOf(t.name))].join('~');
 // where tapping a match goes: VLR stats, our own match page, or the event for lobby rows
@@ -129,6 +157,8 @@ const TIERS = { 1: 'S-tier', 2: 'A-tier', 3: 'B-tier', 4: 'C-tier', 5: 'Qualifie
 // [org, game, month, place, tier, usd] rows from ratings.json, filtered
 const finsOf = (fin, { g, since, tier = 5, slug } = {}) => (fin || []).filter(f => (!g || f[1] === g) && f[2] >= since && f[4] <= tier && (!slug || f[0] === slug));
 const sumBy = (rows, val) => rows.reduce((acc, f) => { acc[f[0]] = (acc[f[0]] || 0) + val(f); return acc; }, {});
+
+const ord = p => p ? p + (['th', 'st', 'nd', 'rd'][(p % 100 > 10 && p % 100 < 14) ? 0 : p % 10] || 'th') : '?';
 
 const isLive = m => !m.done && (m.live || (m.time <= now() && now() - m.time < 6 * 3600));
 const sideOf = (m, slug) => (m.teams || []).findIndex(t => t.org === slug);
@@ -364,7 +394,7 @@ const panel = s => `<section class="panel"><h2>${esc(s.title || 'Table')}</h2>${
 // ----- pages -----
 
 async function home() {
-  const [saved, moves, ts, orgs, vev] = await Promise.all([load('matches', true), load('transfers'), load('tournaments'), load('orgs'), get('/data/vlr-events.json')]);
+  const [saved, moves, ts, orgs, vev] = await Promise.all([Matches.get(), load('transfers'), load('tournaments'), load('orgs'), get('/data/vlr-events.json')]);
   const drawBoard = matches => {
     const next = matches.filter(m => !m.done && m.time < now() + 14 * 86400).slice(0, 10);
     const recent = matches.filter(m => m.done && m.time > now() - 2 * 86400).slice(-6);
@@ -382,9 +412,7 @@ async function home() {
     mountBoard($('[data-board]'), board(rows, { title: 'Live and next', byDay: true }));
   };
   drawBoard(saved);
-  const refresh = async () => drawBoard(await withValo(saved));
-  refresh();
-  every(30000, refresh);
+  Matches.watch(drawBoard);
   const live = topLevel(ts).filter(t => t.state === 'ongoing').sort((a, b) => (b.orgs?.length || 0) - (a.orgs?.length || 0));
   // feature the running event that already has a table to show, else the biggest one with its teams
   const docs = await Promise.all(live.slice(0, 5).map(t => get('/data/t/' + t.id + '.json')));
@@ -411,8 +439,7 @@ async function home() {
 }
 
 async function matchesPage() {
-  const saved = await load('matches', true);
-  let all = saved;
+  let all = await Matches.get();
   const el = $('[data-list="matches"]');
   const draw = () => {
     const g = game(), done = when() === 'done';
@@ -423,9 +450,7 @@ async function matchesPage() {
   const game = gameChips(used(all), draw);
   const when = seg('v', draw);
   draw();
-  const refresh = async () => { all = await withValo(saved); draw(); };
-  refresh();
-  every(30000, refresh);
+  Matches.watch(l => { all = l; draw(); });
 }
 
 async function tournamentsPage() {
@@ -517,7 +542,8 @@ const LINK_NAMES = { website: 'Website', twitter: 'X', instagram: 'Instagram', y
 async function orgPage() {
   const slug = body.dataset.slug || params.get('o');
   if (!body.dataset.slug && slug) { location.replace(orgHref(slug)); return; }
-  const [orgs, matches, moves, stats, ts, placed] = await Promise.all([load('orgs'), load('matches', true), load('transfers'), get('/data/stats.json'), load('tournaments'), get('/data/results.json')]);
+  const [orgs, first, moves, stats, ts, placed, rt, abroad] = await Promise.all([load('orgs'), Matches.get(), load('transfers'), get('/data/stats.json'), load('tournaments'), get('/data/results.json'), get('/data/ratings.json'), get('/data/intl.json')]);
+  let matches = first;
   const o = orgs.find(x => x.slug === slug);
   if (!o) return;
   $('[data-pre]')?.remove();
@@ -537,7 +563,25 @@ async function orgPage() {
   paint($('[data-o-head]'));
   countUp($$('.num b', $('[data-o-head]')));
   if (o.color) $('[data-tabs]').style.setProperty('--c', o.color);
-  const mine = [...matches.filter(m => !m.ffa && sideOf(m, slug) >= 0), ...brFor(matches, ts, slug)].sort((a, b) => a.time - b.time);
+  let mine = [];
+  const mineOf = () => { mine = [...matches.filter(m => !m.ffa && sideOf(m, slug) >= 0), ...brFor(matches, ts, slug)].sort((a, b) => a.time - b.time); };
+  mineOf();
+  // where this org stands: rating and rank per title, and every finish abroad
+  const vstat = new Map((rt?.players?.valorant || []).map(p => [p.name.toLowerCase(), p]));
+  const standing = () => {
+    const rows = o.games.map(g => {
+      const list = rt?.teams?.[g] || [];
+      const i = list.findIndex(r => r.org === slug);
+      const fin = (abroad?.games?.[g]?.finishes || []).filter(f => f.org === slug);
+      return { g, r: i >= 0 ? list[i] : null, rank: i + 1, of: list.length, fin };
+    }).filter(x => x.r || x.fin.length);
+    if (!rows.length) return '';
+    const cls = p => !p ? 'na' : p === 1 ? 'p1' : p <= 3 ? 'p3' : p <= 8 ? 'p8' : p <= 16 ? 'p16' : 'pout';
+    return `<section class="chart"><h2>Standing</h2><div class="stand">${rows.map(x => `<div class="st-row">
+      <a class="st-g" href="/stats?g=${x.g}">${esc(GAMES[x.g])}</a>
+      <span class="st-r">${x.r ? `<b>${x.r.r}</b><em>#${x.rank} of ${x.of}</em>` : '<em>unrated</em>'}</span>
+      <a class="dots" href="/international?g=${x.g}" aria-label="Finishes abroad">${x.fin.slice().reverse().map(f => `<i class="${cls(f.place)} t${f.tier}" data-tip="${esc(`${f.event} · ${f.label || f.place} · ${isoDay(f.date)}`)}"></i>`).join('')}</a></div>`).join('')}</div></section>`;
+  };
   const out = $('[data-o-body]');
   const live = topLevel(ts).filter(t => t.state !== 'completed' && t.orgs?.includes(slug));
   out.addEventListener('change', e => {
@@ -545,13 +589,14 @@ async function orgPage() {
     setParam('old', e.target.checked ? '1' : '');
     $('[data-tab="rosters"]').click();
   });
-  tabs([['overview', 'Overview'], ['rosters', 'Rosters'], ['matches', 'Matches'], ['results', 'Results'], ['transfers', 'Transfers']], tab => {
+  const render = tab => {
     if (tab === 'overview') {
       const per = o.games.map(g => ({ g, r: record(matches, slug, g) })).filter(x => x.r.n);
       out.innerHTML = `<div class="two-col">
         <section class="chart"><h2>Form</h2>${formStrip(rec.form)}
           ${per.length ? `<div class="mt16">${hbar(per.map(x => ({ label: GAMES[x.g], value: Math.round(x.r.rate * 100), note: `${x.r.w}-${x.r.l}`, color: o.color || 'var(--gold)' })), v => v + '%', 100)}</div>` : ''}</section>
         <section><h2 class="h2">Playing now</h2><div class="events">${live.map(t => evRow(t)).join('') || empty('Not playing right now.')}</div></section></div>
+      ${standing()}
       <section><h2 class="h2">Matches</h2><div class="fixtures">${[...mine.filter(m => !m.ffa && !m.done).slice(0, 3), ...mine.filter(m => !m.ffa && m.done).slice(-6).reverse()].map(fixture).join('') || empty('No matches yet.')}</div></section>
       <section><h2 class="h2">Best finishes</h2>${resultsTable(results.filter(r => r.date >= yr + '-01').sort((a, b) => (parseInt(a.place) || 99) - (parseInt(b.place) || 99)).slice(0, 8))}</section>`;
     } else if (tab === 'rosters') {
@@ -563,7 +608,7 @@ async function orgPage() {
         const staff = d?.staff || [];
         const links = Object.entries(t.links || {}).filter(([k]) => LINKS[k]).map(([k, v]) => `<a href="${esc(LINKS[k](v))}" target="_blank" rel="noopener">${LINK_NAMES[k]}</a>`).join('');
         return `<section class="squad"><h3>${esc(t.name)}</h3><div class="tagline">${gameTag(t.game)}${t.joint ? `<span>Joint team, ${esc(t.joint)}</span>` : ''}${t.disbanded ? '<span>Disbanded</span>' : ''}</div>
-          <div class="ppl">${roster.map(p => `<a href="${pHref(t.game, p.id)}"><b>${esc(p.id)}</b><span>${esc(p.role || '')}${p.joined ? `${p.role ? ', ' : ''}since ${esc(p.joined.slice(0, 7))}` : ''}</span></a>`).join('') || '<div class="dim">Roster not listed</div>'}</div>
+          <div class="ppl">${roster.map(p => { const v = t.game === 'valorant' && vstat.get(String(p.id).toLowerCase()); return `<a href="${pHref(t.game, p.id)}"><b>${esc(p.id)}${v ? ` <em class="pr" data-tip="Rating over ${v.maps} maps">${v.rating.toFixed(2)}</em>` : ''}</b><span>${esc(p.role || '')}${p.joined ? `${p.role ? ', ' : ''}since ${esc(p.joined.slice(0, 7))}` : ''}</span></a>`; }).join('') || '<div class="dim">Roster not listed</div>'}</div>
           ${staff.length ? `<div class="ppl mt16">${staff.slice(0, 6).map(p => `<div><span>${esc(p.id)}</span><span>${esc(p.role)}</span></div>`).join('')}</div>` : ''}
           ${links ? `<div class="links">${links}</div>` : ''}</section>`;
       }).join('')}</div>`;
@@ -576,6 +621,13 @@ async function orgPage() {
       out.innerHTML = `<div class="moves">${moves.filter(t => t.from_org === slug || t.to_org === slug).map(moveRow).join('') || empty('No moves.')}</div>`;
     }
     paint(out);
+  };
+  tabs([['overview', 'Overview'], ['rosters', 'Rosters'], ['matches', 'Matches'], ['results', 'Results'], ['transfers', 'Transfers']], render);
+  Matches.watch(l => {
+    matches = l;
+    mineOf();
+    const tab = qp('tab') || 'overview';
+    if (tab === 'overview' || tab === 'matches') render(tab);
   });
 }
 
@@ -603,7 +655,7 @@ async function playersPage() {
 }
 
 async function playerPage() {
-  const all = await load('players');
+  const [all, rt, abroad] = await Promise.all([load('players'), get('/data/ratings.json'), get('/data/intl.json')]);
   const g = params.get('g'), id = (params.get('id') || '').toLowerCase();
   const p = all.find(x => x.game === g && x.id.toLowerCase() === id) || all.find(x => x.id.toLowerCase() === id);
   if (!p) { $('[data-p-head]').innerHTML = `<div class="wrap page-head"><h1>${esc(params.get('id') || 'Player')}</h1><p>Not on an Indian roster we follow.</p></div>`; return; }
@@ -612,7 +664,24 @@ async function playerPage() {
   $('[data-p-head]').innerHTML = `<section class="slab"${tint(p.org)}><div class="slab-in">${logo(p.org, p.team, 'xl')}
     <div class="min0"><h1>${esc(p.id)}</h1><div class="facts">${gameTag(p.game)}${others.map(x => gameTag(x.game)).join('')}<span>${p.team ? named(p.org, p.team) : 'Free agent'}</span>${p.role ? `<span>${esc(p.role)}</span>` : ''}${p.joined ? `<span>joined ${esc(p.joined.slice(0, 7))}</span>` : ''}</div></div></div></section>`;
   paint($('[data-p-head]'));
-  $('[data-p-body]').innerHTML = `<section><h2 class="h2">Moves</h2><div class="moves">${p.moves.map(([date, from, fo, to, too, role]) => `<div class="mv"><span class="when">${isoDay(date)}</span><div class="min0"><div class="path">${from ? `<span class="side-tag">${logo(fo, from)}${named(fo, from)}</span>` : '<span class="dim">no team</span>'}<span class="arrow">to</span>${to ? `<span class="side-tag to">${logo(too, to)}${named(too, to)}</span>` : '<span class="dim">no team</span>'}${role ? `<span class="dim">${esc(role.toLowerCase())}</span>` : ''}</div></div><span></span></div>`).join('') || empty('No moves on record.')}</div></section>`;
+  // the same numbers the stats and international pages use, pulled for this one player
+  const low = p.id.toLowerCase();
+  const games = [p.game, ...others.map(x => x.game)];
+  const cards = games.map(g => {
+    const list = rt?.achievers?.[g] || [];
+    const i = list.findIndex(x => x.id.toLowerCase() === low);
+    const ach = i >= 0 ? list[i] : null;
+    const away = (abroad?.carriers || []).find(x => x.game === g && x.id.toLowerCase() === low);
+    const v = g === 'valorant' ? (rt?.players?.valorant || []).find(x => x.name.toLowerCase() === low) : null;
+    if (!ach && !away && !v) return '';
+    const cell = (b, label, href) => `<${href ? `a href="${href}"` : 'div'} class="pc"><b>${b}</b><span>${esc(label)}</span></${href ? 'a' : 'div'}>`;
+    return `<section class="chart"><h2>${esc(GAMES[g] || g)}</h2><div class="pcs">
+      ${ach ? cell(ach.pts, `points, #${i + 1} in India`, `/stats?g=${g}`) + cell(ach.titles, 'titles with the team') : ''}
+      ${away ? cell(away.abroad, 'points abroad', `/international?g=${g}`) + cell(`${away.wins}<i>/</i>${away.pods}`, `wins / podiums abroad, ${away.events} events`) + (away.best ? cell(ord(away.best), 'best finish abroad') : '') : ''}
+      ${v ? cell(v.rating.toFixed(2), `rating, ${v.maps} maps`, `/stats?g=valorant`) + cell(v.acs, 'ACS') + cell(v.kd.toFixed(2), 'K/D') + cell(v.kast + '%', 'KAST') + cell(v.adr, 'ADR') : ''}
+    </div></section>`;
+  }).join('');
+  $('[data-p-body]').innerHTML = `${cards ? `<div class="charts">${cards}</div>` : ''}<section><h2 class="h2">Moves</h2><div class="moves">${p.moves.map(([date, from, fo, to, too, role]) => `<div class="mv"><span class="when">${isoDay(date)}</span><div class="min0"><div class="path">${from ? `<span class="side-tag">${logo(fo, from)}${named(fo, from)}</span>` : '<span class="dim">no team</span>'}<span class="arrow">to</span>${to ? `<span class="side-tag to">${logo(too, to)}${named(too, to)}</span>` : '<span class="dim">no team</span>'}${role ? `<span class="dim">${esc(role.toLowerCase())}</span>` : ''}</div></div><span></span></div>`).join('') || empty('No moves on record.')}</div></section>`;
   paint($('[data-p-body]'));
 }
 
@@ -632,7 +701,7 @@ const nameOf = s => ORGS[s]?.short || ORGS[s]?.name || s;
 async function statsPage() {
   const [stats, orgs, rt] = await Promise.all([get('/data/stats.json'), load('orgs'), get('/data/ratings.json')]);
   // win-loss per month comes ready in stats.json; an older cached copy falls back to the match list
-  const old = stats && !stats.record ? await load('matches') : null;
+  const old = stats && !stats.record ? await Matches.get() : null;
   const rec = (slug, g, since) => {
     if (old) return record(old, slug, g, since);
     let w = 0, l = 0;
@@ -651,6 +720,16 @@ async function statsPage() {
     const rows = (rt?.teams?.[g] || []).filter(r => counts(r.org)).slice(0, n);
     if (!rows.length) return '';
     return `<table class="t rate"><tbody>${rows.map((r, i) => `<tr data-tip="${esc(nameOf(r.org))}: ${r.r}${r.w != null ? `, ${r.w}-${r.l}` : ''}, ${r.d >= 0 ? '+' : ''}${r.d} in 30 days"><td class="rk">${i + 1}</td><td>${teamCell(r.org)}</td><td class="n">${r.r}</td><td class="n">${arrow(r.d)}</td>${compact ? '' : r.w != null ? `<td class="n dim">${r.w}-${r.l}</td>` : '<td></td>'}</tr>`).join('')}</tbody></table>`;
+  };
+  // everyone's credit from their teams' finishes, per title
+  const achievers = g => {
+    const row = (x, i) => `<tr><td class="rk">${i + 1}</td><td><a href="${pHref(x.game, x.id)}">${esc(x.id)}</a></td><td>${teamCell(x.org)}</td><td class="n">${x.pts}</td>${x.titles ? `<td class="n dim">${x.titles} won</td>` : '<td></td>'}</tr>`;
+    if (g) {
+      const list = (rt?.achievers?.[g] || []).filter(x => counts(x.org)).slice(0, 15);
+      return list.length ? chart(`${GAMES[g]} players`, 'Points from their teams\' finishes while they played', `<table class="t rate"><tbody>${list.map(row).join('')}</tbody></table>`, true) : '';
+    }
+    const ids = Object.keys(GAMES).filter(id => rt?.achievers?.[id]?.length);
+    return ids.length ? `<section class="chart wide"><h2>Players</h2><div class="rate-grid">${ids.map(id => `<div><h3><button type="button" data-go="${id}">${esc(GAMES[id])}</button></h3><table class="t rate"><tbody>${rt.achievers[id].filter(x => counts(x.org)).slice(0, 5).map(row).join('')}</tbody></table></div>`).join('')}</div></section>` : '';
   };
   const players = () => {
     const ps = (rt?.players?.valorant || []).filter(p => counts(p.org)).slice(0, 15);
@@ -677,6 +756,7 @@ async function statsPage() {
       : `<section class="chart wide"><h2>Ratings</h2><div class="rate-grid">${Object.keys(GAMES).filter(id => rt?.teams?.[id]?.length).map(id => `<div><h3><button type="button" data-go="${id}">${esc(GAMES[id])}</button></h3>${ratingTable(id, 5, true)}</div>`).join('')}</div></section>`;
     $('[data-charts]').innerHTML = [
       rateBlock,
+      achievers(g),
       !g || g === 'valorant' ? players() : '',
       chart('Trophy points', tierNote, pts.length ? hbar(pts.map(([s, v], i) => ({ label: nameOf(s), value: Math.round(v), note: wins[s] ? `${wins[s]} title${wins[s] > 1 ? 's' : ''}` : '', href: orgHref(s), color: colorOf(s, i) })), v => v) : empty('No finishes.')),
       chart('Win rate', `Min. ${min} matches`, recs.length ? hbar(recs.map((x, i) => ({ label: x.o.short || x.o.name, value: Math.round(x.r.rate * 100), note: `${x.r.w}-${x.r.l}`, href: orgHref(x.o.slug), color: colorOf(x.o.slug, i) })), v => v + '%', 100) : empty('Not enough matches.')),
@@ -699,7 +779,7 @@ async function statsPage() {
 }
 
 async function comparePage() {
-  const [orgs, matches, stats, rt] = await Promise.all([load('orgs'), load('matches'), get('/data/stats.json'), get('/data/ratings.json')]);
+  const [orgs, matches, stats, rt] = await Promise.all([load('orgs'), Matches.get(), get('/data/stats.json'), get('/data/ratings.json')]);
   const gone = $('[data-gone]'), tierSel = $('[data-tier]');
   tierSel.value = qp('tier') || '5';
   tierSel.addEventListener('change', () => { setParam('tier', tierSel.value === '5' ? '' : tierSel.value); draw(); });
@@ -773,7 +853,6 @@ async function intlPage() {
   if (!data?.games) { box.innerHTML = empty('Nothing yet.'); return; }
   const ids = Object.keys(GAMES).filter(id => data.games[id]?.finishes?.length || Object.keys(data.games[id]?.record || {}).length);
   const cls = p => !p ? 'na' : p === 1 ? 'p1' : p <= 3 ? 'p3' : p <= 8 ? 'p8' : p <= 16 ? 'p16' : 'pout';
-  const ord = p => p ? p + (['th', 'st', 'nd', 'rd'][(p % 100 > 10 && p % 100 < 14) ? 0 : p % 10] || 'th') : '?';
   const draw = () => {
     const g = game(), sc = scopeSel(), yrs = +period();
     const from = new Date(Date.now() - yrs * 365.25 * 86400000).toISOString().slice(0, 10);
@@ -798,8 +877,15 @@ async function intlPage() {
       <div class="dots">${t.list.slice().sort((a, b) => a.date.localeCompare(b.date)).map(f => `<i class="${cls(f.place)} t${f.tier}" data-tip="${esc(`${f.event} · ${f.label || ord(f.place)} · ${isoDay(f.date)} · ${TIERS[f.tier]}${f.usd ? ' · ' + money(f.usd) : ''}${g ? '' : ' · ' + GAMES[f.game]}`)}"></i>`).join('')}</div>
       <b class="wpts" data-tip="Points: tier and place, newer and bigger events count more">${Math.round(t.pts)}</b></div>`).join('');
     const stars = (data.players?.valorant || []).filter(p => !g || g === 'valorant');
+    // players get credit for every finish abroad their team had while they were on it
+    const carriers = (data.carriers || []).filter(c => (!g || c.game === g) && ORGS[c.org]);
+    const carry = carriers.length ? `<section class="chart wide"><h2>Players who carried India</h2><div class="table-wrap"><table class="t ps"><thead><tr><th></th><th>Player</th>${g ? '' : '<th>Title</th>'}<th>Team</th><th>Points</th><th>Events</th><th>Won</th><th>Podiums</th><th>Best</th><th>Prize share</th>${!g || g === 'valorant' ? '<th>Rating</th>' : ''}</tr></thead><tbody>
+      ${carriers.map((c, i) => `<tr class="${i >= 15 ? 'extra' : ''}"><td class="rk">${i + 1}</td><td><a href="${pHref(c.game, c.id)}"><b>${esc(c.id)}</b></a></td>${g ? '' : `<td>${gameTag(c.game)}</td>`}<td><a class="tm" href="${orgHref(c.org)}">${logo(c.org, '')}<span>${esc(nameOf(c.org))}</span></a></td>
+        <td class="n hi">${c.abroad}</td><td class="n">${c.events}</td><td class="n">${c.wins || ''}</td><td class="n">${c.pods || ''}</td><td class="n">${c.best ? ord(c.best) : ''}</td><td class="n">${c.usd ? money(c.usd) : ''}</td>${!g || g === 'valorant' ? `<td class="n">${c.rating ? c.rating.toFixed(2) : ''}</td>` : ''}</tr>`).join('')}</tbody></table></div>
+      ${carriers.length > 15 ? `<button type="button" class="more-rows" data-rows>Show all ${carriers.length}</button>` : ''}</section>` : '';
     box.innerHTML = `
       <div class="itiles">${tile(tot.ev, 'Finishes abroad')}${tile(tot.wins, 'Titles')}${tile(tot.pods, 'Podiums')}<div class="itile"><b>${money(Math.round(tot.usd))}</b><span>Prize money</span></div>${W + L ? `<div class="itile" data-tip="Matches at international events against foreign teams"><b>${W}<i>-</i>${L}</b><span>vs foreign teams, ${Math.round(100 * W / (W + L))}%</span></div>` : ''}</div>
+      ${carry}
       <section class="chart wide"><h2>Every finish abroad</h2>
         <div class="wkey"><span><i class="p1"></i>Won</span><span><i class="p3"></i>Podium</span><span><i class="p8"></i>Top 8</span><span><i class="p16"></i>Top 16</span><span><i class="pout"></i>Out early</span><span><i class="p1 t1 big"></i>Bigger dot, bigger event</span></div>
         <div class="wall">${wall || empty('No finishes abroad in this period.')}</div>${teams.length > 15 ? `<button type="button" class="more-bars" data-more>Show all ${teams.length}</button>` : ''}</section>
@@ -823,7 +909,7 @@ async function intlPage() {
 
 // any head-to-head match on file: score, maps if known, past meetings and both teams' form
 async function plainMatch(k, headEl, bodyEl) {
-  const all = await load('matches', true);
+  const all = await Matches.get();
   const m = all.find(x => !x.ffa && x.teams?.length === 2 && mKey(x) === k);
   if (!m) { headEl.innerHTML = `<div class="wrap page-head"><h1>Match</h1><p>This match isn't on file any more.</p></div>`; return; }
   if (m.vlr) { location.replace('/match?id=' + m.vlr); return; }

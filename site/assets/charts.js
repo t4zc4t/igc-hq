@@ -81,6 +81,13 @@ export function wire() {
   });
   document.addEventListener('scroll', () => { on = null; tip.classList.remove('show'); }, { passive: true });
   document.addEventListener('click', e => {
+    const rows = e.target.closest('[data-rows]');
+    if (rows) {
+      const box = rows.previousElementSibling;
+      const open = box.classList.toggle('open');
+      rows.textContent = open ? 'Show fewer' : `Show all ${box.querySelectorAll('tbody tr').length}`;
+      return;
+    }
     const more = e.target.closest('[data-more]');
     if (more) {
       const box = more.previousElementSibling;

@@ -255,6 +255,9 @@ def match_players(vid):
     maps = len([g for g in re.findall(r'class="vm-stats-game(?: [^"]*)?"\s*data-game-id="([^"]+)"', s) if g != "all"]) or 1
     at = re.search(r'class="vm-stats-game(?: [^"]*)?"\s*data-game-id="all"', s)
     block = re.split(r'class="vm-stats-game(?: [^"]*)?"\s*data-game-id=', s[at.end():], maxsplit=1)[0] if at else ""
+    head = s[s.find("match-header-super"):s.find("vm-stats-container")]
+    names = [text(x) for x in re.findall(r'class="match-header-link wf-link-hover mod-\d"\s+href="/team/\d+/[^"]*".*?wf-title-med[^>]*>(.*?)</div>', head, re.S)]
+    tags = []
     out = []
     for row in block.split('<div class="ovw-row">')[1:]:
         name = text((re.findall(r'ovw-player-name[^>]*>(.*?)</div>', row, re.S) or [""])[0])
@@ -267,7 +270,10 @@ def match_players(vid):
         kda = [text(x) for x in re.findall(r'<span class="side mod-both[^"]*">(.*?)</span>',
                                            (re.findall(r'stats-sq mod-kda">(.*?)</span>\s*</div>', row, re.S) or [""])[0], re.S)]
         kda = [_num(x) for x in kda] + [0, 0, 0]
-        out.append({"name": name, "team": text((re.findall(r'ovw-player-tag[^>]*>(.*?)</div>', row, re.S) or [""])[0]),
+        tag = text((re.findall(r'ovw-player-tag[^>]*>(.*?)</div>', row, re.S) or [""])[0])
+        if tag not in tags:
+            tags.append(tag)
+        out.append({"name": name, "team": tag, "team_name": names[tags.index(tag)] if tags.index(tag) < len(names) else "",
                     "maps": maps, "r": col("rating2"), "acs": col("acs"), "kast": col("kast"), "adr": col("adr"),
                     "k": int(kda[0]), "d": int(kda[1]), "fk": int(col("fb")), "fd": int(col("fd"))})
     return out

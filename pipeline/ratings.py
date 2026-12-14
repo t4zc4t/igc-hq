@@ -208,18 +208,80 @@ def build(orgs, tdocs, today=None):
     since = (today - dt.timedelta(days=740)).isoformat()
     fin_rows = [[f["org"], f["game"], f["date"][:7], f["place"], f["tier"], round(f["usd"])] for f in fin
                 if f["date"] >= since and f["org"] in names]
-    save("ratings.json", {"at": int(now), "teams": teams, "players": {"valorant": players}, "fin": fin_rows})
-    save("intl.json", intl(fin, matches, orgs, players, loc_by, ev_id, now))
+    folk = people(orgs, tdocs, [f for f in fin if f["org"] in names], players, now)
+    achievers = {}
+    for row in sorted(folk, key=lambda r: -r["pts"]):
+        if row["pts"] >= 5 and len(achievers.setdefault(row["game"], [])) < 40:
+            achievers[row["game"]].append({k: row[k] for k in row if k not in ("events", "wins", "pods", "best", "usd", "abroad")})
+    save("ratings.json", {"at": int(now), "teams": teams, "players": {"valorant": players}, "achievers": achievers, "fin": fin_rows})
+    out = intl(fin, matches, orgs, players, loc_by, ev_id, now)
+    out["carriers"] = sorted((r for r in folk if r["abroad"] > 0), key=lambda r: -r["abroad"])[:150]
+    save("intl.json", out)
     return teams
+
+
+def people(orgs, tdocs, fin, vstats, now):
+    """Player credit from their teams: every finish a team had while the player was on its roster.
+    'all' counts every finish (decayed), 'abroad' only international ones. Valorant players
+    also carry their VLR numbers when the names line up."""
+    today = dt.date.fromtimestamp(now).isoformat()
+    stints = {}  # (org, game) -> [(id, start, end)]
+    for o in orgs:
+        for s in o["teams"]:
+            if not s.get("page"):
+                continue
+            doc = tdocs(s["game"], s["page"])
+            rows = stints.setdefault((o["slug"], s["game"]), [])
+            for r in doc.get("roster", []):
+                if r.get("id"):
+                    rows.append((r["id"], r.get("joined") or "2000-01-01", today))
+            for r in doc.get("former", []):
+                left = re.sub(r"\?\?", "28", (r.get("left") or "").replace("-??-", "-12-"))
+                if not r.get("id") or not re.match(r"\d{4}-\d\d-\d\d$", left):
+                    continue
+                joined = (r.get("joined") or "").replace("?", "0")
+                if not re.match(r"\d{4}-\d\d-\d\d$", joined):
+                    joined = (dt.date.fromisoformat(left) - dt.timedelta(days=540)).isoformat()
+                rows.append((r["id"], joined, left))
+    vby = {key(p["name"]): p for p in vstats}
+    acc = {}
+    for f in fin:
+        for pid, start, end in stints.get((f["org"], f["game"]), []):
+            if not (start <= f["date"] <= end):
+                continue
+            a = acc.setdefault((f["game"], pid), {"id": pid, "game": f["game"], "org": f["org"], "last": "", "pts": 0.0, "abroad": 0.0,
+                                                  "events": 0, "wins": 0, "pods": 0, "best": 0, "usd": 0.0, "titles": 0})
+            if f["date"] > a["last"]:
+                a["last"], a["org"] = f["date"], f["org"]
+            v = points(f, now)
+            a["pts"] += v
+            a["titles"] += f["place"] == 1
+            if f["scope"]:
+                a["abroad"] += v
+                a["events"] += 1
+                a["wins"] += f["place"] == 1
+                a["pods"] += 0 < f["place"] <= 3
+                a["best"] = f["place"] if f["place"] and (not a["best"] or f["place"] < a["best"]) else a["best"]
+                a["usd"] += f["usd"] / 5  # a five-player share of the prize
+    out = []
+    for a in acc.values():
+        row = {k: a[k] for k in ("id", "game", "org", "events", "wins", "pods", "best", "titles")}
+        row["pts"], row["abroad"], row["usd"] = round(a["pts"]), round(a["abroad"]), round(a["usd"])
+        v = vby.get(key(a["id"])) if a["game"] == "valorant" else None
+        if v:
+            row.update({"rating": v["rating"], "maps": v["maps"], "acs": v["acs"], "kd": v["kd"]})
+        out.append(row)
+    return out
 
 
 def valorant_players(matches, orgs, now):
     """Per-player numbers from VLR match pages of Indian Valorant matches (cached, a few new pages per run)."""
     cache = load("vlr-maps.json", {})
     indian = {o["slug"] for o in orgs}
-    todo = [m for m in matches if m["game"] == "valorant" and m.get("vlr") and m.get("done") and str(m["vlr"]) not in cache
-            and any(t.get("org") in indian for t in m["teams"])]
-    for m in todo[-120:]:
+    todo = [m for m in matches if m["game"] == "valorant" and m.get("vlr") and m.get("done")
+            and any(t.get("org") in indian for t in m["teams"])
+            and not all(p.get("team_name") for p in cache.get(str(m["vlr"])) or [{}])]
+    for m in todo[-260:]:
         try:
             cache[str(m["vlr"])] = vlr.match_players(m["vlr"])
         except Exception as e:  # one page failing shouldn't stop the rest
@@ -238,7 +300,7 @@ def valorant_players(matches, orgs, now):
         sides = {key(t["name"]): (t.get("org") or "~" + key(t["name"])) for t in m["teams"]}
         abroad = scope(m.get("event", "")) != ""
         for p in rows:
-            team_k = next((v for k, v in sides.items() if k.startswith(key(p["team"])) or key(p["team"]).startswith(k[:3])), None)
+            team_k = sides.get(key(p.get("team_name"))) or next((v for k, v in sides.items() if k.startswith(key(p["team"]))), None)
             org = team_k if team_k and not team_k.startswith("~") else ""
             if not org or org not in indian:
                 continue

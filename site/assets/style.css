@@ -585,3 +585,18 @@ body:not(.loading) .loadbar, body:not(.loading) .loadmark { display: none; }
 @keyframes breathe { 50% { transform: rotate(-8deg) scale(1.08); opacity: .8; } }
 @keyframes appear { to { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .loadbar::after, .loadmark::before, .loadmark span { animation: none; } .loadbar::after { left: 0; width: 100%; opacity: .5; } }
+/* folding tables, standing and player cards */
+.table-wrap tr.extra { display: none; } .table-wrap.open tr.extra { display: table-row; }
+.more-rows { margin-top: 10px; padding: 4px 10px; font-size: 13px; color: var(--gold); border: 1px solid var(--line-2); border-radius: 3px; background: none; cursor: pointer; }
+.more-rows:hover { border-color: var(--gold); }
+.stand { display: flex; flex-direction: column; gap: 4px; }
+.st-row { display: grid; grid-template-columns: 130px 130px minmax(0, 1fr); align-items: center; gap: 14px; padding: 8px 6px; border-bottom: 1px solid color-mix(in srgb, var(--line) 55%, transparent); }
+.st-g { font-weight: 600; } .st-g:hover { color: var(--gold); }
+.st-r b { font: 600 18px var(--mono); margin-right: 8px; } .st-r em { font-style: normal; font-size: 13px; color: var(--dim); }
+.ppl em.pr { font: 600 12px var(--mono); font-style: normal; color: var(--gold); margin-left: 4px; }
+.pcs { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 10px; }
+.pc { padding: 12px 14px; background: var(--s1); border: 1px solid var(--line); border-radius: 4px; }
+a.pc:hover { border-color: var(--gold-lo); }
+.pc b { display: block; font: 600 22px var(--mono); color: var(--text); } .pc b i { font-style: normal; color: var(--dim); margin: 0 2px; }
+.pc span { font-size: 12.5px; color: var(--soft); }
+@media (max-width: 680px) { .st-row { grid-template-columns: 1fr 1fr; } .st-row .dots { grid-column: 1 / -1; } }

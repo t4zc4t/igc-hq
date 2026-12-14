@@ -316,9 +316,10 @@ def team_doc(html):
             out["roster" if active_seen == 0 else "staff"] += people
             active_seen += 1
         elif p["title"] == "Former" and "id" in heads and not out["former"]:
-            for r in rows[:15]:
+            for r in rows[:40]:
                 get = lambda name: r[heads.index(name)]["v"] if name in heads and heads.index(name) < len(r) else ""
-                out["former"].append({"id": get("id"), "left": REF.sub("", get("leave date"))[:10], "to": get("new team")})
+                out["former"].append({"id": get("id"), "joined": REF.sub("", get("join date"))[:10],
+                                      "left": REF.sub("", get("leave date"))[:10], "to": get("new team")})
         elif "place" in heads and "tournament" in heads:
             for r in rows:
                 get = lambda name: r[heads.index(name)] if name in heads and heads.index(name) < len(r) else {"v": ""}

@@ -41,6 +41,15 @@ Liquipedia content is licensed under [CC BY-SA 3.0](https://creativecommons.org/
 
 **Valorant from VLR.** The Indian teams are every team VLR's Asia-Pacific and Game Changers rankings list under India; the ones with no Liquipedia page become squads of their own (Kryon Esports, SIGN Esports and so on). Each data run reads every one of those teams' match pages for results with map scores, plus VLR's schedule and results pages for fixtures and live games, and where Liquipedia and VLR both have a match the VLR row wins. VLR events starting in the next week with an Indian team in them show on the home board even before their bracket is seeded. List times on VLR are US Central and its timestamps US Eastern, both turned into UTC.
 
+**Ratings.** `pipeline/ratings.py` runs after the stats step and writes `ratings.json` and `intl.json`.
+Head-to-head titles use Elo over every match on file (Indian and foreign sides both rated, K from 16 up to 48 as the tier rises).
+Battle royale titles use points from finishes: tier weight (S 10, A 5, B 2.5, C 1.2, qualifier 0.6) times a place weight (1st 1, 2nd 0.62, 3rd 0.42, 4th 0.3, top 8 0.18, top 16 0.08), halving every 180 days.
+Players get credit for every finish their team had while they were on its roster (current roster from join date, former players from join to leave date).
+Valorant players also get a performance rating from VLR match pages (cached in `vlr-maps.json`): 0.45 rating + 0.25 ACS/220 + 0.15 KAST/72 + 0.15 ADR/140, scaled by opponent Elo and pulled toward 1.0 until about ten maps.
+An event counts as international by its name (World, Global, EWC, PMGC, FFWS and so on as global; Asia, South Asia, Pacific as regional; Indian organisers and words as domestic).
+
+**One match list.** Every page reads matches through the same loader in `app.js`: GitHub's fresh copy of `matches.json` (the site's own copy as fallback) with VLR's live Valorant merged on top. Pages that show matches redraw by themselves when new scores or fixtures land, checked every 30 seconds while the tab is open.
+
 **Live Valorant.** `functions/api/valo/` is a Cloudflare Pages Function that reads VLR when someone has the site open: `/api/valo/feed` (Indian fixtures, live and recent results, cached 20 seconds) and `/api/valo/match/<id>` (vetoes, each map's score, halves, round by round results and every player's rating, ACS, K/D/A, KAST, ADR, HS%, first kills and deaths; cached 15 seconds while live, 6 hours once final). The board polls the feed every 30 seconds and a live match page every 15.
 
 **Tournament copies.** Every India event (ongoing, starting within three weeks, or finished in the last five days) and every event an Indian team has a match in from ten days back to three weeks ahead gets its own page on the site. `pipeline/deep.py` renders the Liquipedia page and `pipeline/scrape.py` reads it into plain data: battle royale points tables (rank, points, each game's placement and kills), group tables, brackets, prize pools and team cards with rosters. Live events are re-read every run, others once a day, up to 16 renders a run (`TOURNEY_BUDGET`). Copies are dropped two weeks after an event ends.
