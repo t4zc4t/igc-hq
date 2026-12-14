@@ -106,7 +106,7 @@ const slugOf = n => String(n || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').re
 const mKey = m => [m.game, m.time, ...m.teams.map(t => slugOf(t.name))].join('~');
 // where tapping a match goes: VLR stats, our own match page, or the event for lobby rows
 const mHref = m => m.vlr ? '/match?id=' + m.vlr
-  : m.ffa ? (() => { const e = evId(m); const t = e && [...TIDS].find(id => e === id || e.startsWith(id + '-') || id.startsWith(e + '-')); return t ? tHref(t) : ''; })()
+  : m.ffa ? m.tid ? tHref(m.tid) : (() => { const e = evId(m); const t = e && [...TIDS].find(id => e === id || e.startsWith(id + '-') || id.startsWith(e + '-')); return t ? tHref(t) : ''; })()
   : m.teams?.length === 2 ? '/match?k=' + encodeURIComponent(mKey(m)) : '';
 
 // a match row's tournament id, from its Liquipedia event link
@@ -377,7 +377,7 @@ async function home() {
     // a Valorant event with our teams in it but no fixtures yet (bracket not seeded) still shows up
     const soon = (vev || []).filter(e => e.start && e.start < now() + 7 * 86400 && e.start > now() - 86400
       && !matches.some(m => m.game === 'valorant' && !m.done && m.event === e.name))
-      .map(e => ({ ffa: true, event: e.name, game: 'valorant', stage: e.teams.map(n => ORGS[orgByName(n)]?.short || n).join(', '), games: 0, done: false, time: e.start }));
+      .map(e => ({ ffa: true, tid: ts.find(t => t.game === 'valorant' && vkey(t.full || t.name).startsWith(vkey(e.name)))?.id, event: e.name, game: 'valorant', stage: e.teams.map(n => ORGS[orgByName(n)]?.short || n).join(', '), games: 0, done: false, time: e.start }));
     const rows = [...recent, ...next, ...running, ...soon].sort((a, b) => a.time - b.time);
     mountBoard($('[data-board]'), board(rows, { title: 'Live and next', byDay: true }));
   };
