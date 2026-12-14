@@ -3416,6 +3416,28 @@
  },
  {
   "active": true,
+  "games": [
+   "valorant"
+  ],
+  "name": "Armaros",
+  "short": "",
+  "slug": "armaros",
+  "teams": [
+   {
+    "created": "",
+    "disbanded": "",
+    "doc": false,
+    "game": "valorant",
+    "links": {},
+    "name": "Armaros",
+    "page": "",
+    "roster": [],
+    "url": ""
+   }
+  ]
+ },
+ {
+  "active": true,
   "color": "#611094",
   "games": [
    "freefire"
@@ -3611,6 +3633,28 @@
       "since": "2026-02-27"
      }
     ],
+    "url": ""
+   }
+  ]
+ },
+ {
+  "active": true,
+  "games": [
+   "valorant"
+  ],
+  "name": "Bleed Blue Gaming",
+  "short": "",
+  "slug": "bleed-blue",
+  "teams": [
+   {
+    "created": "",
+    "disbanded": "",
+    "doc": false,
+    "game": "valorant",
+    "links": {},
+    "name": "Bleed Blue Gaming",
+    "page": "",
+    "roster": [],
     "url": ""
    }
   ]
@@ -3837,6 +3881,35 @@
     "page": "Carpe Diem",
     "roster": [],
     "url": "https://liquipedia.net/pubgmobile/Carpe_Diem"
+   }
+  ]
+ },
+ {
+  "active": true,
+  "games": [
+   "valorant"
+  ],
+  "name": "Clutch Core Esports",
+  "short": "",
+  "slug": "clutch-core",
+  "teams": [
+   {
+    "created": "",
+    "disbanded": "",
+    "doc": false,
+    "game": "valorant",
+    "links": {},
+    "name": "Clutch Core Esports",
+    "page": "",
+    "roster": [
+     {
+      "flag": "in",
+      "name": "DEATHMAKER",
+      "role": "",
+      "since": "2026-03-30"
+     }
+    ],
+    "url": ""
    }
   ]
  },
@@ -4386,6 +4459,28 @@
  },
  {
   "active": true,
+  "games": [
+   "valorant"
+  ],
+  "name": "Full on Tp",
+  "short": "",
+  "slug": "full-on-tp",
+  "teams": [
+   {
+    "created": "",
+    "disbanded": "",
+    "doc": false,
+    "game": "valorant",
+    "links": {},
+    "name": "Full on Tp",
+    "page": "",
+    "roster": [],
+    "url": ""
+   }
+  ]
+ },
+ {
+  "active": true,
   "color": "#FB6403",
   "games": [
    "bgmi"
@@ -4632,6 +4727,52 @@
     "page": "Global Esports",
     "roster": [],
     "url": "https://liquipedia.net/dota2/Global_Esports"
+   }
+  ]
+ },
+ {
+  "active": true,
+  "games": [
+   "valorant"
+  ],
+  "name": "GOC Aurora",
+  "short": "",
+  "slug": "goc-aurora",
+  "teams": [
+   {
+    "created": "",
+    "disbanded": "",
+    "doc": false,
+    "game": "valorant",
+    "links": {},
+    "name": "GOC Aurora",
+    "page": "",
+    "roster": [],
+    "url": ""
+   }
+  ]
+ },
+ {
+  "active": true,
+  "color": "#16DAF7",
+  "games": [
+   "valorant"
+  ],
+  "logo": "/assets/logos/goc.png",
+  "name": "GOC Esports",
+  "short": "",
+  "slug": "goc",
+  "teams": [
+   {
+    "created": "",
+    "disbanded": "",
+    "doc": false,
+    "game": "valorant",
+    "links": {},
+    "name": "GOC Esports",
+    "page": "",
+    "roster": [],
+    "url": ""
    }
   ]
  },
@@ -5031,6 +5172,59 @@
  },
  {
   "active": true,
+  "games": [
+   "valorant"
+  ],
+  "name": "Kryon Esports",
+  "short": "",
+  "slug": "kryon",
+  "teams": [
+   {
+    "created": "",
+    "disbanded": "",
+    "doc": false,
+    "game": "valorant",
+    "links": {},
+    "name": "Kryon Esports",
+    "page": "",
+    "roster": [
+     {
+      "flag": "india",
+      "name": "Dp",
+      "role": "",
+      "since": "2026-11-16"
+     },
+     {
+      "flag": "",
+      "name": "Kohliii",
+      "role": "",
+      "since": "2026-11-16"
+     },
+     {
+      "flag": "",
+      "name": "r1seN",
+      "role": "",
+      "since": "2026-11-16"
+     },
+     {
+      "flag": "",
+      "name": "Rinsat",
+      "role": "",
+      "since": "2026-11-16"
+     },
+     {
+      "flag": "",
+      "name": "trinxty",
+      "role": "",
+      "since": "2026-11-16"
+     }
+    ],
+    "url": ""
+   }
+  ]
+ },
+ {
+  "active": true,
   "color": "#B03C2B",
   "games": [
    "bgmi"
@@ -5087,6 +5281,54 @@
       "since": "2026-11-02"
      }
     ],
+    "url": ""
+   }
+  ]
+ },
+ {
+  "active": true,
+  "color": "#FCC406",
+  "games": [
+   "valorant"
+  ],
+  "logo": "/assets/logos/leosun.png",
+  "name": "Leosun Esports",
+  "short": "",
+  "slug": "leosun",
+  "teams": [
+   {
+    "created": "",
+    "disbanded": "",
+    "doc": false,
+    "game": "valorant",
+    "links": {},
+    "name": "Leosun Esports",
+    "page": "",
+    "roster": [],
+    "url": ""
+   }
+  ]
+ },
+ {
+  "active": true,
+  "color": "#FCC406",
+  "games": [
+   "valorant"
+  ],
+  "logo": "/assets/logos/leosun-leona.png",
+  "name": "Leosun Leona",
+  "short": "",
+  "slug": "leosun-leona",
+  "teams": [
+   {
+    "created": "",
+    "disbanded": "",
+    "doc": false,
+    "game": "valorant",
+    "links": {},
+    "name": "Leosun Leona",
+    "page": "",
+    "roster": [],
     "url": ""
    }
   ]
@@ -5588,6 +5830,28 @@
       "since": "2026-09-13"
      }
     ],
+    "url": ""
+   }
+  ]
+ },
+ {
+  "active": true,
+  "games": [
+   "valorant"
+  ],
+  "name": "NEWGEN ESPORTS",
+  "short": "",
+  "slug": "newgen",
+  "teams": [
+   {
+    "created": "",
+    "disbanded": "",
+    "doc": false,
+    "game": "valorant",
+    "links": {},
+    "name": "NEWGEN ESPORTS",
+    "page": "",
+    "roster": [],
     "url": ""
    }
   ]
@@ -6153,6 +6417,30 @@
  },
  {
   "active": true,
+  "color": "#DD0306",
+  "games": [
+   "valorant"
+  ],
+  "logo": "/assets/logos/rankers.png",
+  "name": "RANKERS",
+  "short": "",
+  "slug": "rankers",
+  "teams": [
+   {
+    "created": "",
+    "disbanded": "",
+    "doc": false,
+    "game": "valorant",
+    "links": {},
+    "name": "RANKERS",
+    "page": "",
+    "roster": [],
+    "url": ""
+   }
+  ]
+ },
+ {
+  "active": true,
   "games": [
    "bgmi"
   ],
@@ -6268,6 +6556,28 @@
       "since": "2026-11-02"
      }
     ],
+    "url": ""
+   }
+  ]
+ },
+ {
+  "active": true,
+  "games": [
+   "valorant"
+  ],
+  "name": "RedPixel",
+  "short": "",
+  "slug": "redpixel",
+  "teams": [
+   {
+    "created": "",
+    "disbanded": "",
+    "doc": false,
+    "game": "valorant",
+    "links": {},
+    "name": "RedPixel",
+    "page": "",
+    "roster": [],
     "url": ""
    }
   ]
@@ -6588,6 +6898,30 @@
  },
  {
   "active": true,
+  "color": "#F46B22",
+  "games": [
+   "valorant"
+  ],
+  "logo": "/assets/logos/sign.png",
+  "name": "SIGN Esports",
+  "short": "",
+  "slug": "sign",
+  "teams": [
+   {
+    "created": "",
+    "disbanded": "",
+    "doc": false,
+    "game": "valorant",
+    "links": {},
+    "name": "SIGN Esports",
+    "page": "",
+    "roster": [],
+    "url": ""
+   }
+  ]
+ },
+ {
+  "active": true,
   "color": "#2D8B82",
   "games": [
    "freefire"
@@ -6698,6 +7032,28 @@
     "page": "Stalwart Esports",
     "roster": [],
     "url": "https://liquipedia.net/brawlstars/Stalwart_Esports"
+   }
+  ]
+ },
+ {
+  "active": true,
+  "games": [
+   "valorant"
+  ],
+  "name": "SupleXure",
+  "short": "",
+  "slug": "suplexure",
+  "teams": [
+   {
+    "created": "",
+    "disbanded": "",
+    "doc": false,
+    "game": "valorant",
+    "links": {},
+    "name": "SupleXure",
+    "page": "",
+    "roster": [],
+    "url": ""
    }
   ]
  },
@@ -6881,6 +7237,28 @@
       "since": "2025-12-03"
      }
     ],
+    "url": ""
+   }
+  ]
+ },
+ {
+  "active": true,
+  "games": [
+   "valorant"
+  ],
+  "name": "Team Luna",
+  "short": "",
+  "slug": "luna",
+  "teams": [
+   {
+    "created": "",
+    "disbanded": "",
+    "doc": false,
+    "game": "valorant",
+    "links": {},
+    "name": "Team Luna",
+    "page": "",
+    "roster": [],
     "url": ""
    }
   ]
@@ -7321,6 +7699,31 @@
  },
  {
   "active": true,
+  "color": "#9E0D0D",
+  "games": [
+   "valorant"
+  ],
+  "logo": "/assets/logos/trigger-point.png",
+  "logo_dim": true,
+  "name": "Trigger Point Esports",
+  "short": "",
+  "slug": "trigger-point",
+  "teams": [
+   {
+    "created": "",
+    "disbanded": "",
+    "doc": false,
+    "game": "valorant",
+    "links": {},
+    "name": "Trigger Point Esports",
+    "page": "",
+    "roster": [],
+    "url": ""
+   }
+  ]
+ },
+ {
+  "active": true,
   "color": "#1954DD",
   "games": [
    "freefire"
@@ -7716,6 +8119,29 @@
  },
  {
   "active": true,
+  "games": [
+   "valorant"
+  ],
+  "logo": "/assets/logos/x-ind.png",
+  "name": "XØ IND",
+  "short": "",
+  "slug": "x-ind",
+  "teams": [
+   {
+    "created": "",
+    "disbanded": "",
+    "doc": false,
+    "game": "valorant",
+    "links": {},
+    "name": "XØ IND",
+    "page": "",
+    "roster": [],
+    "url": ""
+   }
+  ]
+ },
+ {
+  "active": true,
   "color": "#26699F",
   "games": [
    "valorant"
@@ -7771,6 +8197,97 @@
       "since": "2025-05-03"
      }
     ],
+    "url": ""
+   }
+  ]
+ },
+ {
+  "active": true,
+  "games": [
+   "valorant"
+  ],
+  "name": "zBlue",
+  "short": "",
+  "slug": "zblue",
+  "teams": [
+   {
+    "created": "",
+    "disbanded": "",
+    "doc": false,
+    "game": "valorant",
+    "links": {},
+    "name": "zBlue",
+    "page": "",
+    "roster": [],
+    "url": ""
+   }
+  ]
+ },
+ {
+  "active": true,
+  "games": [
+   "valorant"
+  ],
+  "name": "Zeroplus Esports",
+  "short": "",
+  "slug": "zeroplus",
+  "teams": [
+   {
+    "created": "",
+    "disbanded": "",
+    "doc": false,
+    "game": "valorant",
+    "links": {},
+    "name": "Zeroplus Esports",
+    "page": "",
+    "roster": [],
+    "url": ""
+   }
+  ]
+ },
+ {
+  "active": true,
+  "color": "#AE72FD",
+  "games": [
+   "valorant"
+  ],
+  "logo": "/assets/logos/zexar.png",
+  "logo_dark": "/assets/logos/zexar-dark.png",
+  "name": "ZEXAR ESPORTS",
+  "short": "",
+  "slug": "zexar",
+  "teams": [
+   {
+    "created": "",
+    "disbanded": "",
+    "doc": false,
+    "game": "valorant",
+    "links": {},
+    "name": "ZEXAR ESPORTS",
+    "page": "",
+    "roster": [],
+    "url": ""
+   }
+  ]
+ },
+ {
+  "active": true,
+  "games": [
+   "valorant"
+  ],
+  "name": "ZEXAR ROSE",
+  "short": "",
+  "slug": "zexar-rose",
+  "teams": [
+   {
+    "created": "",
+    "disbanded": "",
+    "doc": false,
+    "game": "valorant",
+    "links": {},
+    "name": "ZEXAR ROSE",
+    "page": "",
+    "roster": [],
     "url": ""
    }
   ]

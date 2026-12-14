@@ -584,7 +584,7 @@
  {
   "game": "bgmi",
   "id": "Apollo",
-  "joined": "2026-11-01",
+  "joined": "2026-07-28",
   "moves": [
    [
     "2026-07-28",
@@ -3989,7 +3989,7 @@
  {
   "game": "bgmi",
   "id": "Javin",
-  "joined": "2026-11-01",
+  "joined": "2026-07-28",
   "moves": [
    [
     "2026-07-28",
@@ -26600,14 +26600,14 @@
  {
   "game": "valorant",
   "id": "DEATHMAKER",
-  "joined": "",
+  "joined": "2026-03-30",
   "moves": [
    [
     "2026-03-30",
     "Revenant XSpark",
     "revenant-xspark",
     "Clutch Core Esports",
-    "",
+    "clutch-core",
     ""
    ],
    [
@@ -26627,9 +26627,9 @@
     ""
    ]
   ],
-  "org": "",
+  "org": "clutch-core",
   "role": "",
-  "team": ""
+  "team": "Clutch Core Esports"
  },
  {
   "game": "valorant",
@@ -26702,20 +26702,20 @@
  {
   "game": "valorant",
   "id": "Dp",
-  "joined": "",
+  "joined": "2026-11-16",
   "moves": [
    [
     "2026-11-16",
     "",
     "",
     "Kryon Esports",
-    "",
+    "kryon",
     ""
    ]
   ],
-  "org": "",
+  "org": "kryon",
   "role": "",
-  "team": ""
+  "team": "Kryon Esports"
  },
  {
   "game": "valorant",
@@ -27424,14 +27424,14 @@
  {
   "game": "valorant",
   "id": "Kohliii",
-  "joined": "",
+  "joined": "2026-11-16",
   "moves": [
    [
     "2026-11-16",
     "Asterisk",
     "asterisk",
     "Kryon Esports",
-    "",
+    "kryon",
     ""
    ],
    [
@@ -27451,9 +27451,9 @@
     ""
    ]
   ],
-  "org": "",
+  "org": "kryon",
   "role": "",
-  "team": ""
+  "team": "Kryon Esports"
  },
  {
   "game": "valorant",
@@ -28017,14 +28017,14 @@
  {
   "game": "valorant",
   "id": "r1seN",
-  "joined": "",
+  "joined": "2026-11-16",
   "moves": [
    [
     "2026-11-16",
     "Asterisk",
     "asterisk",
     "Kryon Esports",
-    "",
+    "kryon",
     ""
    ],
    [
@@ -28052,9 +28052,9 @@
     ""
    ]
   ],
-  "org": "",
+  "org": "kryon",
   "role": "",
-  "team": ""
+  "team": "Kryon Esports"
  },
  {
   "game": "valorant",
@@ -28161,6 +28161,48 @@
   "org": "",
   "role": "",
   "team": ""
+ },
+ {
+  "game": "valorant",
+  "id": "Rinsat",
+  "joined": "2026-11-16",
+  "moves": [
+   [
+    "2026-11-16",
+    "",
+    "",
+    "Kryon Esports",
+    "kryon",
+    ""
+   ],
+   [
+    "2026-11-12",
+    "Revenant XSpark",
+    "revenant-xspark",
+    "",
+    "",
+    ""
+   ],
+   [
+    "2026-05-17",
+    "",
+    "",
+    "Revenant xSpark",
+    "revenant-xspark",
+    ""
+   ],
+   [
+    "2026-03-15",
+    "Asterisk",
+    "asterisk",
+    "xCrew Esports",
+    "xcrew",
+    ""
+   ]
+  ],
+  "org": "kryon",
+  "role": "",
+  "team": "Kryon Esports"
  },
  {
   "game": "valorant",
@@ -28861,15 +28903,15 @@
  },
  {
   "game": "valorant",
-  "id": "Trinxty",
-  "joined": "",
+  "id": "trinxty",
+  "joined": "2026-11-16",
   "moves": [
    [
     "2026-11-16",
     "Asterisk",
     "asterisk",
     "Kryon Esports",
-    "",
+    "kryon",
     ""
    ],
    [
@@ -28897,9 +28939,9 @@
     ""
    ]
   ],
-  "org": "",
+  "org": "kryon",
   "role": "",
-  "team": ""
+  "team": "Kryon Esports"
  },
  {
   "game": "valorant",

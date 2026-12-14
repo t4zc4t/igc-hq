@@ -80,6 +80,15 @@
    "Aerobotz Esports"
   ]
  },
+ "armaros": {
+  "at": "2026-12-14",
+  "dark": "",
+  "light": "",
+  "q": [
+   "valorant",
+   "Armaros"
+  ]
+ },
  "assassins-army": {
   "at": "2026-12-07",
   "dark": "",
@@ -150,6 +159,15 @@
   "q": [
    "freefire",
    "Black Birds"
+  ]
+ },
+ "bleed-blue": {
+  "at": "2026-12-14",
+  "dark": "",
+  "light": "",
+  "q": [
+   "valorant",
+   "Bleed Blue Gaming"
   ]
  },
  "blitz": {
@@ -249,6 +267,15 @@
   "q": [
    "bgmi",
    "Cincinnati Kids"
+  ]
+ },
+ "clutch-core": {
+  "at": "2026-12-14",
+  "dark": "",
+  "light": "",
+  "q": [
+   "valorant",
+   "Clutch Core Esports"
   ]
  },
  "clutza": {
@@ -431,6 +458,15 @@
    "FS Esports"
   ]
  },
+ "full-on-tp": {
+  "at": "2026-12-14",
+  "dark": "",
+  "light": "",
+  "q": [
+   "valorant",
+   "Full on Tp"
+  ]
+ },
  "futurestation": {
   "at": "2026-12-07",
   "dark": "",
@@ -456,6 +492,24 @@
   "q": [
    "unite",
    "Global Esports"
+  ]
+ },
+ "goc": {
+  "at": "2026-12-14",
+  "dark": "",
+  "light": "GOC_Esports_Indian_team_allmode.png",
+  "q": [
+   "valorant",
+   "GOC Esports"
+  ]
+ },
+ "goc-aurora": {
+  "at": "2026-12-14",
+  "dark": "",
+  "light": "",
+  "q": [
+   "valorant",
+   "GOC Aurora"
   ]
  },
  "godl": {
@@ -665,6 +719,15 @@
    "Kicho Esports"
   ]
  },
+ "kryon": {
+  "at": "2026-12-14",
+  "dark": "",
+  "light": "",
+  "q": [
+   "valorant",
+   "Kryon Esports"
+  ]
+ },
  "lastade": {
   "at": "2026-12-07",
   "dark": "",
@@ -672,6 +735,24 @@
   "q": [
    "bgmi",
    "Lastade Esports"
+  ]
+ },
+ "leosun": {
+  "at": "2026-12-14",
+  "dark": "",
+  "light": "Leosun Esports allmode.png",
+  "q": [
+   "valorant",
+   "Leosun Esports"
+  ]
+ },
+ "leosun-leona": {
+  "at": "2026-12-14",
+  "dark": "",
+  "light": "Leosun Esports allmode.png",
+  "q": [
+   "valorant",
+   "Leosun Leona"
   ]
  },
  "likitha": {
@@ -708,6 +789,15 @@
   "q": [
    "freefire",
    "LR7 Esports"
+  ]
+ },
+ "luna": {
+  "at": "2026-12-14",
+  "dark": "",
+  "light": "",
+  "q": [
+   "valorant",
+   "Team Luna"
   ]
  },
  "madkings": {
@@ -834,6 +924,15 @@
   "q": [
    "bgmi",
    "Nebula Esports"
+  ]
+ },
+ "newgen": {
+  "at": "2026-12-14",
+  "dark": "",
+  "light": "",
+  "q": [
+   "valorant",
+   "NEWGEN ESPORTS"
   ]
  },
  "ng-pros": {
@@ -989,6 +1088,15 @@
    "Rackers Esports"
   ]
  },
+ "rankers": {
+  "at": "2026-12-14",
+  "dark": "",
+  "light": "RANKERS 2024 allmode.png",
+  "q": [
+   "valorant",
+   "RANKERS"
+  ]
+ },
  "raspator": {
   "at": "2026-12-07",
   "dark": "",
@@ -1014,6 +1122,15 @@
   "q": [
    "valorant",
    "Reckoning Esports"
+  ]
+ },
+ "redpixel": {
+  "at": "2026-12-14",
+  "dark": "",
+  "light": "",
+  "q": [
+   "valorant",
+   "RedPixel"
   ]
  },
  "redxross": {
@@ -1133,6 +1250,15 @@
    "Shadow Esports"
   ]
  },
+ "sign": {
+  "at": "2026-12-14",
+  "dark": "",
+  "light": "SIGN Esports 2026 allmode.png",
+  "q": [
+   "valorant",
+   "SIGN Esports"
+  ]
+ },
  "sintonia": {
   "at": "2026-12-07",
   "dark": "",
@@ -1158,6 +1284,15 @@
   "q": [
    "bgmi",
    "Skylightz Gaming (Indian team)"
+  ]
+ },
+ "suplexure": {
+  "at": "2026-12-14",
+  "dark": "",
+  "light": "",
+  "q": [
+   "valorant",
+   "SupleXure"
   ]
  },
  "synerge": {
@@ -1230,6 +1365,15 @@
   "q": [
    "freefire",
    "Total Gaming Esports"
+  ]
+ },
+ "trigger-point": {
+  "at": "2026-12-14",
+  "dark": "",
+  "light": "Trigger_Point_Esports_allmode.png",
+  "q": [
+   "valorant",
+   "Trigger Point Esports"
   ]
  },
  "tsg-army": {
@@ -1385,6 +1529,15 @@
    "Wyld Fangs"
   ]
  },
+ "x-ind": {
+  "at": "2026-12-14",
+  "dark": "",
+  "light": "XO Ind allmode.png",
+  "q": [
+   "valorant",
+   "X\u00d8 IND"
+  ]
+ },
  "xcrew": {
   "at": "2026-12-07",
   "dark": "xCrew Esports darkmode.png",
@@ -1430,6 +1583,15 @@
    "Z3ST Esports"
   ]
  },
+ "zblue": {
+  "at": "2026-12-14",
+  "dark": "",
+  "light": "",
+  "q": [
+   "valorant",
+   "zBlue"
+  ]
+ },
  "zedi": {
   "at": "2026-12-07",
   "dark": "ZEDI ESPORTS darkmode.png",
@@ -1437,6 +1599,33 @@
   "q": [
    "apex",
    "ZEDI ESPORTS"
+  ]
+ },
+ "zeroplus": {
+  "at": "2026-12-14",
+  "dark": "",
+  "light": "",
+  "q": [
+   "valorant",
+   "Zeroplus Esports"
+  ]
+ },
+ "zexar": {
+  "at": "2026-12-14",
+  "dark": "Zexar_Esports_2026_darkmode.png",
+  "light": "Zexar_Esports_2026_lightmode.png",
+  "q": [
+   "valorant",
+   "ZEXAR ESPORTS"
+  ]
+ },
+ "zexar-rose": {
+  "at": "2026-12-14",
+  "dark": "",
+  "light": "",
+  "q": [
+   "valorant",
+   "ZEXAR ROSE"
   ]
  }
 }

@@ -114,10 +114,25 @@
   "id": 0,
   "org": "rising"
  },
+ "valorant:Armaros": {
+  "at": "2026-12-14",
+  "id": 0,
+  "org": "armaros"
+ },
  "valorant:Asterisk": {
   "at": "2026-12-13",
   "id": 135605,
   "org": "asterisk"
+ },
+ "valorant:Bleed Blue Gaming": {
+  "at": "2026-12-14",
+  "id": 0,
+  "org": "bleed-blue"
+ },
+ "valorant:Clutch Core Esports": {
+  "at": "2026-12-14",
+  "id": 0,
+  "org": "clutch-core"
  },
  "valorant:DOT EXE": {
   "at": "2026-12-13",
@@ -129,6 +144,21 @@
   "id": 0,
   "org": "dxe-game-changers"
  },
+ "valorant:Full on Tp": {
+  "at": "2026-12-14",
+  "id": 0,
+  "org": "full-on-tp"
+ },
+ "valorant:GOC Aurora": {
+  "at": "2026-12-14",
+  "id": 0,
+  "org": "goc-aurora"
+ },
+ "valorant:GOC Esports": {
+  "at": "2026-12-14",
+  "id": 139656,
+  "org": "goc"
+ },
  "valorant:GodLike Esports": {
   "at": "2026-12-13",
   "id": 129535,
@@ -139,10 +169,40 @@
   "id": 131914,
   "org": "gods-reign"
  },
+ "valorant:Kryon Esports": {
+  "at": "2026-12-14",
+  "id": 139655,
+  "org": "kryon"
+ },
+ "valorant:Leosun Esports": {
+  "at": "2026-12-14",
+  "id": 138298,
+  "org": "leosun"
+ },
+ "valorant:Leosun Leona": {
+  "at": "2026-12-14",
+  "id": 0,
+  "org": "leosun-leona"
+ },
+ "valorant:NEWGEN ESPORTS": {
+  "at": "2026-12-14",
+  "id": 0,
+  "org": "newgen"
+ },
+ "valorant:RANKERS": {
+  "at": "2026-12-14",
+  "id": 139657,
+  "org": "rankers"
+ },
  "valorant:Reckoning Esports": {
   "at": "2026-12-13",
   "id": 130129,
   "org": "reckoning"
+ },
+ "valorant:RedPixel": {
+  "at": "2026-12-14",
+  "id": 0,
+  "org": "redpixel"
  },
  "valorant:Revenant XSpark": {
   "at": "2026-12-13",
@@ -154,24 +214,69 @@
   "id": 137288,
   "org": "rising"
  },
+ "valorant:SIGN Esports": {
+  "at": "2026-12-14",
+  "id": 138705,
+  "org": "sign"
+ },
+ "valorant:SupleXure": {
+  "at": "2026-12-14",
+  "id": 0,
+  "org": "suplexure"
+ },
  "valorant:Team 69": {
   "at": "2026-12-13",
   "id": 0,
   "org": "69"
+ },
+ "valorant:Team Luna": {
+  "at": "2026-12-14",
+  "id": 0,
+  "org": "luna"
  },
  "valorant:The Rad Syndicate": {
   "at": "2026-12-13",
   "id": 138300,
   "org": "the-rad-syndicate"
  },
+ "valorant:Trigger Point Esports": {
+  "at": "2026-12-14",
+  "id": 139658,
+  "org": "trigger-point"
+ },
+ "valorant:XØ IND": {
+  "at": "2026-12-14",
+  "id": 136895,
+  "org": "x-ind"
+ },
  "valorant:Z3ST Esports": {
   "at": "2026-12-13",
   "id": 0,
   "org": "z3st"
  },
+ "valorant:ZEXAR ESPORTS": {
+  "at": "2026-12-14",
+  "id": 139654,
+  "org": "zexar"
+ },
+ "valorant:ZEXAR ROSE": {
+  "at": "2026-12-14",
+  "id": 0,
+  "org": "zexar-rose"
+ },
+ "valorant:Zeroplus Esports": {
+  "at": "2026-12-14",
+  "id": 0,
+  "org": "zeroplus"
+ },
  "valorant:xCrew Esports": {
   "at": "2026-12-13",
   "id": 138299,
   "org": "xcrew"
+ },
+ "valorant:zBlue": {
+  "at": "2026-12-14",
+  "id": 0,
+  "org": "zblue"
  }
 }
