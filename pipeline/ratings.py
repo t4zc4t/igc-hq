@@ -7,6 +7,10 @@ Team rating, per title:
 Player rating (Valorant, the one title with per-player stats): VLR's rating, ACS, KAST and ADR
 blended, scaled by how strong the opponents were, and pulled toward average until a player
 has enough maps behind it.
+India abroad, per player: every finish abroad over the whole career, read from the player's
+own Liquipedia results where we have them (so teams since gone still count), tier weight x
+place weight, regional events at half the weight of world events. South Asia is home, and only B-tier
+and bigger events count.
 
 Writes site/data/ratings.json and site/data/intl.json.
 """
@@ -23,6 +27,9 @@ DATA = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
 BR = {"bgmi", "freefire", "apex"}
 TIER_W = {1: 10, 2: 5, 3: 2.5, 4: 1.2, 5: 0.6}
 HALF_LIFE = 180 * 86400
+NOT_COUNTED = re.compile(r"^(show|misc|weekly|monthly|daily|scrim)", re.I)
+REACH = {"world": 1.0, "asia": 0.5}  # a world event abroad counts double a regional one
+STAFF = re.compile(r"coach|analyst|manager|owner|caster|host", re.I)
 
 
 def load(name, default):
@@ -70,8 +77,9 @@ def scope(event, location=""):
     """'world', 'asia' (regional) or '' (domestic) for an event."""
     loc = (location or "").strip().lower()
     name = event or ""
-    home = HOME.search(name) and not re.search(r"south asia|global championship", name, re.I)
-    if home:
+    home = HOME.search(name) and not re.search(r"global championship", name, re.I)
+    # South Asia is India's own region (online, mostly Indian sides), so it counts as home
+    if home or re.search(r"south asian?\b|asia south\b", name, re.I):
         return ""
     if WORLD.search(name):
         return "world"
@@ -80,6 +88,16 @@ def scope(event, location=""):
     if loc and loc not in ("india", "in"):
         return "asia"
     return ""
+
+
+def abroad(f):
+    """Counts as India abroad: an international event of B-tier or above.
+    Small online cups with 'international' in the name don't."""
+    return bool(f["scope"]) and f["tier"] <= 3
+
+
+def counted(r):
+    return not NOT_COUNTED.match(r.get("tier") or "") and not re.search(r"\bscrims?\b|showmatch|show match", r.get("event") or "", re.I)
 
 
 def finishes(orgs, tdocs):
@@ -92,7 +110,7 @@ def finishes(orgs, tdocs):
                 continue
             doc = tdocs(s["game"], s["page"])
             for r in doc.get("results", []):
-                if not re.match(r"\d{4}-\d\d-\d\d", r.get("date", "")) or not r.get("event"):
+                if not re.match(r"\d{4}-\d\d-\d\d", r.get("date", "")) or not r.get("event") or not counted(r):
                     continue
                 k = (o["slug"], s["game"], key(r["event"]))
                 if k in seen:
@@ -101,6 +119,8 @@ def finishes(orgs, tdocs):
                 out.append({"org": o["slug"], "game": s["game"], "date": r["date"], "event": r["event"], "place": place_of(r.get("place")),
                             "label": r.get("place", ""), "tier": tier_of(r.get("tier")), "usd": usd(r.get("prize")), "scope": scope(r["event"])})
     for r in load("results.json", []):
+        if not counted(r):
+            continue
         k = (r["org"], r["game"], key(r["event"]))
         if k in seen:
             continue
@@ -176,6 +196,8 @@ def build(orgs, tdocs, today=None):
         return 5 if re.search(r"qualifier|qualifiers", m.get("event", ""), re.I) else 3
 
     fin = finishes(orgs, tdocs)
+    careers = load("careers.json", {})
+    fin += career_finishes(orgs, careers, fin)
     games = sorted({s["game"] for o in orgs for s in o["teams"]})
     teams = {}
     for g in games:
@@ -208,19 +230,61 @@ def build(orgs, tdocs, today=None):
     since = (today - dt.timedelta(days=740)).isoformat()
     fin_rows = [[f["org"], f["game"], f["date"][:7], f["place"], f["tier"], round(f["usd"])] for f in fin
                 if f["date"] >= since and f["org"] in names]
-    folk = people(orgs, tdocs, [f for f in fin if f["org"] in names], players, now)
+    folk = people(orgs, tdocs, [f for f in fin if f["org"] in names], players, now, careers)
     achievers = {}
     for row in sorted(folk, key=lambda r: -r["pts"]):
         if row["pts"] >= 5 and len(achievers.setdefault(row["game"], [])) < 40:
             achievers[row["game"]].append({k: row[k] for k in row if k not in ("events", "wins", "pods", "best", "usd", "abroad")})
     save("ratings.json", {"at": int(now), "teams": teams, "players": {"valorant": players}, "achievers": achievers, "fin": fin_rows})
     out = intl(fin, matches, orgs, players, loc_by, ev_id, now)
-    out["carriers"] = sorted((r for r in folk if r["abroad"] > 0), key=lambda r: -r["abroad"])[:150]
+    out["carriers"] = sorted((r for r in folk if r["abroad"] > 0 and r["events"]), key=lambda r: (-r["abroad"], -r["wins"], -r["pods"]))[:150]
     save("intl.json", out)
     return teams
 
 
-def people(orgs, tdocs, fin, vstats, now):
+def team_index(orgs):
+    """(game, team name) -> org slug, for every squad name and page we know."""
+    out = {}
+    for o in orgs:
+        for s in o["teams"]:
+            for n in (s.get("page"), s.get("name"), o.get("name")):
+                if n:
+                    out.setdefault((s["game"], key(n)), o["slug"])
+    return out
+
+
+def career_rows(game, rows, team_org):
+    """A player's Results page rows as finishes; showmatches and weeklies left out."""
+    out = []
+    for date, label, tier, event, team, prize in rows:
+        n = place_of(label)
+        if not counted({"tier": tier, "event": event}) or (tier or "").lower() == "undefined" or not n or not "2000" < date < "2100":
+            continue
+        try:
+            dt.date.fromisoformat(date)
+        except ValueError:
+            continue
+        out.append({"org": team_org.get((game, key(team)), ""), "team": team, "game": game, "date": date, "event": event,
+                    "place": n, "label": label, "tier": tier_of(tier), "usd": float(prize or 0), "scope": scope(event)})
+    return out
+
+
+def career_finishes(orgs, careers, fin):
+    """Finishes of our orgs that only show on their players' pages (team pages list recent results only)."""
+    team_org = team_index(orgs)
+    seen = {(f["org"], f["game"], key(f["event"])) for f in fin}
+    out = []
+    for k, c in careers.items():
+        game = k.split("~", 1)[0]
+        for f in career_rows(game, c.get("rows") or [], team_org):
+            t = (f["org"], game, key(f["event"]))
+            if f["org"] and t not in seen:
+                seen.add(t)
+                out.append({x: f[x] for x in f if x != "team"})
+    return out
+
+
+def people(orgs, tdocs, fin, vstats, now, careers=None):
     """Player credit from their teams: every finish a team had while the player was on its roster.
     'all' counts every finish (decayed), 'abroad' only international ones. Valorant players
     also carry their VLR numbers when the names line up."""
@@ -244,28 +308,58 @@ def people(orgs, tdocs, fin, vstats, now):
                     joined = (dt.date.fromisoformat(left) - dt.timedelta(days=540)).isoformat()
                 rows.append((r["id"], joined, left))
     vby = {key(p["name"]): p for p in vstats}
+    careers = careers or {}
+    team_org = team_index(orgs)
+    roster = {}  # (game, id) -> what players.json says about them now
+    for p in load("players.json", []):
+        roster.setdefault((p["game"], key(p["id"])), p)
+    own = {}  # (game, id) -> finishes from the player's own Results page
+    for k, c in careers.items():
+        game, pid = k.split("~", 1)
+        if c.get("rows"):
+            own[(game, pid)] = career_rows(game, c["rows"], team_org)
     acc = {}
+
+    def credit(game, pid, f, team):
+        a = acc.setdefault((game, pid), {"id": pid, "game": game, "org": f["org"], "team": team, "last": "", "pts": 0.0, "abroad": 0.0,
+                                         "events": 0, "wins": 0, "pods": 0, "best": 0, "best_k": 0, "big": "", "usd": 0.0, "titles": 0, "teams": set()})
+        if f["date"] > a["last"]:
+            a["last"], a["org"], a["team"] = f["date"], f["org"], team
+        a["pts"] += points(f, now)
+        a["titles"] += f["place"] == 1
+        if abroad(f):
+            # going abroad is judged over the whole career, so old deep runs still count
+            v = TIER_W[f["tier"]] * place_w(f["place"]) * 100 * REACH[f["scope"]]
+            a["abroad"] += v
+            a["events"] += 1
+            a["wins"] += f["place"] == 1
+            a["pods"] += 0 < f["place"] <= 3
+            if team:
+                a["teams"].add(team)
+            if v > a["best_k"]:  # their biggest run abroad, by the same points
+                a["best"], a["best_k"], a["big"] = f["place"], v, f"{f['event']} ({f['date'][:4]})"
+            a["usd"] += f["usd"] / 5  # a five-player share of the prize
+
+    for (game, pid), rows in own.items():
+        for f in rows:
+            credit(game, pid, f, f["team"])
     for f in fin:
         for pid, start, end in stints.get((f["org"], f["game"]), []):
-            if not (start <= f["date"] <= end):
+            if (f["game"], pid) in own or not (start <= f["date"] <= end):
                 continue
-            a = acc.setdefault((f["game"], pid), {"id": pid, "game": f["game"], "org": f["org"], "last": "", "pts": 0.0, "abroad": 0.0,
-                                                  "events": 0, "wins": 0, "pods": 0, "best": 0, "usd": 0.0, "titles": 0})
-            if f["date"] > a["last"]:
-                a["last"], a["org"] = f["date"], f["org"]
-            v = points(f, now)
-            a["pts"] += v
-            a["titles"] += f["place"] == 1
-            if f["scope"]:
-                a["abroad"] += v
-                a["events"] += 1
-                a["wins"] += f["place"] == 1
-                a["pods"] += 0 < f["place"] <= 3
-                a["best"] = f["place"] if f["place"] and (not a["best"] or f["place"] < a["best"]) else a["best"]
-                a["usd"] += f["usd"] / 5  # a five-player share of the prize
+            credit(f["game"], pid, f, "")
     out = []
     for a in acc.values():
-        row = {k: a[k] for k in ("id", "game", "org", "events", "wins", "pods", "best", "titles")}
+        now_p = roster.get((a["game"], key(a["id"])))
+        if now_p and STAFF.search(now_p.get("role") or ""):
+            continue
+        row = {k: a[k] for k in ("id", "game", "org", "events", "wins", "pods", "best", "titles", "big")}
+        if now_p:  # show the team they're on today, or none
+            row["org"] = now_p.get("org") or ""
+            row["team"] = now_p.get("team") or ""
+        else:
+            row["team"] = a["team"]
+        row["teams"] = len(a["teams"])
         row["pts"], row["abroad"], row["usd"] = round(a["pts"]), round(a["abroad"]), round(a["usd"])
         v = vby.get(key(a["id"])) if a["game"] == "valorant" else None
         if v:
@@ -335,7 +429,7 @@ def valorant_players(matches, orgs, now):
 def intl(fin, matches, orgs, players, loc_by, ev_id, now):
     """India away from home: finishes at international events and results against foreign sides."""
     indian = {o["slug"] for o in orgs}
-    away = [f for f in fin if f["scope"] and f["org"] in indian]
+    away = [f for f in fin if abroad(f) and f["org"] in indian]
     games = {}
     for f in away:
         g = games.setdefault(f["game"], {"finishes": [], "record": {}, "totals": {"events": 0, "wins": 0, "podiums": 0, "usd": 0}})
@@ -364,3 +458,9 @@ def intl(fin, matches, orgs, players, loc_by, ev_id, now):
         g["totals"]["w"], g["totals"]["l"] = w, lo
     stars = sorted((p for p in players if p["abroad"] >= 2), key=lambda p: -p["rating"])[:15]
     return {"at": int(now), "games": games, "players": {"valorant": stars}}
+
+
+if __name__ == "__main__":
+    # rebuild from the files on disk, e.g. after new player careers came in
+    import deep
+    build(load("orgs.json", []), lambda g, pg: deep.load(os.path.join(deep.TEAMDIR, deep.fid(g, pg) + ".json"), {}))

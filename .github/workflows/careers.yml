@@ -1,0 +1,43 @@
+name: Careers
+
+# Each player's own results page, one page render every 30 seconds.
+# A daily run keeps them fresh; a manual run with more pages fills the rest.
+on:
+  schedule:
+    - cron: "43 20 * * *"
+  workflow_dispatch:
+    inputs:
+      pages:
+        description: Pages to read
+        default: "500"
+
+permissions:
+  contents: read
+
+# shares the queue with Update so only one run renders Liquipedia pages at a time
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  careers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.14"
+      - name: Install packages
+        run: pip install pillow==13.0.0 beautifulsoup4==4.15.0
+      - name: Read player results
+        run: python pipeline/careers.py "${{ inputs.pages || '60' }}"
+      - name: Rebuild ratings
+        run: python pipeline/ratings.py
+      - name: Commit if anything changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          pipeline/push.sh "Player careers" site/data/careers.json site/data/ratings.json site/data/intl.json site/data/vlr-maps.json

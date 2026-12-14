@@ -3419,6 +3419,7 @@
   "games": [
    "valorant"
   ],
+  "logo": "/assets/logos/extra/armaros.png",
   "name": "Armaros",
   "short": "",
   "slug": "armaros",
@@ -3642,6 +3643,7 @@
   "games": [
    "valorant"
   ],
+  "logo": "/assets/logos/extra/bleed-blue.png",
   "name": "Bleed Blue Gaming",
   "short": "",
   "slug": "bleed-blue",
@@ -3889,6 +3891,7 @@
   "games": [
    "valorant"
   ],
+  "logo": "/assets/logos/extra/clutch-core.png",
   "name": "Clutch Core Esports",
   "short": "",
   "slug": "clutch-core",
@@ -4735,6 +4738,7 @@
   "games": [
    "valorant"
   ],
+  "logo": "/assets/logos/extra/goc-aurora.png",
   "name": "GOC Aurora",
   "short": "",
   "slug": "goc-aurora",
@@ -5175,6 +5179,7 @@
   "games": [
    "valorant"
   ],
+  "logo": "/assets/logos/extra/kryon.png",
   "name": "Kryon Esports",
   "short": "",
   "slug": "kryon",
@@ -5839,6 +5844,7 @@
   "games": [
    "valorant"
   ],
+  "logo": "/assets/logos/extra/newgen.png",
   "name": "NEWGEN ESPORTS",
   "short": "",
   "slug": "newgen",
@@ -7246,6 +7252,7 @@
   "games": [
    "valorant"
   ],
+  "logo": "/assets/logos/extra/luna.png",
   "name": "Team Luna",
   "short": "",
   "slug": "luna",
@@ -8206,6 +8213,7 @@
   "games": [
    "valorant"
   ],
+  "logo": "/assets/logos/extra/zblue.png",
   "name": "zBlue",
   "short": "",
   "slug": "zblue",
@@ -8228,6 +8236,7 @@
   "games": [
    "valorant"
   ],
+  "logo": "/assets/logos/extra/zeroplus.png",
   "name": "Zeroplus Esports",
   "short": "",
   "slug": "zeroplus",
@@ -8275,6 +8284,7 @@
   "games": [
    "valorant"
   ],
+  "logo": "/assets/logos/extra/zexar-rose.png",
   "name": "ZEXAR ROSE",
   "short": "",
   "slug": "zexar-rose",
