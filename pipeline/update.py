@@ -933,8 +933,25 @@ def stats(orgs, rows, today, failed=()):
         for org, games in old.get("flow", {}).items():
             if game in games:
                 flow.setdefault(org, {})[game] = games[game]
+    # wins and losses per org, title and month, and matches played per title, so the stats page
+    # doesn't have to pull the whole match list
+    record, played = {}, {}
+    for m in load("matches.json", []):
+        if not m.get("done") or m.get("ffa") or len(m.get("teams") or []) != 2:
+            continue
+        mo = dt.datetime.fromtimestamp(m["time"] + 19800, dt.timezone.utc).strftime("%Y-%m")
+        if mo < first:
+            continue
+        played.setdefault(m["game"], {})[mo] = played.get(m["game"], {}).get(mo, 0) + 1
+        a, b = m["teams"]
+        if not (a.get("won") or b.get("won")) or (a.get("org") and a.get("org") == b.get("org")):
+            continue
+        for t in (a, b):
+            if t.get("org"):
+                wl = record.setdefault(t["org"], {}).setdefault(m["game"], {}).setdefault(mo, [0, 0])
+                wl[0 if t.get("won") else 1] += 1
     save("stats.json", {"months": months, "moves_by_month": by_month, "flow": flow,
-                        "prize": prize, "podiums": podiums})
+                        "prize": prize, "podiums": podiums, "record": record, "played": played})
 
 
 if __name__ == "__main__":

@@ -130,7 +130,7 @@ def nav_for(path):
 
 def write(path, page, title, body, url, desc=DESC, ld=None, attrs="", image=""):
     ld = ld or {"@context": "https://schema.org", "@type": "WebSite", "name": NAME, "url": BASE + "/", "description": DESC}
-    need = {"stats": ["stats.json", "matches.json"], "compare": ["stats.json", "matches.json"], "tournaments": ["tournaments.json", "events.json"],
+    need = {"stats": ["stats.json"], "compare": ["stats.json", "matches.json"], "tournaments": ["tournaments.json", "events.json"],
             "transfers": ["transfers.json"], "players": ["players.json"]}.get(page, [])
     preload = "".join('\n<link rel="preload" href="/data/{}" as="fetch" crossorigin>'.format(f) for f in need)
     out = SHELL.format(title=e(title), desc=e(desc), url=url, name=NAME, page=page, attrs=attrs, preload=preload,
