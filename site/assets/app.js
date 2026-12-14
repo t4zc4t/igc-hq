@@ -607,8 +607,10 @@ const nameOf = s => ORGS[s]?.short || ORGS[s]?.name || s;
 
 async function statsPage() {
   const [stats, orgs] = await Promise.all([get('/data/stats.json'), load('orgs')]);
-  // win-loss per month comes ready in stats.json
+  // win-loss per month comes ready in stats.json; an older cached copy falls back to the match list
+  const old = stats && !stats.record ? await load('matches') : null;
   const rec = (slug, g, since) => {
+    if (old) return record(old, slug, g, since);
     let w = 0, l = 0;
     for (const [id, months] of Object.entries(stats?.record?.[slug] || {}))
       if (!g || id === g) for (const [mo, [a, b]] of Object.entries(months)) if (mo >= since) { w += a; l += b; }
@@ -627,7 +629,7 @@ async function statsPage() {
     const prize = Object.keys(stats?.prize || {}).filter(counts).map(s => [s, sumGames(stats.prize[s], g, since)]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]).slice(0, 12);
     const flow = Object.keys(stats?.flow || {}).filter(counts).map(s => [s, flowOf(stats, s, g, since)]).filter(([, f]) => f.in + f.out).sort((a, b) => (b[1].in + b[1].out) - (a[1].in + a[1].out)).slice(0, 12);
     const pod = Object.keys(stats?.podiums || {}).filter(counts).map(s => [s, sumGames(stats.podiums[s], g, since)]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1]).slice(0, 12);
-    const per = ids.map(id => ({ label: GAMES[id], value: Object.entries(stats?.played?.[id] || {}).reduce((n, [mo, c]) => n + (mo >= since ? c : 0), 0), color: 'var(--gold)' })).filter(x => x.value).sort((a, b) => b.value - a.value);
+    const per = ids.map(id => ({ label: GAMES[id], value: old ? old.filter(m => m.game === id && m.done && dayKey(m.time).slice(0, 7) >= since).length : Object.entries(stats?.played?.[id] || {}).reduce((n, [mo, c]) => n + (mo >= since ? c : 0), 0), color: 'var(--gold)' })).filter(x => x.value).sort((a, b) => b.value - a.value);
     const span = months === 24 ? 'two years' : months + ' months';
     $('[data-charts]').innerHTML = [
       chart('Transfers', 'Players per month', series.length ? `${stacked(ms.map(m => new Date(m + '-01').toLocaleDateString('en-IN', { month: 'short' })), series)}<div class="legend">${series.map(s => `<span><i data-c="${s.color}"></i>${esc(s.label)}</span>`).join('')}</div>` : empty('No moves in this period.')),
