@@ -361,14 +361,21 @@ async function home() {
   refresh();
   every(30000, refresh);
   const live = topLevel(ts).filter(t => t.state === 'ongoing').sort((a, b) => (b.orgs?.length || 0) - (a.orgs?.length || 0));
-  const top = live[0];
+  // feature the running event that already has a table to show, else the biggest one with its teams
+  const docs = await Promise.all(live.slice(0, 5).map(t => get('/data/t/' + t.id + '.json')));
+  let pick = live.findIndex((t, i) => { const st = docs[i] && featureStanding(docs[i]); return st && scored(st); });
+  if (pick < 0) pick = 0;
+  const top = live[pick];
   if (top) {
-    const t = await get('/data/t/' + top.id + '.json');
-    const s = t && featureStanding(t);
+    const s = docs[pick] && featureStanding(docs[pick]);
+    const games = saved.filter(m => m.game === top.game && !m.done && inEvent(evId(m), top)).slice(0, 4);
+    const body = s && scored(s) ? `<p class="dim">${esc(s.title || 'Standings')}</p>${sectionHtml(s, 8)}`
+      : `<div class="f-teams">${(top.orgs || []).slice(0, 16).map(o => `<a href="${orgHref(o)}"${tint(o)}>${logo(o, '', 'm')}<span>${esc(ORGS[o]?.short || ORGS[o]?.name || o)}</span></a>`).join('')}</div>
+        ${games.length ? `<div class="board mini">${games.map(boardRow).join('')}</div>` : ''}`;
     $('[data-feature]').innerHTML = `<div class="feature"><h2><a href="${tHref(top.id)}">${esc(top.full || top.name)}</a></h2>
       <div class="facts">${gameTag(top.game)}<span>${esc(isoDay(top.start))} to ${esc(isoDay(top.end))}</span>${+top.prize ? `<span><b>${money(+top.prize)}</b></span>` : ''}<span>${top.orgs?.length || 0} Indian teams</span><span class="live-tag">Live</span></div>
-      ${s ? `<p class="dim">${esc(s.title || 'Standings')}</p>${sectionHtml(s, 8)}` : '<p class="empty">Standings appear once games start.</p>'}
-      <a class="more" href="${tHref(top.id)}">Full standings</a></div>`;
+      ${body}
+      <a class="more" href="${tHref(top.id)}">${s && scored(s) ? 'Full standings' : 'Event page'}</a></div>`;
     paint($('[data-feature]'));
   }
   const week = new Date(Date.now() - 7 * 86400000).toISOString().slice(0, 10);

@@ -458,3 +458,10 @@ table.ps td a:hover { color: var(--gold); }
   .ms-team.r { flex-direction: column-reverse; }
 }
 .events.quiet .ev-row .rail { display: none; }
+.f-teams { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin-top: 18px; }
+.f-teams a { display: flex; align-items: center; gap: 8px; min-width: 0; padding: 8px 10px; background: var(--s1); border: 1px solid var(--line); border-radius: 4px; box-shadow: inset 3px 0 0 var(--c, var(--gold-lo)); font-size: 14px; font-weight: 600; transition: border-color .2s; }
+.f-teams a span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.f-teams a:hover { border-color: var(--c, var(--gold)); }
+.board.mini { margin-top: 16px; padding: 4px 10px; box-shadow: none; }
+.board.mini .b-row { grid-template-columns: 48px minmax(0, 1fr) 40px; }
+.board.mini .b-row .g { display: none; }
