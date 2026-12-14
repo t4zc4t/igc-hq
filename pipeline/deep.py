@@ -209,12 +209,20 @@ def tournaments(titles, events, matches, keys_by_game, today, budget):
                 os.remove(os.path.join(TDIR, k + ".json"))
             except OSError:
                 pass
+    # a start but no end: the last match played there closes it
+    for k, x in index.items():
+        if x.get("start") and not x.get("end"):
+            when = [m["time"] for m in matches if of(m) and (k.startswith(of(m)) or of(m).startswith(k))]
+            if when:
+                last = dt.datetime.fromtimestamp(max(when) + 19800, dt.timezone.utc).date().isoformat()
+                if last >= x["start"]:
+                    x["end"] = last
     # states move on with the calendar; an event with no dates at all counts as over once
     # nothing of it has been played for a week
     week = 7 * 86400
     now = time.time()
     for k, x in index.items():
-        if not x.get("start") and x.get("state") != "completed":
+        if not x.get("end") and x.get("state") != "completed" and (not x.get("start") or x["start"] < today.isoformat()):
             near = [m for m in matches if m.get("event_url") and abs(m["time"] - now) < week
                     and (k.startswith(of(m)) or of(m).startswith(k))]
             if not near:
