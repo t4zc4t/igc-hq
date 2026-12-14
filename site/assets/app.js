@@ -102,7 +102,12 @@ async function withValo(list) {
 }
 // keep a board fresh while the tab is open
 const every = (ms, fn) => setInterval(() => { if (!document.hidden) fn(); }, ms);
-const mHref = m => m.vlr ? '/match?id=' + m.vlr : '';
+const slugOf = n => String(n || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const mKey = m => [m.game, m.time, ...m.teams.map(t => slugOf(t.name))].join('~');
+// where tapping a match goes: VLR stats, our own match page, or the event for lobby rows
+const mHref = m => m.vlr ? '/match?id=' + m.vlr
+  : m.ffa ? (() => { const e = evId(m); const t = e && [...TIDS].find(id => e === id || e.startsWith(id + '-') || id.startsWith(e + '-')); return t ? tHref(t) : ''; })()
+  : m.teams?.length === 2 ? '/match?k=' + encodeURIComponent(mKey(m)) : '';
 
 // a match row's tournament id, from its Liquipedia event link
 const evId = m => { const pg = (m.event_url || '').split('#')[0].split('liquipedia.net/')[1]?.split('/').slice(1).join('/'); return pg ? fid(m.game, decodeURIComponent(pg)) : ''; };
@@ -140,7 +145,8 @@ function boardRow(m, i) {
   const ev = m.tid || m.event_url ? eventLink({ ...m, event: evShort(m.event) }) : esc(evShort(m.event));
   if (m.ffa) {
     const what = m.allDay ? ev : `${esc(m.stage || m.format || 'Lobby')}`;
-    return `<div class="b-row${live ? ' live' : ''}" data-i="${i}"><span class="t">${when}</span>${game}
+    const go = mHref(m);
+    return `<div class="b-row${live ? ' live' : ''}${go ? ' go' : ''}" data-i="${i}"${go ? ` data-href="${go}" tabindex="0" role="link"` : ''}><span class="t">${when}</span>${game}
     <span class="mid"><span class="teams br">${what}</span>${m.allDay ? '' : `<span class="ev">${ev}</span>`}</span><span class="st">${st}</span></div>`;
   }
   const [a, b] = m.teams;
@@ -149,8 +155,9 @@ function boardRow(m, i) {
     return `<span class="side${right ? ' r' : ''}">${(right ? bits.reverse() : bits).join('')}</span>`;
   };
   const inner = m.done || live ? `<span class="sc">${esc(a.score || 0)}<i>:</i>${esc(b.score || 0)}</span>` : '<span class="vs">vs</span>';
-  const mid = m.vlr ? `<a class="mlink" href="${mHref(m)}" aria-label="Match details">${inner}</a>` : inner;
-  return `<div class="b-row${live ? ' live' : ''}" data-i="${i}"><span class="t">${when}</span>${game}
+  const go = mHref(m);
+  const mid = inner;
+  return `<div class="b-row${live ? ' live' : ''}${go ? ' go' : ''}" data-i="${i}"${go ? ` data-href="${go}" tabindex="0" role="link"` : ''}><span class="t">${when}</span>${game}
     <span class="mid"><span class="teams">${team(a)}${mid}${team(b, true)}</span><span class="ev">${ev}</span></span><span class="st">${st}</span></div>`;
 }
 
@@ -180,8 +187,9 @@ function mountBoard(el, html) {
 
 function fixture(m) {
   const side = t => `<div class="fx-side${m.done ? (t.won ? ' won' : ' lost') : ''}"><span class="bar-c"${tint(t.org)}></span>${logo(t.org, t.name, 'm')}<span class="nm">${named(t.org, t.name)}</span><span class="sc">${esc(m.done || isLive(m) ? t.score : '')}</span></div>`;
-  return `<div class="fx"><div class="fx-top"><span>${isLive(m) ? '<span class="live-tag">Live</span>' : `${day(m.time)}, ${clock(m.time)}`}</span><span>${esc(GAMES[m.game] || m.game)}</span></div>
-    ${side(m.teams[0])}${side(m.teams[1])}<div class="fx-ev">${eventLink(m)}${m.format ? ', ' + esc(m.format) : ''}${m.vlr ? ` <a class="more-in" href="${mHref(m)}">Stats</a>` : ''}</div></div>`;
+  const go = mHref(m);
+  return `<div class="fx${go ? ' go' : ''}"${go ? ` data-href="${go}" tabindex="0" role="link"` : ''}><div class="fx-top"><span>${isLive(m) ? '<span class="live-tag">Live</span>' : `${day(m.time)}, ${clock(m.time)}`}</span><span>${esc(GAMES[m.game] || m.game)}</span></div>
+    ${side(m.teams[0])}${side(m.teams[1])}<div class="fx-ev">${eventLink(m)}${m.format ? ', ' + esc(m.format) : ''}</div></div>`;
 }
 
 // big numbers roll up from zero once
@@ -813,9 +821,46 @@ async function intlPage() {
 
 // ----- one Valorant match, from VLR -----
 
+// any head-to-head match on file: score, maps if known, past meetings and both teams' form
+async function plainMatch(k, headEl, bodyEl) {
+  const all = await load('matches', true);
+  const m = all.find(x => !x.ffa && x.teams?.length === 2 && mKey(x) === k);
+  if (!m) { headEl.innerHTML = `<div class="wrap page-head"><h1>Match</h1><p>This match isn't on file any more.</p></div>`; return; }
+  if (m.vlr) { location.replace('/match?id=' + m.vlr); return; }
+  const [a, b] = m.teams;
+  const live = isLive(m);
+  const side = (t, right) => {
+    const org = t.org || orgByName(t.name);
+    const bits = [logo(org, t.name, 'l'), `<span class="nm">${named(org, t.name)}</span>`];
+    return `<div class="ms-team${right ? ' r' : ''}"${tint(org)}>${(right ? bits.reverse() : bits).join('')}</div>`;
+  };
+  document.title = `${a.name} vs ${b.name} · IGC HQ`;
+  headEl.innerHTML = `<section class="slab mslab"><div class="ms-in">${side(a)}
+    <div class="ms-mid"><div class="ms-score">${m.done || live ? `${esc(a.score || 0)}<span>:</span>${esc(b.score || 0)}` : 'vs'}</div>
+      <div class="ms-state">${live ? '<span class="live-tag">Live</span>' : m.done ? 'Final' : `${day(m.time)}, ${clock(m.time)} IST`}</div></div>
+    ${side(b, true)}</div>
+    <div class="ms-facts facts">${gameTag(m.game)}<span>${eventLink(m)}</span>${m.stage ? `<span>${esc(m.stage)}</span>` : ''}${m.format ? `<span>${esc(m.format)}</span>` : ''}${m.done || live ? `<span>${day(m.time)}, ${clock(m.time)} IST</span>` : ''}</div></section>`;
+  paint(headEl);
+  const pair = x => x.teams.map(t => t.org || slugOf(t.name)).sort().join('|');
+  const meets = all.filter(x => x !== m && !x.ffa && x.done && x.game === m.game && x.teams?.length === 2 && pair(x) === pair(m)).reverse().slice(0, 8);
+  const formOf = t => {
+    const key = t.org || slugOf(t.name);
+    const rows = all.filter(x => x.done && !x.ffa && x.game === m.game && x.teams?.some(y => (y.org || slugOf(y.name)) === key) && x.time <= m.time && x !== m).slice(-5);
+    return rows.map(x => { const me = x.teams.find(y => (y.org || slugOf(y.name)) === key); return me.won ? 'W' : x.teams.every(y => !y.won) ? 'D' : 'L'; });
+  };
+  const maps = (m.maps || []).length ? `<section class="map-sum"><div class="maps-list">${m.maps.map(mp => `<div><b>${esc(mp.map)}</b><span>${esc(mp.score.join(' - '))}</span></div>`).join('')}</div></section>` : '';
+  bodyEl.innerHTML = `${maps}
+    <div class="two-col mt16">
+      <section><h2 class="h2">Form</h2><div class="form-pair">${[a, b].map(t => `<div><span>${esc(t.short || t.name)}</span>${formStrip(formOf(t))}</div>`).join('')}</div></section>
+      <section><h2 class="h2">Last meetings</h2>${meets.length ? `<div class="fixtures">${meets.map(fixture).join('')}</div>` : empty('First time they meet.')}</section>
+    </div>`;
+  paint(bodyEl);
+}
+
 async function matchPage() {
   const id = params.get('id') || '';
   const headEl = $('[data-m-head]'), bodyEl = $('[data-m-body]');
+  if (params.get('k')) return plainMatch(params.get('k'), headEl, bodyEl);
   if (!/^\d+$/.test(id)) { headEl.innerHTML = `<div class="wrap page-head"><h1>Match</h1><p>No match picked.</p></div>`; return; }
   let cur = qp('map') || 'all', last = null;
   const pct = v => parseFloat(v) || 0;
@@ -834,12 +879,11 @@ async function matchPage() {
   };
   // round by round: one lane per team, the winner's lane gets the round, the icon says how
   const HOW = {
-    elim: ['Elimination', '<path fill-rule="evenodd" d="M8 1.6c-3.2 0-5.4 2.2-5.4 5.1 0 1.7.8 3 2 3.8v2.6h1.7v-1.4h1v1.4h1.4v-1.4h1v1.4h1.7v-2.6c1.2-.8 2-2.1 2-3.8 0-2.9-2.2-5.1-5.4-5.1zM5.8 5.6a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8zm4.4 0a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/>', 'fill'],
-    defuse: ['Spike defused', '<path d="M4.6 2.2 8 8.6l3.4-6.4M8 8.6v5.2M5.6 13.8h4.8"/>', 'line'],
-    boom: ['Spike detonated', '<path d="M8.2 1.4c.6 2.3 2.8 3.3 3.6 5.5.9 2.6-.6 7-3.6 7S3.6 11 4.5 8.6c.5 1.3 1.5 1.9 2 1.7-.6-2.7.4-5.9 1.7-8.9z"/>', 'fill'],
-    time: ['Time ran out', '<path d="M4 1.8h8M4 14.2h8M5.2 1.8c0 3.2 5.6 3.6 5.6 6.2s-5.6 3-5.6 6.2M10.8 1.8c0 3.2-5.6 3.6-5.6 6.2s5.6 3 5.6 6.2"/>', 'line'],
+    elim: ['Elimination', '<circle cx="8" cy="8" r="4.3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M2.6 1.2 1.2 2.6 13.4 14.8 14.8 13.4zM13.4 1.2 14.8 2.6 2.6 14.8 1.2 13.4z"/>', 'fill'],
+    defuse: ['Spike defused', '<path fill-rule="evenodd" d="M5.3 1 7 1 7.1 5.5 9 5.5 9 1 10.7 1 11.4 2.8 10.6 6.2 9.9 7.4 12.3 14.8 10.6 14.8 8.4 9.2 7.6 9.2 5.4 14.8 3.7 14.8 6.1 7.4 5.4 6.2 4.6 2.8zM8 6.6a.8.8 0 1 0 0 1.6.8.8 0 0 0 0-1.6z"/>', 'fill'],
+    boom: ['Spike detonated', '<path d="M8 .6 9.7 5.6 12.6 3.4 11.9 8 15.2 6.6 13 11 15.4 15.4H11L9.4 11.8 8 15.4 6.6 11.8 5 15.4H.6L3 11 .8 6.6 4.1 8 3.4 3.4 6.3 5.6z"/>', 'fill'],
+    time: ['Time ran out', '<path fill-rule="evenodd" d="M2 1.2h12L8.7 7.8H7.3zM5.3 3.1h5.4L8 6.4z"/><path d="M7.3 8.2h1.4L14 14.8H2z"/>', 'fill'],
   };
-  const SWAP = '<svg class="line" viewBox="0 0 16 16" aria-hidden="true"><path d="M12.6 6A4.9 4.9 0 0 0 3.9 4.5M3.4 10a4.9 4.9 0 0 0 8.7 1.5M3.9 1.9v2.8h2.8M12.1 14.1v-2.8H9.3"/></svg>';
   const icon = how => HOW[how] ? `<svg class="${HOW[how][2]}" viewBox="0 0 16 16" aria-hidden="true">${HOW[how][1]}</svg>` : '';
   const rounds = (mp, m) => {
     if (!mp.rounds.length) return '';
@@ -913,6 +957,16 @@ if (header) addEventListener('scroll', () => header.classList.toggle('scrolled',
   ORGS = Object.fromEntries(orgs.map(o => [o.slug, o]));
   TIDS = new Set(ts.map(t => t.id));
   wire();
+  // a whole match row opens it; links inside the row still work on their own
+  const open = e => {
+    const row = e.target.closest('[data-href]');
+    if (!row || e.target.closest('a, button, input, select')) return;
+    if (e.type === 'keydown' && e.key !== 'Enter') return;
+    if (e.ctrlKey || e.metaKey || e.button === 1) { window.open(row.dataset.href, '_blank'); return; }
+    location.href = row.dataset.href;
+  };
+  document.addEventListener('click', open);
+  document.addEventListener('keydown', open);
   const run = { international: intlPage, index: home, matches: matchesPage, tournaments: tournamentsPage, tournament: tournamentPage,
     orgs: orgsPage, org: orgPage, players: playersPage, player: playerPage, match: matchPage, transfers: transfersPage, stats: statsPage, compare: comparePage }[page];
   if (run) run();

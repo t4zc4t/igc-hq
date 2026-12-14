@@ -557,3 +557,16 @@ i.pout { background: var(--loss); }
 i.na { background: var(--line-2); }
 @media (max-width: 680px) { .wrow { grid-template-columns: 1fr 44px; } .wrow .dots { grid-column: 1 / -1; grid-row: 2; } }
 .wall .extra { display: none; } .wall.open .extra { display: grid; }
+/* whole match rows open the match */
+.go { cursor: pointer; }
+.go:focus-visible { outline: 2px solid var(--gold); outline-offset: -2px; }
+.fx.go { transition: border-color .2s, transform .2s var(--ease); }
+.fx.go:hover { border-color: var(--gold-lo); transform: translateY(-2px); }
+.b-row.go:hover .teams { color: var(--gold-hi); }
+.maps-list { display: flex; flex-wrap: wrap; gap: 10px 28px; }
+.maps-list div { display: flex; gap: 10px; align-items: baseline; }
+.maps-list b { font: 700 16px var(--head); }
+.maps-list span { font: 600 15px var(--mono); color: var(--soft); }
+.form-pair { display: flex; flex-direction: column; gap: 12px; }
+.form-pair > div { display: flex; align-items: center; gap: 14px; }
+.form-pair > div > span { min-width: 110px; font-weight: 600; }
