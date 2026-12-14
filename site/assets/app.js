@@ -95,6 +95,19 @@ async function withValo(list) {
 const every = (ms, fn) => setInterval(() => { if (!document.hidden) fn(); }, ms);
 const mHref = m => m.vlr ? '/match?id=' + m.vlr : '';
 
+// a match row's tournament id, from its Liquipedia event link
+const evId = m => { const pg = (m.event_url || '').split('#')[0].split('liquipedia.net/')[1]?.split('/').slice(1).join('/'); return pg ? fid(m.game, decodeURIComponent(pg)) : ''; };
+const inEvent = (id, t) => id && (id === t.id || id.startsWith(t.id + '-') || t.id.startsWith(id + '-'));
+// battle royale lobbies don't list teams, so an org is in one when it's in that tournament
+const brFor = (matches, ts, slug) => matches.filter(m => m.ffa && ts.some(t => t.orgs?.includes(slug) && inEvent(evId(m), t)));
+// Liquipedia's team page results plus finishes from our own tournament copies, newest first
+function finishes(teamRows, extra, slug) {
+  const rows = teamRows.filter(r => /^\d{4}-\d\d/.test(r.date || '') && r.event);
+  const seen = new Set(rows.map(r => vkey(r.event)));
+  for (const r of extra) if (r.org === slug && !seen.has(vkey(r.event))) { seen.add(vkey(r.event)); rows.push({ ...r, tier: /^\d$/.test(r.tier) ? 'Tier ' + r.tier : r.tier, result: '' }); }
+  return rows.sort((a, b) => b.date.localeCompare(a.date));
+}
+
 const isLive = m => !m.done && (m.live || (m.time <= now() && now() - m.time < 6 * 3600));
 const sideOf = (m, slug) => m.teams.findIndex(t => t.org === slug);
 
@@ -219,7 +232,7 @@ function tabs(list, onPick) {
 }
 // a stage page ("…-season-2-group-stage") is folded into its event when we have the event itself
 const topLevel = ts => ts.filter(t => !ts.some(p => p !== t && t.id.startsWith(p.id + '-')));
-const used = list => Object.keys(GAMES).filter(id => list.some(x => x.game === id || x.games?.includes(id)));
+const used = list => Object.keys(GAMES).filter(id => list.some(x => x.game === id || (Array.isArray(x.games) && x.games.includes(id))));
 
 // ----- shared pieces -----
 
@@ -326,7 +339,7 @@ async function home() {
     const next = matches.filter(m => !m.done).slice(0, 16);
     const recent = matches.filter(m => m.done && m.time > now() - 10 * 86400).slice(-Math.max(4, 12 - next.length));
     // events with Indian teams that run without a match schedule (battle royale points tables) still get a live row
-    const mid = m => { const pg = (m.event_url || '').split('#')[0].split('liquipedia.net/')[1]?.split('/').slice(1).join('/'); return pg ? fid(m.game, decodeURIComponent(pg)) : ''; };
+    const mid = evId;
     const ids = matches.map(mid).filter(Boolean);
     const scheduled = t => ids.some(i => i === t.id || i.startsWith(t.id + '-') || t.id.startsWith(i));
     const running = topLevel(ts).filter(t => t.state === 'ongoing' && t.orgs?.length && !scheduled(t))
@@ -467,7 +480,7 @@ const LINK_NAMES = { website: 'Website', twitter: 'X', instagram: 'Instagram', y
 async function orgPage() {
   const slug = body.dataset.slug || params.get('o');
   if (!body.dataset.slug && slug) { location.replace(orgHref(slug)); return; }
-  const [orgs, matches, moves, stats, ts] = await Promise.all([load('orgs'), load('matches'), load('transfers'), get('/data/stats.json'), load('tournaments')]);
+  const [orgs, matches, moves, stats, ts, placed] = await Promise.all([load('orgs'), load('matches'), load('transfers'), get('/data/stats.json'), load('tournaments'), get('/data/results.json')]);
   const o = orgs.find(x => x.slug === slug);
   if (!o) return;
   $('[data-pre]')?.remove();
@@ -476,7 +489,7 @@ async function orgPage() {
   const players = new Set();
   o.teams.forEach((t, i) => (docs[i]?.roster?.length ? docs[i].roster : t.roster || []).forEach(p => players.add((p.id || p.name || '').toLowerCase())));
   const yr = monthsBack(12);
-  const results = o.teams.flatMap((t, i) => (docs[i]?.results || []).map(r => ({ ...r, game: t.game }))).sort((a, b) => b.date.localeCompare(a.date));
+  const results = finishes(o.teams.flatMap((t, i) => (docs[i]?.results || []).map(r => ({ ...r, game: t.game }))), placed || [], slug);
   const prize = sumGames(stats?.prize?.[slug], '', yr);
   const after = o.successor && ORGS[o.successor] ? `<p class="joint">Now plays as <a href="${orgHref(o.successor)}">${esc(ORGS[o.successor].name)}</a>.</p>` : '';
   const joint = (o.joint || []).map(j => `<p class="joint">${j.home === slug ? 'Runs' : 'Co-owns'} ${esc(j.name)}${j.tag ? ` (${esc(j.tag)})` : ''} together with ${j.with.map(w => `<a href="${orgHref(j.home === slug ? w : j.home)}">${esc(ORGS[j.home === slug ? w : j.home]?.name || w)}</a>`).join(', ')}.</p>`).join('');
@@ -487,7 +500,7 @@ async function orgPage() {
   paint($('[data-o-head]'));
   countUp($$('.num b', $('[data-o-head]')));
   if (o.color) $('[data-tabs]').style.setProperty('--c', o.color);
-  const mine = matches.filter(m => sideOf(m, slug) >= 0);
+  const mine = [...matches.filter(m => !m.ffa && sideOf(m, slug) >= 0), ...brFor(matches, ts, slug)].sort((a, b) => a.time - b.time);
   const out = $('[data-o-body]');
   const live = topLevel(ts).filter(t => t.state !== 'completed' && t.orgs?.includes(slug));
   out.addEventListener('change', e => {
@@ -502,7 +515,7 @@ async function orgPage() {
         <section class="chart"><h2>Form</h2><p class="note">Last ten finished matches, newest on the right</p>${formStrip(rec.form)}
           ${per.length ? `<div class="mt16">${hbar(per.map(x => ({ label: GAMES[x.g], value: Math.round(x.r.rate * 100), note: `${x.r.w}-${x.r.l}`, color: o.color || 'var(--gold)' })), v => v + '%', 100)}</div>` : ''}</section>
         <section><h2 class="h2">Playing now</h2><div class="events">${live.map(t => evRow(t)).join('') || empty('Not in a tournament we follow right now.')}</div></section></div>
-      <section><h2 class="h2">Next and last matches</h2><div class="fixtures">${[...mine.filter(m => !m.done).slice(0, 3), ...mine.filter(m => m.done).slice(-6).reverse()].map(fixture).join('') || empty('No matches yet.')}</div></section>
+      <section><h2 class="h2">Next and last matches</h2><div class="fixtures">${[...mine.filter(m => !m.ffa && !m.done).slice(0, 3), ...mine.filter(m => !m.ffa && m.done).slice(-6).reverse()].map(fixture).join('') || empty('No matches yet.')}</div></section>
       <section><h2 class="h2">Best finishes this year</h2>${resultsTable(results.filter(r => r.date >= yr + '-01').sort((a, b) => (parseInt(a.place) || 99) - (parseInt(b.place) || 99)).slice(0, 8))}</section>`;
     } else if (tab === 'rosters') {
       const old = o.active ? o.teams.filter(t => t.disbanded).length : 0;

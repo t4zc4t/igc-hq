@@ -866,23 +866,33 @@ def stats(orgs, rows, today, failed=()):
                 cell = flow.setdefault(r[side], {}).setdefault(r["game"], {}).setdefault(mo, [0, 0])
                 cell[idx] += len(r["players"])
     prize, podiums = {}, {}
+    done = set()
+    finishes = []
     for o in orgs.values():
         for s in o["teams"]:
             if not s.get("page"):
                 continue
             doc = deep.load(os.path.join(deep.TEAMDIR, deep.fid(s["game"], s["page"]) + ".json"), {})
             for res in doc.get("results", []):
-                mo = res["date"][:7]
-                if mo < first:
-                    continue
-                usd = re.sub(r"[^0-9.]", "", res.get("prize", "").split("₹")[0])
-                if usd:
-                    g = prize.setdefault(o["slug"], {}).setdefault(s["game"], {})
-                    g[mo] = round(g.get(mo, 0) + float(usd), 2)
-                place = re.match(r"(\d+)", res.get("place", ""))
-                if place and int(place.group(1)) <= 3:
-                    g = podiums.setdefault(o["slug"], {}).setdefault(s["game"], {})
-                    g[mo] = g.get(mo, 0) + 1
+                if re.match(r"\d{4}-\d\d", res.get("date", "")):
+                    finishes.append((o["slug"], s["game"], res))
+                    done.add((o["slug"], wiki.key(res.get("event", ""))))
+    # our own tournament copies add finishes Liquipedia's team pages haven't caught up with yet
+    for res in load("results.json", []):
+        if (res["org"], wiki.key(res["event"])) not in done and res["org"] in orgs:
+            finishes.append((res["org"], res["game"], res))
+    for slug, game, res in finishes:
+        mo = res["date"][:7]
+        if mo < first:
+            continue
+        usd = re.sub(r"[^0-9.]", "", res.get("prize", "").split("₹")[0])
+        if usd:
+            g = prize.setdefault(slug, {}).setdefault(game, {})
+            g[mo] = round(g.get(mo, 0) + float(usd), 2)
+        place = re.match(r"(\d+)", res.get("place", ""))
+        if place and int(place.group(1)) <= 3:
+            g = podiums.setdefault(slug, {}).setdefault(game, {})
+            g[mo] = g.get(mo, 0) + 1
     # titles Liquipedia refused this run keep last run's transfer counts
     old = load("stats.json", {})
     for game in failed:

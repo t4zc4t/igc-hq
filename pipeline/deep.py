@@ -91,7 +91,7 @@ def clean(parts, keys):
 def candidates(events, matches, today):
     """(game, page, state) for every event worth a copy, most urgent first."""
     soon = today + dt.timedelta(days=21)
-    recent = today - dt.timedelta(days=5)
+    recent = today - dt.timedelta(days=30)
     want = {}
     for e in events:
         page = e["url"].split("liquipedia.net/", 1)[-1].split("/", 1)[-1]
@@ -104,7 +104,7 @@ def candidates(events, matches, today):
             want[(e["game"], page)] = e["state"]
     now = time.time()
     for m in matches:
-        if not m.get("event_url") or not (now - 10 * 86400 < m["time"] < now + 21 * 86400):
+        if not m.get("event_url") or not (now - 30 * 86400 < m["time"] < now + 21 * 86400):
             continue
         page = m["event_url"].split("#")[0].split("liquipedia.net/", 1)[-1].split("/", 1)[-1]
         state = "ongoing" if not m["done"] and m["time"] < now + 2 * 86400 else ("upcoming" if not m["done"] else "ongoing")
@@ -177,8 +177,15 @@ def tournaments(titles, events, matches, keys_by_game, today, budget):
         index[doc["id"]]["orgs"] = sorted(o for o in orgs if o)
         index[doc["id"]]["teams"] = len(teams)
         print("tournament", doc["id"], len(doc["sections"]), "parts", flush=True)
-    # forget copies nobody needs any more (ended over two weeks ago)
-    cut = (today - dt.timedelta(days=14)).isoformat()
+    # stage pages have no infobox dates, they take their event's
+    for k, x in index.items():
+        if not x.get("start"):
+            parent = max((p for p in index.values() if p is not x and k.startswith(p["id"] + "-") and p.get("start")),
+                         key=lambda p: len(p["id"]), default=None)
+            if parent:
+                x["start"], x["end"] = parent["start"], parent.get("end", "")
+    # forget copies nobody needs any more (ended over six weeks ago)
+    cut = (today - dt.timedelta(days=42)).isoformat()
     keep = {fid(g, p) for (g, p), _ in want}
     for k in list(index):
         x = index[k]
@@ -196,6 +203,44 @@ def tournaments(titles, events, matches, keys_by_game, today, budget):
             elif x["start"] <= today.isoformat():
                 x["state"] = "ongoing"
     save(os.path.join(DATA, "tournaments.json"), sorted(index.values(), key=lambda x: (x.get("start") or "", x["id"])))
+    placings(index, today)
+
+
+def nth(p):
+    if not p.isdigit():
+        return p
+    n = int(p)
+    return p + ("th" if 10 <= n % 100 <= 20 else {1: "st", 2: "nd", 3: "rd"}.get(n % 10, "th"))
+
+
+def placings(index, today):
+    """Where our orgs finished, read off each copy's prize pool table, kept for two years in results.json.
+    Team pages on Liquipedia lag behind and don't exist for every team, these fill the gap."""
+    path = os.path.join(DATA, "results.json")
+    old = {(r["org"], r["tid"]): r for r in load(path, [])}
+    for tid, x in index.items():
+        if x.get("state") != "completed":
+            continue  # half-filled tables would read as finishes
+        doc = load(os.path.join(TDIR, tid + ".json"), {})
+        for sec in doc.get("sections", []):
+            if sec.get("kind") != "prize" or not sec.get("heads") or sec["heads"][0].lower() != "place":
+                continue
+            usd = next((i for i, h in enumerate(sec["heads"]) if "usd" in h.lower()), -1)
+            for row in sec.get("rows", []):
+                place = re.match(r"\d+", row[0].get("v", "")) if row else None
+                for c in row[1:]:
+                    if c.get("org") and place:
+                        n = int(place.group(0))
+                        old[(c["org"], tid)] = {
+                            "org": c["org"], "tid": tid, "game": x["game"], "date": x.get("end") or x.get("start") or today.isoformat(),
+                            "event": x.get("full") or x.get("name"), "tier": x.get("tier", ""), "place": nth(row[0]["v"].strip() or str(n)),
+                            "prize": row[usd]["v"] if 0 <= usd < len(row) and row[usd].get("v", "").startswith("$") else ""}
+    cut = (today - dt.timedelta(days=730)).isoformat()
+    seen = {}
+    for r in old.values():  # an event copied under two page names counts once
+        seen.setdefault((r["org"], r["event"]), r)
+    old = {k: r for k, r in old.items() if seen[(r["org"], r["event"])] is r}
+    save(path, sorted((r for r in old.values() if r["date"] >= cut), key=lambda r: (r["date"], r["org"]), reverse=True))
 
 
 # ----- teams -----
