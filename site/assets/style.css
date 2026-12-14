@@ -520,7 +520,7 @@ svg.fill { fill: currentColor; } svg.line { fill: none; stroke: currentColor; st
 .tip.show { opacity: 1; }
 @media (prefers-reduced-motion: reduce) { .br .bt i { animation: none; } }
 .chart.wide { grid-column: 1 / -1; }
-.rate-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 18px 28px; }
+.rate-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 22px 36px; }
 .rate-grid h3 button { font: 700 17px var(--head); color: var(--text); background: none; border: 0; padding: 0; cursor: pointer; }
 .rate-grid h3 button:hover { color: var(--gold); }
 table.rate { width: 100%; }

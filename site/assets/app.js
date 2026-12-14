@@ -639,10 +639,10 @@ async function statsPage() {
   const chart = (title, note, inner, wide) => `<section class="chart${wide ? ' wide' : ''}"><h2>${esc(title)}</h2>${note ? `<p class="note">${esc(note)}</p>` : ''}${inner}</section>`;
   const arrow = d => d > 0 ? `<span class="up">+${d}</span>` : d < 0 ? `<span class="down">${d}</span>` : '<span class="flat">0</span>';
   const teamCell = slug => `<a class="tm" href="${orgHref(slug)}"${tint(slug)}>${logo(slug, '')}<span>${esc(nameOf(slug))}</span></a>`;
-  const ratingTable = (g, n) => {
+  const ratingTable = (g, n, compact) => {
     const rows = (rt?.teams?.[g] || []).filter(r => counts(r.org)).slice(0, n);
     if (!rows.length) return '';
-    return `<table class="t rate"><tbody>${rows.map((r, i) => `<tr data-tip="${esc(nameOf(r.org))}: ${r.r}${r.w != null ? `, ${r.w}-${r.l}` : ''}, ${r.d >= 0 ? '+' : ''}${r.d} in 30 days"><td class="rk">${i + 1}</td><td>${teamCell(r.org)}</td><td class="n">${r.r}</td><td class="n">${arrow(r.d)}</td>${r.w != null ? `<td class="n dim">${r.w}-${r.l}</td>` : '<td></td>'}</tr>`).join('')}</tbody></table>`;
+    return `<table class="t rate"><tbody>${rows.map((r, i) => `<tr data-tip="${esc(nameOf(r.org))}: ${r.r}${r.w != null ? `, ${r.w}-${r.l}` : ''}, ${r.d >= 0 ? '+' : ''}${r.d} in 30 days"><td class="rk">${i + 1}</td><td>${teamCell(r.org)}</td><td class="n">${r.r}</td><td class="n">${arrow(r.d)}</td>${compact ? '' : r.w != null ? `<td class="n dim">${r.w}-${r.l}</td>` : '<td></td>'}</tr>`).join('')}</tbody></table>`;
   };
   const players = () => {
     const ps = (rt?.players?.valorant || []).filter(p => counts(p.org)).slice(0, 15);
@@ -666,7 +666,7 @@ async function statsPage() {
     const per = ids.map(id => ({ label: GAMES[id], value: old ? old.filter(m => m.game === id && m.done && dayKey(m.time).slice(0, 7) >= since).length : Object.entries(stats?.played?.[id] || {}).reduce((n, [mo, c]) => n + (mo >= since ? c : 0), 0), color: 'var(--gold)' })).filter(x => x.value).sort((a, b) => b.value - a.value);
     const tierNote = tier < 5 ? `${TIERS[1]}${tier > 1 ? ' to ' + TIERS[tier] : ''}` : 'All tiers';
     const rateBlock = g ? (ratingTable(g, 20) ? chart(`${GAMES[g]} ratings`, rt?.teams?.[g]?.[0]?.w != null ? 'Elo, bigger events count more' : 'Finishes by tier and place, newer counts more', ratingTable(g, 20), true) : '')
-      : `<section class="chart wide"><h2>Ratings</h2><div class="rate-grid">${Object.keys(GAMES).filter(id => rt?.teams?.[id]?.length).map(id => `<div><h3><button type="button" data-go="${id}">${esc(GAMES[id])}</button></h3>${ratingTable(id, 5)}</div>`).join('')}</div></section>`;
+      : `<section class="chart wide"><h2>Ratings</h2><div class="rate-grid">${Object.keys(GAMES).filter(id => rt?.teams?.[id]?.length).map(id => `<div><h3><button type="button" data-go="${id}">${esc(GAMES[id])}</button></h3>${ratingTable(id, 5, true)}</div>`).join('')}</div></section>`;
     $('[data-charts]').innerHTML = [
       rateBlock,
       !g || g === 'valorant' ? players() : '',
