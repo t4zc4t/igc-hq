@@ -813,7 +813,7 @@ async function comparePage() {
       ...(g && rt?.teams?.[g] ? [['Rating', picks.map(rating), 1]] : []),
       ['Trophy points', fins.map(f => Math.round(f.reduce((a, x) => a + TIER_W[x[4]] * placeW(x[3]) * 100, 0))), 1],
       ['Titles won', fins.map(f => f.filter(x => x[3] === 1).length), 1],
-      ['Titles', picks.map(s => g ? (ORGS[s].games.includes(g) ? 1 : 0) : ORGS[s].games.length), 1],
+      ...(g ? [] : [['Games', picks.map(s => ORGS[s].games.length), 1]]),
       ['Matches played', recs.map(r => r.n), 0],
       ['Wins', recs.map(r => r.w), 1],
       ['Win rate', recs.map(r => r.n ? Math.round(r.rate * 100) : 0), 1, '%'],
