@@ -1,5 +1,5 @@
 // every page reads the same json files and draws from them
-import { hbar, stacked, diverging, PALETTE, wire } from './charts.js';
+import { hbar, stacked, diverging, PALETTE, wire, size } from './charts.js';
 
 const $ = (sel, root = document) => root.querySelector(sel);
 const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
@@ -46,6 +46,7 @@ const monthsBack = n => { const d = new Date(); d.setDate(1); d.setMonth(d.getMo
 function paint(root = document) {
   $$('[data-c]', root).forEach(el => el.style.setProperty('--c', el.dataset.c));
   $$('[data-i]', root).forEach(el => el.style.setProperty('--i', el.dataset.i));
+  size(root);
 }
 const tint = slug => ORGS[slug]?.color ? ` data-c="${esc(ORGS[slug].color)}"` : '';
 const gameTag = id => `<span class="game">${esc(GAMES[id] || id)}</span>`;
@@ -785,7 +786,7 @@ async function intlPage() {
     const W = Object.values(rec).reduce((a, r) => a + r[0], 0), L = Object.values(rec).reduce((a, r) => a + r[1], 0);
     const tot = { ev: fins.length, wins: fins.filter(f => f.place === 1).length, pods: fins.filter(f => f.place >= 1 && f.place <= 3).length, usd: fins.reduce((a, f) => a + (f.usd || 0), 0) };
     const tile = (n, label, tip) => `<div class="itile"${tip ? ` data-tip="${esc(tip)}"` : ''}><b data-count="${n}">${n}</b><span>${esc(label)}</span></div>`;
-    const wall = teams.slice(0, 40).map(t => `<div class="wrow"><a class="wteam" href="${orgHref(t.org)}"${tint(t.org)}>${logo(t.org, '')}<span>${esc(nameOf(t.org))}</span></a>
+    const wall = teams.map((t, i) => `<div class="wrow${i >= 15 ? ' extra' : ''}"><a class="wteam" href="${orgHref(t.org)}"${tint(t.org)}>${logo(t.org, '')}<span>${esc(nameOf(t.org))}</span></a>
       <div class="dots">${t.list.slice().sort((a, b) => a.date.localeCompare(b.date)).map(f => `<i class="${cls(f.place)} t${f.tier}" data-tip="${esc(`${f.event} · ${f.label || ord(f.place)} · ${isoDay(f.date)} · ${TIERS[f.tier]}${f.usd ? ' · ' + money(f.usd) : ''}${g ? '' : ' · ' + GAMES[f.game]}`)}"></i>`).join('')}</div>
       <b class="wpts" data-tip="Points: tier and place, newer and bigger events count more">${Math.round(t.pts)}</b></div>`).join('');
     const stars = (data.players?.valorant || []).filter(p => !g || g === 'valorant');
@@ -793,7 +794,7 @@ async function intlPage() {
       <div class="itiles">${tile(tot.ev, 'Finishes abroad')}${tile(tot.wins, 'Titles')}${tile(tot.pods, 'Podiums')}<div class="itile"><b>${money(Math.round(tot.usd))}</b><span>Prize money</span></div>${W + L ? `<div class="itile" data-tip="Matches at international events against foreign teams"><b>${W}<i>-</i>${L}</b><span>vs foreign teams, ${Math.round(100 * W / (W + L))}%</span></div>` : ''}</div>
       <section class="chart wide"><h2>Every finish abroad</h2>
         <div class="wkey"><span><i class="p1"></i>Won</span><span><i class="p3"></i>Podium</span><span><i class="p8"></i>Top 8</span><span><i class="p16"></i>Top 16</span><span><i class="pout"></i>Out early</span><span><i class="p1 t1 big"></i>Bigger dot, bigger event</span></div>
-        <div class="wall">${wall || empty('No finishes abroad in this period.')}</div></section>
+        <div class="wall">${wall || empty('No finishes abroad in this period.')}</div>${teams.length > 15 ? `<button type="button" class="more-bars" data-more>Show all ${teams.length}</button>` : ''}</section>
       <div class="charts mt16">
         <section class="chart"><h2>Who carried India</h2><p class="note">Points from finishes abroad</p>${teams.length ? hbar(teams.map((t, i) => ({ label: nameOf(t.org), value: Math.round(t.pts), note: [t.wins && `${t.wins} won`, t.pods && `${t.pods} podium${t.pods > 1 ? 's' : ''}`].filter(Boolean).join(', '), href: orgHref(t.org), color: colorOf(t.org, i) })), v => v) : empty('Nothing yet.')}</section>
         <section class="chart"><h2>Deep runs and early exits</h2><p class="note">Top 8 / out before top 16</p>${teams.length ? diverging(teams.filter(t => t.good + t.out).sort((a, b) => (b.good - b.out) - (a.good - a.out)).map(t => ({ label: nameOf(t.org), a: t.out, b: t.good })), 'Out early', 'Top 8') : empty('Nothing yet.')}</section>

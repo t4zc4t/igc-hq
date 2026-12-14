@@ -15,11 +15,11 @@ export function hbar(items, fmt = v => v, max) {
     const name = it.href ? `<a href="${esc(it.href)}">${esc(it.label)}</a>` : esc(it.label);
     return `<div class="br${i >= SHOWN ? ' extra' : ''}" data-tip="${esc(tip)}">
       <span class="bl">${name}</span>
-      <span class="bt"><i style="width:${pct}%;--c:${it.color || 'var(--gold)'};--d:${Math.min(i, 12) * 35}ms"></i></span>
+      <span class="bt"><i data-w="${pct}" data-c="${esc(it.color || 'var(--gold)')}" data-d="${Math.min(i, 12) * 35}"></i></span>
       <span class="bv">${esc(fmt(it.value))}${it.note && it.label ? ` <em>${esc(it.note)}</em>` : ''}</span></div>`;
   }).join('');
   const more = items.length > SHOWN ? `<button type="button" class="more-bars" data-more>Show all ${items.length}</button>` : '';
-  return `<div class="bars" style="--n:${Math.min(items.length, SHOWN)}">${rows}</div>${more}`;
+  return `<div class="bars" data-n="${Math.min(items.length, SHOWN)}">${rows}</div>${more}`;
 }
 
 // stacked columns, one per label; legend entries switch a series on and off
@@ -27,12 +27,12 @@ export function stacked(labels, series) {
   const totals = labels.map((_, i) => series.reduce((a, s) => a + s.values[i], 0));
   const max = Math.max(1, ...totals);
   const cols = labels.map((l, i) => {
-    const parts = series.map((s, k) => s.values[i] ? `<i data-s="${k}" style="flex:${s.values[i]};--c:${s.color}"></i>` : '').join('');
+    const parts = series.map((s, k) => s.values[i] ? `<i data-s="${k}" data-f="${s.values[i]}" data-c="${esc(s.color)}"></i>` : '').join('');
     const tip = `${l}: ${totals[i]}` + series.filter(s => s.values[i]).map(s => ` · ${s.label} ${s.values[i]}`).join('');
-    return `<div class="col" data-tip="${esc(tip)}"><div class="stack" style="height:${100 * totals[i] / max}%">${parts}</div><span>${esc(l)}</span></div>`;
+    return `<div class="col" data-tip="${esc(tip)}"><div class="stack" data-h="${100 * totals[i] / max}">${parts}</div><span>${esc(l)}</span></div>`;
   }).join('');
-  const legend = series.map((s, k) => `<button type="button" data-toggle="${k}"><i style="--c:${s.color}"></i>${esc(s.label)}</button>`).join('');
-  return `<div class="cols" style="--n:${labels.length}"><b class="ymax">${max}</b>${cols}</div><div class="legend">${legend}</div>`;
+  const legend = series.map((s, k) => `<button type="button" data-toggle="${k}"><i data-c="${esc(s.color)}"></i>${esc(s.label)}</button>`).join('');
+  return `<div class="cols" data-n="${labels.length}"><b class="ymax">${max}</b>${cols}</div><div class="legend">${legend}</div>`;
 }
 
 // two-sided bars around a middle line (out on the left, in on the right)
@@ -40,10 +40,19 @@ export function diverging(items, aName, bName) {
   const max = Math.max(1, ...items.flatMap(i => [i.a, i.b]));
   const rows = items.map((it, i) => `<div class="dv${i >= SHOWN ? ' extra' : ''}" data-tip="${esc(`${it.label}: ${aName.toLowerCase()} ${it.a}, ${bName.toLowerCase()} ${it.b}`)}">
       <span class="bl">${esc(it.label)}</span>
-      <span class="dl"><em>${it.a || ''}</em><i style="width:${100 * it.a / max}%"></i></span>
-      <span class="dr"><i style="width:${100 * it.b / max}%"></i><em>${it.b || ''}</em></span></div>`).join('');
+      <span class="dl"><em>${it.a || ''}</em><i data-w="${100 * it.a / max}"></i></span>
+      <span class="dr"><i data-w="${100 * it.b / max}"></i><em>${it.b || ''}</em></span></div>`).join('');
   const more = items.length > SHOWN ? `<button type="button" class="more-bars" data-more>Show all ${items.length}</button>` : '';
   return `<div class="dvs"><div class="dv head"><span></span><span class="dl">${esc(aName)}</span><span class="dr">${esc(bName)}</span></div>${rows}</div>${more}`;
+}
+
+// the site's CSP blocks inline style attributes, so sizes travel as data and get set here
+export function size(root = document) {
+  root.querySelectorAll('[data-w]').forEach(el => { el.style.width = el.dataset.w + '%'; });
+  root.querySelectorAll('[data-h]').forEach(el => { el.style.height = el.dataset.h + '%'; });
+  root.querySelectorAll('[data-f]').forEach(el => { el.style.flexGrow = el.dataset.f; });
+  root.querySelectorAll('[data-n]').forEach(el => el.style.setProperty('--n', el.dataset.n));
+  root.querySelectorAll('[data-d]').forEach(el => el.style.setProperty('--d', el.dataset.d + 'ms'));
 }
 
 // one floating tip for every chart, plus the fold and legend switches
@@ -76,7 +85,7 @@ export function wire() {
     if (more) {
       const box = more.previousElementSibling;
       const open = box.classList.toggle('open');
-      more.textContent = open ? 'Show fewer' : `Show all ${box.querySelectorAll('.br, .dv:not(.head)').length}`;
+      more.textContent = open ? 'Show fewer' : `Show all ${box.querySelectorAll('.br, .dv:not(.head), .wrow').length}`;
       return;
     }
     const t = e.target.closest('[data-toggle]');
@@ -86,7 +95,7 @@ export function wire() {
       const box = t.closest('.chart');
       box.querySelectorAll(`.stack i[data-s="${k}"]`).forEach(i => i.classList.toggle('off', t.classList.contains('off')));
       // columns rescale to what's still switched on
-      const sums = [...box.querySelectorAll('.stack')].map(st => [...st.querySelectorAll('i:not(.off)')].reduce((a, i) => a + +i.style.flexGrow, 0));
+      const sums = [...box.querySelectorAll('.stack')].map(st => [...st.querySelectorAll('i:not(.off)')].reduce((a, i) => a + +i.dataset.f, 0));
       const max = Math.max(1, ...sums);
       box.querySelectorAll('.stack').forEach((st, i) => { st.style.height = 100 * sums[i] / max + '%'; });
       const ym = box.querySelector('.ymax');

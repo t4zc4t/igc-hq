@@ -556,3 +556,4 @@ i.p16 { background: color-mix(in srgb, var(--soft) 55%, transparent); }
 i.pout { background: var(--loss); }
 i.na { background: var(--line-2); }
 @media (max-width: 680px) { .wrow { grid-template-columns: 1fr 44px; } .wrow .dots { grid-column: 1 / -1; grid-row: 2; } }
+.wall .extra { display: none; } .wall.open .extra { display: grid; }
