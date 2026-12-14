@@ -692,7 +692,7 @@ async function matchPage() {
       <td class="n">${esc(p.kast)}</td><td class="n">${esc(p.adr)}</td><td class="n">${esc(p.hs)}</td><td class="n">${esc(p.fk)}</td><td class="n">${esc(p.fd)}</td></tr>`).join('')}</tbody></table></div>`;
   const split = (players, m) => {
     const tags = [...new Set(players.map(p => p.team))];
-    return tags.map(tag => `<section><h2 class="h2">${esc(m.teams.find(t => vkey(t.name).startsWith(vkey(tag)))?.name || tag)}</h2>${table(players.filter(p => p.team === tag), 'Player')}</section>`).join('');
+    return tags.map((tag, i) => `<section><h2 class="h2">${esc(m.teams[i]?.name || tag)}</h2>${table(players.filter(p => p.team === tag), 'Player')}</section>`).join('');
   };
   const rounds = mp => mp.rounds.length ? `<div class="rounds" aria-label="Rounds">${mp.rounds.map((r, i) =>
     `<i class="w${r.win}${i === 12 ? ' half' : ''}" title="Round ${i + 1}: ${esc(r.at)}${r.how ? ', ' + esc(r.how) : ''}"></i>`).join('')}</div>` : '';
