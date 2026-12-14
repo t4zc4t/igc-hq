@@ -14,6 +14,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 import lp  # noqa: E402
 import wiki  # noqa: E402
 import deep  # noqa: E402
+import changes  # noqa: E402
 import panda  # noqa: E402
 import vlr  # noqa: E402
 import ratings  # noqa: E402
@@ -575,6 +576,9 @@ def live_matches():
     """Only the match feed, from the squads already on file; the live loop runs this between full updates."""
     orgs = load("orgs.json", [])
     out = []
+    on_file = [m for m in load("matches.json", []) if m.get("source") not in ("pandascore", "vlr")]
+    listed = load("events.json", [])
+    state = changes.load()
     for t in TITLES:
         keys, names = {}, set()
         for o in orgs:
@@ -588,20 +592,29 @@ def live_matches():
                     names.add(s.get("page") or s["name"])
         if not names:
             continue
+        mine = [m for m in on_file if m["game"] == t["id"]]
+        go, why = changes.due(t, mine, changes.tracked(on_file, listed, t["id"]), state)
+        log(t["id"], "read" if go else "kept", "-", why)
+        if not go:
+            out += mine
+            continue
         try:
             got = matches(t, keys, sorted(names))
+            state[t["id"]]["read"] = int(time.time())
         except Exception as e:  # keep what we had for this title
             log("matches failed", t["id"], e)
             old = [m for m in load("matches.json", []) if m.get("source") not in ("pandascore", "vlr")]
             if "429" in str(e) and not out:
                 # Liquipedia is turning this machine away, PandaScore can still freshen what we have
                 save("matches.json", feeds(old, orgs))
+                changes.save(state)
                 sys.exit(3)
             got = [m for m in old if m["game"] == t["id"]]
         log(t["id"], len(got))
         out += got
     out.sort(key=lambda m: m["time"])
     save("matches.json", feeds(out, orgs))
+    changes.save(state)
 
 
 def main():

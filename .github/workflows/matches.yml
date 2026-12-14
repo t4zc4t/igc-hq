@@ -1,6 +1,7 @@
 name: Matches
 
-# Only the match feed, between the full updates. GitHub skips a lot of
+# Only the match feed, between the full updates. Each pass asks Liquipedia what
+# changed and only reads a title again when its events moved or a match is live. GitHub skips a lot of
 # scheduled slots, so one run keeps refreshing for most of six hours and
 # any slot that does fire starts the next stretch. These commits skip the
 # site build; the site reads matches.json from the repo.
@@ -30,7 +31,7 @@ jobs:
           python-version: "3.14"
       - name: Install packages
         run: pip install pillow==13.0.0 beautifulsoup4==4.15.0
-      - name: Refresh the match feed every 15 minutes
+      - name: Refresh the match feed every 5 minutes
         env:
           LP_TRIES: "2"
           PANDASCORE_TOKEN: ${{ secrets.PANDASCORE_TOKEN }}
@@ -44,8 +45,8 @@ jobs:
             python pipeline/update.py --matches
             rc=$?
             set -e
-            pipeline/push.sh "Match update [skip ci]" site/data/matches.json site/data/panda-teams.json || true
+            pipeline/push.sh "Match update [skip ci]" site/data/matches.json site/data/panda-teams.json site/data/changes.json || true
             # 3: Liquipedia is turning this runner away, the next slot gets a new one
             [ "$rc" = 3 ] && exit 0
-            sleep 900
+            sleep 300
           done
