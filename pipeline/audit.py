@@ -36,6 +36,11 @@ def inside(eid, t):
     return eid and (eid == t["id"] or eid.startswith(t["id"] + "-") or t["id"].startswith(eid + "-"))
 
 
+def has_prize(tid):
+    doc = load(os.path.join("t", tid + ".json"), {})
+    return any(sec.get("kind") == "prize" and (sec.get("heads") or [""])[0].lower() == "place" for sec in doc.get("sections", []))
+
+
 def audit(today=None):
     today = today or dt.date.today()
     iso = today.isoformat()
@@ -73,7 +78,8 @@ def audit(today=None):
             if game not in BR and in_ts and not h2h and any(t["state"] == "ongoing" for t in in_ts):
                 issues.append("%s is in a running %s event but has no %s matches" % (slug, game, game))
             fin = [r for r in placed if r["org"] == slug and r["game"] == game]
-            done_ts = [t for t in in_ts if t["state"] == "completed"]
+            # only events whose copy has a prize table can say where a team finished
+            done_ts = [t for t in in_ts if t["state"] == "completed" and has_prize(t["id"])]
             for t in done_ts:
                 if not any(r["tid"] == t["id"] or r["event"] in (t.get("full"), t.get("name")) for r in fin):
                     issues.append("%s finished %s but has no placing from it" % (slug, t["id"]))

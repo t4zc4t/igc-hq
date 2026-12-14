@@ -28,6 +28,9 @@ SHELL = """<!doctype html>
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css">
 <script src="/assets/theme.js"></script>
+<link rel="modulepreload" href="/assets/app.js">
+<link rel="preload" href="/data/titles.json" as="fetch" crossorigin>
+<link rel="preload" href="/data/orgs.json" as="fetch" crossorigin>{preload}
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{name}">
@@ -127,7 +130,10 @@ def nav_for(path):
 
 def write(path, page, title, body, url, desc=DESC, ld=None, attrs="", image=""):
     ld = ld or {"@context": "https://schema.org", "@type": "WebSite", "name": NAME, "url": BASE + "/", "description": DESC}
-    out = SHELL.format(title=e(title), desc=e(desc), url=url, name=NAME, page=page, attrs=attrs,
+    need = {"stats": ["stats.json", "matches.json"], "compare": ["stats.json", "matches.json"], "tournaments": ["tournaments.json", "events.json"],
+            "transfers": ["transfers.json"], "players": ["players.json"]}.get(page, [])
+    preload = "".join('\n<link rel="preload" href="/data/{}" as="fetch" crossorigin>'.format(f) for f in need)
+    out = SHELL.format(title=e(title), desc=e(desc), url=url, name=NAME, page=page, attrs=attrs, preload=preload,
                        nav=nav_for(url.replace(BASE, "")), body=body.rstrip("\n"),
                        ld=json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"),
                        image='\n<meta property="og:image" content="{}">'.format(BASE + image) if image else "")

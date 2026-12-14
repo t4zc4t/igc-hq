@@ -126,10 +126,11 @@ function match(s, id) {
     const name = text(first(/class="map-name">[\s\S]*?<span[^>]*>([\s\S]*?)<span|class="map-name">([\s\S]*?)<\/div>/, body).replace(/PICK/, ''));
     const sc = all(/class="score[^"]*"[^>]*>\s*(\d+)\s*</g, body).map(x => +x[1]);
     const halves = all(/class="mod-(ct|t)">(\d+)<\/span>/g, first(/vm-stats-game-header">([\s\S]*?)class="vlr-rounds/, body)).map(x => [x[1], +x[2]]);
-    const rounds = all(/<div class="vlr-rounds-row-col\s*"\s*title="([\d-]+)">[\s\S]*?(?=<div class="vlr-rounds-row-col|<\/div>\s*<\/div>\s*<\/div>\s*<\/div>)/g, body).map(r => {
-      const sq = all(/rnd-sq ([^"]*)"[\s\S]*?(?:round\/(\w+)\.webp)?/g, r[0]);
-      const w = sq.findIndex(x => x[1].includes('mod-win'));
-      return { at: r[1], win: w, how: first(/round\/(\w+)\.webp/, r[0]) };
+    const rounds = all(/<div class="vlr-rounds-row-col\s*"\s*title="([\d-]+)">([\s\S]*?)(?=<div class="vlr-rounds-row-col|<\/div>\s*<\/div>\s*<\/div>\s*<\/div>)/g, body).map(r => {
+      const sq = all(/rnd-sq([^"]*)"/g, r[2]).map(x => x[1]);
+      const w = sq.findIndex(c => c.includes('mod-win'));
+      const c = sq[w] || '';
+      return { at: r[1], win: w, side: /mod-ct/.test(c) ? 'ct' : /mod-t\b/.test(c) ? 't' : '', how: first(/round\/(\w+)\.webp/, r[2]) };
     });
     maps.push({ id: +gid || 0, map: name.trim(), score: sc.slice(0, 2), picked: /picked mod-(\d)/.test(body) ? +first(/picked mod-(\d)/, body) : 0,
       length: text(first(/map-duration[^>]*>([\s\S]*?)<\/div>/, body)), halves, rounds, players: players(body) });

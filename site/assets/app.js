@@ -8,7 +8,8 @@ const cache = {};
 const get = path => cache[path] ??= fetch(path).then(r => r.ok ? r.json() : null).catch(() => null);
 // matches refresh between site builds, so they come straight from the repo and fall back to the built copy
 const LIVE = 'https://raw.githubusercontent.com/t4zc4t/igc-hq/main/site/data/';
-const load = name => (name === 'matches' ? get(LIVE + 'matches.json') : Promise.resolve(null))
+// matches come fresh from GitHub only where minutes matter; stats and the like read the site's own copy
+const load = (name, fresh) => (name === 'matches' && fresh ? get(LIVE + 'matches.json') : Promise.resolve(null))
   .then(d => d || get('/data/' + name + '.json')).then(d => d || []);
 const fid = (game, page) => game + '--' + page.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
@@ -339,7 +340,7 @@ const panel = s => `<section class="panel"><h2>${esc(s.title || 'Table')}</h2>${
 // ----- pages -----
 
 async function home() {
-  const [saved, moves, ts, orgs, vev] = await Promise.all([load('matches'), load('transfers'), load('tournaments'), load('orgs'), get('/data/vlr-events.json')]);
+  const [saved, moves, ts, orgs, vev] = await Promise.all([load('matches', true), load('transfers'), load('tournaments'), load('orgs'), get('/data/vlr-events.json')]);
   const drawBoard = matches => {
     const next = matches.filter(m => !m.done && m.time < now() + 14 * 86400).slice(0, 10);
     const recent = matches.filter(m => m.done && m.time > now() - 2 * 86400).slice(-6);
@@ -386,7 +387,7 @@ async function home() {
 }
 
 async function matchesPage() {
-  const saved = await load('matches');
+  const saved = await load('matches', true);
   let all = saved;
   const el = $('[data-list="matches"]');
   const draw = () => {
@@ -492,7 +493,7 @@ const LINK_NAMES = { website: 'Website', twitter: 'X', instagram: 'Instagram', y
 async function orgPage() {
   const slug = body.dataset.slug || params.get('o');
   if (!body.dataset.slug && slug) { location.replace(orgHref(slug)); return; }
-  const [orgs, matches, moves, stats, ts, placed] = await Promise.all([load('orgs'), load('matches'), load('transfers'), get('/data/stats.json'), load('tournaments'), get('/data/results.json')]);
+  const [orgs, matches, moves, stats, ts, placed] = await Promise.all([load('orgs'), load('matches', true), load('transfers'), get('/data/stats.json'), load('tournaments'), get('/data/results.json')]);
   const o = orgs.find(x => x.slug === slug);
   if (!o) return;
   $('[data-pre]')?.remove();
@@ -719,8 +720,27 @@ async function matchPage() {
     const tags = [...new Set(players.map(p => p.team))];
     return tags.map((tag, i) => `<section><h2 class="h2">${esc(m.teams[i]?.name || tag)}</h2>${table(players.filter(p => p.team === tag), 'Player')}</section>`).join('');
   };
-  const rounds = mp => mp.rounds.length ? `<div class="rounds" aria-label="Rounds">${mp.rounds.map((r, i) =>
-    `<i class="w${r.win}${i === 12 ? ' half' : ''}" title="Round ${i + 1}: ${esc(r.at)}${r.how ? ', ' + esc(r.how) : ''}"></i>`).join('')}</div>` : '';
+  // round by round: one lane per team, the winner's lane gets the round, the icon says how
+  const HOW = {
+    elim: ['Elimination', '<path d="M4 4l8 8M12 4l-8 8"/>'],
+    boom: ['Spike detonated', '<path d="M8 1.5l1.4 4 4.1-1.2-2.6 3.4 3.1 2.6-4.2.3L8 14.5 6.2 10.6l-4.2-.3 3.1-2.6L2.5 4.3l4.1 1.2z"/>'],
+    defuse: ['Spike defused', '<path d="M3.5 8.5l3 3 6-7"/>'],
+    time: ['Time ran out', '<circle cx="8" cy="8" r="5.5"/><path d="M8 5v3.2l2.2 1.4"/>'],
+  };
+  const icon = how => HOW[how] ? `<svg viewBox="0 0 16 16" aria-hidden="true">${HOW[how][1]}</svg>` : '';
+  const rounds = (mp, m) => {
+    if (!mp.rounds.length) return '';
+    const gap = i => i === 12 || (i >= 24 && i % 2 === 0);
+    const lane = k => mp.rounds.map((r, i) => `<i class="${gap(i) ? 'gap ' : ''}${r.win === k ? `w ${r.side}` : ''}"${r.win === k ? ` title="Round ${i + 1}: ${esc(HOW[r.how]?.[0] || 'Won')}${r.side ? r.side === 't' ? ', attack' : ', defence' : ''} (${esc(r.at)})"` : ''}>${r.win === k ? icon(r.how) : ''}</i>`).join('');
+    const who = k => { const t = m.teams[k] || {}; const org = orgByName(t.name); return `<span class="rl-team">${logo(org, t.name)}<b>${esc(ORGS[org]?.short || t.name)}</b></span>`; };
+    const used = [...new Set(mp.rounds.map(r => r.how).filter(h => HOW[h]))];
+    return `<div class="rlanes">
+      <div class="rl k0">${who(0)}<div class="rl-row">${lane(0)}</div></div>
+      <div class="rl k1">${who(1)}<div class="rl-row">${lane(1)}</div></div>
+      <div class="rl nums"><span class="rl-team"></span><div class="rl-row">${mp.rounds.map((_, i) => `<i class="${gap(i) ? 'gap' : ''}">${i + 1}</i>`).join('')}</div></div>
+    </div>
+    <div class="rl-key">${used.map(h => `<span>${icon(h)}${esc(HOW[h][0])}</span>`).join('')}<span><i class="sw t"></i>Attack</span><span><i class="sw ct"></i>Defence</span></div>`;
+  };
   const draw = m => {
     const [a, b] = m.teams;
     const live = m.state === 'live';
@@ -739,7 +759,7 @@ async function matchPage() {
     const show = () => {
       const mp = m.maps.find(x => String(x.id) === cur);
       const body = mp
-        ? `<div class="map-line facts"><span><b>${esc(mp.map)}</b></span><span>${esc(mp.score.join(' - '))}</span>${mp.length ? `<span>${esc(mp.length)}</span>` : ''}${mp.picked ? `<span>${esc((m.teams[mp.picked - 1] || {}).name || '')} pick</span>` : '<span>Decider</span>'}</div>${rounds(mp)}${split(mp.players, m)}`
+        ? `<section class="map-sum"><div class="map-line facts"><span><b>${esc(mp.map)}</b></span><span>${esc(mp.score.join(' - '))}</span>${mp.length ? `<span>${esc(mp.length)}</span>` : ''}${mp.picked ? `<span>${esc((m.teams[mp.picked - 1] || {}).name || '')} pick</span>` : '<span>Decider</span>'}</div>${rounds(mp, m)}</section>${split(mp.players, m)}`
         : split(m.players, m);
       $('[data-m-maps]').innerHTML = body;
       $$('.map-tabs button').forEach(x => x.classList.toggle('on', x.dataset.map === cur));

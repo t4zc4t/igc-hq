@@ -185,6 +185,21 @@ def tournaments(titles, events, matches, keys_by_game, today, budget):
                          key=lambda p: len(p["id"]), default=None)
             if parent:
                 x["start"], x["end"] = parent["start"], parent.get("end", "")
+    # still nothing: the event list or the matches played there know when it ran
+    known = {fid(e["game"], e["url"].split("liquipedia.net/", 1)[-1].split("/", 1)[-1]): e for e in events}
+    for k, x in index.items():
+        if x.get("start"):
+            continue
+        e = known.get(k)
+        if e and e.get("start"):
+            x["start"], x["end"] = e["start"], e.get("end", "")
+            continue
+        def of(m):
+            return fid(m["game"], m["event_url"].split("#")[0].split("liquipedia.net/", 1)[-1].split("/", 1)[-1]) if m.get("event_url") else ""
+        when = sorted(m["time"] for m in matches if of(m) and (k.startswith(of(m)) or of(m).startswith(k)))
+        if when:
+            day = lambda t: dt.datetime.fromtimestamp(t + 19800, dt.timezone.utc).date().isoformat()
+            x["start"], x["end"] = day(when[0]), day(when[-1])
     # forget copies nobody needs any more (ended over six weeks ago)
     cut = (today - dt.timedelta(days=42)).isoformat()
     keep = {fid(g, p) for (g, p), _ in want}
@@ -214,11 +229,34 @@ def nth(p):
     return p + ("th" if 10 <= n % 100 <= 20 else {1: "st", 2: "nd", 3: "rd"}.get(n % 10, "th"))
 
 
+NOISE = re.compile(r"\b(team|esports?|gaming|official|the|club|e ?sports)\b|\(.*?\)|[^a-z0-9 ]")
+
+
+def loose(name):
+    """'Gladiator Esports' and 'Gladiators', 'Wild Fangs' and 'Wyld Fangs' end up close enough to compare."""
+    s = NOISE.sub(" ", (name or "").lower())
+    s = re.sub(r"\s+", "", s).replace("y", "i")
+    return s[:-1] if s.endswith("s") and len(s) > 4 else s
+
+
+def name_index():
+    """Every way we know an org by, per title, loosened."""
+    out = {}
+    for o in load(os.path.join(DATA, "orgs.json"), []):
+        for t in o["teams"]:
+            for n in (t["name"], t.get("page") or "", o["name"], o.get("short", "")):
+                k = loose(n)
+                if len(k) >= 3:
+                    out.setdefault((t["game"], k), o["slug"])
+    return out
+
+
 def placings(index, today):
     """Where our orgs finished, read off each copy's prize pool table, kept for two years in results.json.
     Team pages on Liquipedia lag behind and don't exist for every team, these fill the gap."""
     path = os.path.join(DATA, "results.json")
     old = {(r["org"], r["tid"]): r for r in load(path, [])}
+    names = name_index()
     for tid, x in index.items():
         if x.get("state") != "completed":
             continue  # half-filled tables would read as finishes
@@ -230,6 +268,8 @@ def placings(index, today):
             for row in sec.get("rows", []):
                 place = re.match(r"\d+", row[0].get("v", "")) if row else None
                 for c in row[1:]:
+                    if place and not c.get("org") and c.get("v") and not c["v"].startswith(("$", "-", "₹")):
+                        c = dict(c, org=names.get((x["game"], loose(c["v"]))))  # a spelling the link didn't catch
                     if c.get("org") and place:
                         n = int(place.group(0))
                         old[(c["org"], tid)] = {
