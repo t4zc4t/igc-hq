@@ -11759,8 +11759,8 @@
  },
  {
   "done": true,
-  "event": "VCT GC: SA S1",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
+  "event": "GC 26: SA Split 1",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -11803,8 +11803,8 @@
  },
  {
   "done": true,
-  "event": "VCT GC: SA S1",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
+  "event": "GC 26: SA Split 1",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -11829,7 +11829,7 @@
   "teams": [
    {
     "name": "Team Luna",
-    "org": "luna",
+    "org": "",
     "score": "0",
     "short": "LUNA",
     "won": false
