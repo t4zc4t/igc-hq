@@ -2,6 +2,7 @@
 import html
 import json
 import os
+import re
 import shutil
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -13,6 +14,29 @@ DESC = "Indian esports in one place: live matches, tournament standings, teams, 
 
 NAV = [("/matches", "Matches"), ("/tournaments", "Tournaments"), ("/orgs", "Teams"), ("/players", "Players"),
        ("/transfers", "Transfers"), ("/stats", "Stats"), ("/international", "International"), ("/compare", "Compare")]
+
+def _ver():
+    """Short stamp of the css and js, so a new page never pairs with an old cached stylesheet."""
+    import hashlib
+    assets = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "site", "assets")
+    # app.js pulls charts.js itself, so its import carries the chart file's own stamp
+    with open(os.path.join(assets, "charts.js"), "rb") as fh:
+        cv = hashlib.sha1(fh.read()).hexdigest()[:8]
+    app = os.path.join(assets, "app.js")
+    with open(app, encoding="utf-8") as fh:
+        src = fh.read()
+    new = re.sub(r"from './charts\.js[^']*'", "from './charts.js?v=%s'" % cv, src)
+    if new != src:
+        with open(app, "w", encoding="utf-8", newline="\n") as fh:
+            fh.write(new)
+    h = hashlib.sha1()
+    for f in ("style.css", "app.js", "charts.js"):
+        with open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "site", "assets", f), "rb") as fh:
+            h.update(fh.read())
+    return h.hexdigest()[:8]
+
+
+VER = _ver()
 
 SHELL = """<!doctype html>
 <html lang="en">
@@ -26,9 +50,9 @@ SHELL = """<!doctype html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/style.css?v={ver}">
 <script src="/assets/theme.js"></script>
-<link rel="modulepreload" href="/assets/app.js">
+<link rel="modulepreload" href="/assets/app.js?v={ver}">
 <link rel="preload" href="/data/titles.json" as="fetch" crossorigin>
 <link rel="preload" href="/data/orgs.json" as="fetch" crossorigin>{preload}
 <link rel="canonical" href="{url}">
@@ -48,11 +72,11 @@ SHELL = """<!doctype html>
 {nav}
     </nav>
   </div>
-  <div class="loadbar" aria-hidden="true"></div>
+  <div class="loadbar" aria-hidden="true" hidden></div>
 </header>
 <main id="main" tabindex="-1">
 {body}
-<div class="loadmark" aria-hidden="true"><span lang="ja">本部</span></div>
+<div class="loadmark" aria-hidden="true" hidden><span lang="ja">本部</span></div>
 </main>
 <footer>
   <div class="foot-in">
@@ -60,7 +84,7 @@ SHELL = """<!doctype html>
     <p>Data and logos from <a href="https://liquipedia.net" rel="noopener" target="_blank">Liquipedia</a>, shared under <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener" target="_blank">CC BY-SA 3.0</a>.</p>
   </div>
 </footer>
-<script type="module" src="/assets/app.js"></script>
+<script type="module" src="/assets/app.js?v={ver}"></script>
 </body>
 </html>
 """
@@ -142,7 +166,7 @@ def write(path, page, title, body, url, desc=DESC, ld=None, attrs="", image=""):
     need = {"stats": ["stats.json", "ratings.json"], "international": ["intl.json", "ratings.json"], "compare": ["stats.json", "matches.json", "ratings.json"], "tournaments": ["tournaments.json", "events.json"],
             "transfers": ["transfers.json"], "players": ["players.json"]}.get(page, [])
     preload = "".join('\n<link rel="preload" href="/data/{}" as="fetch" crossorigin>'.format(f) for f in need)
-    out = SHELL.format(title=e(title), desc=e(desc), url=url, name=NAME, page=page, attrs=attrs, preload=preload,
+    out = SHELL.format(title=e(title), desc=e(desc), url=url, name=NAME, page=page, attrs=attrs, preload=preload, ver=VER,
                        nav=nav_for(url.replace(BASE, "")), body=body.rstrip("\n"),
                        ld=json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"),
                        image='\n<meta property="og:image" content="{}">'.format(BASE + image) if image else "")
