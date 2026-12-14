@@ -732,7 +732,8 @@ async function matchPage() {
     if (!mp.rounds.length) return '';
     const gap = i => i === 12 || (i >= 24 && i % 2 === 0);
     const lane = k => mp.rounds.map((r, i) => `<i class="${gap(i) ? 'gap ' : ''}${r.win === k ? `w ${r.side}` : ''}"${r.win === k ? ` title="Round ${i + 1}: ${esc(HOW[r.how]?.[0] || 'Won')}${r.side ? r.side === 't' ? ', attack' : ', defence' : ''} (${esc(r.at)})"` : ''}>${r.win === k ? icon(r.how) : ''}</i>`).join('');
-    const who = k => { const t = m.teams[k] || {}; const org = orgByName(t.name); return `<span class="rl-team">${logo(org, t.name)}<b>${esc(ORGS[org]?.short || t.name)}</b></span>`; };
+    const tags = [...new Set(mp.players.map(p => p.team))];
+    const who = k => { const t = m.teams[k] || {}; const org = orgByName(t.name); return `<span class="rl-team" title="${esc(t.name)}">${logo(org, t.name)}<b>${esc(tags[k] || ORGS[org]?.short || t.name)}</b></span>`; };
     const used = [...new Set(mp.rounds.map(r => r.how).filter(h => HOW[h]))];
     return `<div class="rlanes">
       <div class="rl k0">${who(0)}<div class="rl-row">${lane(0)}</div></div>
