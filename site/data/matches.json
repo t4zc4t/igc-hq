@@ -23929,41 +23929,12 @@
  },
  {
   "done": true,
-  "event": "Aqua Series S3",
-  "event_url": "https://liquipedia.net/freefire/Liquid_Esports_Official/Aqua_Series/Season_3",
-  "ffa": true,
-  "format": "Last Chance Qualifier",
-  "game": "freefire",
-  "games": 3,
-  "places": [
-   {
-    "name": "NKG Esports",
-    "org": "nkg",
-    "short": "NKG"
-   },
-   {
-    "name": "Team SMR",
-    "org": "",
-    "short": "SMR"
-   },
-   {
-    "name": "Adzuipts",
-    "org": "",
-    "short": "ADZ"
-   }
-  ],
-  "stage": "Grand Final",
-  "teams": [],
-  "time": 1793618400
- },
- {
-  "done": true,
   "event": "FFWS Global Finals 2026: Knockout P1 W1",
   "event_url": "https://liquipedia.net/freefire/Free_Fire_World_Series/2026/Knockout_Stage/Phase_1/Week_1",
   "ffa": true,
   "format": "",
   "game": "freefire",
-  "games": 6,
+  "games": 3,
   "places": [
    {
     "name": "Team Flash",
@@ -23983,7 +23954,7 @@
   ],
   "stage": "Day 1 Session 2: CxD",
   "teams": [],
-  "time": 1793967300
+  "time": 1793973000
  },
  {
   "done": true,
@@ -29778,11 +29749,11 @@
   "ffa": true,
   "format": "",
   "game": "freefire",
-  "games": 5,
+  "games": 8,
   "places": [],
   "stage": "Day 2",
   "teams": [],
-  "time": 1797263400
+  "time": 1797262200
  },
  {
   "done": false,
