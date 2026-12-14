@@ -97,7 +97,7 @@ def candidates(events, matches, today):
         page = e["url"].split("liquipedia.net/", 1)[-1].split("/", 1)[-1]
         start = e.get("start") or ""
         end = e.get("end") or start
-        if not e.get("india"):
+        if not e.get("india") and not e.get("orgs"):
             continue
         if e["state"] == "ongoing" or (e["state"] == "upcoming" and start <= soon.isoformat()) \
                 or (e["state"] == "completed" and end >= recent.isoformat()):
@@ -174,7 +174,8 @@ def tournaments(titles, events, matches, keys_by_game, today, budget):
                       {s.get("org") for p in doc["sections"] if p["kind"] == "bracket" for g in p["games"] for s in g})
         orgs.discard(None)
         index[doc["id"]] = {k: doc[k] for k in ("id", "game", "name", "full", "state", "start", "end", "tier", "prize", "location", "fetched")}
-        index[doc["id"]]["orgs"] = sorted(o for o in orgs if o)
+        listed = next((e.get("orgs", []) for e in events if fid(e["game"], e["url"].split("liquipedia.net/", 1)[-1].split("/", 1)[-1]) == doc["id"]), [])
+        index[doc["id"]]["orgs"] = sorted({o for o in orgs if o} | set(listed))
         index[doc["id"]]["teams"] = len(teams)
         print("tournament", doc["id"], len(doc["sections"]), "parts", flush=True)
     # stage pages have no infobox dates, they take their event's

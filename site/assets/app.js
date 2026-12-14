@@ -109,7 +109,7 @@ function finishes(teamRows, extra, slug) {
 }
 
 const isLive = m => !m.done && (m.live || (m.time <= now() && now() - m.time < 6 * 3600));
-const sideOf = (m, slug) => m.teams.findIndex(t => t.org === slug);
+const sideOf = (m, slug) => (m.teams || []).findIndex(t => t.org === slug);
 
 const SHORT = { bgmi: 'BGMI', valorant: 'VAL', codm: 'CODM', freefire: 'FF', unite: 'UNITE', cs2: 'CS2', brawl: 'BS', dota2: 'DOTA', mlbb: 'MLBB', rl: 'RL', apex: 'APEX', fc: 'FC', fgc: 'FGC' };
 // event names lose the year and the "VCT 2027:" style lead, the board only needs a hint

@@ -39,16 +39,12 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           stop=$(( $(date +%s) + 320 * 60 ))
           while [ "$(date +%s)" -lt "$stop" ]; do
-            git pull -q --rebase || { git rebase --abort; git reset -q --hard origin/main; }
+            git fetch -q origin main && git reset -q --hard origin/main
             set +e
             python pipeline/update.py --matches
             rc=$?
             set -e
-            if [ -n "$(git status --porcelain site/data/matches.json site/data/panda-teams.json)" ]; then
-              git add site/data/matches.json site/data/panda-teams.json 2>/dev/null || git add site/data/matches.json
-              git commit -qm "Match update [skip ci]"
-              git pull -q --rebase -X theirs && git push -q || git reset -q --hard origin/main
-            fi
+            pipeline/push.sh "Match update [skip ci]" site/data/matches.json site/data/panda-teams.json || true
             # 3: Liquipedia is turning this runner away, the next slot gets a new one
             [ "$rc" = 3 ] && exit 0
             sleep 900

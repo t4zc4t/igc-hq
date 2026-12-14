@@ -342,7 +342,20 @@ def recent_moves(rows, today, team_keys):
 
 # ----- events -----
 
-def events(t, today):
+# participants show up in event pages as template values: team=, opponent=, TeamCard|Name, TeamOpponent|Name ...
+PART = re.compile(r"\{\{\s*(?:TeamOpponent|Opponent|TeamCard|TeamParticipant|Team)\s*\|\s*([^|}=\n]+)|\|\s*(?:team|opponent|t\d+|team\d+|p\d+team)\s*=\s*([^|}\n]+)", re.I)
+
+
+def participants(text, team_keys):
+    found = set()
+    for a, b in PART.findall(text or ""):
+        org = team_keys.get(wiki.key(wiki.plain(a or b)))
+        if org:
+            found.add(org)
+    return sorted(found)
+
+
+def events(t, today, team_keys=None):
     text = lp.wikitext(t["wiki"], ["Liquipedia:Tournaments"]).get("Liquipedia:Tournaments", "")
     out, state = [], ""
     for line in text.splitlines():
@@ -369,6 +382,8 @@ def events(t, today):
         e["country"] = wiki.plain(b.get("country"))
         e["tier"] = wiki.plain(b.get("liquipediatier"))
         e["prize"] = re.sub(r"[^0-9.]", "", wiki.plain(b.get("prizepoolusd")))
+        # Indian teams named on the page, even before any match is scheduled
+        e["orgs"] = participants(boxes.get(e["page"], ""), team_keys or {})
         e["india"] = e["country"].lower() in ("india", "in") or "india" in e["name"].lower()
         e["start"] = full_date(b.get("sdate") or b.get("startdate"), e["start"], today)
         e["end"] = full_date(b.get("edate") or b.get("enddate"), e["end"], today)
@@ -503,7 +518,7 @@ def read_title(t, aliases, today, quick, old_matches):
         ms = matches(t, team_keys, sorted({s["page"] or s["name"] for s in found if not s["disbanded"]}))
     else:
         ms = [m for m in old_matches if m["game"] == t["id"]]
-    return found, team_keys, kept, recent_moves(rows, today, team_keys), events(t, today), ms
+    return found, team_keys, kept, recent_moves(rows, today, team_keys), events(t, today, {wiki.key(s["page"] or s["name"]): s["org"] for s in found}), ms
 
 
 def with_panda(rows, orgs):
@@ -535,8 +550,24 @@ def with_vlr(rows, orgs):
         return rows
 
 
+def tidy(rows):
+    """Only well-formed rows reach the site: a head-to-head needs its two teams, a VLR match appears once."""
+    out, seen = [], set()
+    for m in sorted(rows, key=lambda m: m.get("source") != "vlr"):
+        teams = m.get("teams")
+        if not m.get("ffa") and not (isinstance(teams, list) and len(teams) == 2 and all(isinstance(t, dict) and t.get("name") for t in teams)):
+            continue
+        if m.get("vlr"):
+            if m["vlr"] in seen:
+                continue
+            seen.add(m["vlr"])
+        out.append(m)
+    out.sort(key=lambda m: m["time"])
+    return out
+
+
 def feeds(rows, orgs):
-    return with_vlr(with_panda(rows, orgs), orgs)
+    return tidy(with_vlr(with_panda(tidy(rows), orgs), orgs))
 
 
 def live_matches():
@@ -586,7 +617,7 @@ def main():
 
     # whatever this run doesn't touch is kept as it was
     keep = lambda rows: [r for r in rows if r["game"] not in done]
-    old_matches = load("matches.json", [])
+    old_matches = [m for m in load("matches.json", []) if m.get("source") not in ("pandascore", "vlr")]
     all_transfers, all_events, all_matches = keep(load("transfers.json", [])), keep(load("events.json", [])), keep(old_matches)
     squads = [dict(t, org=o["slug"]) for o in load("orgs.json", []) for t in o["teams"] if t["game"] not in done]
 
