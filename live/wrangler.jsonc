@@ -1,0 +1,9 @@
+{
+  "name": "igc-hq-live",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "durable_objects": { "bindings": [{ "name": "FEED", "class_name": "Feed" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Feed"] }],
+  "triggers": { "crons": ["*/30 * * * *"] },
+  "observability": { "enabled": true }
+}
