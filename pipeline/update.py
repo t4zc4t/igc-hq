@@ -15,6 +15,7 @@ import lp  # noqa: E402
 import wiki  # noqa: E402
 import deep  # noqa: E402
 import panda  # noqa: E402
+import vlr  # noqa: E402
 from titles import TITLES  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -476,6 +477,18 @@ def read_title(t, aliases, today, quick, old_matches):
              "disbanded": "", "links": {}}
         found.append(s)
         known[k] = s
+    if t["id"] == "valorant":
+        try:
+            ids = vlr.indian_teams()
+            save("vlr-teams.json", {name: tid for tid, name in sorted(ids.items())})
+            for name in ids.values():
+                if wiki.key(name) not in known:
+                    s = {"org": slug(name, aliases), "name": name, "page": "", "url": "", "created": "",
+                         "disbanded": "", "links": {}}
+                    found.append(s)
+                    known[wiki.key(name)] = s
+        except Exception as e:
+            log("vlr teams skipped:", e)
     team_keys = {k: s["org"] for k, s in known.items()}
     kept = []
     for r in rows:
@@ -505,6 +518,27 @@ def with_panda(rows, orgs):
         return rows
 
 
+def with_vlr(rows, orgs):
+    """Valorant from VLR on top: its results come with maps, its fixtures and live scores land first."""
+    keys = {}
+    for o in orgs:
+        for s in o["teams"]:
+            for k in (s["name"], s.get("page") or ""):
+                if k and (s["game"] == "valorant" or vlr.norm(k) not in keys):
+                    keys[vlr.norm(k)] = o["slug"]
+    try:
+        got, _ = vlr.rows(orgs, lambda n: keys.get(vlr.norm(n), ""))
+        log("vlr", len(got))
+        return vlr.merge(rows, got)
+    except Exception as e:
+        log("vlr skipped:", e)
+        return rows
+
+
+def feeds(rows, orgs):
+    return with_vlr(with_panda(rows, orgs), orgs)
+
+
 def live_matches():
     """Only the match feed, from the squads already on file; the live loop runs this between full updates."""
     orgs = load("orgs.json", [])
@@ -526,16 +560,16 @@ def live_matches():
             got = matches(t, keys, sorted(names))
         except Exception as e:  # keep what we had for this title
             log("matches failed", t["id"], e)
-            old = [m for m in load("matches.json", []) if m.get("source") != "pandascore"]
+            old = [m for m in load("matches.json", []) if m.get("source") not in ("pandascore", "vlr")]
             if "429" in str(e) and not out:
                 # Liquipedia is turning this machine away, PandaScore can still freshen what we have
-                save("matches.json", with_panda(old, orgs))
+                save("matches.json", feeds(old, orgs))
                 sys.exit(3)
             got = [m for m in old if m["game"] == t["id"]]
         log(t["id"], len(got))
         out += got
     out.sort(key=lambda m: m["time"])
-    save("matches.json", with_panda(out, orgs))
+    save("matches.json", feeds(out, orgs))
 
 
 def main():
@@ -687,7 +721,11 @@ def main():
     save("orgs.json", sorted(orgs.values(), key=lambda o: (not o["active"], -len(o["games"]), o["name"].lower())))
     save("transfers.json", all_transfers)
     save("events.json", all_events)
-    save("matches.json", with_panda(all_matches, list(orgs.values())))
+    save("matches.json", feeds(all_matches, list(orgs.values())))
+    try:
+        save("vlr-events.json", vlr.upcoming_events(load("vlr-teams.json", {})))
+    except Exception as e:
+        log("vlr events skipped:", e)
 
     if not quick and not only:
         # page copies are extras: if Liquipedia stops answering, the rest of the run still lands

@@ -102,6 +102,7 @@ PAGES = {
                        + '      <input class="search" type="search" placeholder="Search a player" aria-label="Search players" data-search>\n    </div>\n'
                        + '    <div class="roll" data-list="players"></div>\n')),
     "player": ("Player", '  <div data-p-head></div>\n' + wrap('    <div data-p-body></div>\n')),
+    "match": ("Match", '  <div data-m-head></div>\n' + wrap('    <div data-m-body></div>\n')),
     "transfers": ("Transfers", head("Transfers", "Signings and exits from the last two months")
                   + wrap('    <div class="bar">\n' + GAMES + '    </div>\n    <div class="moves" data-list="transfers"></div>\n')),
     "stats": ("Stats", head("Stats", "Who wins, who spends, who moves")
@@ -233,7 +234,7 @@ def build():
             os.remove(p)
     for d in ("team", "event"):
         shutil.rmtree(os.path.join(SITE, d), ignore_errors=True)
-    urls = [BASE + ("/" if p == "index" else "/" + p) for p in PAGES if p not in ("404", "org", "tournament", "player")]
+    urls = [BASE + ("/" if p == "index" else "/" + p) for p in PAGES if p not in ("404", "org", "tournament", "player", "match")]
     urls += team_pages(titles) + event_pages(titles)
     with open(os.path.join(SITE, "_redirects"), "w", encoding="utf-8", newline="\n") as f:
         f.write("/events /tournaments 301\n/schedule /matches 301\n")

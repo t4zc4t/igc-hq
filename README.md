@@ -10,11 +10,16 @@ BGMI, Valorant, CODM, Free Fire, Pokémon Unite, CS2, Brawl Stars, Dota 2, Mobil
 
 ## Where the data comes from
 
-Everything is read from [Liquipedia](https://liquipedia.net) through its public MediaWiki API, under the [API terms of use](https://liquipedia.net/api-terms-of-use):
+Most of it is read from [Liquipedia](https://liquipedia.net) through its public MediaWiki API, under the [API terms of use](https://liquipedia.net/api-terms-of-use):
 
 - one request every 2 seconds, one page render every 30 seconds
 - a named User-Agent and gzip on every call
 - no scraping of rendered pages
+
+Two more feeds sit on top for matches:
+
+- [PandaScore](https://pandascore.co)'s free fixtures plan (needs the `PANDASCORE_TOKEN` secret) adds fixtures and live scores for CS2, Valorant, MLBB, Dota 2, Rocket League and EA FC
+- [VLR.gg](https://www.vlr.gg) for Valorant, read from its pages since it has no API, one request a second, only paths its robots.txt allows (never `/search`)
 
 Liquipedia content is licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), so the data files in `site/data` carry the same licence and credit Liquipedia.
 
@@ -33,6 +38,10 @@ Liquipedia content is licensed under [CC BY-SA 3.0](https://creativecommons.org/
 **Transfers.** Moves from the last two months where either team is an Indian org or any player carries the Indian flag.
 
 **Matches.** Liquipedia's match ticker module is expanded with a condition listing the org's teams as opponents, every tier from 1 to 5, once for upcoming and once for recent games. This is two renders per head-to-head title. Battle royale titles (BGMI, Free Fire, Apex) don't have head-to-head matches, so they show through events.
+
+**Valorant from VLR.** The Indian teams are every team VLR's Asia-Pacific and Game Changers rankings list under India; the ones with no Liquipedia page become squads of their own (Kryon Esports, SIGN Esports and so on). Each data run reads every one of those teams' match pages for results with map scores, plus VLR's schedule and results pages for fixtures and live games, and where Liquipedia and VLR both have a match the VLR row wins. VLR events starting in the next week with an Indian team in them show on the home board even before their bracket is seeded. List times on VLR are US Central and its timestamps US Eastern, both turned into UTC.
+
+**Live Valorant.** `functions/api/valo/` is a Cloudflare Pages Function that reads VLR when someone has the site open: `/api/valo/feed` (Indian fixtures, live and recent results, cached 20 seconds) and `/api/valo/match/<id>` (vetoes, each map's score, halves, round by round results and every player's rating, ACS, K/D/A, KAST, ADR, HS%, first kills and deaths; cached 15 seconds while live, 6 hours once final). The board polls the feed every 30 seconds and a live match page every 15.
 
 **Tournament copies.** Every India event (ongoing, starting within three weeks, or finished in the last five days) and every event an Indian team has a match in from ten days back to three weeks ahead gets its own page on the site. `pipeline/deep.py` renders the Liquipedia page and `pipeline/scrape.py` reads it into plain data: battle royale points tables (rank, points, each game's placement and kills), group tables, brackets, prize pools and team cards with rosters. Live events are re-read every run, others once a day, up to 16 renders a run (`TOURNEY_BUDGET`). Copies are dropped two weeks after an event ends.
 
@@ -56,7 +65,7 @@ python pipeline/pages.py               # rebuild the html pages, team and event 
 python -m unittest discover -s tests
 ```
 
-The `Update` workflow runs every 3 hours and commits `site/data` only when something changed. Cloudflare Pages serves the `site` folder as is, with no build step.
+The `Update` workflow runs every 3 hours and commits `site/data` only when something changed. Cloudflare Pages serves the `site` folder as is, with no build step, plus the function in `functions/`.
 
 ## Not affiliated
 

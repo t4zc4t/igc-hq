@@ -65,6 +65,36 @@ const eventLink = m => {
 
 // ----- the board -----
 
+// Valorant comes straight from VLR through the site's own /api/valo, on top of the saved feed
+const vkey = n => String(n || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+let VORG = null;
+const orgByName = n => {
+  if (!VORG) {
+    VORG = {};
+    for (const o of Object.values(ORGS)) for (const t of o.teams || [])
+      for (const k of [t.name, t.page]) if (k && (t.game === 'valorant' || !VORG[vkey(k)])) VORG[vkey(k)] = o.slug;
+  }
+  return VORG[vkey(n)] || '';
+};
+const pair = m => m.teams.map(t => vkey(t.name)).sort().join('|');
+async function withValo(list) {
+  const f = await fetch('/api/valo/feed').then(r => r.ok ? r.json() : null).catch(() => null);
+  if (!f?.matches) return list;
+  const out = list.slice();
+  for (const v of f.matches) {
+    v.teams.forEach(t => { t.org = orgByName(t.name); });
+    const i = out.findIndex(m => m.game === 'valorant' && (m.vlr === v.vlr || (!m.ffa && pair(m) === pair(v) && Math.abs(m.time - v.time) < 6 * 3600)));
+    if (i < 0) { out.push(v); continue; }
+    const old = out[i];
+    out[i] = { ...old, ...v, event: old.event || v.event, event_url: old.event_url, maps: old.maps,
+      teams: v.teams.map(t => ({ ...t, org: t.org || old.teams.find(x => vkey(x.name) === vkey(t.name))?.org || '' })) };
+  }
+  return out.sort((a, b) => a.time - b.time);
+}
+// keep a board fresh while the tab is open
+const every = (ms, fn) => setInterval(() => { if (!document.hidden) fn(); }, ms);
+const mHref = m => m.vlr ? '/match?id=' + m.vlr : '';
+
 const isLive = m => !m.done && (m.live || (m.time <= now() && now() - m.time < 6 * 3600));
 const sideOf = (m, slug) => m.teams.findIndex(t => t.org === slug);
 
@@ -82,7 +112,8 @@ function boardRow(m, i) {
     const bits = [`<span class="b-chip"${tint(t.org)}></span>`, logo(t.org, t.name), `<span class="${m.done ? (t.won ? 'won' : 'lost') : ''}">${named(t.org, t.short || t.name)}</span>`];
     return (right ? bits.reverse() : bits).join('');
   };
-  const mid = m.done || live ? `<span class="sc">${esc(a.score || 0)}-${esc(b.score || 0)}</span>` : '<span>v</span>';
+  const inner = m.done || live ? `<span class="sc">${esc(a.score || 0)}-${esc(b.score || 0)}</span>` : '<span>v</span>';
+  const mid = m.vlr ? `<a class="mlink" href="${mHref(m)}" aria-label="Match details">${inner}</a>` : inner;
   return `<div class="b-row${live ? ' live' : ''}" data-i="${i}"><span>${clock(m.time)}</span><span class="g">${esc(GAMES[m.game] || m.game)}</span>
     <span class="teams">${team(a)} ${mid} ${team(b, true)}</span><span class="ev">${eventLink(m)}</span><span class="st">${st}</span></div>`;
 }
@@ -115,7 +146,7 @@ function mountBoard(el, html) {
 function fixture(m) {
   const side = t => `<div class="fx-side${m.done ? (t.won ? ' won' : ' lost') : ''}"><span class="bar-c"${tint(t.org)}></span>${logo(t.org, t.name, 'm')}<span class="nm">${named(t.org, t.name)}</span><span class="sc">${esc(m.done || isLive(m) ? t.score : '')}</span></div>`;
   return `<div class="fx"><div class="fx-top"><span>${isLive(m) ? '<span class="live-tag">Live</span>' : `${day(m.time)}, ${clock(m.time)}`}</span><span>${esc(GAMES[m.game] || m.game)}</span></div>
-    ${side(m.teams[0])}${side(m.teams[1])}<div class="fx-ev">${eventLink(m)}${m.format ? ', ' + esc(m.format) : ''}</div></div>`;
+    ${side(m.teams[0])}${side(m.teams[1])}<div class="fx-ev">${eventLink(m)}${m.format ? ', ' + esc(m.format) : ''}${m.vlr ? ` <a class="more-in" href="${mHref(m)}">Stats</a>` : ''}</div></div>`;
 }
 
 // big numbers roll up from zero once
@@ -290,17 +321,27 @@ const panel = s => `<section class="panel"><h2>${esc(s.title || 'Table')}</h2>${
 // ----- pages -----
 
 async function home() {
-  const [matches, moves, ts, orgs] = await Promise.all([load('matches'), load('transfers'), load('tournaments'), load('orgs')]);
-  const next = matches.filter(m => !m.done).slice(0, 16);
-  const recent = matches.filter(m => m.done && m.time > now() - 10 * 86400).slice(-Math.max(4, 12 - next.length));
-  // events with Indian teams that run without a match schedule (battle royale points tables) still get a live row
-  const mid = m => { const pg = (m.event_url || '').split('#')[0].split('liquipedia.net/')[1]?.split('/').slice(1).join('/'); return pg ? fid(m.game, decodeURIComponent(pg)) : ''; };
-  const ids = matches.map(mid).filter(Boolean);
-  const scheduled = t => ids.some(i => i === t.id || i.startsWith(t.id + '-') || t.id.startsWith(i));
-  const running = topLevel(ts).filter(t => t.state === 'ongoing' && t.orgs?.length && !scheduled(t))
-    .map(t => ({ ffa: true, tid: t.id, event: t.full || t.name, game: t.game, stage: `${t.orgs.length} Indian team${t.orgs.length > 1 ? 's' : ''}`, games: 0, done: false, allDay: true, time: Math.floor(now() / 3600) * 3600 }));
-  const rows = [...recent, ...next, ...running].sort((a, b) => a.time - b.time);
-  mountBoard($('[data-board]'), board(rows, { title: 'Live and next', byDay: true }));
+  const [saved, moves, ts, orgs, vev] = await Promise.all([load('matches'), load('transfers'), load('tournaments'), load('orgs'), get('/data/vlr-events.json')]);
+  const drawBoard = matches => {
+    const next = matches.filter(m => !m.done).slice(0, 16);
+    const recent = matches.filter(m => m.done && m.time > now() - 10 * 86400).slice(-Math.max(4, 12 - next.length));
+    // events with Indian teams that run without a match schedule (battle royale points tables) still get a live row
+    const mid = m => { const pg = (m.event_url || '').split('#')[0].split('liquipedia.net/')[1]?.split('/').slice(1).join('/'); return pg ? fid(m.game, decodeURIComponent(pg)) : ''; };
+    const ids = matches.map(mid).filter(Boolean);
+    const scheduled = t => ids.some(i => i === t.id || i.startsWith(t.id + '-') || t.id.startsWith(i));
+    const running = topLevel(ts).filter(t => t.state === 'ongoing' && t.orgs?.length && !scheduled(t))
+      .map(t => ({ ffa: true, tid: t.id, event: t.full || t.name, game: t.game, stage: `${t.orgs.length} Indian team${t.orgs.length > 1 ? 's' : ''}`, games: 0, done: false, allDay: true, time: Math.floor(now() / 3600) * 3600 }));
+    // a Valorant event with our teams in it but no fixtures yet (bracket not seeded) still shows up
+    const soon = (vev || []).filter(e => e.start && e.start < now() + 7 * 86400 && e.start > now() - 86400
+      && !matches.some(m => m.game === 'valorant' && !m.done && m.event === e.name))
+      .map(e => ({ ffa: true, event: e.name, game: 'valorant', stage: e.teams.map(n => ORGS[orgByName(n)]?.short || n).join(', '), games: 0, done: false, time: e.start }));
+    const rows = [...recent, ...next, ...running, ...soon].sort((a, b) => a.time - b.time);
+    mountBoard($('[data-board]'), board(rows, { title: 'Live and next', byDay: true }));
+  };
+  drawBoard(saved);
+  const fresh = async () => drawBoard(await withValo(saved));
+  fresh();
+  every(30000, fresh);
   const live = topLevel(ts).filter(t => t.state === 'ongoing').sort((a, b) => (b.orgs?.length || 0) - (a.orgs?.length || 0));
   const top = live[0];
   if (top) {
@@ -320,7 +361,8 @@ async function home() {
 }
 
 async function matchesPage() {
-  const all = await load('matches');
+  const saved = await load('matches');
+  let all = saved;
   const el = $('[data-list="matches"]');
   const draw = () => {
     const g = game(), done = when() === 'done';
@@ -331,6 +373,9 @@ async function matchesPage() {
   const game = gameChips(used(all), draw);
   const when = seg('v', draw);
   draw();
+  const fresh = async () => { all = await withValo(saved); draw(); };
+  fresh();
+  every(30000, fresh);
 }
 
 async function tournamentsPage() {
@@ -628,6 +673,66 @@ async function comparePage() {
   draw();
 }
 
+// ----- one Valorant match, from VLR -----
+
+async function matchPage() {
+  const id = params.get('id') || '';
+  const headEl = $('[data-m-head]'), bodyEl = $('[data-m-body]');
+  if (!/^\d+$/.test(id)) { headEl.innerHTML = `<div class="wrap page-head"><h1>Match</h1><p>No match picked.</p></div>`; return; }
+  let cur = qp('map') || 'all', last = null;
+  const pct = v => parseFloat(v) || 0;
+  const teamSide = (t, right) => {
+    const org = orgByName(t.name);
+    const bits = [logo(org, t.name, 'l'), `<span class="nm">${named(org, t.name)}</span>`];
+    return `<div class="ms-team${right ? ' r' : ''}"${tint(org)}>${(right ? bits.reverse() : bits).join('')}</div>`;
+  };
+  const table = (rows, tag) => `<div class="table-wrap"><table class="t ps"><thead><tr><th>${esc(tag)}</th><th>Agent</th><th>R</th><th>ACS</th><th>K</th><th>D</th><th>A</th><th>KAST</th><th>ADR</th><th>HS%</th><th>FK</th><th>FD</th></tr></thead><tbody>
+    ${rows.map(p => `<tr><td><a href="${pHref('valorant', p.name)}">${esc(p.name)}</a></td><td class="ag">${esc(p.agents.map(a => a[0].toUpperCase() + a.slice(1)).join(', '))}</td>
+      <td class="n${pct(p.r) >= 1.1 ? ' hi' : ''}">${esc(p.r)}</td><td class="n">${esc(p.acs)}</td><td class="n">${esc(p.k)}</td><td class="n">${esc(p.d)}</td><td class="n">${esc(p.a)}</td>
+      <td class="n">${esc(p.kast)}</td><td class="n">${esc(p.adr)}</td><td class="n">${esc(p.hs)}</td><td class="n">${esc(p.fk)}</td><td class="n">${esc(p.fd)}</td></tr>`).join('')}</tbody></table></div>`;
+  const split = (players, m) => {
+    const tags = [...new Set(players.map(p => p.team))];
+    return tags.map(tag => `<section><h2 class="h2">${esc(m.teams.find(t => vkey(t.name).startsWith(vkey(tag)))?.name || tag)}</h2>${table(players.filter(p => p.team === tag), 'Player')}</section>`).join('');
+  };
+  const rounds = mp => mp.rounds.length ? `<div class="rounds" aria-label="Rounds">${mp.rounds.map((r, i) =>
+    `<i class="w${r.win}${i === 12 ? ' half' : ''}" title="Round ${i + 1}: ${esc(r.at)}${r.how ? ', ' + esc(r.how) : ''}"></i>`).join('')}</div>` : '';
+  const draw = m => {
+    const [a, b] = m.teams;
+    const live = m.state === 'live';
+    document.title = `${a?.name || 'TBD'} vs ${b?.name || 'TBD'} · IGC HQ`;
+    headEl.innerHTML = `<section class="slab mslab"><div class="ms-in">
+      ${teamSide(a || { name: 'TBD' })}
+      <div class="ms-mid"><div class="ms-score">${m.state === 'upcoming' ? 'vs' : `${esc(a?.score || 0)}<span>:</span>${esc(b?.score || 0)}`}</div>
+        <div class="ms-state">${live ? '<span class="live-tag">Live</span>' : m.state === 'final' ? 'Final' : `${day(m.time)}, ${clock(m.time)} IST`}</div></div>
+      ${teamSide(b || { name: 'TBD' }, true)}</div>
+      <div class="ms-facts facts"><span>${esc(m.event)}</span>${m.stage ? `<span>${esc(m.stage)}</span>` : ''}${m.format ? `<span>${esc(m.format)}</span>` : ''}${m.state !== 'upcoming' ? `<span>${day(m.time)}, ${clock(m.time)} IST</span>` : ''}${m.patch ? `<span>${esc(m.patch)}</span>` : ''}</div>
+      ${m.veto ? `<p class="ms-veto">${esc(m.veto)}</p>` : ''}</section>`;
+    paint(headEl);
+    if (!m.maps.length) { bodyEl.innerHTML = empty(live ? 'Stats show up once the first map starts.' : 'Maps and stats show up once the match is played.'); return; }
+    const list = [['all', 'All maps'], ...m.maps.map(mp => [String(mp.id), `${mp.map} ${mp.score.join('-')}`])];
+    if (!list.some(t => t[0] === cur)) cur = 'all';
+    const show = () => {
+      const mp = m.maps.find(x => String(x.id) === cur);
+      const body = mp
+        ? `<div class="map-line facts"><span><b>${esc(mp.map)}</b></span><span>${esc(mp.score.join(' - '))}</span>${mp.length ? `<span>${esc(mp.length)}</span>` : ''}${mp.picked ? `<span>${esc((m.teams[mp.picked - 1] || {}).name || '')} pick</span>` : '<span>Decider</span>'}</div>${rounds(mp)}${split(mp.players, m)}`
+        : split(m.players, m);
+      $('[data-m-maps]').innerHTML = body;
+      $$('.map-tabs button').forEach(x => x.classList.toggle('on', x.dataset.map === cur));
+    };
+    bodyEl.innerHTML = `<div class="tabs map-tabs">${list.map(([k, n]) => `<button type="button" data-map="${k}">${esc(n)}</button>`).join('')}</div><div data-m-maps></div>`;
+    $('.map-tabs').addEventListener('click', e => { const x = e.target.closest('[data-map]'); if (!x) return; cur = x.dataset.map; setParam('map', cur === 'all' ? '' : cur); smooth(show)(); });
+    show();
+  };
+  const pull = async () => {
+    const m = await fetch('/api/valo/match/' + id).then(r => r.ok ? r.json() : null).catch(() => null);
+    if (!m || m.error) { if (!last) headEl.innerHTML = `<div class="wrap page-head"><h1>Match</h1><p>VLR isn't answering right now, try again in a bit.</p></div>`; return; }
+    last = m;
+    draw(m);
+  };
+  await pull();
+  if (last?.state !== 'final') every(last?.state === 'live' ? 15000 : 60000, pull);
+}
+
 // the tapped team's logo flies into its page header
 document.addEventListener('click', e => {
   const a = e.target.closest('a.crest, .cmp-names > a');
@@ -644,6 +749,6 @@ if (header) addEventListener('scroll', () => header.classList.toggle('scrolled',
   ORGS = Object.fromEntries(orgs.map(o => [o.slug, o]));
   TIDS = new Set(ts.map(t => t.id));
   const run = { index: home, matches: matchesPage, tournaments: tournamentsPage, tournament: tournamentPage,
-    orgs: orgsPage, org: orgPage, players: playersPage, player: playerPage, transfers: transfersPage, stats: statsPage, compare: comparePage }[page];
+    orgs: orgsPage, org: orgPage, players: playersPage, player: playerPage, match: matchPage, transfers: transfersPage, stats: statsPage, compare: comparePage }[page];
   if (run) run();
 })();
