@@ -5,6 +5,69 @@ export const PALETTE = ['#E8475B', '#C8A97E', '#7FA7A0', '#B48AD0', '#A9C48A', '
   '#9C8C6E', '#CFC6B8', '#C8875A', '#6FB3C4', '#8E6FB8'];
 
 const SHOWN = 8;
+// past this many rows an opened list scrolls inside its card instead of stretching the page
+const CAP = 24;
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const ITEMS = ':scope > .br, :scope > .dv:not(.head), :scope > .wrow, :scope > table > tbody > tr';
+const itemsOf = box => [...box.querySelectorAll(ITEMS)];
+const baseOf = box => +(box.dataset.base ||= itemsOf(box).filter(x => !x.classList.contains('extra')).length);
+const glide = (el, from) => {
+  const to = el.offsetHeight;
+  if (calm || Math.abs(to - from) < 2) return;
+  el.animate([{ height: from + 'px', overflow: 'hidden' }, { height: to + 'px', overflow: 'hidden' }], { duration: 380, easing: 'cubic-bezier(.2, .7, .2, 1)' });
+};
+function openList(box, btn) {
+  const items = itemsOf(box), from = box.offsetHeight;
+  let k = 0;
+  items.forEach(x => { if (x.classList.contains('extra')) { x.classList.remove('extra'); x.classList.add('came'); x.style.setProperty('--k', Math.min(k++, 16)); } });
+  if (items.length > CAP) {
+    // cut through the middle of a row so it reads as more to scroll
+    const r = items[CAP].getBoundingClientRect();
+    box.style.maxHeight = Math.round(r.top + r.height / 2 - box.getBoundingClientRect().top) + 'px';
+    box.classList.add('scroll');
+    box.classList.remove('end');
+  }
+  box.classList.add('open');
+  btn.textContent = 'Show fewer';
+  glide(box, from);
+  balance();
+}
+function closeList(box, btn) {
+  const items = itemsOf(box), from = box.offsetHeight, keep = +box.dataset.keep || baseOf(box);
+  box.classList.remove('open', 'scroll', 'end');
+  box.style.maxHeight = '';
+  box.scrollTop = 0;
+  items.forEach((x, i) => { x.classList.remove('came'); x.classList.toggle('extra', i >= keep); });
+  btn.textContent = `Show all ${items.length}`;
+  glide(box, from);
+  const card = box.closest('section') || box;
+  if (card.getBoundingClientRect().top < 0) card.scrollIntoView({ block: 'start', behavior: calm ? 'auto' : 'smooth' });
+  balance();
+}
+// two charts side by side end level: the shorter one shows more of its rows instead of an empty card
+let pend = 0;
+export function balance() { cancelAnimationFrame(pend); pend = requestAnimationFrame(level); }
+function level() {
+  const cards = [...document.querySelectorAll('.chart')].map(card => {
+    const box = card.querySelector('.bars, .dvs');
+    const btn = box?.nextElementSibling?.matches('[data-more]') ? box.nextElementSibling : null;
+    return box && btn && card.offsetHeight && !box.classList.contains('open') ? { card, box, btn } : null;
+  }).filter(Boolean);
+  // everyone back to the plain fold first, then fill whatever room the row leaves
+  for (const c of cards) { const base = baseOf(c.box); itemsOf(c.box).forEach((x, i) => x.classList.toggle('extra', i >= base)); c.btn.hidden = false; }
+  for (const { card, box, btn } of cards) {
+    const items = itemsOf(box);
+    let n = baseOf(box);
+    while (n < items.length) {
+      const h = card.offsetHeight;
+      items[n].classList.remove('extra');
+      if (card.offsetHeight > h) { items[n].classList.add('extra'); break; }
+      n++;
+    }
+    box.dataset.keep = n;
+    btn.hidden = n >= items.length;
+  }
+}
 
 // horizontal bars, one per item; rows grow when there are few, long lists fold after eight
 export function hbar(items, fmt = v => v, max) {
@@ -53,6 +116,7 @@ export function size(root = document) {
   root.querySelectorAll('[data-f]').forEach(el => { el.style.flexGrow = el.dataset.f; });
   root.querySelectorAll('[data-n]').forEach(el => el.style.setProperty('--n', el.dataset.n));
   root.querySelectorAll('[data-d]').forEach(el => el.style.setProperty('--d', el.dataset.d + 'ms'));
+  balance();
 }
 
 // one floating tip for every chart, plus the fold and legend switches
@@ -80,19 +144,19 @@ export function wire() {
     tip.style.transform = `translate(${x}px, ${y}px)`;
   });
   document.addEventListener('scroll', () => { on = null; tip.classList.remove('show'); }, { passive: true });
+  // the fade at the bottom of a scrolling list goes once the end is reached
+  document.addEventListener('scroll', e => {
+    const box = e.target.classList?.contains('scroll') ? e.target : null;
+    if (box) box.classList.toggle('end', box.scrollTop + box.clientHeight >= box.scrollHeight - 4);
+  }, { passive: true, capture: true });
+  addEventListener('resize', balance, { passive: true });
+  document.fonts?.ready.then(balance);
   document.addEventListener('click', e => {
-    const rows = e.target.closest('[data-rows]');
-    if (rows) {
-      const box = rows.previousElementSibling;
-      const open = box.classList.toggle('open');
-      rows.textContent = open ? 'Show fewer' : `Show all ${box.querySelectorAll('tbody tr').length}`;
-      return;
-    }
-    const more = e.target.closest('[data-more]');
+    const more = e.target.closest('[data-rows], [data-more]');
     if (more) {
       const box = more.previousElementSibling;
-      const open = box.classList.toggle('open');
-      more.textContent = open ? 'Show fewer' : `Show all ${box.querySelectorAll('.br, .dv:not(.head), .wrow').length}`;
+      baseOf(box);
+      (box.classList.contains('open') ? closeList : openList)(box, more);
       return;
     }
     const t = e.target.closest('[data-toggle]');

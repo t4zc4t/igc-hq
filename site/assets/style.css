@@ -589,7 +589,12 @@ body:not(.loading) .loadbar, body:not(.loading) .loadmark { display: none; }
 @keyframes appear { to { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .loadbar::after, .loadmark::before, .loadmark span { animation: none; } .loadbar::after { left: 0; width: 100%; opacity: .5; } }
 /* folding tables, standing and player cards */
-.table-wrap tr.extra { display: none; } .table-wrap.open tr.extra { display: table-row; }
+.table-wrap tr.extra { display: none; }
+/* opened long lists: rows ease in, past a couple dozen they scroll inside the card with a soft fade */
+.came { animation: lift .35s var(--ease) backwards; animation-delay: calc(var(--k, 0) * 18ms); }
+.scroll { overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--line-2) transparent; -webkit-mask-image: linear-gradient(#000 calc(100% - 36px), transparent); mask-image: linear-gradient(#000 calc(100% - 36px), transparent); }
+.scroll.end { -webkit-mask-image: none; mask-image: none; }
+.table-wrap.scroll thead th { position: sticky; top: 0; z-index: 1; background: var(--s1); }
 .more-rows { margin-top: 10px; padding: 4px 10px; font-size: 13px; color: var(--gold); border: 1px solid var(--line-2); border-radius: 3px; background: none; cursor: pointer; }
 .more-rows:hover { border-color: var(--gold); }
 .stand { display: flex; flex-direction: column; gap: 4px; }
@@ -614,3 +619,14 @@ a.pc:hover { border-color: var(--gold-lo); }
 .ms-state .cd { display: block; margin-top: 4px; font: 600 13px var(--mono); color: var(--gold); }
 .lineups { margin-bottom: 24px; }
 .lineups .ppl a b { font-weight: 600; }
+.lineups { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: 20px; padding: 6px 0 10px; }
+.lu { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.lu.r { flex-direction: row-reverse; }
+.lu .logo { margin: 0 4px; }
+.lu a { padding: 7px 13px; font-weight: 600; background: var(--s1); border: 1px solid var(--line-2); border-radius: 3px; box-shadow: inset 3px 0 0 var(--c, var(--gold-lo)); transition: border-color .2s, color .2s, transform .2s var(--ease); }
+.lu a:hover { color: var(--gold-hi); border-color: var(--gold-lo); transform: translateY(-2px); }
+.lu-mid { font: 500 12px var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--dim); }
+table.ps th.who { color: var(--text); font-size: 15px; }
+table.ps th.who .tm b { font-weight: 700; }
+.fx-side.me .nm { color: var(--soft); font-weight: 600; }
+@media (max-width: 680px) { .lineups { grid-template-columns: minmax(0, 1fr); gap: 12px; } .lu.r { flex-direction: row; } .lu-mid { order: -1; } }

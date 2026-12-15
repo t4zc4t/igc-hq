@@ -1,5 +1,5 @@
 // every page reads the same json files and draws from them
-import { hbar, stacked, diverging, PALETTE, wire, size } from './charts.js?v=a2c6b993';
+import { hbar, stacked, diverging, PALETTE, wire, size } from './charts.js?v=1ae96333';
 
 const $ = (sel, root = document) => root.querySelector(sel);
 const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
@@ -338,8 +338,9 @@ function mountBoard(el, html) {
   }
 }
 
-function fixture(m) {
-  const side = t => `<div class="fx-side${m.done ? (t.won ? ' won' : ' lost') : ''}"><span class="bar-c"${tint(t.org)}></span>${logo(t.org, t.name, 'm')}<span class="nm">${named(t.org, t.name)}</span><span class="sc">${esc(m.done || isLive(m) ? t.score : '')}</span></div>`;
+function fixture(m, me) {
+  const own = t => typeof me === 'string' && t.org === me;
+  const side = t => `<div class="fx-side${m.done ? (t.won ? ' won' : ' lost') : ''}${own(t) ? ' me' : ''}"><span class="bar-c"${tint(t.org)}></span>${logo(t.org, t.name, 'm')}<span class="nm">${own(t) ? esc(ORGS[me]?.short || t.short || t.name) : named(t.org, t.name)}</span><span class="sc">${esc(m.done || isLive(m) ? t.score : '')}</span></div>`;
   const go = mHref(m);
   return `<div class="fx${go ? ' go' : ''}"${go ? ` data-href="${go}" tabindex="0" role="link"` : ''}><div class="fx-top"><span>${isLive(m) ? '<span class="live-tag">Live</span>' : `${day(m.time)}, ${clock(m.time)}`}</span><span>${esc(GAMES[m.game] || m.game)}</span></div>
     ${side(m.teams[0])}${side(m.teams[1])}<div class="fx-ev">${eventLink(m)}${m.format ? ', ' + esc(m.format) : ''}</div></div>`;
@@ -435,13 +436,13 @@ function crest(o) {
     <span class="nm">${esc(o.name)}</span><span class="tg">${o.games.length} ${o.games.length === 1 ? 'title' : 'titles'}${o.short && o.short !== o.name ? ', ' + esc(o.short) : ''}</span></a>`;
 }
 
-function evRow(t, linked = true) {
+function evRow(t, linked = true, skip = '') {
   const dates = [isoDay(t.start), isoDay(t.end)].filter(Boolean).join(' to ');
   const name = esc(t.full || t.name);
   return `<div class="ev-row${t.state === 'ongoing' ? ' live' : ''}"><span class="rail"></span>
     <div class="min0"><h3>${linked ? `<a href="${tHref(t.id)}">${name}</a>` : name}</h3>
       <div class="facts">${gameTag(t.game)}<span>${esc(dates)}</span>${t.tier ? `<span>${/^\d$/.test(t.tier) ? 'Tier ' + esc(t.tier) : esc(t.tier)}</span>` : ''}${+t.prize ? `<span><b>${money(+t.prize)}</b></span>` : ''}${t.location || t.country ? `<span>${esc(t.location || t.country)}</span>` : ''}${t.state === 'ongoing' ? '<span class="live-tag">Live</span>' : ''}</div></div>
-    <div class="crowd">${(t.orgs || []).filter(s => ORGS[s]).slice(0, 14).map(s => logo(s, '', 'm')).join('')}</div></div>`;
+    <div class="crowd">${(t.orgs || []).filter(s => ORGS[s] && s !== skip).slice(0, 14).map(s => logo(s, '', 'm')).join('')}</div></div>`;
 }
 
 // win/loss of an org from our match list, optionally per title and since a month
@@ -722,8 +723,8 @@ async function orgPage() {
         <div class="stack"><section class="chart"><h2>Form</h2>${formStrip(rec.form)}
           ${per.length ? `<div class="mt16">${hbar(per.map(x => ({ label: GAMES[x.g], value: Math.round(x.r.rate * 100), note: `${x.r.w}-${x.r.l}`, color: o.color || 'var(--gold)' })), v => v + '%', 100)}</div>` : ''}</section>
         ${standing()}</div>
-        <section><h2 class="h2">Playing now</h2><div class="events">${live.map(t => evRow(t)).join('') || empty('Not playing right now.')}</div></section></div>
-      <section><h2 class="h2">Matches</h2><div class="fixtures">${[...mine.filter(m => !m.ffa && !over(m)).slice(0, 3), ...mine.filter(m => !m.ffa && m.done).slice(-6).reverse()].map(fixture).join('') || empty('No matches yet.')}</div></section>
+        <section><h2 class="h2">Playing now</h2><div class="events">${live.map(t => evRow(t, true, slug)).join('') || empty('Not playing right now.')}</div></section></div>
+      <section><h2 class="h2">Matches</h2><div class="fixtures">${[...mine.filter(m => !m.ffa && !over(m)).slice(0, 3), ...mine.filter(m => !m.ffa && m.done).slice(-6).reverse()].map(m => fixture(m, slug)).join('') || empty('No matches yet.')}</div></section>
       <section><h2 class="h2">Best finishes</h2>${resultsTable(results.filter(r => r.date >= yr + '-01').sort((a, b) => (parseInt(a.place) || 99) - (parseInt(b.place) || 99)).slice(0, 8))}</section>`;
     } else if (tab === 'rosters') {
       const old = o.active ? o.teams.filter(t => t.disbanded).length : 0;
@@ -1082,20 +1083,27 @@ async function matchPage() {
     const bits = [logo(org, t.name, 'l'), `<span class="nm">${named(org, t.name)}</span>`];
     return `<div class="ms-team${right ? ' r' : ''}"${tint(org)}>${(right ? bits.reverse() : bits).join('')}</div>`;
   };
-  const table = (rows, tag) => `<div class="table-wrap"><table class="t ps"><thead><tr><th>${esc(tag)}</th><th>Agent</th><th>R</th><th>ACS</th><th>K</th><th>D</th><th>A</th><th>KAST</th><th>ADR</th><th>HS%</th><th>FK</th><th>FD</th></tr></thead><tbody>
+  const table = (rows, tag) => `<div class="table-wrap"><table class="t ps"><thead><tr><th class="who">${tag}</th><th>Agent</th><th>R</th><th>ACS</th><th>K</th><th>D</th><th>A</th><th>KAST</th><th>ADR</th><th>HS%</th><th>FK</th><th>FD</th></tr></thead><tbody>
     ${rows.map(p => `<tr><td><a href="${pHref('valorant', p.name)}">${esc(p.name)}</a></td><td class="ag">${esc(p.agents.map(a => a[0].toUpperCase() + a.slice(1)).join(', '))}</td>
       <td class="n${pct(p.r) >= 1.1 ? ' hi' : ''}">${esc(p.r)}</td><td class="n">${esc(p.acs)}</td><td class="n">${esc(p.k)}</td><td class="n">${esc(p.d)}</td><td class="n">${esc(p.a)}</td>
       <td class="n">${esc(p.kast)}</td><td class="n">${esc(p.adr)}</td><td class="n">${esc(p.hs)}</td><td class="n">${esc(p.fk)}</td><td class="n">${esc(p.fd)}</td></tr>`).join('')}</tbody></table></div>`;
   const split = (players, m) => {
     const tags = [...new Set(players.map(p => p.team))];
-    return tags.map((tag, i) => `<section><h2 class="h2">${esc(m.teams[i]?.name || tag)}</h2>${table(players.filter(p => p.team === tag), 'Player')}</section>`).join('');
+    // the header already names both teams, so each table just carries the logo and tag
+    return tags.map((tag, i) => `<section>${table(players.filter(p => p.team === tag), crestTag(m.teams[i], tag))}</section>`).join('');
   };
-  // before the match: who is playing, nothing more
+  const crestTag = (t, tag) => { const org = orgByName(t?.name); return `<span class="tm"${tint(org)}>${logo(org, t?.name)}<b>${esc(ORGS[org]?.short || tag || t?.name || '')}</b></span>`; };
+  // before the match: both lineups under their side of the header, nothing more
   const lineups = m => {
     const all = m.players?.length ? m.players : (m.maps || []).flatMap(mp => mp.players || []);
     const tags = [...new Set(all.map(p => p.team))].slice(0, 2);
     if (!tags.length) return '';
-    return `<div class="two-col lineups">${tags.map((tag, i) => `<section><h2 class="h2">${esc(m.teams[i]?.name || tag)}</h2><div class="ppl">${[...new Set(all.filter(p => p.team === tag).map(p => p.name))].map(n => `<a href="${pHref('valorant', n)}"><b>${esc(n)}</b></a>`).join('')}</div></section>`).join('')}</div>`;
+    const side = (tag, i) => {
+      const org = orgByName(m.teams[i]?.name);
+      const ppl = [...new Set(all.filter(p => p.team === tag).map(p => p.name))].map(n => `<a href="${pHref('valorant', n)}">${esc(n)}</a>`);
+      return `<div class="lu${i ? ' r' : ''}"${tint(org)}>${logo(org, m.teams[i]?.name)}${ppl.join('')}</div>`;
+    };
+    return `<section class="lineups">${side(tags[0], 0)}<span class="lu-mid">Lineups</span>${tags[1] ? side(tags[1], 1) : '<div></div>'}</section>`;
   };
   // round by round: one lane per team, the winner's lane gets the round, the icon says how
   const HOW = {
@@ -1138,7 +1146,12 @@ async function matchPage() {
       ${m.veto ? `<p class="ms-veto">${esc(m.veto)}</p>` : ''}</section>`;
     paint(headEl);
     const maps = m.state === 'upcoming' ? [] : (m.maps || []).filter(mp => mp.map && !/^tbd$/i.test(mp.map));
-    if (!maps.length) { bodyEl.innerHTML = lineups(m) + empty(live ? 'Stats show up once the first map starts.' : 'Stats show up once the match is played.'); paint(bodyEl); return; }
+    if (!maps.length) {
+      const lu = lineups(m);
+      bodyEl.innerHTML = lu + (live ? empty('Stats show up once the first map starts.') : lu ? '' : empty('Stats show up once the match is played.'));
+      paint(bodyEl);
+      return;
+    }
     const list = [['all', 'All maps'], ...maps.map(mp => [String(mp.id), `${mp.map} ${mp.score.join('-')}`])];
     if (!list.some(t => t[0] === cur)) cur = 'all';
     const show = () => {
