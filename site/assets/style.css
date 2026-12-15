@@ -659,3 +659,4 @@ body > main { flex: 1 0 auto; }
 .gpane { grid-area: 1 / 1; display: flex; flex-direction: column; min-width: 0; }
 .gpane.hide { visibility: hidden; pointer-events: none; }
 .gpane .pager { margin-top: auto; }
+table.rate td.gt { font: 600 11px var(--mono); letter-spacing: .04em; color: var(--dim); }

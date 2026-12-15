@@ -844,15 +844,23 @@ async function statsPage() {
   const chart = (title, note, inner, wide) => `<section class="chart${wide ? ' wide' : ''}"><h2>${esc(title)}</h2>${note ? `<p class="note">${esc(note)}</p>` : ''}${inner}</section>`;
   const arrow = d => d > 0 ? `<span class="up">+${d}</span>` : d < 0 ? `<span class="down">${d}</span>` : '<span class="flat">0</span>';
   const teamCell = slug => `<a class="tm" href="${orgHref(slug)}"${tint(slug)}>${logo(slug, '')}<span>${esc(nameOf(slug))}</span></a>`;
+  const teamRows = g => (rt?.teams?.[g] || []).filter(r => counts(r.org));
   const ratingTable = (g, n, compact, per = n) => {
-    const rows = (rt?.teams?.[g] || []).filter(r => counts(r.org)).slice(0, n);
+    const rows = teamRows(g).slice(0, n);
     if (!rows.length) return '';
     return `<div class="table-wrap"><table class="t rate"><tbody>${rows.map((r, i) => `<tr${i >= per ? ' class="extra"' : ''} data-tip="${esc(nameOf(r.org))}: ${r.r}${r.w != null ? `, ${r.w}-${r.l}` : ''}, ${r.d >= 0 ? '+' : ''}${r.d} in 30 days"><td class="rk">${i + 1}</td><td>${teamCell(r.org)}</td><td class="n">${r.r}</td><td class="n">${arrow(r.d)}</td>${compact ? '' : r.w != null ? `<td class="n dim">${r.w}-${r.l}</td>` : '<td></td>'}</tr>`).join('')}</tbody></table></div>${pager(rows.length, per)}`;
   };
   // one card, a tab per title: every title's list sits in the same space, so the card never changes size
-  const tabbed = (title, ids, pane) => `<section class="chart tabbed"><h2>${esc(title)}</h2>
-    <div class="gtabs" role="tablist">${ids.map((id, i) => `<button type="button" role="tab" data-tab="${i}" class="${i ? '' : 'on'}" title="${esc(GAMES[id])}">${esc(SHORT[id] || GAMES[id])}</button>`).join('')}</div>
-    <div class="gpanes">${ids.map((id, i) => `<div class="gpane${i ? ' hide' : ''}">${pane(id)}</div>`).join('')}</div></section>`;
+  // titles with only a name or two share one "More" tab, so no tab is a lone row in an empty card
+  const tabbed = (title, ids, size, pane, few) => {
+    const big = ids.filter(id => size(id) >= 3), thin = ids.filter(id => size(id) < 3);
+    const tabs = big.map(id => [SHORT[id] || GAMES[id], GAMES[id], pane(id)]);
+    if (thin.length) tabs.push(['MORE', thin.map(id => GAMES[id]).join(', '), `<div class="table-wrap"><table class="t rate"><tbody>${thin.map(few).join('')}</tbody></table></div>`]);
+    return `<section class="chart tabbed"><h2>${esc(title)}</h2>
+    <div class="gtabs" role="tablist">${tabs.map(([tag, name], i) => `<button type="button" role="tab" data-tab="${i}" class="${i ? '' : 'on'}" title="${esc(name)}">${esc(tag)}</button>`).join('')}</div>
+    <div class="gpanes">${tabs.map(([, , html], i) => `<div class="gpane${i ? ' hide' : ''}">${html}</div>`).join('')}</div></section>`;
+  };
+  const tagCell = id => `<td class="rk gt">${esc(SHORT[id] || GAMES[id])}</td>`;
   // everyone's credit from their teams' finishes, per title
   const achievers = g => {
     const row = (x, i) => `<tr><td class="rk">${i + 1}</td><td><a href="${pHref(x.game, x.id)}">${esc(x.id)}</a></td><td>${teamCell(x.org)}</td><td class="n">${x.pts}</td>${x.titles ? `<td class="n dim">${x.titles} won</td>` : '<td></td>'}</tr>`;
@@ -860,7 +868,8 @@ async function statsPage() {
     const table = (id, per) => { const l = list(id); return `<div class="table-wrap"><table class="t rate"><tbody>${l.map((x, i) => row(x, i).replace('<tr>', i >= per ? '<tr class="extra">' : '<tr>')).join('')}</tbody></table></div>${pager(l.length, per)}`; };
     if (g) return list(g).length ? chart(`${GAMES[g]} players`, 'Points from their teams\' finishes while they played', table(g, 10)) : '';
     const ids = Object.keys(GAMES).filter(id => list(id).length);
-    return ids.length ? tabbed('Players', ids, id => table(id, 8)) : '';
+    const few = id => list(id).map(x => `<tr>${tagCell(id)}<td><a href="${pHref(x.game, x.id)}">${esc(x.id)}</a></td><td>${teamCell(x.org)}</td><td class="n">${x.pts}</td><td></td></tr>`).join('');
+    return ids.length ? tabbed('Players', ids, id => list(id).length, id => table(id, 8), few) : '';
   };
   const players = () => {
     const ps = (rt?.players?.valorant || []).filter(p => counts(p.org)).slice(0, 60);
@@ -885,7 +894,8 @@ async function statsPage() {
     const tierNote = tier < 5 ? `${TIERS[1]}${tier > 1 ? ' to ' + TIERS[tier] : ''}` : 'All tiers';
     const rateIds = Object.keys(GAMES).filter(id => ratingTable(id, 1));
     const rateBlock = g ? (ratingTable(g, 40) ? chart(`${GAMES[g]} ratings`, rt?.teams?.[g]?.[0]?.w != null ? 'Elo, bigger events count more' : 'Finishes by tier and place, newer counts more', ratingTable(g, 40, false, 10)) : '')
-      : rateIds.length ? tabbed('Ratings', rateIds, id => ratingTable(id, 40, true, 8)) : '';
+      : rateIds.length ? tabbed('Ratings', rateIds, id => teamRows(id).length, id => ratingTable(id, 40, true, 8),
+        id => teamRows(id).map(r => `<tr>${tagCell(id)}<td>${teamCell(r.org)}</td><td class="n">${r.r}</td><td class="n">${arrow(r.d)}</td></tr>`).join('')) : '';
     $('[data-charts]').innerHTML = [
       rateBlock,
       achievers(g),
