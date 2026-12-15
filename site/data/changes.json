@@ -1,19 +1,19 @@
 {
  "apex": {
-  "checked": 1797296938,
+  "checked": 1797297314,
   "read": 1797293415
  },
  "bgmi": {
-  "checked": 1797296920,
+  "checked": 1797297294,
   "read": 1797292866
  },
  "brawl": {
-  "checked": 1797296931,
+  "checked": 1797297305,
   "read": 1797293232
  },
  "codm": {
   "brackets": {},
-  "checked": 1797296923,
+  "checked": 1797297297,
   "read": 1797292989
  },
  "cs2": {
@@ -22,15 +22,15 @@
     "rdqHpafJsQ"
    ]
   },
-  "checked": 1797296929,
+  "checked": 1797297303,
   "read": 1797293180
  },
  "fc": {
-  "checked": 1797296940,
+  "checked": 1797297316,
   "read": 1797293475
  },
  "fgc": {
-  "checked": 1797296942,
+  "checked": 1797297318,
   "read": 1797293536
  },
  "freefire": {
@@ -43,19 +43,25 @@
     "laff26s2gs"
    ]
   },
-  "checked": 1797296925,
+  "checked": 1797297299,
   "read": 1797294682
  },
  "mlbb": {
-  "checked": 1797296933,
+  "brackets": {
+   "ML Masters Series/Season 2": [
+    "MLMSPL2026",
+    "MLMSS02LCQ"
+   ]
+  },
+  "checked": 1797297308,
   "read": 1797293294
  },
  "rl": {
-  "checked": 1797296936,
+  "checked": 1797297312,
   "read": 1797293353
  },
  "unite": {
-  "checked": 1797296927,
+  "checked": 1797297301,
   "read": 1797293109
  },
  "valorant": {
@@ -64,7 +70,7 @@
     "KickO27LCQ"
    ]
   },
-  "checked": 1797296921,
+  "checked": 1797297295,
   "read": 1797292937
  }
 }
