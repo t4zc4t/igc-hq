@@ -851,11 +851,14 @@ async function statsPage() {
     return `<div class="table-wrap"><table class="t rate"><tbody>${rows.map((r, i) => `<tr${i >= per ? ' class="extra"' : ''} data-tip="${esc(nameOf(r.org))}: ${r.r}${r.w != null ? `, ${r.w}-${r.l}` : ''}, ${r.d >= 0 ? '+' : ''}${r.d} in 30 days"><td class="rk">${i + 1}</td><td>${teamCell(r.org)}</td><td class="n">${r.r}</td><td class="n">${arrow(r.d)}</td>${compact ? '' : r.w != null ? `<td class="n dim">${r.w}-${r.l}</td>` : '<td></td>'}</tr>`).join('')}</tbody></table></div>${pager(rows.length, per)}`;
   };
   // one card, a tab per title: every title's list sits in the same space, so the card never changes size
-  // titles with only a name or two share one "More" tab, so no tab is a lone row in an empty card
+  // titles with only a few names share one "More" tab, so no tab is a lone row in an empty card
   const tabbed = (title, ids, size, pane, few) => {
-    const big = ids.filter(id => size(id) >= 3), thin = ids.filter(id => size(id) < 3);
+    const big = ids.filter(id => size(id) >= 5), thin = ids.filter(id => size(id) < 5);
     const tabs = big.map(id => [SHORT[id] || GAMES[id], GAMES[id], pane(id)]);
-    if (thin.length) tabs.push(['MORE', thin.map(id => GAMES[id]).join(', '), `<div class="table-wrap"><table class="t rate"><tbody>${thin.map(few).join('')}</tbody></table></div>`]);
+    if (thin.length) {
+      const rows = thin.map(few).join('').split('</tr>').filter(Boolean).map((r, i) => (i >= 8 ? r.replace('<tr>', '<tr class="extra">') : r) + '</tr>');
+      tabs.push(['MORE', thin.map(id => GAMES[id]).join(', '), `<div class="table-wrap"><table class="t rate"><tbody>${rows.join('')}</tbody></table></div>${pager(rows.length, 8)}`]);
+    }
     return `<section class="chart tabbed"><h2>${esc(title)}</h2>
     <div class="gtabs" role="tablist">${tabs.map(([tag, name], i) => `<button type="button" role="tab" data-tab="${i}" class="${i ? '' : 'on'}" title="${esc(name)}">${esc(tag)}</button>`).join('')}</div>
     <div class="gpanes">${tabs.map(([, , html], i) => `<div class="gpane${i ? ' hide' : ''}">${html}</div>`).join('')}</div></section>`;
