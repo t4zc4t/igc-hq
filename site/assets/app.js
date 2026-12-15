@@ -39,13 +39,18 @@ const now = () => Date.now() / 1000;
 const ago = ts => { const m = Math.round((now() - ts) / 60); return m < 60 ? m + ' minutes ago' : m < 1440 ? Math.round(m / 60) + ' hours ago' : Math.round(m / 1440) + ' days ago'; };
 const money = n => '$' + Math.round(n).toLocaleString('en-US');
 const empty = t => `<p class="empty">${esc(t)}</p>`;
-const fill = (key, html) => { const el = $(`[data-list="${key}"]`); if (el) { el.innerHTML = html; paint(el); } };
+const fill = (key, html) => { const el = $(`[data-list="${key}"]`); if (el) { el.innerHTML = html; ease(el); paint(el); } };
+const ease = el => { if (calm) return; el.classList.add('rise'); [...el.children].forEach((k, i) => k.style.setProperty('--i', Math.min(i, 14))); };
 const monthsBack = n => { const d = new Date(); d.setDate(1); d.setMonth(d.getMonth() - n + 1); return d.toISOString().slice(0, 7); };
 
 // team colours come in as data-c and become a css variable (our CSP blocks inline style attributes)
 function paint(root = document) {
   $$('[data-c]', root).forEach(el => el.style.setProperty('--c', el.dataset.c));
   $$('[data-i]', root).forEach(el => el.style.setProperty('--i', el.dataset.i));
+  $$('table.t', root).forEach(t => {
+    const rows = [...(t.tBodies[0]?.rows || [])].slice(0, 6);
+    if (t.tHead) [...t.tHead.rows[0].cells].forEach((th, i) => th.classList.toggle('n', rows.some(r => r.cells[i]?.classList.contains('n'))));
+  });
   size(root);
 }
 const tint = slug => ORGS[slug]?.color ? ` data-c="${esc(ORGS[slug].color)}"` : '';
@@ -255,6 +260,27 @@ const sumBy = (rows, val) => rows.reduce((acc, f) => { acc[f[0]] = (acc[f[0]] ||
 const ord = p => p ? p + (['th', 'st', 'nd', 'rd'][(p % 100 > 10 && p % 100 < 14) ? 0 : p % 10] || 'th') : '?';
 
 const isLive = m => !m.done && (m.live || (m.time <= now() && now() - m.time < 6 * 3600));
+// a fixture whose time is long gone but never got a result is over, not coming up
+const over = m => !!m.done || (!isLive(m) && !m.allDay && m.time < now() - 6 * 3600);
+const until = ts => {
+  const s = ts - now();
+  if (s <= 0) return 'soon';
+  const d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600), mi = Math.floor(s % 3600 / 60);
+  return 'in ' + (d ? `${d}d ${h}h` : h ? `${h}h ${mi}m` : `${Math.max(1, mi)}m`);
+};
+every(30000, () => $$('[data-at]').forEach(el => { el.textContent = until(+el.dataset.at); }));
+// a grid shows only whole rows, so a wide screen never ends on a half-empty line
+function fitRows(el) {
+  if (!el) return;
+  const fit = () => {
+    const kids = [...el.children];
+    const cols = getComputedStyle(el).gridTemplateColumns.split(' ').filter(Boolean).length || 1;
+    const keep = kids.length <= cols ? kids.length : kids.length - kids.length % cols;
+    kids.forEach((k, i) => k.classList.toggle('cut', i >= keep));
+  };
+  fit();
+  if (!el._fit && window.ResizeObserver) { el._fit = new ResizeObserver(fit); el._fit.observe(el); }
+}
 const sideOf = (m, slug) => (m.teams || []).findIndex(t => t.org === slug);
 
 const SHORT = { bgmi: 'BGMI', valorant: 'VAL', codm: 'CODM', freefire: 'FF', unite: 'UNITE', cs2: 'CS2', brawl: 'BS', dota2: 'DOTA', mlbb: 'MLBB', rl: 'RL', apex: 'APEX', fc: 'FC', fgc: 'FGC' };
@@ -263,7 +289,8 @@ const evShort = n => String(n || '').replace(/\b20\d\d\b:?\s*/g, '').replace(/\s
 
 function boardRow(m, i) {
   const live = isLive(m);
-  const st = live ? '<span class="pill">Live</span>' : m.done ? '<span class="ft">FT</span>' : '';
+  const st = live ? '<span class="pill">Live</span>' : m.done ? '<span class="ft">FT</span>' : over(m) ? '<span class="ft">Ended</span>'
+    : m.allDay ? '' : `<span class="cd" data-at="${m.time}">${until(m.time)}</span>`;
   const when = m.allDay ? '' : clock(m.time);
   const game = `<span class="g" title="${esc(GAMES[m.game] || m.game)}">${esc(SHORT[m.game] || m.game)}</span>`;
   const ev = m.tid || m.event_url ? eventLink({ ...m, event: evShort(m.event) }) : esc(evShort(m.event));
@@ -275,8 +302,10 @@ function boardRow(m, i) {
   }
   const [a, b] = m.teams;
   const team = (t, right) => {
+    // battle royale groups come through as a bare letter
+    if (!t.org && /^[A-Z]$/.test(t.name || '')) return `<span class="side${right ? ' r' : ''}"><span class="grp">Group ${esc(t.name)}</span></span>`;
     const bits = [logo(t.org, t.name), `<span class="${m.done ? (t.won ? 'won' : 'lost') : ''}">${named(t.org, t.short || t.name)}</span>`];
-    return `<span class="side${right ? ' r' : ''}">${(right ? bits.reverse() : bits).join('')}</span>`;
+    return `<span class="side${right ? ' r' : ''}">${(right ? bits : bits.reverse()).join('')}</span>`;
   };
   const inner = m.done || live ? `<span class="sc">${esc(a.score || 0)}<i>:</i>${esc(b.score || 0)}</span>` : '<span class="vs">vs</span>';
   const go = mHref(m);
@@ -390,10 +419,11 @@ const used = list => Object.keys(GAMES).filter(id => list.some(x => x.game === i
 
 // ----- shared pieces -----
 
+const tidy = n => n && n === n.toLowerCase() ? n.replace(/(^|\s)[a-z]/g, c => c.toUpperCase()) : n;
 function moveRow(t) {
   const who = t.players.map(p => `<a href="${pHref(t.game, p.name)}">${esc(p.name)}</a>`).join(', ');
   const side = (team, org, role, cls) => team
-    ? `<span class="side-tag ${cls}">${logo(org, team)}${named(org, team)}${role ? ` <span class="dim">(${esc(role.toLowerCase())})</span>` : ''}</span>`
+    ? `<span class="side-tag ${cls}">${logo(org, team)}${named(org, tidy(ORGS[org]?.name || team))}${role ? ` <span class="dim">(${esc(role.toLowerCase())})</span>` : ''}</span>`
     : `<span class="dim">${role ? esc(role) : 'no team'}</span>`;
   return `<div class="mv"><span class="when">${isoDay(t.date)}</span>
     <div class="min0"><div class="who">${who}</div><div class="path">${side(t.from, t.from_org, t.from_role, 'from')}<span class="arrow">to</span>${side(t.to, t.to_org, t.to_role, 'to')}</div></div>
@@ -411,7 +441,7 @@ function evRow(t, linked = true) {
   return `<div class="ev-row${t.state === 'ongoing' ? ' live' : ''}"><span class="rail"></span>
     <div class="min0"><h3>${linked ? `<a href="${tHref(t.id)}">${name}</a>` : name}</h3>
       <div class="facts">${gameTag(t.game)}<span>${esc(dates)}</span>${t.tier ? `<span>${/^\d$/.test(t.tier) ? 'Tier ' + esc(t.tier) : esc(t.tier)}</span>` : ''}${+t.prize ? `<span><b>${money(+t.prize)}</b></span>` : ''}${t.location || t.country ? `<span>${esc(t.location || t.country)}</span>` : ''}${t.state === 'ongoing' ? '<span class="live-tag">Live</span>' : ''}</div></div>
-    <div class="crowd">${(t.orgs || []).slice(0, 14).map(s => logo(s, '', 'm')).join('')}</div></div>`;
+    <div class="crowd">${(t.orgs || []).filter(s => ORGS[s]).slice(0, 14).map(s => logo(s, '', 'm')).join('')}</div></div>`;
 }
 
 // win/loss of an org from our match list, optionally per title and since a month
@@ -465,7 +495,8 @@ function tableHtml(s, limit) {
   return `<div class="table-wrap"><table class="t"><thead><tr>${th}</tr></thead><tbody>${rows}</tbody></table></div>`;
 }
 
-function brHtml(s, limit) {
+const WINS = { bgmi: 'Chicken dinners', freefire: 'Booyahs' };
+function brHtml(s, limit, game) {
   const played = s.games.map((_, i) => s.rows.some(r => r.games[i] && (r.games[i][0] || r.games[i][1]))).map((v, i) => v ? i : -1).filter(i => i >= 0);
   const rows = (limit ? s.rows.slice(0, limit) : s.rows).map(r => {
     const wins = r.games.filter(g => /^1(st)?$/.test(g[0])).length;
@@ -475,23 +506,23 @@ function brHtml(s, limit) {
       <td class="n"><b>${esc(r.pts)}</b></td><td class="n">${wins}</td><td class="n">${kills}</td>
       ${limit ? '' : `<td><div class="gms">${played.map(i => `<span class="gm${/^1(st)?$/.test(r.games[i][0]) ? ' w' : ''}" title="Game ${i + 1}: place ${esc(r.games[i][0])}, ${esc(r.games[i][1])} kills">${esc(r.games[i][0] || '-')}/${esc(r.games[i][1] || 0)}</span>`).join('')}</div></td>`}</tr>`;
   }).join('');
-  return `<div class="table-wrap"><table class="t"><thead><tr><th>#</th><th>Team</th><th>Points</th><th>Chicken dinners</th><th>Kills</th>${limit ? '' : '<th>Each game, place/kills</th>'}</tr></thead><tbody>${rows}</tbody></table></div>`;
+  return `<div class="table-wrap"><table class="t"><thead><tr><th>#</th><th>Team</th><th>Points</th><th>${WINS[game] || 'Wins'}</th><th>Kills</th>${limit ? '' : '<th>Each game, place/kills</th>'}</tr></thead><tbody>${rows}</tbody></table></div>`;
 }
 
 function bracketHtml(s) {
   const side = p => `<div class="fx-side${p.won ? ' won' : (p.score && !p.won ? ' lost' : '')}"><span class="bar-c"${tint(p.org)}></span>${logo(p.org, p.team, 'm')}<span class="nm">${named(p.org, p.team)}</span><span class="sc">${esc(p.score)}</span></div>`;
   return `<div class="bracket">${s.games.map(g => `<div class="fx">${side(g[0])}${side(g[1])}</div>`).join('')}</div>`;
 }
-const sectionHtml = (s, limit) => s.kind === 'br' ? brHtml(s, limit) : s.kind === 'bracket' ? bracketHtml(s) : tableHtml(s, limit);
-const panel = s => `<section class="panel"><h2>${esc(s.title || 'Table')}</h2>${sectionHtml(s)}</section>`;
+const sectionHtml = (s, limit, game) => s.kind === 'br' ? brHtml(s, limit, game) : s.kind === 'bracket' ? bracketHtml(s) : tableHtml(s, limit);
+const panel = (s, game) => `<section class="panel"><h2>${esc(s.title || 'Table')}</h2>${sectionHtml(s, 0, game)}</section>`;
 
 // ----- pages -----
 
 async function home() {
   const [saved, moves, ts, orgs, vev] = await Promise.all([Matches.get(), load('transfers'), load('tournaments'), load('orgs'), get('/data/vlr-events.json')]);
   const drawBoard = matches => {
-    const next = matches.filter(m => !m.done && m.time < now() + 14 * 86400).slice(0, 10);
-    const recent = matches.filter(m => m.done && m.time > now() - 2 * 86400).slice(-6);
+    const next = matches.filter(m => !over(m) && m.time < now() + 14 * 86400).slice(0, 10);
+    const recent = matches.filter(m => over(m) && m.time > now() - 2 * 86400).slice(-6);
     // events with Indian teams that run without a match schedule (battle royale points tables) still get a live row
     const mid = evId;
     const ids = matches.map(mid).filter(Boolean);
@@ -516,7 +547,7 @@ async function home() {
   if (top) {
     const s = docs[pick] && featureStanding(docs[pick]);
     const games = saved.filter(m => m.game === top.game && !m.done && inEvent(evId(m), top)).slice(0, 4);
-    const body = s && scored(s) ? `<p class="dim">${esc(s.title || 'Standings')}</p>${sectionHtml(s, 8)}`
+    const body = s && scored(s) ? `<p class="dim">${esc(s.title || 'Standings')}</p>${sectionHtml(s, 8, top.game)}`
       : `<div class="f-teams">${(top.orgs || []).slice(0, 16).map(o => `<a href="${orgHref(o)}"${tint(o)}>${logo(o, '', 'm')}<span>${esc(ORGS[o]?.short || ORGS[o]?.name || o)}</span></a>`).join('')}</div>
         ${games.length ? `<div class="board mini">${games.map(boardRow).join('')}</div>` : ''}`;
     $('[data-feature]').innerHTML = `<div class="feature"><h2><a href="${tHref(top.id)}">${esc(top.full || top.name)}</a></h2>
@@ -529,7 +560,8 @@ async function home() {
   const fresh = moves.filter(t => t.date >= week);
   fill('moves', (fresh.length >= 4 ? fresh : moves).slice(0, 7).map(moveRow).join('') || empty('No transfers yet.'));
   fill('t-now', live.slice(0, 6).map(t => evRow(t)).join('') || empty('Nothing running.'));
-  fill('orgs', orgs.filter(o => o.active).slice(0, 18).map(crest).join(''));
+  fill('orgs', orgs.filter(o => o.active).slice(0, 24).map(crest).join(''));
+  fitRows($('[data-list="orgs"]'));
 }
 
 async function matchesPage() {
@@ -537,7 +569,7 @@ async function matchesPage() {
   const el = $('[data-list="matches"]');
   const draw = () => {
     const g = game(), done = when() === 'done';
-    let list = all.filter(m => (!g || m.game === g) && !!m.done === done);
+    let list = all.filter(m => (!g || m.game === g) && over(m) === done);
     if (done) list = list.reverse().slice(0, 150);
     mountBoard(el, board(list, { byDay: true }));
   };
@@ -593,12 +625,12 @@ async function tournamentPage() {
   tabs(list, tab => {
     if (tab === 'standings') {
       const pick = Math.max(0, stand.indexOf(featureStanding(t)));
-      out.innerHTML = `${stand.length > 1 ? `<div class="chips stage" data-stage>${stand.map((s, i) => `<button class="chip${i === pick ? ' on' : ''}" type="button" data-s2="${i}">${esc(s.title || 'Stage ' + (i + 1))}</button>`).join('')}</div>` : ''}<div data-stage-body>${panel(stand[pick])}</div>`;
+      out.innerHTML = `${stand.length > 1 ? `<div class="chips stage" data-stage>${stand.map((s, i) => `<button class="chip${i === pick ? ' on' : ''}" type="button" data-s2="${i}">${esc(s.title || 'Stage ' + (i + 1))}</button>`).join('')}</div>` : ''}<div data-stage-body>${panel(stand[pick], t.game)}</div>`;
       $('[data-stage]')?.addEventListener('click', e => {
         const b = e.target.closest('[data-s2]');
         if (!b) return;
         $$('[data-stage] .chip').forEach(c => c.classList.toggle('on', c === b));
-        $('[data-stage-body]').innerHTML = panel(stand[+b.dataset.s2]);
+        $('[data-stage-body]').innerHTML = panel(stand[+b.dataset.s2], t.game);
         paint($('[data-stage-body]'));
       });
     } else if (tab === 'bracket') out.innerHTML = br.map(panel).join('');
@@ -687,11 +719,11 @@ async function orgPage() {
     if (tab === 'overview') {
       const per = o.games.map(g => ({ g, r: record(matches, slug, g) })).filter(x => x.r.n);
       out.innerHTML = `<div class="two-col">
-        <section class="chart"><h2>Form</h2>${formStrip(rec.form)}
+        <div class="stack"><section class="chart"><h2>Form</h2>${formStrip(rec.form)}
           ${per.length ? `<div class="mt16">${hbar(per.map(x => ({ label: GAMES[x.g], value: Math.round(x.r.rate * 100), note: `${x.r.w}-${x.r.l}`, color: o.color || 'var(--gold)' })), v => v + '%', 100)}</div>` : ''}</section>
+        ${standing()}</div>
         <section><h2 class="h2">Playing now</h2><div class="events">${live.map(t => evRow(t)).join('') || empty('Not playing right now.')}</div></section></div>
-      ${standing()}
-      <section><h2 class="h2">Matches</h2><div class="fixtures">${[...mine.filter(m => !m.ffa && !m.done).slice(0, 3), ...mine.filter(m => !m.ffa && m.done).slice(-6).reverse()].map(fixture).join('') || empty('No matches yet.')}</div></section>
+      <section><h2 class="h2">Matches</h2><div class="fixtures">${[...mine.filter(m => !m.ffa && !over(m)).slice(0, 3), ...mine.filter(m => !m.ffa && m.done).slice(-6).reverse()].map(fixture).join('') || empty('No matches yet.')}</div></section>
       <section><h2 class="h2">Best finishes</h2>${resultsTable(results.filter(r => r.date >= yr + '-01').sort((a, b) => (parseInt(a.place) || 99) - (parseInt(b.place) || 99)).slice(0, 8))}</section>`;
     } else if (tab === 'rosters') {
       const old = o.active ? o.teams.filter(t => t.disbanded).length : 0;
@@ -708,13 +740,14 @@ async function orgPage() {
       }).join('')}</div>`;
     } else if (tab === 'matches') {
       out.innerHTML = `<div class="board"></div>`;
-      mountBoard($('.board', out), board([...mine.filter(m => !m.done), ...mine.filter(m => m.done).reverse()], { byDay: true }));
+      mountBoard($('.board', out), board([...mine.filter(m => !over(m)), ...mine.filter(m => over(m)).reverse()], { byDay: true }));
     } else if (tab === 'results') {
       out.innerHTML = resultsTable(results);
     } else {
       out.innerHTML = `<div class="moves">${moves.filter(t => t.from_org === slug || t.to_org === slug).map(moveRow).join('') || empty('No moves.')}</div>`;
     }
     paint(out);
+    fitRows($('.fixtures', out));
   };
   tabs([['overview', 'Overview'], ['rosters', 'Rosters'], ['matches', 'Matches'], ['results', 'Results'], ['transfers', 'Transfers']], render);
   Matches.watch(l => {
@@ -1057,6 +1090,13 @@ async function matchPage() {
     const tags = [...new Set(players.map(p => p.team))];
     return tags.map((tag, i) => `<section><h2 class="h2">${esc(m.teams[i]?.name || tag)}</h2>${table(players.filter(p => p.team === tag), 'Player')}</section>`).join('');
   };
+  // before the match: who is playing, nothing more
+  const lineups = m => {
+    const all = m.players?.length ? m.players : (m.maps || []).flatMap(mp => mp.players || []);
+    const tags = [...new Set(all.map(p => p.team))].slice(0, 2);
+    if (!tags.length) return '';
+    return `<div class="two-col lineups">${tags.map((tag, i) => `<section><h2 class="h2">${esc(m.teams[i]?.name || tag)}</h2><div class="ppl">${[...new Set(all.filter(p => p.team === tag).map(p => p.name))].map(n => `<a href="${pHref('valorant', n)}"><b>${esc(n)}</b></a>`).join('')}</div></section>`).join('')}</div>`;
+  };
   // round by round: one lane per team, the winner's lane gets the round, the icon says how
   const HOW = {
     elim: ['Elimination', '<circle cx="8" cy="8" r="4.3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M2.6 1.2 1.2 2.6 13.4 14.8 14.8 13.4zM13.4 1.2 14.8 2.6 2.6 14.8 1.2 13.4z"/>', 'fill'],
@@ -1092,20 +1132,22 @@ async function matchPage() {
     headEl.innerHTML = `<section class="slab mslab"><div class="ms-in">
       ${teamSide(a || { name: 'TBD' })}
       <div class="ms-mid"><div class="ms-score">${m.state === 'upcoming' ? 'vs' : `${esc(a?.score || 0)}<span>:</span>${esc(b?.score || 0)}`}</div>
-        <div class="ms-state">${live ? '<span class="live-tag">Live</span>' : m.state === 'final' ? 'Final' : `${day(m.time)}, ${clock(m.time)} IST`}</div></div>
+        <div class="ms-state">${live ? '<span class="live-tag">Live</span>' : m.state === 'final' ? 'Final' : `${day(m.time)}, ${clock(m.time)} IST<span class="cd" data-at="${m.time}">${until(m.time)}</span>`}</div></div>
       ${teamSide(b || { name: 'TBD' }, true)}</div>
       <div class="ms-facts facts"><span>${esc(m.event)}</span>${m.stage ? `<span>${esc(m.stage)}</span>` : ''}${m.format ? `<span>${esc(m.format)}</span>` : ''}${m.state !== 'upcoming' ? `<span>${day(m.time)}, ${clock(m.time)} IST</span>` : ''}${m.patch ? `<span>${esc(m.patch)}</span>` : ''}</div>
       ${m.veto ? `<p class="ms-veto">${esc(m.veto)}</p>` : ''}</section>`;
     paint(headEl);
-    if (!m.maps.length) { bodyEl.innerHTML = empty(live ? 'Stats show up once the first map starts.' : 'Maps and stats show up once the match is played.'); return; }
-    const list = [['all', 'All maps'], ...m.maps.map(mp => [String(mp.id), `${mp.map} ${mp.score.join('-')}`])];
+    const maps = m.state === 'upcoming' ? [] : (m.maps || []).filter(mp => mp.map && !/^tbd$/i.test(mp.map));
+    if (!maps.length) { bodyEl.innerHTML = lineups(m) + empty(live ? 'Stats show up once the first map starts.' : 'Stats show up once the match is played.'); paint(bodyEl); return; }
+    const list = [['all', 'All maps'], ...maps.map(mp => [String(mp.id), `${mp.map} ${mp.score.join('-')}`])];
     if (!list.some(t => t[0] === cur)) cur = 'all';
     const show = () => {
-      const mp = m.maps.find(x => String(x.id) === cur);
+      const mp = maps.find(x => String(x.id) === cur);
       const body = mp
         ? `<section class="map-sum"><div class="map-line facts"><span><b>${esc(mp.map)}</b></span><span>${esc(mp.score.join(' - '))}</span>${mp.length ? `<span>${esc(mp.length)}</span>` : ''}${mp.picked ? `<span>${esc((m.teams[mp.picked - 1] || {}).name || '')} pick</span>` : '<span>Decider</span>'}</div>${rounds(mp, m)}</section>${split(mp.players, m)}`
         : split(m.players, m);
       $('[data-m-maps]').innerHTML = body;
+      paint($('[data-m-maps]'));
       $$('.map-tabs button').forEach(x => x.classList.toggle('on', x.dataset.map === cur));
     };
     bodyEl.innerHTML = `<div class="tabs map-tabs">${list.map(([k, n]) => `<button type="button" data-map="${k}">${esc(n)}</button>`).join('')}</div><div data-m-maps></div>`;
