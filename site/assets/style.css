@@ -660,3 +660,4 @@ body > main { flex: 1 0 auto; }
 .gpane.hide { visibility: hidden; pointer-events: none; }
 .gpane .pager { margin-top: auto; }
 table.rate td.gt { font: 600 11px var(--mono); letter-spacing: .04em; color: var(--dim); }
+.chart > .cols { flex: 1 0 220px; height: auto; }
