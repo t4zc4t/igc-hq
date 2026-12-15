@@ -1,20 +1,35 @@
 {
  "apex": {
-  "checked": 1797317748,
+  "checked": 1797318124,
   "read": 1797315376
  },
  "bgmi": {
-  "checked": 1797317731,
+  "brackets": {
+   "Chennai Esports Global Championship/2026": [
+    "CEGC26GF02"
+   ],
+   "Google Play Arena/2026": [],
+   "PUBG Mobile Global Championship/2026": [
+    "PMGC26TDM1",
+    "pmgc26grfn",
+    "pmgc26grps",
+    "pmgc26show"
+   ],
+   "PUBG Mobile Global Championship/2026/Grand Finals": [
+    "pmgc26grfn"
+   ]
+  },
+  "checked": 1797318105,
   "read": 1797314539
  },
  "brawl": {
   "brackets": {},
-  "checked": 1797317742,
+  "checked": 1797318118,
   "read": 1797315192
  },
  "codm": {
   "brackets": {},
-  "checked": 1797317734,
+  "checked": 1797318109,
   "read": 1797314661
  },
  "cs2": {
@@ -23,16 +38,16 @@
     "rdqHpafJsQ"
    ]
   },
-  "checked": 1797317740,
+  "checked": 1797318116,
   "read": 1797315140
  },
  "fc": {
-  "checked": 1797317750,
+  "checked": 1797318126,
   "read": 1797315435
  },
  "fgc": {
   "brackets": {},
-  "checked": 1797317752,
+  "checked": 1797318128,
   "read": 1797315496
  },
  "freefire": {
@@ -48,7 +63,7 @@
     "rrral26kos"
    ]
   },
-  "checked": 1797317736,
+  "checked": 1797318111,
   "read": 1797316625
  },
  "mlbb": {
@@ -58,16 +73,16 @@
     "MLMSS02LCQ"
    ]
   },
-  "checked": 1797317744,
+  "checked": 1797318120,
   "read": 1797315254
  },
  "rl": {
   "brackets": {},
-  "checked": 1797317746,
+  "checked": 1797318122,
   "read": 1797315313
  },
  "unite": {
-  "checked": 1797317738,
+  "checked": 1797318113,
   "read": 1797315069
  },
  "valorant": {
@@ -76,7 +91,7 @@
     "KickO27LCQ"
    ]
   },
-  "checked": 1797317731,
+  "checked": 1797318107,
   "read": 1797314610
  }
 }
