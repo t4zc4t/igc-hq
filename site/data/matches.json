@@ -15606,50 +15606,6 @@
   "live": false,
   "maps": [
    {
-    "map": "Breeze",
-    "score": [
-     13,
-     9
-    ]
-   },
-   {
-    "map": "Haven",
-    "score": [
-     13,
-     3
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "LBF",
-  "teams": [
-   {
-    "name": "Team Luna",
-    "org": "luna",
-    "score": "2",
-    "short": "LUNA",
-    "won": true
-   },
-   {
-    "name": "ZEXAR ROSE",
-    "org": "zexar-rose",
-    "score": "0",
-    "short": "ZEXAR ROSE",
-    "won": false
-   }
-  ],
-  "time": 1777285800,
-  "vlr": 660684
- },
- {
-  "done": true,
-  "event": "GC 26: SA Split 1",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
     "map": "Haven",
     "score": [
      10,
@@ -15684,6 +15640,50 @@
   ],
   "time": 1777285800,
   "vlr": 660675
+ },
+ {
+  "done": true,
+  "event": "GC 26: SA Split 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Breeze",
+    "score": [
+     13,
+     9
+    ]
+   },
+   {
+    "map": "Haven",
+    "score": [
+     13,
+     3
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "LBF",
+  "teams": [
+   {
+    "name": "Team Luna",
+    "org": "luna",
+    "score": "2",
+    "short": "LUNA",
+    "won": true
+   },
+   {
+    "name": "ZEXAR ROSE",
+    "org": "zexar-rose",
+    "score": "0",
+    "short": "ZEXAR ROSE",
+    "won": false
+   }
+  ],
+  "time": 1777285800,
+  "vlr": 660684
  },
  {
   "done": true,
