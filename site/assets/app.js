@@ -1035,6 +1035,22 @@ async function intlPage() {
 
 // ----- one Valorant match, from VLR -----
 
+// what both sides bring into a match: last five results and past meetings, from the matches on file
+async function before(teams, game, time, same) {
+  const all = await Matches.get();
+  const key = t => t?.org || orgByName(t?.name) || slugOf(t?.name);
+  const pair = ts => ts.map(key).sort().join('|');
+  const done = all.filter(x => x.done && !x.ffa && x.game === game && x.teams?.length === 2 && x.time <= time && !same(x));
+  const meets = done.filter(x => pair(x.teams) === pair(teams)).reverse().slice(0, 6);
+  const formOf = k => done.filter(x => x.teams.some(y => key(y) === k)).slice(-5)
+    .map(x => x.teams.find(y => key(y) === k).won ? 'W' : x.teams.every(y => !y.won) ? 'D' : 'L');
+  const who = t => { const org = key(t); return `<span class="tm"${tint(ORGS[org] ? org : '')}>${logo(ORGS[org] ? org : '', t?.name)}<b>${esc(ORGS[org]?.short || t?.short || t?.name || 'TBD')}</b></span>`; };
+  return `<div class="two-col mt16">
+      <section><h2 class="h2">Form</h2><div class="form-pair">${teams.map(t => `<div>${who(t)}${formStrip(formOf(key(t)))}</div>`).join('')}</div></section>
+      <section><h2 class="h2">Last meetings</h2>${meets.length ? `<div class="fixtures">${meets.map(fixture).join('')}</div>` : empty('First time they meet.')}</section>
+    </div>`;
+}
+
 // any head-to-head match on file: score, maps if known, past meetings and both teams' form
 async function plainMatch(k, headEl, bodyEl) {
   const all = await Matches.get();
@@ -1055,19 +1071,8 @@ async function plainMatch(k, headEl, bodyEl) {
     ${side(b, true)}</div>
     <div class="ms-facts facts">${gameTag(m.game)}<span>${eventLink(m)}</span>${m.stage ? `<span>${esc(m.stage)}</span>` : ''}${m.format ? `<span>${esc(m.format)}</span>` : ''}${m.done || live ? `<span>${day(m.time)}, ${clock(m.time)} IST</span>` : ''}</div></section>`;
   paint(headEl);
-  const pair = x => x.teams.map(t => t.org || slugOf(t.name)).sort().join('|');
-  const meets = all.filter(x => x !== m && !x.ffa && x.done && x.game === m.game && x.teams?.length === 2 && pair(x) === pair(m)).reverse().slice(0, 8);
-  const formOf = t => {
-    const key = t.org || slugOf(t.name);
-    const rows = all.filter(x => x.done && !x.ffa && x.game === m.game && x.teams?.some(y => (y.org || slugOf(y.name)) === key) && x.time <= m.time && x !== m).slice(-5);
-    return rows.map(x => { const me = x.teams.find(y => (y.org || slugOf(y.name)) === key); return me.won ? 'W' : x.teams.every(y => !y.won) ? 'D' : 'L'; });
-  };
   const maps = (m.maps || []).length ? `<section class="map-sum"><div class="maps-list">${m.maps.map(mp => `<div><b>${esc(mp.map)}</b><span>${esc(mp.score.join(' - '))}</span></div>`).join('')}</div></section>` : '';
-  bodyEl.innerHTML = `${maps}
-    <div class="two-col mt16">
-      <section><h2 class="h2">Form</h2><div class="form-pair">${[a, b].map(t => `<div><span>${esc(t.short || t.name)}</span>${formStrip(formOf(t))}</div>`).join('')}</div></section>
-      <section><h2 class="h2">Last meetings</h2>${meets.length ? `<div class="fixtures">${meets.map(fixture).join('')}</div>` : empty('First time they meet.')}</section>
-    </div>`;
+  bodyEl.innerHTML = maps + await before(m.teams, m.game, m.time, x => x === m);
   paint(bodyEl);
 }
 
@@ -1133,7 +1138,7 @@ async function matchPage() {
     </div>
     <div class="rl-key">${used.map(h => `<span>${icon(h)}${esc(HOW[h][0])}</span>`).join('')}<span><i class="sw t"></i>Attack</span><span><i class="sw ct"></i>Defence</span></div>`;
   };
-  const draw = m => {
+  const draw = async m => {
     const [a, b] = m.teams;
     const live = m.state === 'live';
     document.title = `${a?.name || 'TBD'} vs ${b?.name || 'TBD'} · IGC HQ`;
@@ -1148,7 +1153,8 @@ async function matchPage() {
     const maps = m.state === 'upcoming' ? [] : (m.maps || []).filter(mp => mp.map && !/^tbd$/i.test(mp.map));
     if (!maps.length) {
       const lu = lineups(m);
-      bodyEl.innerHTML = lu + (live ? empty('Stats show up once the first map starts.') : lu ? '' : empty('Stats show up once the match is played.'));
+      const ctx = m.teams?.length === 2 ? await before(m.teams, 'valorant', m.time, x => String(x.vlr) === id) : '';
+      bodyEl.innerHTML = lu + (live ? empty('Stats show up once the first map starts.') : lu || ctx ? '' : empty('Stats show up once the match is played.')) + ctx;
       paint(bodyEl);
       return;
     }
@@ -1171,7 +1177,7 @@ async function matchPage() {
     const m = await fetch('/api/valo/match/' + id + '?v=2').then(r => r.ok ? r.json() : null).catch(() => null);
     if (!m || m.error) { if (!last) headEl.innerHTML = `<div class="wrap page-head"><h1>Match</h1><p>VLR isn't answering right now, try again in a bit.</p></div>`; return; }
     last = m;
-    draw(m);
+    await draw(m);
   };
   await pull();
   if (last?.state !== 'final') every(last?.state === 'live' ? 15000 : 60000, pull);
