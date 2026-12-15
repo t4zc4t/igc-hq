@@ -127,6 +127,17 @@ export function wire() {
   document.addEventListener('click', e => {
     const step = e.target.closest('[data-pager] [data-step]');
     if (step) { turn(step.parentElement, +step.dataset.step); return; }
+    const tab = e.target.closest('[data-tab]');
+    if (tab) {
+      const card = tab.closest('.tabbed'), k = +tab.dataset.tab;
+      card.querySelectorAll('[data-tab]').forEach(b => { b.classList.toggle('on', b === tab); b.setAttribute('aria-selected', b === tab); });
+      card.querySelectorAll('.gpane').forEach((p, i) => {
+        p.classList.toggle('hide', i !== k);
+        if (i === k && !calm) { p.classList.remove('pgn'); void p.offsetWidth; p.classList.add('pgn'); }
+      });
+      tab.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: calm ? 'auto' : 'smooth' });
+      return;
+    }
     const t = e.target.closest('[data-toggle]');
     if (t) {
       t.classList.toggle('off');
