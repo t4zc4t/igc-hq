@@ -15462,50 +15462,6 @@
   "live": false,
   "maps": [
    {
-    "map": "Haven",
-    "score": [
-     10,
-     13
-    ]
-   },
-   {
-    "map": "Bind",
-    "score": [
-     12,
-     14
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "UBF",
-  "teams": [
-   {
-    "name": "Team Luna",
-    "org": "luna",
-    "score": "0",
-    "short": "LUNA",
-    "won": false
-   },
-   {
-    "name": "SIGN Stellar",
-    "org": "",
-    "score": "2",
-    "short": "SGN",
-    "won": true
-   }
-  ],
-  "time": 1777285800,
-  "vlr": 660675
- },
- {
-  "done": true,
-  "event": "GC 26: SA Split 1",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
     "map": "Breeze",
     "score": [
      13,
@@ -15540,6 +15496,50 @@
   ],
   "time": 1777285800,
   "vlr": 660684
+ },
+ {
+  "done": true,
+  "event": "GC 26: SA Split 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Haven",
+    "score": [
+     10,
+     13
+    ]
+   },
+   {
+    "map": "Bind",
+    "score": [
+     12,
+     14
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "UBF",
+  "teams": [
+   {
+    "name": "Team Luna",
+    "org": "luna",
+    "score": "0",
+    "short": "LUNA",
+    "won": false
+   },
+   {
+    "name": "SIGN Stellar",
+    "org": "",
+    "score": "2",
+    "short": "SGN",
+    "won": true
+   }
+  ],
+  "time": 1777285800,
+  "vlr": 660675
  },
  {
   "done": true,
@@ -27428,19 +27428,19 @@
   "games": 3,
   "places": [
    {
+    "name": "All Gamers Global",
+    "org": "",
+    "short": "AG"
+   },
+   {
     "name": "Team Flash",
     "org": "",
     "short": "FL"
    },
    {
-    "name": "Fluxo W7M",
+    "name": "LYON",
     "org": "",
-    "short": "FX"
-   },
-   {
-    "name": "Bigetron by Vitality",
-    "org": "",
-    "short": "BTR"
+    "short": "LYON"
    }
   ],
   "stage": "Day 1 Session 2: CxD",
@@ -27457,9 +27457,9 @@
   "games": 6,
   "places": [
    {
-    "name": "TSG Pros",
-    "org": "tsg-army",
-    "short": "TSG"
+    "name": "Buriram United Esports",
+    "org": "",
+    "short": "BRU"
    },
    {
     "name": "Resurrection Esports",
@@ -27467,9 +27467,9 @@
     "short": "RES"
    },
    {
-    "name": "Stellar Esport",
+    "name": "Total Winner Esports",
     "org": "",
-    "short": "STL"
+    "short": "TW"
    }
   ],
   "stage": "Day 2 Session 1: AxC",
@@ -27486,19 +27486,19 @@
   "games": 6,
   "places": [
    {
-    "name": "All Gamers Global",
-    "org": "",
-    "short": "AG"
+    "name": "Team Apex Gaming",
+    "org": "apex",
+    "short": "TAG"
    },
    {
-    "name": "RRQ Kazu",
+    "name": "LOS",
     "org": "",
-    "short": "RRQ"
+    "short": "LOS"
    },
    {
-    "name": "Horaa Esports",
+    "name": "Team Infinity",
     "org": "",
-    "short": "HORA"
+    "short": "INF"
    }
   ],
   "stage": "Day 2 Session 2: BxD",
@@ -27515,19 +27515,19 @@
   "games": 6,
   "places": [
    {
-    "name": "Team Apex Gaming",
-    "org": "apex",
-    "short": "TAG"
-   },
-   {
     "name": "All Gamers Global",
     "org": "",
     "short": "AG"
    },
    {
-    "name": "ONIC Olympus",
+    "name": "Team Apex Gaming",
+    "org": "apex",
+    "short": "TAG"
+   },
+   {
+    "name": "LOS",
     "org": "",
-    "short": "ONIC"
+    "short": "LOS"
    }
   ],
   "stage": "Day 3 Session 1: AxD",
@@ -27544,19 +27544,19 @@
   "games": 6,
   "places": [
    {
+    "name": "LOUD",
+    "org": "",
+    "short": "LOUD"
+   },
+   {
     "name": "RRQ Kazu",
     "org": "",
     "short": "RRQ"
    },
    {
-    "name": "GOW",
+    "name": "Blue Cheese",
     "org": "",
-    "short": "GOW"
-   },
-   {
-    "name": "Bigetron by Vitality",
-    "org": "",
-    "short": "BTR"
+    "short": "BC"
    }
   ],
   "stage": "Day 3 Session 2: BxC",
@@ -28221,19 +28221,19 @@
   "games": 6,
   "places": [
    {
-    "name": "Resurrection Esports",
-    "org": "resurrection",
-    "short": "RES"
+    "name": "P Esports",
+    "org": "",
+    "short": "PE"
    },
    {
-    "name": "Fluxo W7M",
+    "name": "LOS",
     "org": "",
-    "short": "FX"
+    "short": "LOS"
    },
    {
-    "name": "Team Infinity",
+    "name": "Team Flash",
     "org": "",
-    "short": "INF"
+    "short": "FL"
    }
   ],
   "stage": "Day 1 Session 1: CxD",
@@ -28250,19 +28250,19 @@
   "games": 6,
   "places": [
    {
-    "name": "GOW",
+    "name": "LOUD",
     "org": "",
-    "short": "GOW"
+    "short": "LOUD"
    },
    {
-    "name": "Team Apex Gaming",
-    "org": "apex",
-    "short": "TAG"
+    "name": "ParadoX Gaming",
+    "org": "",
+    "short": "PDX"
    },
    {
-    "name": "xProjekt",
+    "name": "RRQ Kazu",
     "org": "",
-    "short": "XP"
+    "short": "RRQ"
    }
   ],
   "stage": "Day 2 Session 1: BxD",
@@ -28279,19 +28279,19 @@
   "games": 6,
   "places": [
    {
-    "name": "P Esports",
-    "org": "",
-    "short": "PE"
-   },
-   {
-    "name": "GunDynasty",
-    "org": "",
-    "short": "GD"
-   },
-   {
     "name": "ONIC Olympus",
     "org": "",
     "short": "ONIC"
+   },
+   {
+    "name": "Fluxo W7M",
+    "org": "",
+    "short": "FX"
+   },
+   {
+    "name": "Bigetron by Vitality",
+    "org": "",
+    "short": "BTR"
    }
   ],
   "stage": "Day 2 Session 2: AxC",
@@ -28332,19 +28332,19 @@
   "games": 6,
   "places": [
    {
+    "name": "LOUD",
+    "org": "",
+    "short": "LOUD"
+   },
+   {
+    "name": "LYON",
+    "org": "",
+    "short": "LYON"
+   },
+   {
     "name": "Resurrection Esports",
     "org": "resurrection",
     "short": "RES"
-   },
-   {
-    "name": "P Esports",
-    "org": "",
-    "short": "PE"
-   },
-   {
-    "name": "Horaa Esports",
-    "org": "",
-    "short": "HORA"
    }
   ],
   "stage": "Day 3 Session 1: BxC",
@@ -28361,14 +28361,14 @@
   "games": 6,
   "places": [
    {
-    "name": "Stellar Esport",
-    "org": "",
-    "short": "STL"
-   },
-   {
     "name": "GunDynasty",
     "org": "",
     "short": "GD"
+   },
+   {
+    "name": "Team Infinity",
+    "org": "",
+    "short": "INF"
    },
    {
     "name": "TSG Pros",
@@ -30768,19 +30768,19 @@
   "games": 6,
   "places": [
    {
+    "name": "LOS",
+    "org": "",
+    "short": "LOS"
+   },
+   {
+    "name": "GOW",
+    "org": "",
+    "short": "GOW"
+   },
+   {
     "name": "LOUD",
     "org": "",
     "short": "LOUD"
-   },
-   {
-    "name": "GunDynasty",
-    "org": "",
-    "short": "GD"
-   },
-   {
-    "name": "RRQ Kazu",
-    "org": "",
-    "short": "RRQ"
    }
   ],
   "stage": "Week 3 Day 2",
@@ -31075,19 +31075,19 @@
   "games": 6,
   "places": [
    {
+    "name": "Team Flash",
+    "org": "",
+    "short": "FL"
+   },
+   {
+    "name": "GunDynasty",
+    "org": "",
+    "short": "GD"
+   },
+   {
     "name": "LOS",
     "org": "",
     "short": "LOS"
-   },
-   {
-    "name": "LYON",
-    "org": "",
-    "short": "LYON"
-   },
-   {
-    "name": "Buriram United Esports",
-    "org": "",
-    "short": "BRU"
    }
   ],
   "stage": "Week 3 Day 3",
@@ -31199,19 +31199,19 @@
   "games": 6,
   "places": [
    {
+    "name": "GunDynasty",
+    "org": "",
+    "short": "GD"
+   },
+   {
+    "name": "Team Apex Gaming",
+    "org": "apex",
+    "short": "TAG"
+   },
+   {
     "name": "Buriram United Esports",
     "org": "",
     "short": "BRU"
-   },
-   {
-    "name": "Resurrection Esports",
-    "org": "resurrection",
-    "short": "RES"
-   },
-   {
-    "name": "LOS",
-    "org": "",
-    "short": "LOS"
    }
   ],
   "stage": "Week 3 Day 4",
@@ -31793,19 +31793,19 @@
   "games": 10,
   "places": [
    {
-    "name": "Resurrection Esports",
-    "org": "resurrection",
-    "short": "RES"
+    "name": "Horaa Esports",
+    "org": "",
+    "short": "HORA"
    },
    {
-    "name": "ONIC Olympus",
+    "name": "GOW",
     "org": "",
-    "short": "ONIC"
+    "short": "GOW"
    },
    {
-    "name": "Blue Cheese",
+    "name": "RRQ Kazu",
     "org": "",
-    "short": "BC"
+    "short": "RRQ"
    }
   ],
   "stage": "Last Chance",
@@ -32025,19 +32025,19 @@
   "games": 10,
   "places": [
    {
+    "name": "Blue Cheese",
+    "org": "",
+    "short": "BC"
+   },
+   {
+    "name": "LOUD",
+    "org": "",
+    "short": "LOUD"
+   },
+   {
     "name": "Fluxo W7M",
     "org": "",
     "short": "FX"
-   },
-   {
-    "name": "Bigetron by Vitality",
-    "org": "",
-    "short": "BTR"
-   },
-   {
-    "name": "P Esports",
-    "org": "",
-    "short": "PE"
    }
   ],
   "stage": "Grand Finals",
@@ -32304,19 +32304,19 @@
   "games": 5,
   "places": [
    {
-    "name": "TSG Army",
-    "org": "tsg-army",
-    "short": "TSG"
-   },
-   {
-    "name": "Arrow Gaming",
+    "name": "Black Flag Army",
     "org": "",
-    "short": "ARW"
+    "short": "BFA"
    },
    {
-    "name": "TG Tycoons",
-    "org": "tg-tycoons",
-    "short": "TGT"
+    "name": "Total Gaming Esports",
+    "org": "total",
+    "short": "TG"
+   },
+   {
+    "name": "Desi Gamers Esports",
+    "org": "desi-gamers",
+    "short": "DG"
    }
   ],
   "stage": "Grand Finals",
@@ -32333,19 +32333,19 @@
   "games": 6,
   "places": [
    {
+    "name": "4 ENDS",
+    "org": "4ends",
+    "short": "4ENDS"
+   },
+   {
     "name": "Vasiyo Esports",
     "org": "",
     "short": "VE"
    },
    {
-    "name": "Desi Gamers Esports",
-    "org": "desi-gamers",
-    "short": "DG"
-   },
-   {
-    "name": "Black Flag Army",
-    "org": "",
-    "short": "BFA"
+    "name": "Clutza Esports",
+    "org": "clutza",
+    "short": "CTZ"
    }
   ],
   "stage": "Closed Qualifiers",
@@ -32386,14 +32386,14 @@
   "games": 7,
   "places": [
    {
-    "name": "GodLike Esports",
-    "org": "godlike",
-    "short": "GODL"
+    "name": "Desi Gamers Esports",
+    "org": "desi-gamers",
+    "short": "DG"
    },
    {
-    "name": "TG Tycoons",
-    "org": "tg-tycoons",
-    "short": "TGT"
+    "name": "Head Hunters",
+    "org": "head-hunters",
+    "short": "HH"
    },
    {
     "name": "Revenant XSpark",
@@ -32415,19 +32415,19 @@
   "games": 6,
   "places": [
    {
-    "name": "Clutza Esports",
-    "org": "clutza",
-    "short": "CTZ"
+    "name": "The W Squad",
+    "org": "",
+    "short": "WSQ"
+   },
+   {
+    "name": "4 ENDS",
+    "org": "4ends",
+    "short": "4ENDS"
    },
    {
     "name": "NG Pros",
     "org": "ng-pros",
     "short": "NG"
-   },
-   {
-    "name": "Head Hunters",
-    "org": "head-hunters",
-    "short": "HH"
    }
   ],
   "stage": "Closed Qualifiers",
@@ -32465,56 +32465,27 @@
   "ffa": true,
   "format": "",
   "game": "freefire",
-  "games": 5,
+  "games": 6,
   "places": [
-   {
-    "name": "Leopardos Rush Academy",
-    "org": "",
-    "short": "RUSH"
-   },
    {
     "name": "Antisocial Team",
     "org": "",
     "short": "ANTI"
    },
    {
-    "name": "Sana Esports",
+    "name": "MAZE",
     "org": "",
-    "short": "SANA"
+    "short": "MAZE"
+   },
+   {
+    "name": "Vasco eSports",
+    "org": "",
+    "short": "CRVG"
    }
   ],
   "stage": "Day 2: C vs D",
   "teams": [],
   "time": 1796487000
- },
- {
-  "done": true,
-  "event": "LAFF 2026 S2: Group Stage",
-  "event_url": "https://liquipedia.net/freefire/Liga_Ascensao_de_Free_Fire/2026/Split_2/Group_Stage",
-  "ffa": true,
-  "format": "",
-  "game": "freefire",
-  "games": 1,
-  "places": [
-   {
-    "name": "Leopardos Rush Academy",
-    "org": "",
-    "short": "RUSH"
-   },
-   {
-    "name": "A Nova Ordem",
-    "org": "",
-    "short": "NVO"
-   },
-   {
-    "name": "RS Gaming",
-    "org": "",
-    "short": "RS"
-   }
-  ],
-  "stage": "Day 2: C vs D",
-  "teams": [],
-  "time": 1796496000
  },
  {
   "done": true,
@@ -32526,19 +32497,19 @@
   "games": 7,
   "places": [
    {
+    "name": "Inevitable",
+    "org": "",
+    "short": "INEV"
+   },
+   {
     "name": "NG Pros",
     "org": "ng-pros",
     "short": "NG"
    },
    {
-    "name": "Team Apex Gaming",
-    "org": "apex",
-    "short": "TAG"
-   },
-   {
-    "name": "Inevitable",
-    "org": "",
-    "short": "INEV"
+    "name": "Desi Gamers Esports",
+    "org": "desi-gamers",
+    "short": "DG"
    }
   ],
   "stage": "Champion Rush",
@@ -32565,7 +32536,7 @@
   "ffa": true,
   "format": "",
   "game": "freefire",
-  "games": 5,
+  "games": 6,
   "places": [
    {
     "name": "Loops Esports",
@@ -32573,48 +32544,19 @@
     "short": "LOOPS"
    },
    {
-    "name": "FURY United",
+    "name": "Outplay Esports",
     "org": "",
-    "short": "FUR"
+    "short": "OUT"
    },
    {
-    "name": "Vision STCZ",
+    "name": "Sana Esports",
     "org": "",
-    "short": "VIST"
+    "short": "SANA"
    }
   ],
   "stage": "Day 3: A vs C",
   "teams": [],
   "time": 1796573400
- },
- {
-  "done": true,
-  "event": "LAFF 2026 S2: Group Stage",
-  "event_url": "https://liquipedia.net/freefire/Liga_Ascensao_de_Free_Fire/2026/Split_2/Group_Stage",
-  "ffa": true,
-  "format": "",
-  "game": "freefire",
-  "games": 1,
-  "places": [
-   {
-    "name": "Loops Esports",
-    "org": "",
-    "short": "LOOPS"
-   },
-   {
-    "name": "MAZE",
-    "org": "",
-    "short": "MAZE"
-   },
-   {
-    "name": "FURY United",
-    "org": "",
-    "short": "FUR"
-   }
-  ],
-  "stage": "Day 3: A vs C",
-  "teams": [],
-  "time": 1796582400
  },
  {
   "done": true,
@@ -32650,19 +32592,19 @@
   "games": 4,
   "places": [
    {
-    "name": "Shadow Esports",
+    "name": "Team Akkee",
     "org": "",
-    "short": "SE"
+    "short": "AK"
    },
    {
-    "name": "TSG Army",
-    "org": "tsg-army",
-    "short": "TSG"
+    "name": "Acrux",
+    "org": "",
+    "short": "ACUX"
    },
    {
-    "name": "Xenesis XIVIT",
+    "name": "X2 Global",
     "org": "",
-    "short": "XX"
+    "short": "X2"
    }
   ],
   "stage": "Day 1: A vs B",
@@ -32679,19 +32621,19 @@
   "games": 6,
   "places": [
    {
-    "name": "Falcons Academy",
+    "name": "Total Winner Esports",
     "org": "",
-    "short": "FAL"
+    "short": "TW"
+   },
+   {
+    "name": "Titan Esports Club",
+    "org": "",
+    "short": "TEC"
    },
    {
     "name": "Team Infinity",
     "org": "",
     "short": "INF"
-   },
-   {
-    "name": "Total Winner Esports",
-    "org": "",
-    "short": "TW"
    }
   ],
   "stage": "Day 2: C vs D",
@@ -32708,19 +32650,19 @@
   "games": 6,
   "places": [
    {
+    "name": "Horaa Esports",
+    "org": "",
+    "short": "HORA"
+   },
+   {
+    "name": "Shadow Esports",
+    "org": "",
+    "short": "SE"
+   },
+   {
     "name": "Falcons Academy",
     "org": "",
     "short": "FAL"
-   },
-   {
-    "name": "A1 Esports",
-    "org": "",
-    "short": "A1"
-   },
-   {
-    "name": "EVOS Divine",
-    "org": "",
-    "short": "EVOS"
    }
   ],
   "stage": "Day 3: A vs C",
@@ -32761,19 +32703,19 @@
   "games": 6,
   "places": [
    {
-    "name": "Total Winner Esports",
+    "name": "Kagendra",
     "org": "",
-    "short": "TW"
+    "short": "KAGE"
    },
    {
-    "name": "Team Akkee",
+    "name": "Avida",
     "org": "",
-    "short": "AK"
+    "short": "AVD"
    },
    {
-    "name": "Team Infinity",
+    "name": "P Esports",
     "org": "",
-    "short": "INF"
+    "short": "PE"
    }
   ],
   "stage": "Day 4: B vs D",
@@ -32814,19 +32756,19 @@
   "games": 8,
   "places": [
    {
-    "name": "S8UL Esports",
-    "org": "s8ul",
-    "short": "S8UL"
+    "name": "Divine Gaming",
+    "org": "divine",
+    "short": "DIVN"
    },
    {
-    "name": "GodLike Esports",
-    "org": "godlike",
-    "short": "GODL"
+    "name": "Resurrection Esports",
+    "org": "resurrection",
+    "short": "RES"
    },
    {
-    "name": "Rackers Esports",
-    "org": "rackers",
-    "short": "RACS"
+    "name": "Clutza Esports",
+    "org": "clutza",
+    "short": "CTZ"
    }
   ],
   "stage": "Grand Final",
@@ -32891,19 +32833,19 @@
   "games": 6,
   "places": [
    {
-    "name": "Secret WAG",
+    "name": "Avida",
     "org": "",
-    "short": "WAG"
+    "short": "AVD"
    },
    {
-    "name": "Orangutan x Elite",
-    "org": "orangutan",
-    "short": "OG"
+    "name": "Horaa Esports",
+    "org": "",
+    "short": "HORA"
    },
    {
-    "name": "A1 Esports",
+    "name": "Total Winner Esports",
     "org": "",
-    "short": "A1"
+    "short": "TW"
    }
   ],
   "stage": "Day 5: A vs D",
@@ -33002,14 +32944,14 @@
   "games": 6,
   "places": [
    {
-    "name": "Xenesis XIVIT",
+    "name": "P Esports",
     "org": "",
-    "short": "XX"
+    "short": "PE"
    },
    {
-    "name": "Acrux",
+    "name": "X2 Global",
     "org": "",
-    "short": "ACUX"
+    "short": "X2"
    },
    {
     "name": "Team Flash",
@@ -33176,19 +33118,19 @@
   "games": 6,
   "places": [
    {
-    "name": "TSG Army",
-    "org": "tsg-army",
-    "short": "TSG"
+    "name": "Team Flash",
+    "org": "",
+    "short": "FL"
    },
    {
-    "name": "EVOS Divine",
+    "name": "Acrux",
     "org": "",
-    "short": "EVOS"
+    "short": "ACUX"
    },
    {
-    "name": "P Esports",
+    "name": "Shadow Esports",
     "org": "",
-    "short": "PE"
+    "short": "SE"
    }
   ],
   "stage": "Day 1",
@@ -33202,56 +33144,27 @@
   "ffa": true,
   "format": "",
   "game": "freefire",
-  "games": 5,
+  "games": 6,
   "places": [
-   {
-    "name": "Phoenix Hawk",
-    "org": "",
-    "short": "PHAWK"
-   },
    {
     "name": "Vasco eSports",
     "org": "",
     "short": "CRVG"
    },
    {
-    "name": "MAZE",
-    "org": "",
-    "short": "MAZE"
-   }
-  ],
-  "stage": "Day 6: B vs C",
-  "teams": [],
-  "time": 1797178200
- },
- {
-  "done": true,
-  "event": "LAFF 2026 S2: Group Stage",
-  "event_url": "https://liquipedia.net/freefire/Liga_Ascensao_de_Free_Fire/2026/Split_2/Group_Stage",
-  "ffa": true,
-  "format": "",
-  "game": "freefire",
-  "games": 1,
-  "places": [
-   {
-    "name": "FURY United",
-    "org": "",
-    "short": "FUR"
-   },
-   {
     "name": "Phoenix Hawk",
     "org": "",
     "short": "PHAWK"
    },
    {
-    "name": "ALT F4",
+    "name": "TL Rise",
     "org": "",
-    "short": "AF4"
+    "short": "TL"
    }
   ],
   "stage": "Day 6: B vs C",
   "teams": [],
-  "time": 1797187200
+  "time": 1797178200
  },
  {
   "done": true,
@@ -33263,19 +33176,19 @@
   "games": 6,
   "places": [
    {
-    "name": "Horaa Esports",
-    "org": "",
-    "short": "HORA"
-   },
-   {
     "name": "Shadow Esports",
     "org": "",
     "short": "SE"
    },
    {
-    "name": "Avida",
+    "name": "Secret WAG",
     "org": "",
-    "short": "AVD"
+    "short": "WAG"
+   },
+   {
+    "name": "Acrux",
+    "org": "",
+    "short": "ACUX"
    }
   ],
   "stage": "Day 2",
