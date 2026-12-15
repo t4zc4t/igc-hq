@@ -1369,6 +1369,152 @@
  },
  {
   "done": true,
+  "event": "VCT 2025: Pacific Kickoff",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Abyss",
+    "score": [
+     3,
+     13
+    ]
+   },
+   {
+    "map": "Split",
+    "score": [
+     13,
+     7
+    ]
+   },
+   {
+    "map": "Pearl",
+    "score": [
+     13,
+     6
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Main Event: Upper Round 1",
+  "teams": [
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "2",
+    "short": "GE",
+    "won": true
+   },
+   {
+    "name": "Team Secret",
+    "org": "",
+    "score": "1",
+    "short": "TS",
+    "won": false
+   }
+  ],
+  "time": 1737273600,
+  "vlr": 430516
+ },
+ {
+  "done": true,
+  "event": "VCT 2025: Pacific Kickoff",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Split",
+    "score": [
+     6,
+     13
+    ]
+   },
+   {
+    "map": "Abyss",
+    "score": [
+     13,
+     9
+    ]
+   },
+   {
+    "map": "Lotus",
+    "score": [
+     13,
+     8
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Main Event: Upper Quarterfinals",
+  "teams": [
+   {
+    "name": "TALON",
+    "org": "",
+    "score": "2",
+    "short": "TLN",
+    "won": true
+   },
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "1",
+    "short": "GE",
+    "won": false
+   }
+  ],
+  "time": 1737792000,
+  "vlr": 430519
+ },
+ {
+  "done": true,
+  "event": "VCT 2025: Pacific Kickoff",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Abyss",
+    "score": [
+     8,
+     13
+    ]
+   },
+   {
+    "map": "Split",
+    "score": [
+     12,
+     14
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Main Event: Lower Round 1",
+  "teams": [
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "0",
+    "short": "GE",
+    "won": false
+   },
+   {
+    "name": "DetonatioN FocusMe",
+    "org": "",
+    "score": "2",
+    "short": "DFM",
+    "won": true
+   }
+  ],
+  "time": 1737975600,
+  "vlr": 430528
+ },
+ {
+  "done": true,
   "event": "Dust2.in Masters #19",
   "event_url": "https://liquipedia.net/counterstrike/Dust2.in/Masters/19#Results",
   "format": "Bo3",
@@ -1558,6 +1704,365 @@
    }
   ],
   "time": 1740915900
+ },
+ {
+  "done": true,
+  "event": "Challengers 2025: South Asia Stage 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Lotus",
+    "score": [
+     15,
+     13
+    ]
+   },
+   {
+    "map": "Abyss",
+    "score": [
+     9,
+     13
+    ]
+   },
+   {
+    "map": "Fracture",
+    "score": [
+     7,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Main Event: Week 1",
+  "teams": [
+   {
+    "name": "Global Esports Academy",
+    "org": "global",
+    "score": "1",
+    "short": "GEA",
+    "won": false
+   },
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "2",
+    "short": "RNTX",
+    "won": true
+   }
+  ],
+  "time": 1741080600,
+  "vlr": 454659
+ },
+ {
+  "done": true,
+  "event": "Challengers 2025: South Asia Stage 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Pearl",
+    "score": [
+     9,
+     13
+    ]
+   },
+   {
+    "map": "Split",
+    "score": [
+     10,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Main Event: Week 1",
+  "teams": [
+   {
+    "name": "Orangutan",
+    "org": "orangutan",
+    "score": "0",
+    "short": "OGS",
+    "won": false
+   },
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "2",
+    "short": "RNTX",
+    "won": true
+   }
+  ],
+  "time": 1741253400,
+  "vlr": 454663
+ },
+ {
+  "done": true,
+  "event": "Challengers 2025: South Asia Stage 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Pearl",
+    "score": [
+     7,
+     13
+    ]
+   },
+   {
+    "map": "Lotus",
+    "score": [
+     8,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Main Event: Week 1",
+  "teams": [
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "0",
+    "short": "AST",
+    "won": false
+   },
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "2",
+    "short": "RNTX",
+    "won": true
+   }
+  ],
+  "time": 1741426200,
+  "vlr": 454667
+ },
+ {
+  "done": true,
+  "event": "Challengers 2025: South Asia Stage 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Fracture",
+    "score": [
+     9,
+     13
+    ]
+   },
+   {
+    "map": "Lotus",
+    "score": [
+     6,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Main Event: Week 2",
+  "teams": [
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "score": "0",
+    "short": "S8UL",
+    "won": false
+   },
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "2",
+    "short": "RNTX",
+    "won": true
+   }
+  ],
+  "time": 1741599000,
+  "vlr": 454671
+ },
+ {
+  "done": true,
+  "event": "Challengers 2025: South Asia Stage 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Bind",
+    "score": [
+     13,
+     8
+    ]
+   },
+   {
+    "map": "Haven",
+    "score": [
+     13,
+     11
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Main Event: Week 2",
+  "teams": [
+   {
+    "name": "Velocity Gaming",
+    "org": "velocity",
+    "score": "2",
+    "short": "VLT",
+    "won": true
+   },
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "0",
+    "short": "RNTX",
+    "won": false
+   }
+  ],
+  "time": 1742117400,
+  "vlr": 454675
+ },
+ {
+  "done": true,
+  "event": "Challengers 2025: South Asia Stage 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Bind",
+    "score": [
+     2,
+     13
+    ]
+   },
+   {
+    "map": "Pearl",
+    "score": [
+     5,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Main Event: Week 3",
+  "teams": [
+   {
+    "name": "Reckoning Esports",
+    "org": "reckoning",
+    "score": "0",
+    "short": "RGE",
+    "won": false
+   },
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "2",
+    "short": "RNTX",
+    "won": true
+   }
+  ],
+  "time": 1742290200,
+  "vlr": 454679
+ },
+ {
+  "done": true,
+  "event": "Challengers 2025: South Asia Stage 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Lotus",
+    "score": [
+     5,
+     13
+    ]
+   },
+   {
+    "map": "Pearl",
+    "score": [
+     4,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Main Event: Week 3",
+  "teams": [
+   {
+    "name": "AURA",
+    "org": "",
+    "score": "0",
+    "short": "AURA",
+    "won": false
+   },
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "2",
+    "short": "RNTX",
+    "won": true
+   }
+  ],
+  "time": 1742463000,
+  "vlr": 454683
+ },
+ {
+  "done": true,
+  "event": "VCT 2025: Pacific Stage 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Lotus",
+    "score": [
+     7,
+     13
+    ]
+   },
+   {
+    "map": "Pearl",
+    "score": [
+     11,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Group Stage: Week 1",
+  "teams": [
+   {
+    "name": "DetonatioN FocusMe",
+    "org": "",
+    "score": "0",
+    "short": "DFM",
+    "won": false
+   },
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "2",
+    "short": "GE",
+    "won": true
+   }
+  ],
+  "time": 1742630400,
+  "vlr": 458805
  },
  {
   "done": true,
@@ -1753,6 +2258,94 @@
  },
  {
   "done": true,
+  "event": "VCT 2025: Pacific Stage 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Lotus",
+    "score": [
+     13,
+     1
+    ]
+   },
+   {
+    "map": "Haven",
+    "score": [
+     13,
+     11
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Group Stage: Week 2",
+  "teams": [
+   {
+    "name": "BOOM Esports",
+    "org": "",
+    "score": "2",
+    "short": "BME",
+    "won": true
+   },
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "0",
+    "short": "GE",
+    "won": false
+   }
+  ],
+  "time": 1743415800,
+  "vlr": 458816
+ },
+ {
+  "done": true,
+  "event": "VCT 2025: Pacific Stage 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Ascent",
+    "score": [
+     13,
+     3
+    ]
+   },
+   {
+    "map": "Split",
+    "score": [
+     13,
+     10
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Group Stage: Week 3",
+  "teams": [
+   {
+    "name": "KIWOOM DRX",
+    "org": "",
+    "score": "2",
+    "short": "KRX",
+    "won": true
+   },
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "0",
+    "short": "GE",
+    "won": false
+   }
+  ],
+  "time": 1744012800,
+  "vlr": 458821
+ },
+ {
+  "done": true,
   "event": "LPL Road to BC Finals",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2025/LPL/Road_to_Brawl_Cup_Finals#Results",
   "format": "Bo5",
@@ -1798,6 +2391,94 @@
    }
   ],
   "time": 1744536600
+ },
+ {
+  "done": true,
+  "event": "VCT 2025: Pacific Stage 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Haven",
+    "score": [
+     13,
+     5
+    ]
+   },
+   {
+    "map": "Pearl",
+    "score": [
+     13,
+     7
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Group Stage: Week 4",
+  "teams": [
+   {
+    "name": "Gen.G",
+    "org": "",
+    "score": "2",
+    "short": "GEN",
+    "won": true
+   },
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "0",
+    "short": "GE",
+    "won": false
+   }
+  ],
+  "time": 1744542600,
+  "vlr": 458826
+ },
+ {
+  "done": true,
+  "event": "VCT 2025: Pacific Stage 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Split",
+    "score": [
+     13,
+     5
+    ]
+   },
+   {
+    "map": "Lotus",
+    "score": [
+     13,
+     9
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Group Stage: Week 5",
+  "teams": [
+   {
+    "name": "Paper Rex",
+    "org": "",
+    "score": "2",
+    "short": "PRX",
+    "won": true
+   },
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "0",
+    "short": "GE",
+    "won": false
+   }
+  ],
+  "time": 1745049600,
+  "vlr": 458830
  },
  {
   "done": true,
@@ -1969,6 +2650,212 @@
  },
  {
   "done": true,
+  "event": "Challengers 2025: South Asia Stage 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Pearl",
+    "score": [
+     2,
+     13
+    ]
+   },
+   {
+    "map": "Split",
+    "score": [
+     8,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Main Event: Upper Quarterfinals",
+  "teams": [
+   {
+    "name": "XØ IND",
+    "org": "x-ind",
+    "score": "0",
+    "short": "XOGG",
+    "won": false
+   },
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "2",
+    "short": "RNTX",
+    "won": true
+   }
+  ],
+  "time": 1747474200,
+  "vlr": 484661
+ },
+ {
+  "done": true,
+  "event": "Challengers 2025: South Asia Stage 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Lotus",
+    "score": [
+     4,
+     13
+    ]
+   },
+   {
+    "map": "Ascent",
+    "score": [
+     16,
+     14
+    ]
+   },
+   {
+    "map": "Split",
+    "score": [
+     13,
+     10
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Main Event: Upper Semifinals",
+  "teams": [
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "2",
+    "short": "RNTX",
+    "won": true
+   },
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "score": "1",
+    "short": "S8UL",
+    "won": false
+   }
+  ],
+  "time": 1747743300,
+  "vlr": 484664
+ },
+ {
+  "done": true,
+  "event": "Esports World Cup 2025",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Ascent",
+    "score": [
+     7,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Pacific X Asian Champions League Qualifier: Day 1",
+  "teams": [
+   {
+    "name": "T1",
+    "org": "",
+    "score": "0",
+    "short": "T1",
+    "won": false
+   },
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "1",
+    "short": "GE",
+    "won": true
+   }
+  ],
+  "time": 1747893600,
+  "vlr": 489423
+ },
+ {
+  "done": true,
+  "event": "Esports World Cup 2025",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Ascent",
+    "score": [
+     10,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Pacific X Asian Champions League Qualifier: Day 1",
+  "teams": [
+   {
+    "name": "TALON",
+    "org": "",
+    "score": "0",
+    "short": "TLN",
+    "won": false
+   },
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "1",
+    "short": "GE",
+    "won": true
+   }
+  ],
+  "time": 1747899000,
+  "vlr": 489425
+ },
+ {
+  "done": true,
+  "event": "Esports World Cup 2025",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Icebox",
+    "score": [
+     13,
+     8
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Pacific X Asian Champions League Qualifier: Day 1",
+  "teams": [
+   {
+    "name": "Paper Rex",
+    "org": "",
+    "score": "1",
+    "short": "PRX",
+    "won": true
+   },
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "0",
+    "short": "GE",
+    "won": false
+   }
+  ],
+  "time": 1747903800,
+  "vlr": 489426
+ },
+ {
+  "done": true,
   "event": "BSC 25: Brawl Cup",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2025/Brawl_Cup#Group_A",
   "format": "Group A - Bo5",
@@ -2014,6 +2901,50 @@
    }
   ],
   "time": 1748030400
+ },
+ {
+  "done": true,
+  "event": "Esports World Cup 2025",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Haven",
+    "score": [
+     13,
+     10
+    ]
+   },
+   {
+    "map": "Sunset",
+    "score": [
+     13,
+     8
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Pacific X Asian Champions League Qualifier: Semifinals",
+  "teams": [
+   {
+    "name": "KIWOOM DRX",
+    "org": "",
+    "score": "2",
+    "short": "KRX",
+    "won": true
+   },
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "0",
+    "short": "GE",
+    "won": false
+   }
+  ],
+  "time": 1748075400,
+  "vlr": 489435
  },
  {
   "done": true,
@@ -2161,6 +3092,57 @@
  },
  {
   "done": true,
+  "event": "Challengers 2025: South Asia Stage 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Haven",
+    "score": [
+     12,
+     14
+    ]
+   },
+   {
+    "map": "Pearl",
+    "score": [
+     13,
+     9
+    ]
+   },
+   {
+    "map": "Split",
+    "score": [
+     11,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Main Event: Upper Final",
+  "teams": [
+   {
+    "name": "Velocity Gaming",
+    "org": "velocity",
+    "score": "1",
+    "short": "VLT",
+    "won": false
+   },
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "2",
+    "short": "RNTX",
+    "won": true
+   }
+  ],
+  "time": 1748683800,
+  "vlr": 484665
+ },
+ {
+  "done": true,
   "event": "LPL S3 SEA MF",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2025/LPL/Season_3/Southeast_Asia/Monthly_Finals#Results",
   "format": "Bo3",
@@ -2230,6 +3212,138 @@
    }
   ],
   "time": 1748770200
+ },
+ {
+  "done": true,
+  "event": "Challengers 2025: South Asia Stage 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Pearl",
+    "score": [
+     13,
+     5
+    ]
+   },
+   {
+    "map": "Icebox",
+    "score": [
+     13,
+     11
+    ]
+   },
+   {
+    "map": "Ascent",
+    "score": [
+     13,
+     8
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Main Event: Grand Final",
+  "teams": [
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "3",
+    "short": "RNTX",
+    "won": true
+   },
+   {
+    "name": "Reckoning Esports",
+    "org": "reckoning",
+    "score": "0",
+    "short": "RGE",
+    "won": false
+   }
+  ],
+  "time": 1748775600,
+  "vlr": 484666
+ },
+ {
+  "done": true,
+  "event": "Global Esports: Face Off Corrode",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Corrode",
+    "score": [
+     12,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Main Event: Match 1",
+  "teams": [
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "0",
+    "short": "GE",
+    "won": false
+   },
+   {
+    "name": "Team Secret",
+    "org": "",
+    "score": "1",
+    "short": "TS",
+    "won": true
+   }
+  ],
+  "time": 1750683600,
+  "vlr": 508366
+ },
+ {
+  "done": true,
+  "event": "Challengers 2025: South Asia Stage 3",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Icebox",
+    "score": [
+     13,
+     4
+    ]
+   },
+   {
+    "map": "Split",
+    "score": [
+     13,
+     0
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Group Stage: Opening (A)",
+  "teams": [
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "2",
+    "short": "RNTX",
+    "won": true
+   },
+   {
+    "name": "XØ IND",
+    "org": "x-ind",
+    "score": "0",
+    "short": "XOGG",
+    "won": false
+   }
+  ],
+  "time": 1751103000,
+  "vlr": 509514
  },
  {
   "done": true,
@@ -2305,6 +3419,379 @@
  },
  {
   "done": true,
+  "event": "Challengers 2025: South Asia Stage 3",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Ascent",
+    "score": [
+     16,
+     14
+    ]
+   },
+   {
+    "map": "Split",
+    "score": [
+     8,
+     13
+    ]
+   },
+   {
+    "map": "Icebox",
+    "score": [
+     13,
+     8
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Group Stage: Winner's (A)",
+  "teams": [
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "score": "2",
+    "short": "S8UL",
+    "won": true
+   },
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "1",
+    "short": "RNTX",
+    "won": false
+   }
+  ],
+  "time": 1751189400,
+  "vlr": 509515
+ },
+ {
+  "done": true,
+  "event": "Challengers 2025: South Asia Stage 3",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Pearl",
+    "score": [
+     6,
+     13
+    ]
+   },
+   {
+    "map": "Lotus",
+    "score": [
+     13,
+     7
+    ]
+   },
+   {
+    "map": "Ascent",
+    "score": [
+     6,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Group Stage: Decider (A)",
+  "teams": [
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "1",
+    "short": "RNTX",
+    "won": false
+   },
+   {
+    "name": "Global Esports Academy",
+    "org": "global",
+    "score": "2",
+    "short": "GEA",
+    "won": true
+   }
+  ],
+  "time": 1751362200,
+  "vlr": 509517
+ },
+ {
+  "done": true,
+  "event": "Challengers 2025 South Asia: Ascension Qualifiers",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Sunset",
+    "score": [
+     11,
+     13
+    ]
+   },
+   {
+    "map": "Haven",
+    "score": [
+     12,
+     14
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Playoffs: Upper Semifinals",
+  "teams": [
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "0",
+    "short": "RNTX",
+    "won": false
+   },
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "score": "2",
+    "short": "S8UL",
+    "won": true
+   }
+  ],
+  "time": 1751887800,
+  "vlr": 511534
+ },
+ {
+  "done": true,
+  "event": "Challengers 2025 South Asia: Ascension Qualifiers",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Sunset",
+    "score": [
+     13,
+     2
+    ]
+   },
+   {
+    "map": "Haven",
+    "score": [
+     7,
+     13
+    ]
+   },
+   {
+    "map": "Split",
+    "score": [
+     13,
+     6
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Playoffs: Lower Round 1",
+  "teams": [
+   {
+    "name": "DOT EXE",
+    "org": "dot-exe",
+    "score": "2",
+    "short": "DXE",
+    "won": true
+   },
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "1",
+    "short": "RNTX",
+    "won": false
+   }
+  ],
+  "time": 1751976000,
+  "vlr": 511537
+ },
+ {
+  "done": true,
+  "event": "Game Changers 2025: South Asia Split 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Haven",
+    "score": [
+     13,
+     8
+    ]
+   },
+   {
+    "map": "Sunset",
+    "score": [
+     16,
+     14
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Open Qualifier 2: Semifinals",
+  "teams": [
+   {
+    "name": "ZeroFrags GC",
+    "org": "",
+    "score": "2",
+    "short": "ZF.GC",
+    "won": true
+   },
+   {
+    "name": "Rising Esports GC",
+    "org": "rising",
+    "score": "0",
+    "short": "RIE",
+    "won": false
+   }
+  ],
+  "time": 1752568200,
+  "vlr": 518197
+ },
+ {
+  "done": true,
+  "event": "Game Changers 2025: South Asia Split 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Sunset",
+    "score": [
+     3,
+     13
+    ]
+   },
+   {
+    "map": "Sunset",
+    "score": [
+     3,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Open Qualifier 2: 3rd Slot Match",
+  "teams": [
+   {
+    "name": "huntrix",
+    "org": "",
+    "score": "0",
+    "short": "HUNT",
+    "won": false
+   },
+   {
+    "name": "Rising Esports GC",
+    "org": "rising",
+    "score": "2",
+    "short": "RIE",
+    "won": true
+   }
+  ],
+  "time": 1752579000,
+  "vlr": 518199
+ },
+ {
+  "done": true,
+  "event": "VCT 2025: Pacific Stage 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Corrode",
+    "score": [
+     7,
+     13
+    ]
+   },
+   {
+    "map": "Haven",
+    "score": [
+     5,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Group Stage: Week 1",
+  "teams": [
+   {
+    "name": "Rex Regum Qeon",
+    "org": "",
+    "score": "0",
+    "short": "RRQ",
+    "won": false
+   },
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "2",
+    "short": "GE",
+    "won": true
+   }
+  ],
+  "time": 1752739200,
+  "vlr": 508819
+ },
+ {
+  "done": true,
+  "event": "Game Changers 2025: South Asia Split 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Haven",
+    "score": [
+     13,
+     3
+    ]
+   },
+   {
+    "map": "TBD",
+    "score": [
+     0,
+     0
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Main Event: Upper Quarterfinals",
+  "teams": [
+   {
+    "name": "Velocity Gaming X",
+    "org": "",
+    "score": "2",
+    "short": "VLTX",
+    "won": true
+   },
+   {
+    "name": "Rising Esports GC",
+    "org": "rising",
+    "score": "0",
+    "short": "RIE",
+    "won": false
+   }
+  ],
+  "time": 1752748200,
+  "vlr": 518227
+ },
+ {
+  "done": true,
   "event": "CDM 2025 Stage 1",
   "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2025/Stage_1#Day_2",
   "format": "Day 2 - Bo3",
@@ -2326,6 +3813,50 @@
    }
   ],
   "time": 1752831900
+ },
+ {
+  "done": true,
+  "event": "Game Changers 2025: South Asia Split 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Lotus",
+    "score": [
+     13,
+     8
+    ]
+   },
+   {
+    "map": "Haven",
+    "score": [
+     13,
+     11
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Main Event: Lower Round 1",
+  "teams": [
+   {
+    "name": "Rising Esports GC",
+    "org": "rising",
+    "score": "2",
+    "short": "RIE",
+    "won": true
+   },
+   {
+    "name": "Overbuff",
+    "org": "",
+    "score": "0",
+    "short": "OVER",
+    "won": false
+   }
+  ],
+  "time": 1752834600,
+  "vlr": 518235
  },
  {
   "done": true,
@@ -2425,6 +3956,108 @@
  },
  {
   "done": true,
+  "event": "VCT 2025: Pacific Stage 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Bind",
+    "score": [
+     5,
+     13
+    ]
+   },
+   {
+    "map": "Corrode",
+    "score": [
+     13,
+     9
+    ]
+   },
+   {
+    "map": "Lotus",
+    "score": [
+     11,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Group Stage: Week 1",
+  "teams": [
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "1",
+    "short": "GE",
+    "won": false
+   },
+   {
+    "name": "Team Secret",
+    "org": "",
+    "score": "2",
+    "short": "TS",
+    "won": true
+   }
+  ],
+  "time": 1752912000,
+  "vlr": 508823
+ },
+ {
+  "done": true,
+  "event": "Game Changers 2025: South Asia Split 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Haven",
+    "score": [
+     10,
+     13
+    ]
+   },
+   {
+    "map": "Ascent",
+    "score": [
+     13,
+     9
+    ]
+   },
+   {
+    "map": "Bind",
+    "score": [
+     13,
+     7
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Main Event: Lower Round 2",
+  "teams": [
+   {
+    "name": "ZeroFrags GC",
+    "org": "",
+    "score": "2",
+    "short": "ZF.GC",
+    "won": true
+   },
+   {
+    "name": "Rising Esports GC",
+    "org": "rising",
+    "score": "1",
+    "short": "RIE",
+    "won": false
+   }
+  ],
+  "time": 1752917400,
+  "vlr": 518237
+ },
+ {
+  "done": true,
   "event": "CODM Champs 2025 IN Qual",
   "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_World_Championship/2025/India/Qualifier#Stage_3_Finals",
   "format": "Stage 3 Finals - Bo5",
@@ -2518,6 +4151,57 @@
    }
   ],
   "time": 1753354500
+ },
+ {
+  "done": true,
+  "event": "VCT 2025: Pacific Stage 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Icebox",
+    "score": [
+     3,
+     13
+    ]
+   },
+   {
+    "map": "Haven",
+    "score": [
+     13,
+     3
+    ]
+   },
+   {
+    "map": "Corrode",
+    "score": [
+     13,
+     7
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Group Stage: Week 2",
+  "teams": [
+   {
+    "name": "Gen.G",
+    "org": "",
+    "score": "2",
+    "short": "GEN",
+    "won": true
+   },
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "1",
+    "short": "GE",
+    "won": false
+   }
+  ],
+  "time": 1753430400,
+  "vlr": 508828
  },
  {
   "done": true,
@@ -2665,6 +4349,50 @@
  },
  {
   "done": true,
+  "event": "VCT 2025: Pacific Stage 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Corrode",
+    "score": [
+     13,
+     7
+    ]
+   },
+   {
+    "map": "Bind",
+    "score": [
+     13,
+     8
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Group Stage: Week 3",
+  "teams": [
+   {
+    "name": "Nongshim RedForce",
+    "org": "",
+    "score": "2",
+    "short": "NS",
+    "won": true
+   },
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "0",
+    "short": "GE",
+    "won": false
+   }
+  ],
+  "time": 1754208000,
+  "vlr": 508838
+ },
+ {
+  "done": true,
   "event": "CDM 2025 Stage 2",
   "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2025/Stage_2#Day_6",
   "format": "Day 6 - Bo5",
@@ -2734,6 +4462,50 @@
    }
   ],
   "time": 1754722800
+ },
+ {
+  "done": true,
+  "event": "VCT 2025: Pacific Stage 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Lotus",
+    "score": [
+     13,
+     10
+    ]
+   },
+   {
+    "map": "Icebox",
+    "score": [
+     13,
+     10
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Group Stage: Week 4",
+  "teams": [
+   {
+    "name": "KIWOOM DRX",
+    "org": "",
+    "score": "2",
+    "short": "KRX",
+    "won": true
+   },
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "0",
+    "short": "GE",
+    "won": false
+   }
+  ],
+  "time": 1754726400,
+  "vlr": 508842
  },
  {
   "done": true,
@@ -3073,6 +4845,50 @@
  },
  {
   "done": true,
+  "event": "Game Changers 2025: Pacific",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Bind",
+    "score": [
+     13,
+     2
+    ]
+   },
+   {
+    "map": "Abyss",
+    "score": [
+     13,
+     2
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Main Event: Upper Quarterfinals",
+  "teams": [
+   {
+    "name": "Xipto Esports GC",
+    "org": "",
+    "score": "2",
+    "short": "XIP.GC",
+    "won": true
+   },
+   {
+    "name": "Rising Esports GC",
+    "org": "rising",
+    "score": "0",
+    "short": "RIE",
+    "won": false
+   }
+  ],
+  "time": 1759737600,
+  "vlr": 555492
+ },
+ {
+  "done": true,
   "event": "LEN 2025 - Liga 2",
   "event_url": "https://liquipedia.net/mobilelegends/Liga_Esports_Nasional/2025/Liga/2/Group_Stage#Week_3",
   "format": "Week 3 - Bo2",
@@ -3094,6 +4910,50 @@
    }
   ],
   "time": 1759912200
+ },
+ {
+  "done": true,
+  "event": "Game Changers 2025: Pacific",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Ascent",
+    "score": [
+     13,
+     15
+    ]
+   },
+   {
+    "map": "Corrode",
+    "score": [
+     6,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Main Event: Lower Round 1",
+  "teams": [
+   {
+    "name": "Rising Esports GC",
+    "org": "rising",
+    "score": "0",
+    "short": "RIE",
+    "won": false
+   },
+   {
+    "name": "REIGNITE Lily",
+    "org": "",
+    "score": "2",
+    "short": "RIG.LI",
+    "won": true
+   }
+  ],
+  "time": 1759914600,
+  "vlr": 555500
  },
  {
   "done": true,
@@ -3817,6 +5677,57 @@
  },
  {
   "done": true,
+  "event": "SOOP Valorant League 2025",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Pearl",
+    "score": [
+     13,
+     6
+    ]
+   },
+   {
+    "map": "Abyss",
+    "score": [
+     4,
+     13
+    ]
+   },
+   {
+    "map": "Haven",
+    "score": [
+     7,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Southeast Asian Qualifier: Upper Quarterfinals",
+  "teams": [
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "1",
+    "short": "GE",
+    "won": false
+   },
+   {
+    "name": "Fancy United Esports",
+    "org": "",
+    "score": "2",
+    "short": "FCY",
+    "won": true
+   }
+  ],
+  "time": 1762761600,
+  "vlr": 584420
+ },
+ {
+  "done": true,
   "event": "ECL Season 50: NA Cup #4",
   "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_50/North_America/Cup_4#Results",
   "format": "Bo3",
@@ -3865,6 +5776,50 @@
  },
  {
   "done": true,
+  "event": "SOOP Valorant League 2025",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Bind",
+    "score": [
+     13,
+     3
+    ]
+   },
+   {
+    "map": "Split",
+    "score": [
+     13,
+     4
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Southeast Asian Qualifier: Lower Round 1",
+  "teams": [
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "2",
+    "short": "GE",
+    "won": true
+   },
+   {
+    "name": "Team NKT",
+    "org": "",
+    "score": "0",
+    "short": "NKT",
+    "won": false
+   }
+  ],
+  "time": 1762953300,
+  "vlr": 584428
+ },
+ {
+  "done": true,
   "event": "Mythic Showdown S2",
   "event_url": "https://liquipedia.net/mobilelegends/Mythic_Showdown/Season_2/Swiss_Stage#Round_1",
   "format": "Round 1 - Bo1",
@@ -3910,6 +5865,57 @@
    }
   ],
   "time": 1763028000
+ },
+ {
+  "done": true,
+  "event": "SOOP Valorant League 2025",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Haven",
+    "score": [
+     17,
+     19
+    ]
+   },
+   {
+    "map": "Bind",
+    "score": [
+     13,
+     9
+    ]
+   },
+   {
+    "map": "Sunset",
+    "score": [
+     13,
+     9
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Southeast Asian Qualifier: Lower Round 2",
+  "teams": [
+   {
+    "name": "Fancy United Esports",
+    "org": "",
+    "score": "2",
+    "short": "FCY",
+    "won": true
+   },
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "1",
+    "short": "GE",
+    "won": false
+   }
+  ],
+  "time": 1763040600,
+  "vlr": 584430
  },
  {
   "done": true,
@@ -5889,6 +7895,50 @@
  },
  {
   "done": true,
+  "event": "VCT 2026: Pacific Kickoff",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Abyss",
+    "score": [
+     7,
+     13
+    ]
+   },
+   {
+    "map": "Split",
+    "score": [
+     7,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Main Event: Upper Round 1",
+  "teams": [
+   {
+    "name": "VARREL",
+    "org": "",
+    "score": "0",
+    "short": "VL",
+    "won": false
+   },
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "2",
+    "short": "GE",
+    "won": true
+   }
+  ],
+  "time": 1769155200,
+  "vlr": 595632
+ },
+ {
+  "done": true,
   "event": "Dust2.in Masters #30",
   "event_url": "https://liquipedia.net/counterstrike/Dust2.in/Masters/30#Results",
   "format": "Bo3",
@@ -5910,6 +7960,152 @@
    }
   ],
   "time": 1769321100
+ },
+ {
+  "done": true,
+  "event": "VCT 2026: Pacific Kickoff",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Breeze",
+    "score": [
+     13,
+     10
+    ]
+   },
+   {
+    "map": "Split",
+    "score": [
+     5,
+     13
+    ]
+   },
+   {
+    "map": "Bind",
+    "score": [
+     13,
+     10
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Main Event: Upper Round 2",
+  "teams": [
+   {
+    "name": "Paper Rex",
+    "org": "",
+    "score": "2",
+    "short": "PRX",
+    "won": true
+   },
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "1",
+    "short": "GE",
+    "won": false
+   }
+  ],
+  "time": 1769328000,
+  "vlr": 595636
+ },
+ {
+  "done": true,
+  "event": "VCT 2026: Pacific Kickoff",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Haven",
+    "score": [
+     11,
+     13
+    ]
+   },
+   {
+    "map": "Abyss",
+    "score": [
+     9,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Main Event: Middle Round 1",
+  "teams": [
+   {
+    "name": "ZETA DIVISION",
+    "org": "",
+    "score": "0",
+    "short": "ZETA",
+    "won": false
+   },
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "2",
+    "short": "GE",
+    "won": true
+   }
+  ],
+  "time": 1769680800,
+  "vlr": 595642
+ },
+ {
+  "done": true,
+  "event": "VCT 2026: Pacific Kickoff",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Breeze",
+    "score": [
+     3,
+     13
+    ]
+   },
+   {
+    "map": "Pearl",
+    "score": [
+     13,
+     9
+    ]
+   },
+   {
+    "map": "Split",
+    "score": [
+     13,
+     8
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Main Event: Middle Round 2",
+  "teams": [
+   {
+    "name": "DetonatioN FocusMe",
+    "org": "",
+    "score": "2",
+    "short": "DFM",
+    "won": true
+   },
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "1",
+    "short": "GE",
+    "won": false
+   }
+  ],
+  "time": 1769932800,
+  "vlr": 595645
  },
  {
   "done": true,
@@ -5985,6 +8181,57 @@
  },
  {
   "done": true,
+  "event": "VCT 2026: Pacific Kickoff",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Breeze",
+    "score": [
+     13,
+     15
+    ]
+   },
+   {
+    "map": "Abyss",
+    "score": [
+     13,
+     11
+    ]
+   },
+   {
+    "map": "Haven",
+    "score": [
+     13,
+     11
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Main Event: Lower Round 2",
+  "teams": [
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "2",
+    "short": "GE",
+    "won": true
+   },
+   {
+    "name": "Gen.G",
+    "org": "",
+    "score": "1",
+    "short": "GEN",
+    "won": false
+   }
+  ],
+  "time": 1770462000,
+  "vlr": 595654
+ },
+ {
+  "done": true,
   "event": "Ace North American Masters",
   "event_url": "https://liquipedia.net/counterstrike/Liga_Ace_Esports/North_American_Masters/2026/Spring#Results",
   "format": "Bo3",
@@ -6030,6 +8277,57 @@
    }
   ],
   "time": 1770531900
+ },
+ {
+  "done": true,
+  "event": "VCT 2026: Pacific Kickoff",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Corrode",
+    "score": [
+     13,
+     10
+    ]
+   },
+   {
+    "map": "Breeze",
+    "score": [
+     6,
+     13
+    ]
+   },
+   {
+    "map": "Split",
+    "score": [
+     14,
+     12
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Main Event: Lower Round 3",
+  "teams": [
+   {
+    "name": "Paper Rex",
+    "org": "",
+    "score": "2",
+    "short": "PRX",
+    "won": true
+   },
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "1",
+    "short": "GE",
+    "won": false
+   }
+  ],
+  "time": 1770544800,
+  "vlr": 595656
  },
  {
   "done": true,
@@ -9614,8 +11912,8 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 1",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_1_&_2",
+  "event": "VCL 26: SA Split 1",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -9665,8 +11963,8 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 1",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_3_&_4",
+  "event": "VCL 26: SA Split 1",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -9753,8 +12051,8 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 1",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_3_&_4",
+  "event": "VCL 26: SA Split 1",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -9797,8 +12095,8 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 1",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_3_&_4",
+  "event": "VCL 26: SA Split 1",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -9933,8 +12231,8 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 1",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_5_&_6",
+  "event": "VCL 26: SA Split 1",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -10073,8 +12371,8 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 1",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_5_&_6",
+  "event": "VCL 26: SA Split 1",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -10165,8 +12463,8 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 1",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_7_&_8",
+  "event": "VCL 26: SA Split 1",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -10332,8 +12630,8 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 1",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_7_&_8",
+  "event": "VCL 26: SA Split 1",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -10492,8 +12790,8 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 1",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_9_&_10",
+  "event": "VCL 26: SA Split 1",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -10567,8 +12865,8 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 1",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_9_&_10",
+  "event": "VCL 26: SA Split 1",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -10707,8 +13005,8 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 1",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_11_&_12",
+  "event": "VCL 26: SA Split 1",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -11127,8 +13425,8 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 1",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_13_&_14",
+  "event": "VCL 26: SA Split 1",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -11195,8 +13493,8 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 1",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_13_&_14",
+  "event": "VCL 26: SA Split 1",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -11284,6 +13582,50 @@
    }
   ],
   "time": 1775129400
+ },
+ {
+  "done": true,
+  "event": "VCT 2026: Pacific Stage 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Bind",
+    "score": [
+     8,
+     13
+    ]
+   },
+   {
+    "map": "Split",
+    "score": [
+     4,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Group Stage: Week 1",
+  "teams": [
+   {
+    "name": "Gen.G",
+    "org": "",
+    "score": "0",
+    "short": "GEN",
+    "won": false
+   },
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "2",
+    "short": "GE",
+    "won": true
+   }
+  ],
+  "time": 1775203200,
+  "vlr": 644652
  },
  {
   "done": true,
@@ -11614,8 +13956,8 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 1",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Playoffs",
+  "event": "VCL 26: SA Split 1",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -11658,8 +14000,8 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 1",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Playoffs",
+  "event": "VCL 26: SA Split 1",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -11744,6 +14086,50 @@
    }
   ],
   "time": 1775809800
+ },
+ {
+  "done": true,
+  "event": "VCT 2026: Pacific Stage 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Split",
+    "score": [
+     9,
+     13
+    ]
+   },
+   {
+    "map": "Lotus",
+    "score": [
+     9,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Group Stage: Week 2",
+  "teams": [
+   {
+    "name": "Team Secret",
+    "org": "",
+    "score": "0",
+    "short": "TS",
+    "won": false
+   },
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "2",
+    "short": "GE",
+    "won": true
+   }
+  ],
+  "time": 1775894400,
+  "vlr": 644660
  },
  {
   "done": true,
@@ -12179,8 +14565,8 @@
  },
  {
   "done": true,
-  "event": "VCT GC: SA S1",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
+  "event": "GC 26: SA Split 1",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -12230,8 +14616,8 @@
  },
  {
   "done": true,
-  "event": "VCT GC: SA S1",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
+  "event": "GC 26: SA Split 1",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -12281,8 +14667,8 @@
  },
  {
   "done": true,
-  "event": "VCT GC: SA S1",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
+  "event": "GC 26: SA Split 1",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -12325,8 +14711,8 @@
  },
  {
   "done": true,
-  "event": "VCT GC: SA S1",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
+  "event": "GC 26: SA Split 1",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -12424,8 +14810,8 @@
  },
  {
   "done": true,
-  "event": "VCT GC: SA S1",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
+  "event": "GC 26: SA Split 1",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -12468,8 +14854,8 @@
  },
  {
   "done": true,
-  "event": "VCT GC: SA S1",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
+  "event": "GC 26: SA Split 1",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -12512,8 +14898,8 @@
  },
  {
   "done": true,
-  "event": "VCT GC: SA S1",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
+  "event": "GC 26: SA Split 1",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -12589,6 +14975,50 @@
   "stage": "Round 2: A vs B",
   "teams": [],
   "time": 1776484800
+ },
+ {
+  "done": true,
+  "event": "VCT 2026: Pacific Stage 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Fracture",
+    "score": [
+     13,
+     8
+    ]
+   },
+   {
+    "map": "Haven",
+    "score": [
+     13,
+     9
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Group Stage: Week 3",
+  "teams": [
+   {
+    "name": "KIWOOM DRX",
+    "org": "",
+    "score": "2",
+    "short": "KRX",
+    "won": true
+   },
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "0",
+    "short": "GE",
+    "won": false
+   }
+  ],
+  "time": 1776499200,
+  "vlr": 644667
  },
  {
   "done": true,
@@ -12805,6 +15235,50 @@
    }
   ],
   "time": 1776756600
+ },
+ {
+  "done": true,
+  "event": "VCT 2026: Pacific Stage 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Split",
+    "score": [
+     13,
+     3
+    ]
+   },
+   {
+    "map": "Pearl",
+    "score": [
+     13,
+     8
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Group Stage: Week 4",
+  "teams": [
+   {
+    "name": "Paper Rex",
+    "org": "",
+    "score": "2",
+    "short": "PRX",
+    "won": true
+   },
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "0",
+    "short": "GE",
+    "won": false
+   }
+  ],
+  "time": 1777028400,
+  "vlr": 644672
  },
  {
   "done": true,
@@ -13125,8 +15599,8 @@
  },
  {
   "done": true,
-  "event": "VCT GC: SA S1",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
+  "event": "GC 26: SA Split 1",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -13169,8 +15643,8 @@
  },
  {
   "done": true,
-  "event": "VCT GC: SA S1",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
+  "event": "GC 26: SA Split 1",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -13237,8 +15711,8 @@
  },
  {
   "done": true,
-  "event": "VCT GC: SA S1",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
+  "event": "GC 26: SA Split 1",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -13357,6 +15831,57 @@
    }
   ],
   "time": 1777683600
+ },
+ {
+  "done": true,
+  "event": "VCT 2026: Pacific Stage 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Breeze",
+    "score": [
+     5,
+     13
+    ]
+   },
+   {
+    "map": "Bind",
+    "score": [
+     13,
+     11
+    ]
+   },
+   {
+    "map": "Haven",
+    "score": [
+     12,
+     14
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Group Stage: Week 5",
+  "teams": [
+   {
+    "name": "Nongshim RedForce",
+    "org": "",
+    "score": "1",
+    "short": "NS",
+    "won": false
+   },
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "2",
+    "short": "GE",
+    "won": true
+   }
+  ],
+  "time": 1777720200,
+  "vlr": 644680
  },
  {
   "done": true,
@@ -13520,8 +16045,8 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 1 Rele.",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Relegation#Phase_1",
+  "event": "VCL 26: SA Split 2",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -13666,8 +16191,8 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 1 Rele.",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Relegation#Phase_1",
+  "event": "VCL 26: SA Split 2",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -13710,8 +16235,8 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 1 Rele.",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Relegation#Phase_1",
+  "event": "VCL 26: SA Split 2",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -13798,8 +16323,8 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 1 Rele.",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Relegation#Phase_1",
+  "event": "VCL 26: SA Split 2",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -13842,8 +16367,8 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 1 Rele.",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Relegation#Phase_1",
+  "event": "VCL 26: SA Split 2",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -13937,8 +16462,8 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 1 Rele.",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Relegation#Phase_1",
+  "event": "VCL 26: SA Split 2",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -13985,6 +16510,101 @@
   ],
   "time": 1778063400,
   "vlr": 669253
+ },
+ {
+  "done": true,
+  "event": "VCT 2026: Pacific Stage 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Breeze",
+    "score": [
+     11,
+     13
+    ]
+   },
+   {
+    "map": "Pearl",
+    "score": [
+     10,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Playoffs: Upper Round 1",
+  "teams": [
+   {
+    "name": "Rex Regum Qeon",
+    "org": "",
+    "score": "0",
+    "short": "RRQ",
+    "won": false
+   },
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "2",
+    "short": "GE",
+    "won": true
+   }
+  ],
+  "time": 1778140800,
+  "vlr": 666488
+ },
+ {
+  "done": true,
+  "event": "VCT 2026: Pacific Stage 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Breeze",
+    "score": [
+     9,
+     13
+    ]
+   },
+   {
+    "map": "Lotus",
+    "score": [
+     13,
+     6
+    ]
+   },
+   {
+    "map": "Pearl",
+    "score": [
+     5,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Playoffs: Upper Semifinals",
+  "teams": [
+   {
+    "name": "Paper Rex",
+    "org": "",
+    "score": "1",
+    "short": "PRX",
+    "won": false
+   },
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "2",
+    "short": "GE",
+    "won": true
+   }
+  ],
+  "time": 1778227200,
+  "vlr": 666490
  },
  {
   "done": true,
@@ -14339,8 +16959,8 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 1 Rele.",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Relegation#Phase_2",
+  "event": "VCL 26: SA Split 2",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -14451,8 +17071,8 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 1 Rele.",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Relegation#Phase_2",
+  "event": "VCL 26: SA Split 2",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -14576,6 +17196,50 @@
  },
  {
   "done": true,
+  "event": "VCT 2026: Pacific Stage 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Split",
+    "score": [
+     11,
+     13
+    ]
+   },
+   {
+    "map": "Breeze",
+    "score": [
+     8,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Playoffs: Upper Final",
+  "teams": [
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "0",
+    "short": "GE",
+    "won": false
+   },
+   {
+    "name": "FULL SENSE",
+    "org": "",
+    "score": "2",
+    "short": "FS",
+    "won": true
+   }
+  ],
+  "time": 1778839200,
+  "vlr": 666492
+ },
+ {
+  "done": true,
   "event": "VCL 26: SA Split 2",
   "event_url": "",
   "format": "",
@@ -14675,6 +17339,57 @@
   ],
   "time": 1778866200,
   "vlr": 687996
+ },
+ {
+  "done": true,
+  "event": "VCT 2026: Pacific Stage 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Haven",
+    "score": [
+     6,
+     13
+    ]
+   },
+   {
+    "map": "Lotus",
+    "score": [
+     4,
+     13
+    ]
+   },
+   {
+    "map": "Ascent",
+    "score": [
+     11,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Playoffs: Lower Final",
+  "teams": [
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "0",
+    "short": "GE",
+    "won": false
+   },
+   {
+    "name": "Paper Rex",
+    "org": "",
+    "score": "3",
+    "short": "PRX",
+    "won": true
+   }
+  ],
+  "time": 1778925600,
+  "vlr": 666499
  },
  {
   "done": true,
@@ -15156,8 +17871,8 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 2",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_1_&_2",
+  "event": "VCL 26: SA Split 2",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -15224,8 +17939,8 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 2",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_1_&_2",
+  "event": "VCL 26: SA Split 2",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -15275,8 +17990,8 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 2",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_1_&_2",
+  "event": "VCL 26: SA Split 2",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -15326,6 +18041,50 @@
  },
  {
   "done": true,
+  "event": "Esports World Cup 2026: Pacific Qualifier",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Split",
+    "score": [
+     11,
+     13
+    ]
+   },
+   {
+    "map": "Pearl",
+    "score": [
+     4,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Stage 2: Upper Quarterfinals",
+  "teams": [
+   {
+    "name": "DetonatioN FocusMe",
+    "org": "",
+    "score": "0",
+    "short": "DFM",
+    "won": false
+   },
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "2",
+    "short": "GE",
+    "won": true
+   }
+  ],
+  "time": 1779436800,
+  "vlr": 675204
+ },
+ {
+  "done": true,
   "event": "VCL 26: SA Split 2",
   "event_url": "",
   "format": "",
@@ -15370,8 +18129,8 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 2",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_3_&_4",
+  "event": "VCL 26: SA Split 2",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -15450,8 +18209,8 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 2",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_3_&_4",
+  "event": "VCL 26: SA Split 2",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -15494,8 +18253,8 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 2",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_3_&_4",
+  "event": "VCL 26: SA Split 2",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -15574,8 +18333,73 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 2",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_5_&_6",
+  "event": "Esports World Cup 2026: Pacific Qualifier",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Split",
+    "score": [
+     16,
+     14
+    ]
+   },
+   {
+    "map": "Pearl",
+    "score": [
+     1,
+     13
+    ]
+   },
+   {
+    "map": "Haven",
+    "score": [
+     7,
+     13
+    ]
+   },
+   {
+    "map": "Breeze",
+    "score": [
+     13,
+     9
+    ]
+   },
+   {
+    "map": "Ascent",
+    "score": [
+     11,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Stage 2: Upper Semifinals",
+  "teams": [
+   {
+    "name": "Nongshim RedForce",
+    "org": "",
+    "score": "2",
+    "short": "NS",
+    "won": false
+   },
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "3",
+    "short": "GE",
+    "won": true
+   }
+  ],
+  "time": 1779609600,
+  "vlr": 675206
+ },
+ {
+  "done": true,
+  "event": "VCL 26: SA Split 2",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -15649,8 +18473,8 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 2",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_5_&_6",
+  "event": "VCL 26: SA Split 2",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -15693,8 +18517,8 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 2",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_5_&_6",
+  "event": "VCL 26: SA Split 2",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -15744,8 +18568,8 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 2",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_7_&_8",
+  "event": "VCL 26: SA Split 2",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -15795,8 +18619,8 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 2",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_7_&_8",
+  "event": "VCL 26: SA Split 2",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -15887,8 +18711,8 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 2",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_7_&_8",
+  "event": "VCL 26: SA Split 2",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -16320,8 +19144,8 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 2",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_9_&_10",
+  "event": "VCL 26: SA Split 2",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -16412,8 +19236,8 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 2",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_9_&_10",
+  "event": "VCL 26: SA Split 2",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -16524,8 +19348,8 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 2",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_11_&_12",
+  "event": "VCL 26: SA Split 2",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -16575,8 +19399,8 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 2",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_11_&_12",
+  "event": "VCL 26: SA Split 2",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -16619,8 +19443,8 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 2",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_13_&_14",
+  "event": "VCL 26: SA Split 2",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -16670,8 +19494,8 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 2",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_13_&_14",
+  "event": "VCL 26: SA Split 2",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -16714,8 +19538,8 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 2",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_13_&_14",
+  "event": "VCL 26: SA Split 2",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -16808,6 +19632,159 @@
   "stage": "Grand Final",
   "teams": [],
   "time": 1780718400
+ },
+ {
+  "done": true,
+  "event": "Valorant Masters London 2026",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Pearl",
+    "score": [
+     4,
+     13
+    ]
+   },
+   {
+    "map": "Fracture",
+    "score": [
+     13,
+     11
+    ]
+   },
+   {
+    "map": "Split",
+    "score": [
+     13,
+     9
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Swiss Stage: Round 1",
+  "teams": [
+   {
+    "name": "LEVIATÁN",
+    "org": "",
+    "score": "2",
+    "short": "LEV",
+    "won": true
+   },
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "1",
+    "short": "GE",
+    "won": false
+   }
+  ],
+  "time": 1780848000,
+  "vlr": 684612
+ },
+ {
+  "done": true,
+  "event": "Valorant Masters London 2026",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Split",
+    "score": [
+     9,
+     13
+    ]
+   },
+   {
+    "map": "Breeze",
+    "score": [
+     13,
+     8
+    ]
+   },
+   {
+    "map": "Pearl",
+    "score": [
+     13,
+     8
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Swiss Stage: Round 2 (0-1)",
+  "teams": [
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "2",
+    "short": "GE",
+    "won": true
+   },
+   {
+    "name": "FULL SENSE",
+    "org": "",
+    "score": "1",
+    "short": "FS",
+    "won": false
+   }
+  ],
+  "time": 1781025600,
+  "vlr": 684617
+ },
+ {
+  "done": true,
+  "event": "Valorant Masters London 2026",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Haven",
+    "score": [
+     13,
+     10
+    ]
+   },
+   {
+    "map": "Lotus",
+    "score": [
+     9,
+     13
+    ]
+   },
+   {
+    "map": "Breeze",
+    "score": [
+     10,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Swiss Stage: Round 3 (1-1)",
+  "teams": [
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "1",
+    "short": "GE",
+    "won": false
+   },
+   {
+    "name": "Xi Lai Gaming",
+    "org": "",
+    "score": "2",
+    "short": "XLG",
+    "won": true
+   }
+  ],
+  "time": 1781113200,
+  "vlr": 684618
  },
  {
   "done": true,
@@ -17291,8 +20268,8 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 2",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Playoffs",
+  "event": "VCL 26: SA Split 2",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -17455,8 +20432,8 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 2",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Playoffs",
+  "event": "VCL 26: SA Split 2",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -17554,8 +20531,8 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 2",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Playoffs",
+  "event": "VCL 26: SA Split 2",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -18109,8 +21086,8 @@
  },
  {
   "done": true,
-  "event": "VCT GC: SA S2 OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2/Open_Qualifier#Results",
+  "event": "GC 26: SA Split 2",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -18153,8 +21130,8 @@
  },
  {
   "done": true,
-  "event": "VCT GC: SA S2 OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2/Open_Qualifier#Results",
+  "event": "GC 26: SA Split 2",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -18204,8 +21181,8 @@
  },
  {
   "done": true,
-  "event": "VCT GC: SA S2 OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2/Open_Qualifier#Results",
+  "event": "GC 26: SA Split 2",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -18293,6 +21270,50 @@
    }
   ],
   "time": 1782994800
+ },
+ {
+  "done": true,
+  "event": "Esports World Cup 2026",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Lotus",
+    "score": [
+     13,
+     2
+    ]
+   },
+   {
+    "map": "Haven",
+    "score": [
+     13,
+     3
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Group Stage: Opening (D)",
+  "teams": [
+   {
+    "name": "MIBR",
+    "org": "",
+    "score": "2",
+    "short": "MIBR",
+    "won": true
+   },
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "0",
+    "short": "GE",
+    "won": false
+   }
+  ],
+  "time": 1783076400,
+  "vlr": 706769
  },
  {
   "done": true,
@@ -18464,6 +21485,50 @@
  },
  {
   "done": true,
+  "event": "Esports World Cup 2026",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Sunset",
+    "score": [
+     12,
+     14
+    ]
+   },
+   {
+    "map": "Split",
+    "score": [
+     10,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Group Stage: Elimination (D)",
+  "teams": [
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "0",
+    "short": "GE",
+    "won": false
+   },
+   {
+    "name": "All Gamers",
+    "org": "",
+    "score": "2",
+    "short": "AG",
+    "won": true
+   }
+  ],
+  "time": 1783249200,
+  "vlr": 706772
+ },
+ {
+  "done": true,
   "event": "Mythic Showdown Season 3",
   "event_url": "https://liquipedia.net/mobilelegends/Mythic_Showdown/Season_3/Regular_Season#Regular_Season",
   "format": "Regular Season - Bo3",
@@ -18488,8 +21553,8 @@
  },
  {
   "done": true,
-  "event": "VCT GC: SA S2",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
+  "event": "GC 26: SA Split 2",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -18532,8 +21597,8 @@
  },
  {
   "done": true,
-  "event": "VCT GC: SA S2",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
+  "event": "GC 26: SA Split 2",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -18576,8 +21641,8 @@
  },
  {
   "done": true,
-  "event": "VCT GC: SA S2",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
+  "event": "GC 26: SA Split 2",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -18620,8 +21685,8 @@
  },
  {
   "done": true,
-  "event": "VCT GC: SA S2",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
+  "event": "GC 26: SA Split 2",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -18712,8 +21777,8 @@
  },
  {
   "done": true,
-  "event": "VCT GC: SA S2",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
+  "event": "GC 26: SA Split 2",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -18756,8 +21821,8 @@
  },
  {
   "done": true,
-  "event": "VCT GC: SA S2",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
+  "event": "GC 26: SA Split 2",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -18800,8 +21865,8 @@
  },
  {
   "done": true,
-  "event": "VCT GC: SA S2",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
+  "event": "GC 26: SA Split 2",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -18892,8 +21957,8 @@
  },
  {
   "done": true,
-  "event": "VCT GC: SA S2",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
+  "event": "GC 26: SA Split 2",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -18936,8 +22001,8 @@
  },
  {
   "done": true,
-  "event": "VCT GC: SA S2",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
+  "event": "GC 26: SA Split 2",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -19004,8 +22069,8 @@
  },
  {
   "done": true,
-  "event": "VCT GC: SA S2",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
+  "event": "GC 26: SA Split 2",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -19990,8 +23055,8 @@
  },
  {
   "done": true,
-  "event": "VCT GC: SA S2",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
+  "event": "GC 26: SA Split 2",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -20034,8 +23099,8 @@
  },
  {
   "done": true,
-  "event": "VCT GC: SA S2",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
+  "event": "GC 26: SA Split 2",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -20078,8 +23143,8 @@
  },
  {
   "done": true,
-  "event": "VCT GC: SA S2",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
+  "event": "GC 26: SA Split 2",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -20280,6 +23345,50 @@
  },
  {
   "done": true,
+  "event": "VCT 2026: Pacific Stage 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Sunset",
+    "score": [
+     9,
+     13
+    ]
+   },
+   {
+    "map": "Summit",
+    "score": [
+     14,
+     16
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Group Stage: Week 1",
+  "teams": [
+   {
+    "name": "Rex Regum Qeon",
+    "org": "",
+    "score": "0",
+    "short": "RRQ",
+    "won": false
+   },
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "2",
+    "short": "GE",
+    "won": true
+   }
+  ],
+  "time": 1784361600,
+  "vlr": 698888
+ },
+ {
+  "done": true,
   "event": "BS Chal: Southeast Asia",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Challengers/Southeast_Asia/Finals#Results",
   "format": "Bo5",
@@ -20352,6 +23461,50 @@
  },
  {
   "done": true,
+  "event": "VCT 2026: Pacific Stage 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Ascent",
+    "score": [
+     13,
+     7
+    ]
+   },
+   {
+    "map": "Summit",
+    "score": [
+     13,
+     3
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Group Stage: Week 2",
+  "teams": [
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "2",
+    "short": "GE",
+    "won": true
+   },
+   {
+    "name": "FULL SENSE",
+    "org": "",
+    "score": "0",
+    "short": "FS",
+    "won": false
+   }
+  ],
+  "time": 1784793600,
+  "vlr": 698892
+ },
+ {
+  "done": true,
   "event": "CDM 2026 Summer Stage 2",
   "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Summer/Stage_2#Day_5",
   "format": "Day 5 - Bo5",
@@ -20421,6 +23574,57 @@
    }
   ],
   "time": 1784962800
+ },
+ {
+  "done": true,
+  "event": "VCT 2026: Pacific Stage 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Ascent",
+    "score": [
+     6,
+     13
+    ]
+   },
+   {
+    "map": "Sunset",
+    "score": [
+     13,
+     7
+    ]
+   },
+   {
+    "map": "Breeze",
+    "score": [
+     13,
+     7
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Group Stage: Week 2",
+  "teams": [
+   {
+    "name": "Nongshim RedForce",
+    "org": "",
+    "score": "2",
+    "short": "NS",
+    "won": true
+   },
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "1",
+    "short": "GE",
+    "won": false
+   }
+  ],
+  "time": 1784966400,
+  "vlr": 698897
  },
  {
   "done": true,
@@ -20914,6 +24118,57 @@
  },
  {
   "done": true,
+  "event": "VCT 2026: Pacific Stage 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Breeze",
+    "score": [
+     13,
+     8
+    ]
+   },
+   {
+    "map": "Sunset",
+    "score": [
+     12,
+     14
+    ]
+   },
+   {
+    "map": "Summit",
+    "score": [
+     11,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Group Stage: Week 3",
+  "teams": [
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "1",
+    "short": "GE",
+    "won": false
+   },
+   {
+    "name": "Gen.G",
+    "org": "",
+    "score": "2",
+    "short": "GEN",
+    "won": true
+   }
+  ],
+  "time": 1785492600,
+  "vlr": 698905
+ },
+ {
+  "done": true,
   "event": "EWC 2026 Warzone",
   "event_url": "https://liquipedia.net/callofduty/Warzone_Resurgence_Series/2026",
   "ffa": true,
@@ -21089,6 +24344,50 @@
    }
   ],
   "time": 1786109400
+ },
+ {
+  "done": true,
+  "event": "VCT 2026: Pacific Stage 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Breeze",
+    "score": [
+     13,
+     9
+    ]
+   },
+   {
+    "map": "Split",
+    "score": [
+     14,
+     12
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Group Stage: Week 4",
+  "teams": [
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "2",
+    "short": "GE",
+    "won": true
+   },
+   {
+    "name": "ZETA DIVISION",
+    "org": "",
+    "score": "0",
+    "short": "ZETA",
+    "won": false
+   }
+  ],
+  "time": 1786183800,
+  "vlr": 698913
  },
  {
   "done": true,
@@ -21827,6 +25126,57 @@
  },
  {
   "done": true,
+  "event": "VCT 2026: Pacific Stage 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Lotus",
+    "score": [
+     13,
+     11
+    ]
+   },
+   {
+    "map": "Ascent",
+    "score": [
+     8,
+     13
+    ]
+   },
+   {
+    "map": "Abyss",
+    "score": [
+     13,
+     9
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Playoffs: Upper Round 1",
+  "teams": [
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "2",
+    "short": "GE",
+    "won": true
+   },
+   {
+    "name": "KIWOOM DRX",
+    "org": "",
+    "score": "1",
+    "short": "KRX",
+    "won": false
+   }
+  ],
+  "time": 1787739300,
+  "vlr": 742477
+ },
+ {
+  "done": true,
   "event": "ECL Season 52: NA Cup #1",
   "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_52/North_America/Cup_1#Results",
   "format": "Bo3",
@@ -21848,6 +25198,50 @@
    }
   ],
   "time": 1787792400
+ },
+ {
+  "done": true,
+  "event": "VCT 2026: Pacific Stage 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Split",
+    "score": [
+     10,
+     13
+    ]
+   },
+   {
+    "map": "Summit",
+    "score": [
+     5,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Playoffs: Upper Semifinals",
+  "teams": [
+   {
+    "name": "VARREL",
+    "org": "",
+    "score": "0",
+    "short": "VL",
+    "won": false
+   },
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "2",
+    "short": "GE",
+    "won": true
+   }
+  ],
+  "time": 1787829000,
+  "vlr": 742479
  },
  {
   "done": true,
@@ -22034,6 +25428,57 @@
  },
  {
   "done": true,
+  "event": "VCT 2026: Pacific Stage 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Haven",
+    "score": [
+     13,
+     7
+    ]
+   },
+   {
+    "map": "Ascent",
+    "score": [
+     12,
+     14
+    ]
+   },
+   {
+    "map": "Abyss",
+    "score": [
+     13,
+     6
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Playoffs: Upper Final",
+  "teams": [
+   {
+    "name": "Nongshim RedForce",
+    "org": "",
+    "score": "2",
+    "short": "NS",
+    "won": true
+   },
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "1",
+    "short": "GE",
+    "won": false
+   }
+  ],
+  "time": 1788508800,
+  "vlr": 742480
+ },
+ {
+  "done": true,
   "event": "ALGS: APAC South PL Split 2 2026",
   "event_url": "https://liquipedia.net/apexlegends/Apex_Legends_Global_Series/2026/Split_2/Pro_League/APAC_South/Regular_Season",
   "ffa": true,
@@ -22156,6 +25601,64 @@
    }
   ],
   "time": 1788539400
+ },
+ {
+  "done": true,
+  "event": "VCT 2026: Pacific Stage 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Split",
+    "score": [
+     13,
+     5
+    ]
+   },
+   {
+    "map": "Lotus",
+    "score": [
+     10,
+     13
+    ]
+   },
+   {
+    "map": "Ascent",
+    "score": [
+     13,
+     5
+    ]
+   },
+   {
+    "map": "Haven",
+    "score": [
+     13,
+     10
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Playoffs: Lower Final",
+  "teams": [
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "3",
+    "short": "GE",
+    "won": true
+   },
+   {
+    "name": "T1",
+    "org": "",
+    "score": "1",
+    "short": "T1",
+    "won": false
+   }
+  ],
+  "time": 1788595200,
+  "vlr": 742487
  },
  {
   "done": true,
@@ -22377,6 +25880,71 @@
   "stage": "Round 3: B vs C",
   "teams": [],
   "time": 1788667200
+ },
+ {
+  "done": true,
+  "event": "VCT 2026: Pacific Stage 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Sunset",
+    "score": [
+     13,
+     11
+    ]
+   },
+   {
+    "map": "Split",
+    "score": [
+     13,
+     2
+    ]
+   },
+   {
+    "map": "Abyss",
+    "score": [
+     10,
+     13
+    ]
+   },
+   {
+    "map": "Lotus",
+    "score": [
+     5,
+     13
+    ]
+   },
+   {
+    "map": "Haven",
+    "score": [
+     10,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Playoffs: Grand Final",
+  "teams": [
+   {
+    "name": "Nongshim RedForce",
+    "org": "",
+    "score": "2",
+    "short": "NS",
+    "won": false
+   },
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "3",
+    "short": "GE",
+    "won": true
+   }
+  ],
+  "time": 1788681600,
+  "vlr": 742481
  },
  {
   "done": true,
@@ -22611,8 +26179,8 @@
  },
  {
   "done": true,
-  "event": "VCT GC: Pacific",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/Pacific#Results",
+  "event": "GC 26: Pacific",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -22655,8 +26223,8 @@
  },
  {
   "done": true,
-  "event": "VCT GC: Pacific",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/Pacific#Results",
+  "event": "GC 26: Pacific",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -22921,6 +26489,57 @@
  },
  {
   "done": true,
+  "event": "Valorant Champions 2026",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Abyss",
+    "score": [
+     10,
+     13
+    ]
+   },
+   {
+    "map": "Ascent",
+    "score": [
+     13,
+     9
+    ]
+   },
+   {
+    "map": "Summit",
+    "score": [
+     11,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Group Stage–Opening (B)",
+  "teams": [
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "1",
+    "short": "GE",
+    "won": false
+   },
+   {
+    "name": "Team Vitality",
+    "org": "vitality",
+    "score": "2",
+    "short": "VIT",
+    "won": true
+   }
+  ],
+  "time": 1790413200,
+  "vlr": 753449
+ },
+ {
+  "done": true,
   "event": "iBUYPOWER Masters FML 2026",
   "event_url": "https://liquipedia.net/counterstrike/IBUYPOWER/Masters/2026/Fl0m%27s_Mythical_LAN#Group_B",
   "format": "Group B - Bo3",
@@ -23116,6 +26735,50 @@
   "stage": "Upper Bracket",
   "teams": [],
   "time": 1790929800
+ },
+ {
+  "done": true,
+  "event": "Valorant Champions 2026",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Summit",
+    "score": [
+     13,
+     5
+    ]
+   },
+   {
+    "map": "Sunset",
+    "score": [
+     13,
+     6
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Group Stage–Elimination (B)",
+  "teams": [
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "2",
+    "short": "GE",
+    "won": true
+   },
+   {
+    "name": "EDward Gaming",
+    "org": "",
+    "score": "0",
+    "short": "EDG",
+    "won": false
+   }
+  ],
+  "time": 1790931600,
+  "vlr": 753452
  },
  {
   "done": true,
@@ -23347,6 +27010,50 @@
   "stage": "Lower Bracket",
   "teams": [],
   "time": 1791100800
+ },
+ {
+  "done": true,
+  "event": "Valorant Champions 2026",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Split",
+    "score": [
+     13,
+     8
+    ]
+   },
+   {
+    "map": "Sunset",
+    "score": [
+     13,
+     9
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Group Stage–Decider (B)",
+  "teams": [
+   {
+    "name": "LOUD",
+    "org": "",
+    "score": "2",
+    "short": "LOUD",
+    "won": true
+   },
+   {
+    "name": "Global Esports",
+    "org": "global",
+    "score": "0",
+    "short": "GE",
+    "won": false
+   }
+  ],
+  "time": 1791104400,
+  "vlr": 753453
  },
  {
   "done": true,
@@ -25007,8 +28714,8 @@
  },
  {
   "done": true,
-  "event": "Predator League India",
-  "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India#Playoffs",
+  "event": "PL 2027: India",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -25051,8 +28758,8 @@
  },
  {
   "done": true,
-  "event": "Predator League India",
-  "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India#Playoffs",
+  "event": "PL 2027: India",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -25095,8 +28802,8 @@
  },
  {
   "done": true,
-  "event": "Predator League India",
-  "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India#Playoffs",
+  "event": "PL 2027: India",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -25139,8 +28846,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -25176,8 +28883,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -25213,8 +28920,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -25250,8 +28957,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -25287,8 +28994,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -25324,8 +29031,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -25361,8 +29068,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -25398,8 +29105,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -25435,8 +29142,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -25509,8 +29216,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -25546,8 +29253,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -25607,8 +29314,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(1-0)",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -25644,8 +29351,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(1-0)",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -25681,8 +29388,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(1-0)",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -25718,8 +29425,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(1-0)",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -25755,8 +29462,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(1-0)",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -25792,8 +29499,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(1-0)",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -25829,8 +29536,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(1-0)",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -25866,8 +29573,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(0-1)",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -25940,8 +29647,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(1-0)",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -25977,8 +29684,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(1-0)",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -26051,8 +29758,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(0-1)",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -26088,8 +29795,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(2-0)",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -26132,8 +29839,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(2-0)",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -26183,8 +29890,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(2-0)",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -26227,8 +29934,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(1-1)",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -26264,8 +29971,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(2-0)",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -26308,8 +30015,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(1-1)",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -26345,8 +30052,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(2-0)",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -26440,8 +30147,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(1-1)",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -26477,8 +30184,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(2-0)",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -26521,8 +30228,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(1-1)",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -26558,8 +30265,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(2-1)",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -26602,8 +30309,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(2-1)",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -26646,8 +30353,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(2-1)",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -26690,8 +30397,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(2-1)",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -26734,8 +30441,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(2-1)",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -26780,30 +30487,50 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(2-1)",
-  "format": "Low (2-1) - Bo3",
+  "format": "",
   "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "TBD",
+    "score": [
+     13,
+     0
+    ]
+   },
+   {
+    "map": "TBD",
+    "score": [
+     13,
+     0
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Open Qualifier: Round 4 (2-1)",
   "teams": [
    {
     "name": "SIGN Esports",
     "org": "sign",
-    "score": "W",
-    "short": "SIGN",
+    "score": "2",
+    "short": "SGN",
     "won": true
    },
    {
     "name": "Team Hope",
     "org": "",
-    "score": "FF",
-    "short": "HOP",
+    "score": "0",
+    "short": "HOPE",
     "won": false
    }
   ],
-  "time": 1795080600
+  "time": 1795080600,
+  "vlr": 792209
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(3-0)",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -26846,8 +30573,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(3-0)",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -26890,8 +30617,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(3-0)",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -26934,8 +30661,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(3-0)",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -26978,8 +30705,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_5",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -27022,8 +30749,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_5",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -27066,8 +30793,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_5",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -27110,8 +30837,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_5",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -27205,8 +30932,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_5",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -27278,8 +31005,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_6",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -27322,8 +31049,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_6",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -27366,8 +31093,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_6",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -27417,8 +31144,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_6",
+  "event": "Kickoff - South Asia OQ",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -27461,8 +31188,8 @@
  },
  {
   "done": true,
-  "event": "Predator League India",
-  "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India#Playoffs",
+  "event": "PL 2027: India",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -27512,8 +31239,8 @@
  },
  {
   "done": true,
-  "event": "Predator League India",
-  "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India#Playoffs",
+  "event": "PL 2027: India",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -27585,8 +31312,8 @@
  },
  {
   "done": true,
-  "event": "Predator League India",
-  "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India#Playoffs",
+  "event": "PL 2027: India",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -27629,8 +31356,8 @@
  },
  {
   "done": true,
-  "event": "Predator League India",
-  "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India#Playoffs",
+  "event": "PL 2027: India",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -27709,8 +31436,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia#Results",
+  "event": "VCT Pacific Kickoff: South Asia - Qualifier 2027",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -27753,8 +31480,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia#Results",
+  "event": "VCT Pacific Kickoff: South Asia - Qualifier 2027",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -27797,8 +31524,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia#Results",
+  "event": "VCT Pacific Kickoff: South Asia - Qualifier 2027",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -27848,8 +31575,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia#Results",
+  "event": "VCT Pacific Kickoff: South Asia - Qualifier 2027",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -27899,8 +31626,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia#Results",
+  "event": "VCT Pacific Kickoff: South Asia - Qualifier 2027",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -27950,8 +31677,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia#Results",
+  "event": "VCT Pacific Kickoff: South Asia - Qualifier 2027",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -27994,8 +31721,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia#Results",
+  "event": "VCT Pacific Kickoff: South Asia - Qualifier 2027",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -28045,8 +31772,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia#Results",
+  "event": "VCT Pacific Kickoff: South Asia - Qualifier 2027",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -28089,8 +31816,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia#Results",
+  "event": "VCT Pacific Kickoff: South Asia - Qualifier 2027",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -28133,8 +31860,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia#Results",
+  "event": "VCT Pacific Kickoff: South Asia - Qualifier 2027",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -28206,8 +31933,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia#Results",
+  "event": "VCT Pacific Kickoff: South Asia - Qualifier 2027",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -28356,8 +32083,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia#Results",
+  "event": "VCT Pacific Kickoff: South Asia - Qualifier 2027",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -28424,8 +32151,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia#Results",
+  "event": "VCT Pacific Kickoff: South Asia - Qualifier 2027",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -28607,8 +32334,8 @@
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia#Results",
+  "event": "VCT Pacific Kickoff: South Asia - Qualifier 2027",
+  "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
