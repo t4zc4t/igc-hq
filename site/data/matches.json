@@ -15462,50 +15462,6 @@
   "live": false,
   "maps": [
    {
-    "map": "Breeze",
-    "score": [
-     13,
-     9
-    ]
-   },
-   {
-    "map": "Haven",
-    "score": [
-     13,
-     3
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "LBF",
-  "teams": [
-   {
-    "name": "Team Luna",
-    "org": "luna",
-    "score": "2",
-    "short": "LUNA",
-    "won": true
-   },
-   {
-    "name": "ZEXAR ROSE",
-    "org": "zexar-rose",
-    "score": "0",
-    "short": "ZEXAR ROSE",
-    "won": false
-   }
-  ],
-  "time": 1777285800,
-  "vlr": 660684
- },
- {
-  "done": true,
-  "event": "GC 26: SA Split 1",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
     "map": "Haven",
     "score": [
      10,
@@ -15540,6 +15496,50 @@
   ],
   "time": 1777285800,
   "vlr": 660675
+ },
+ {
+  "done": true,
+  "event": "GC 26: SA Split 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Breeze",
+    "score": [
+     13,
+     9
+    ]
+   },
+   {
+    "map": "Haven",
+    "score": [
+     13,
+     3
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "LBF",
+  "teams": [
+   {
+    "name": "Team Luna",
+    "org": "luna",
+    "score": "2",
+    "short": "LUNA",
+    "won": true
+   },
+   {
+    "name": "ZEXAR ROSE",
+    "org": "zexar-rose",
+    "score": "0",
+    "short": "ZEXAR ROSE",
+    "won": false
+   }
+  ],
+  "time": 1777285800,
+  "vlr": 660684
  },
  {
   "done": true,
@@ -26059,19 +26059,19 @@
   "games": 3,
   "places": [
    {
-    "name": "GENxFM Esports",
-    "org": "",
-    "short": "GFM"
-   },
-   {
     "name": "Raspator Esports",
     "org": "raspator",
     "short": "RSPT"
    },
    {
-    "name": "K9 Esports",
-    "org": "k9",
-    "short": "K9"
+    "name": "4Ends Esports",
+    "org": "4ends",
+    "short": "4Ends"
+   },
+   {
+    "name": "Naqsh Esports",
+    "org": "naqsh",
+    "short": "NAQSH"
    }
   ],
   "stage": "Week 1 Group C",
@@ -26088,14 +26088,14 @@
   "games": 3,
   "places": [
    {
-    "name": "Quantum Sparks",
+    "name": "HyperCatz",
     "org": "",
-    "short": "QS"
+    "short": "HYP"
    },
    {
-    "name": "GENxFM Esports",
-    "org": "",
-    "short": "GFM"
+    "name": "Santa Esports",
+    "org": "santa",
+    "short": "SNTx"
    },
    {
     "name": "Naqsh Esports",
@@ -26146,19 +26146,19 @@
   "games": 6,
   "places": [
    {
-    "name": "Iris Esports",
-    "org": "iris-indian",
-    "short": "Iris"
-   },
-   {
-    "name": "Cultrex Esports x Zero Ark",
+    "name": "Learn From Past",
     "org": "",
-    "short": "CLZA"
+    "short": "LEFP"
    },
    {
-    "name": "MYSTERIOUS 4",
-    "org": "mysterious-4",
-    "short": "M4"
+    "name": "Carpe Diem",
+    "org": "carpe-diem",
+    "short": "CD"
+   },
+   {
+    "name": "Higgboson Esports",
+    "org": "higgboson",
+    "short": "HB"
    }
   ],
   "stage": "Week 2 Group C",
@@ -26228,14 +26228,14 @@
     "short": "RNTX"
    },
    {
+    "name": "Team Tamilas",
+    "org": "tamilas",
+    "short": "TT"
+   },
+   {
     "name": "Team Apex Gaming",
     "org": "apex",
     "short": "TAG"
-   },
-   {
-    "name": "SBS Esports",
-    "org": "sbs",
-    "short": "SBS"
    }
   ],
   "stage": "Week 2 Group B",
@@ -26356,19 +26356,19 @@
   "games": 6,
   "places": [
    {
-    "name": "Welt Esports",
-    "org": "welt",
-    "short": "Welt"
+    "name": "GodLike Esports",
+    "org": "godlike",
+    "short": "GodL"
    },
    {
-    "name": "Vasista Esports",
-    "org": "vasista",
-    "short": "VE"
+    "name": "8Bit",
+    "org": "8bit",
+    "short": "8Bit"
    },
    {
-    "name": "Wyld Fangs",
-    "org": "wyld-fangs",
-    "short": "WF"
+    "name": "7Gods Esports",
+    "org": "7gods",
+    "short": "7GS"
    }
   ],
   "stage": "Week 2 Group A",
@@ -26385,19 +26385,19 @@
   "games": 6,
   "places": [
    {
-    "name": "Team H4K",
-    "org": "",
-    "short": "H4K"
+    "name": "Santa Esports",
+    "org": "santa",
+    "short": "SNTx"
+   },
+   {
+    "name": "MYSTERIOUS 4",
+    "org": "mysterious-4",
+    "short": "M4"
    },
    {
     "name": "Nebula Esports",
     "org": "nebula",
     "short": "NBE"
-   },
-   {
-    "name": "4TR Official",
-    "org": "4tr",
-    "short": "4TR"
    }
   ],
   "stage": "Week 3 Group C",
@@ -26414,19 +26414,19 @@
   "games": 6,
   "places": [
    {
-    "name": "Cultrex Esports x Zero Ark",
-    "org": "",
-    "short": "CLZA"
+    "name": "Blue Army",
+    "org": "blue-army",
+    "short": "BA"
+   },
+   {
+    "name": "Higgboson Esports",
+    "org": "higgboson",
+    "short": "HB"
    },
    {
     "name": "Orangutan",
     "org": "orangutan",
     "short": "OG"
-   },
-   {
-    "name": "Rapid Chaos Esports",
-    "org": "",
-    "short": "RCE"
    }
   ],
   "stage": "Week 3 Group B",
@@ -26443,19 +26443,19 @@
   "games": 6,
   "places": [
    {
-    "name": "Revenant XSpark",
-    "org": "revenant-xspark",
-    "short": "RNTX"
-   },
-   {
-    "name": "Team SouL",
-    "org": "s8ul",
-    "short": "SouL"
-   },
-   {
     "name": "Myth Official",
     "org": "",
     "short": "Myth"
+   },
+   {
+    "name": "8Bit",
+    "org": "8bit",
+    "short": "8Bit"
+   },
+   {
+    "name": "Blitz Epigrotive Gaming",
+    "org": "",
+    "short": "BLEG"
    }
   ],
   "stage": "Week 3 Group A",
@@ -26472,19 +26472,19 @@
   "games": 6,
   "places": [
    {
-    "name": "Higgboson Esports",
-    "org": "higgboson",
-    "short": "HB"
+    "name": "Vijay Esports",
+    "org": "vijay",
+    "short": "VJ"
    },
    {
-    "name": "Iris Esports",
-    "org": "iris-indian",
-    "short": "Iris"
+    "name": "Learn From Past",
+    "org": "",
+    "short": "LEFP"
    },
    {
-    "name": "K9 Esports",
-    "org": "k9",
-    "short": "K9"
+    "name": "Lastade Esports",
+    "org": "lastade",
+    "short": "LSDE"
    }
   ],
   "stage": "Upper Bracket",
@@ -26501,19 +26501,19 @@
   "games": 6,
   "places": [
    {
-    "name": "Orangutan",
-    "org": "orangutan",
-    "short": "OG"
+    "name": "Team Outrage",
+    "org": "outrage",
+    "short": "OR"
    },
    {
-    "name": "Blue Army",
-    "org": "blue-army",
-    "short": "BA"
+    "name": "Vijay Esports",
+    "org": "vijay",
+    "short": "VJ"
    },
    {
-    "name": "K9 Esports",
-    "org": "k9",
-    "short": "K9"
+    "name": "4TR Official",
+    "org": "4tr",
+    "short": "4TR"
    }
   ],
   "stage": "Upper Bracket",
@@ -26718,19 +26718,19 @@
   "games": 6,
   "places": [
    {
+    "name": "Orangutan",
+    "org": "orangutan",
+    "short": "OG"
+   },
+   {
     "name": "Team Apex Gaming",
     "org": "apex",
     "short": "TAG"
    },
    {
-    "name": "Team Outrage",
-    "org": "outrage",
-    "short": "OR"
-   },
-   {
-    "name": "Madkings Esports",
-    "org": "madkings",
-    "short": "MAD"
+    "name": "Lastade Esports",
+    "org": "lastade",
+    "short": "LSDE"
    }
   ],
   "stage": "Upper Bracket",
@@ -26776,19 +26776,19 @@
   "games": 6,
   "places": [
    {
+    "name": "Higgboson Esports",
+    "org": "higgboson",
+    "short": "HB"
+   },
+   {
     "name": "Reckoning Esports",
     "org": "reckoning",
     "short": "RGE"
    },
    {
-    "name": "MYSTERIOUS 4",
-    "org": "mysterious-4",
-    "short": "M4"
-   },
-   {
-    "name": "Higgboson Esports",
-    "org": "higgboson",
-    "short": "HB"
+    "name": "Quantum Sparks",
+    "org": "",
+    "short": "QS"
    }
   ],
   "stage": "Lower Bracket",
@@ -26878,19 +26878,19 @@
   "games": 6,
   "places": [
    {
-    "name": "Higgboson Esports",
-    "org": "higgboson",
-    "short": "HB"
-   },
-   {
     "name": "Vasista Esports",
     "org": "vasista",
     "short": "VE"
    },
    {
-    "name": "Carpe Diem",
-    "org": "carpe-diem",
-    "short": "CD"
+    "name": "HyperCatz",
+    "org": "",
+    "short": "HYP"
+   },
+   {
+    "name": "Team H4K",
+    "org": "",
+    "short": "H4K"
    }
   ],
   "stage": "Lower Bracket",
@@ -26907,19 +26907,19 @@
   "games": 6,
   "places": [
    {
-    "name": "Vasista Esports",
-    "org": "vasista",
-    "short": "VE"
-   },
-   {
-    "name": "The Knight Mobs",
+    "name": "HyperCatz",
     "org": "",
-    "short": "TKM"
+    "short": "HYP"
    },
    {
-    "name": "Raspator Esports",
-    "org": "raspator",
-    "short": "RSPT"
+    "name": "Higgboson Esports",
+    "org": "higgboson",
+    "short": "HB"
+   },
+   {
+    "name": "Iris Esports",
+    "org": "iris-indian",
+    "short": "Iris"
    }
   ],
   "stage": "Lower Bracket",
@@ -26936,19 +26936,19 @@
   "games": 6,
   "places": [
    {
-    "name": "Team Apex Gaming",
-    "org": "apex",
-    "short": "TAG"
+    "name": "Learn From Past",
+    "org": "",
+    "short": "LEFP"
    },
    {
-    "name": "7Gods Esports",
-    "org": "7gods",
-    "short": "7GS"
+    "name": "GodLike Esports",
+    "org": "godlike",
+    "short": "GodL"
    },
    {
-    "name": "Gladiators Esports",
-    "org": "gladiators",
-    "short": "GDR"
+    "name": "Genesis Esports",
+    "org": "genesis",
+    "short": "GEN"
    }
   ],
   "stage": "Semi Finals",
@@ -26965,19 +26965,19 @@
   "games": 6,
   "places": [
    {
+    "name": "K9 Esports",
+    "org": "k9",
+    "short": "K9"
+   },
+   {
     "name": "GodLike Esports",
     "org": "godlike",
     "short": "GodL"
    },
    {
-    "name": "Team Tamilas",
-    "org": "tamilas",
-    "short": "TT"
-   },
-   {
-    "name": "Cultrex Esports x Zero Ark",
+    "name": "HyperCatz",
     "org": "",
-    "short": "CLZA"
+    "short": "HYP"
    }
   ],
   "stage": "Semi Finals",
@@ -26994,19 +26994,19 @@
   "games": 6,
   "places": [
    {
-    "name": "Welt Esports",
-    "org": "welt",
-    "short": "Welt"
+    "name": "Wyld Fangs",
+    "org": "wyld-fangs",
+    "short": "WF"
    },
    {
-    "name": "Nebula Esports",
-    "org": "nebula",
-    "short": "NBE"
+    "name": "Gladiators Esports",
+    "org": "gladiators",
+    "short": "GDR"
    },
    {
-    "name": "Team SouL",
-    "org": "s8ul",
-    "short": "SouL"
+    "name": "Team Outrage",
+    "org": "outrage",
+    "short": "OR"
    }
   ],
   "stage": "Semi Finals",
@@ -27023,19 +27023,19 @@
   "games": 6,
   "places": [
    {
-    "name": "Team SouL",
-    "org": "s8ul",
-    "short": "SouL"
+    "name": "Vasista Esports",
+    "org": "vasista",
+    "short": "VE"
    },
    {
-    "name": "Madkings Esports",
-    "org": "madkings",
-    "short": "MAD"
+    "name": "Team Outrage",
+    "org": "outrage",
+    "short": "OR"
    },
    {
-    "name": "Genesis Esports",
-    "org": "genesis",
-    "short": "GEN"
+    "name": "Nebula Esports",
+    "org": "nebula",
+    "short": "NBE"
    }
   ],
   "stage": "Semi Finals",
@@ -27052,19 +27052,19 @@
   "games": 6,
   "places": [
    {
+    "name": "Team Tamilas",
+    "org": "tamilas",
+    "short": "TT"
+   },
+   {
     "name": "Elite Nova Esports",
     "org": "",
     "short": "EN"
    },
    {
-    "name": "Welt Esports",
-    "org": "welt",
-    "short": "Welt"
-   },
-   {
-    "name": "Cultrex Esports x Zero Ark",
-    "org": "",
-    "short": "CLZA"
+    "name": "Orangutan",
+    "org": "orangutan",
+    "short": "OG"
    }
   ],
   "stage": "Last Chance",
@@ -27081,19 +27081,19 @@
   "games": 6,
   "places": [
    {
-    "name": "Genesis Esports",
-    "org": "genesis",
-    "short": "GEN"
+    "name": "Orangutan",
+    "org": "orangutan",
+    "short": "OG"
    },
    {
-    "name": "Team Aryan",
-    "org": "aryan",
-    "short": "Ax"
+    "name": "Cultrex Esports x Zero Ark",
+    "org": "",
+    "short": "CLZA"
    },
    {
-    "name": "Vasista Esports",
-    "org": "vasista",
-    "short": "VE"
+    "name": "Welt Esports",
+    "org": "welt",
+    "short": "Welt"
    }
   ],
   "stage": "Last Chance",
@@ -27134,19 +27134,19 @@
   "games": 6,
   "places": [
    {
-    "name": "8Bit",
-    "org": "8bit",
-    "short": "8Bit"
+    "name": "K9 Esports",
+    "org": "k9",
+    "short": "K9"
    },
    {
-    "name": "Blue Army",
-    "org": "blue-army",
-    "short": "BA"
+    "name": "Team SouL",
+    "org": "s8ul",
+    "short": "SouL"
    },
    {
-    "name": "Nebula Esports",
-    "org": "nebula",
-    "short": "NBE"
+    "name": "Myth Official",
+    "org": "",
+    "short": "Myth"
    }
   ],
   "stage": "Grand Finals",
@@ -27211,19 +27211,19 @@
   "games": 6,
   "places": [
    {
-    "name": "Team SouL",
-    "org": "s8ul",
-    "short": "SouL"
+    "name": "Team Outrage",
+    "org": "outrage",
+    "short": "OR"
    },
    {
-    "name": "Gladiators Esports",
-    "org": "gladiators",
-    "short": "GDR"
+    "name": "Welt Esports",
+    "org": "welt",
+    "short": "Welt"
    },
    {
-    "name": "K9 Esports",
-    "org": "k9",
-    "short": "K9"
+    "name": "Meta Ninza",
+    "org": "meta-ninza",
+    "short": "MZ"
    }
   ],
   "stage": "Grand Finals",
@@ -27240,19 +27240,19 @@
   "games": 6,
   "places": [
    {
-    "name": "Blue Army",
-    "org": "blue-army",
-    "short": "BA"
+    "name": "Gladiators Esports",
+    "org": "gladiators",
+    "short": "GDR"
    },
    {
-    "name": "Blitz Epigrotive Gaming",
-    "org": "",
-    "short": "BLEG"
+    "name": "Genesis Esports",
+    "org": "genesis",
+    "short": "GEN"
    },
    {
-    "name": "8Bit",
-    "org": "8bit",
-    "short": "8Bit"
+    "name": "Team SouL",
+    "org": "s8ul",
+    "short": "SouL"
    }
   ],
   "stage": "Grand Finals",
@@ -27341,19 +27341,19 @@
   "games": 6,
   "places": [
    {
-    "name": "DRX",
+    "name": "Dplus",
     "org": "",
-    "short": "KRX"
+    "short": "DK"
+   },
+   {
+    "name": "REIGNITE",
+    "org": "",
+    "short": "RIG"
    },
    {
     "name": "Nongshim RedForce",
     "org": "",
     "short": "NSR"
-   },
-   {
-    "name": "KINOTROPE gaming",
-    "org": "",
-    "short": "KN"
    }
   ],
   "stage": "Grand Finals",
@@ -27370,19 +27370,19 @@
   "games": 6,
   "places": [
    {
-    "name": "Nongshim RedForce",
-    "org": "",
-    "short": "NSR"
+    "name": "K9 Esports",
+    "org": "k9",
+    "short": "K9"
    },
    {
-    "name": "Team SouL",
-    "org": "s8ul",
-    "short": "SouL"
+    "name": "8Bit",
+    "org": "8bit",
+    "short": "8Bit"
    },
    {
-    "name": "DRX",
+    "name": "KINOTROPE gaming",
     "org": "",
-    "short": "KRX"
+    "short": "KN"
    }
   ],
   "stage": "Grand Finals",
@@ -27399,19 +27399,19 @@
   "games": 6,
   "places": [
    {
+    "name": "Team Outrage",
+    "org": "outrage",
+    "short": "OR"
+   },
+   {
     "name": "Nongshim RedForce",
     "org": "",
     "short": "NSR"
    },
    {
-    "name": "Blitz Epigrotive Gaming",
+    "name": "MAKING THE ROAD",
     "org": "",
-    "short": "BLEG"
-   },
-   {
-    "name": "K9 Esports",
-    "org": "k9",
-    "short": "K9"
+    "short": "MTR"
    }
   ],
   "stage": "Grand Finals",
@@ -31696,9 +31696,9 @@
   "games": 6,
   "places": [
    {
-    "name": "Sharper Esports",
+    "name": "Aurora Gaming",
     "org": "",
-    "short": "Sharper"
+    "short": "AUR"
    },
    {
     "name": "S2G Esports",
@@ -31706,9 +31706,9 @@
     "short": "S2G"
    },
    {
-    "name": "4Thrives Esports",
+    "name": "AK Gold Esports",
     "org": "",
-    "short": "4T"
+    "short": "AKG"
    }
   ],
   "stage": "The Gauntlet",
@@ -31846,19 +31846,19 @@
   "games": 6,
   "places": [
    {
-    "name": "Hustler Crew",
-    "org": "",
-    "short": "HC"
-   },
-   {
     "name": "AK Gold Esports",
     "org": "",
     "short": "AKG"
    },
    {
-    "name": "S2G Esports",
+    "name": "The MongolZ",
     "org": "",
-    "short": "S2G"
+    "short": "MGLZ"
+   },
+   {
+    "name": "All Gamers",
+    "org": "",
+    "short": "AG"
    }
   ],
   "stage": "The Gauntlet",
@@ -32944,19 +32944,19 @@
   "games": 6,
   "places": [
    {
-    "name": "4TR Official",
-    "org": "4tr",
-    "short": "4TR"
+    "name": "GodLike Esports",
+    "org": "godlike",
+    "short": "GodL"
    },
    {
-    "name": "Revenant XSpark",
-    "org": "revenant-xspark",
-    "short": "RNTX"
+    "name": "Vasista Esports",
+    "org": "vasista",
+    "short": "VE"
    },
    {
-    "name": "Team Tamilas",
-    "org": "tamilas",
-    "short": "TT"
+    "name": "Wyld Fangs",
+    "org": "wyld-fangs",
+    "short": "WF"
    }
   ],
   "stage": "Grand Finals 2",
@@ -32973,19 +32973,19 @@
   "games": 6,
   "places": [
    {
-    "name": "Dplus",
+    "name": "Nongshim RedForce",
     "org": "",
-    "short": "DK"
+    "short": "NSR"
    },
    {
-    "name": "Nigma Galaxy",
-    "org": "nigma-galaxy",
-    "short": "NGX"
+    "name": "Sharper Esports",
+    "org": "",
+    "short": "Sharper"
    },
    {
-    "name": "Team SouL",
-    "org": "s8ul",
-    "short": "SouL"
+    "name": "BRX MSM Esports",
+    "org": "",
+    "short": "BRX MSM"
    }
   ],
   "stage": "Grand Finals",
@@ -33031,19 +33031,19 @@
   "games": 6,
   "places": [
    {
+    "name": "Team Outrage",
+    "org": "outrage",
+    "short": "OR"
+   },
+   {
+    "name": "Thunder Hawks",
+    "org": "thunder-hawks",
+    "short": "TH"
+   },
+   {
     "name": "Gladiators Esports",
     "org": "gladiators",
     "short": "GDR"
-   },
-   {
-    "name": "MYSTERIOUS 4",
-    "org": "mysterious-4",
-    "short": "M4"
-   },
-   {
-    "name": "Nebula Esports",
-    "org": "nebula",
-    "short": "NBE"
    }
   ],
   "stage": "Grand Finals 2",
@@ -33060,19 +33060,19 @@
   "games": 6,
   "places": [
    {
-    "name": "Gaming Stars Esports",
+    "name": "Dplus",
     "org": "",
-    "short": "GS"
+    "short": "DK"
    },
    {
-    "name": "Nigma Galaxy",
-    "org": "nigma-galaxy",
-    "short": "NGX"
+    "name": "ULF Esports",
+    "org": "",
+    "short": "ULF"
    },
    {
-    "name": "All Gamers",
+    "name": "eArena",
     "org": "",
-    "short": "AG"
+    "short": "EA"
    }
   ],
   "stage": "Grand Finals",
@@ -33118,19 +33118,19 @@
   "games": 6,
   "places": [
    {
-    "name": "GodLike Esports",
-    "org": "godlike",
-    "short": "GodL"
+    "name": "Nebula Esports",
+    "org": "nebula",
+    "short": "NBE"
    },
    {
-    "name": "Team Outrage",
-    "org": "outrage",
-    "short": "OR"
+    "name": "Unsigned Esports",
+    "org": "",
+    "short": "USG"
    },
    {
-    "name": "K9 Esports",
-    "org": "k9",
-    "short": "K9"
+    "name": "Team Tamilas",
+    "org": "tamilas",
+    "short": "TT"
    }
   ],
   "stage": "Grand Finals 2",
@@ -33147,19 +33147,19 @@
   "games": 7,
   "places": [
    {
-    "name": "Nongshim RedForce",
+    "name": "Sharper Esports",
     "org": "",
-    "short": "NSR"
+    "short": "Sharper"
    },
    {
-    "name": "Team Flash",
+    "name": "BRX MSM Esports",
     "org": "",
-    "short": "FL"
+    "short": "BRX MSM"
    },
    {
-    "name": "AK Gold Esports",
+    "name": "Alpha7 Esports",
     "org": "",
-    "short": "AKG"
+    "short": "A7"
    }
   ],
   "stage": "Grand Finals",
