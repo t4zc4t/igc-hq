@@ -1,5 +1,5 @@
 // every page reads the same json files and draws from them
-import { hbar, stacked, diverging, PALETTE, wire, size } from './charts.js?v=1ae96333';
+import { hbar, stacked, diverging, PALETTE, wire, size } from './charts.js?v=cccf35ae';
 
 const $ = (sel, root = document) => root.querySelector(sel);
 const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];

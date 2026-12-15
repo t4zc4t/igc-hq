@@ -13,24 +13,26 @@ const itemsOf = box => [...box.querySelectorAll(ITEMS)];
 const baseOf = box => +(box.dataset.base ||= itemsOf(box).filter(x => !x.classList.contains('extra')).length);
 const glide = (el, from) => {
   const to = el.offsetHeight;
-  if (calm || Math.abs(to - from) < 2) return;
-  el.animate([{ height: from + 'px', overflow: 'hidden' }, { height: to + 'px', overflow: 'hidden' }], { duration: 380, easing: 'cubic-bezier(.2, .7, .2, 1)' });
+  if (calm || Math.abs(to - from) < 2) return Promise.resolve();
+  return el.animate([{ height: from + 'px', overflow: 'hidden' }, { height: to + 'px', overflow: 'hidden' }], { duration: 380, easing: 'cubic-bezier(.2, .7, .2, 1)' }).finished.catch(() => {});
 };
 function openList(box, btn) {
   const items = itemsOf(box), from = box.offsetHeight;
   let k = 0;
   items.forEach(x => { if (x.classList.contains('extra')) { x.classList.remove('extra'); x.classList.add('came'); x.style.setProperty('--k', Math.min(k++, 16)); } });
-  if (items.length > CAP) {
-    // cut through the middle of a row so it reads as more to scroll
-    const r = items[CAP].getBoundingClientRect();
-    box.style.maxHeight = Math.round(r.top + r.height / 2 - box.getBoundingClientRect().top) + 'px';
+  // never taller than most of the screen, and the cut goes through a row so it reads as more to scroll
+  const top = box.getBoundingClientRect().top;
+  const room = Math.max(innerHeight * .7, from + 140);
+  const cutAt = items.find((x, i) => i >= CAP || x.getBoundingClientRect().bottom - top > room);
+  if (cutAt) {
+    const r = cutAt.getBoundingClientRect();
+    box.style.maxHeight = Math.round(r.top + r.height / 2 - top) + 'px';
     box.classList.add('scroll');
     box.classList.remove('end');
   }
   box.classList.add('open');
   btn.textContent = 'Show fewer';
-  glide(box, from);
-  balance();
+  glide(box, from).then(balance);
 }
 function closeList(box, btn) {
   const items = itemsOf(box), from = box.offsetHeight, keep = +box.dataset.keep || baseOf(box);
@@ -39,10 +41,9 @@ function closeList(box, btn) {
   box.scrollTop = 0;
   items.forEach((x, i) => { x.classList.remove('came'); x.classList.toggle('extra', i >= keep); });
   btn.textContent = `Show all ${items.length}`;
-  glide(box, from);
+  glide(box, from).then(balance);
   const card = box.closest('section') || box;
   if (card.getBoundingClientRect().top < 0) card.scrollIntoView({ block: 'start', behavior: calm ? 'auto' : 'smooth' });
-  balance();
 }
 // two charts side by side end level: the shorter one shows more of its rows instead of an empty card
 let pend = 0;
