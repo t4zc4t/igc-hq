@@ -57,7 +57,6 @@
   <url><loc>https://igc-hq.pages.dev/team/flashback/</loc></url>
   <url><loc>https://igc-hq.pages.dev/team/full-on-tp/</loc></url>
   <url><loc>https://igc-hq.pages.dev/team/genesis/</loc></url>
-  <url><loc>https://igc-hq.pages.dev/team/gladiators/</loc></url>
   <url><loc>https://igc-hq.pages.dev/team/global/</loc></url>
   <url><loc>https://igc-hq.pages.dev/team/goc-aurora/</loc></url>
   <url><loc>https://igc-hq.pages.dev/team/goc/</loc></url>
@@ -173,6 +172,7 @@
   <url><loc>https://igc-hq.pages.dev/team/force1/</loc></url>
   <url><loc>https://igc-hq.pages.dev/team/forceone-x-legstump/</loc></url>
   <url><loc>https://igc-hq.pages.dev/team/futurestation/</loc></url>
+  <url><loc>https://igc-hq.pages.dev/team/gladiators/</loc></url>
   <url><loc>https://igc-hq.pages.dev/team/grayfox/</loc></url>
   <url><loc>https://igc-hq.pages.dev/team/gujarat-tigers/</loc></url>
   <url><loc>https://igc-hq.pages.dev/team/heroes/</loc></url>
@@ -218,10 +218,6 @@
   <url><loc>https://igc-hq.pages.dev/team/xspark/</loc></url>
   <url><loc>https://igc-hq.pages.dev/team/xtz/</loc></url>
   <url><loc>https://igc-hq.pages.dev/team/zedi/</loc></url>
-  <url><loc>https://igc-hq.pages.dev/event/freefire--jioblast-free-fire-india-breakthrough/</loc></url>
-  <url><loc>https://igc-hq.pages.dev/event/freefire--jioblast-free-fire-india-breakthrough-2026/</loc></url>
-  <url><loc>https://igc-hq.pages.dev/event/freefire--mr-triple-r-asian-league-7m-edition-2026-group-stage/</loc></url>
-  <url><loc>https://igc-hq.pages.dev/event/freefire--mr-triple-r-asian-league-7m-edition-2026-knockout-stage/</loc></url>
   <url><loc>https://igc-hq.pages.dev/event/freefire--liquid-esports-official-aqua-series-season-3/</loc></url>
   <url><loc>https://igc-hq.pages.dev/event/bgmi--chennai-esports-global-championship-2026/</loc></url>
   <url><loc>https://igc-hq.pages.dev/event/freefire--free-fire-world-series-2026/</loc></url>
@@ -245,7 +241,11 @@
   <url><loc>https://igc-hq.pages.dev/event/codm--call-of-duty-mobile-world-championship-2026-group-stage/</loc></url>
   <url><loc>https://igc-hq.pages.dev/event/codm--call-of-duty-mobile-world-championship-2026-playoffs/</loc></url>
   <url><loc>https://igc-hq.pages.dev/event/unite--pokemon-unite-aeos-crown-2027-india/</loc></url>
+  <url><loc>https://igc-hq.pages.dev/event/freefire--mr-triple-r-asian-league-7m-edition-2026-group-stage/</loc></url>
   <url><loc>https://igc-hq.pages.dev/event/bgmi--jioblast-gully-wars-showdown-2026/</loc></url>
+  <url><loc>https://igc-hq.pages.dev/event/freefire--jioblast-free-fire-india-breakthrough/</loc></url>
+  <url><loc>https://igc-hq.pages.dev/event/freefire--jioblast-free-fire-india-breakthrough-2026/</loc></url>
+  <url><loc>https://igc-hq.pages.dev/event/freefire--mr-triple-r-asian-league-7m-edition-2026-knockout-stage/</loc></url>
   <url><loc>https://igc-hq.pages.dev/event/bgmi--google-play-arena-2026/</loc></url>
   <url><loc>https://igc-hq.pages.dev/event/cs2--esl-challenger-league-season-52-north-america/</loc></url>
   <url><loc>https://igc-hq.pages.dev/event/valorant--vct-2027-pacific-kickoff-last-chance-qualifier/</loc></url>

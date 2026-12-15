@@ -1695,9 +1695,45 @@
     "roster": [
      {
       "flag": "in",
+      "name": "AquaNox",
+      "role": "",
+      "since": "2026-12-14"
+     },
+     {
+      "flag": "in",
+      "name": "DeltaPG",
+      "role": "",
+      "since": "2026-12-14"
+     },
+     {
+      "flag": "in",
       "name": "JONATHAN",
       "role": "",
       "since": "2026-04-29"
+     },
+     {
+      "flag": "in",
+      "name": "Justin",
+      "role": "",
+      "since": "2026-12-14"
+     },
+     {
+      "flag": "in",
+      "name": "Neyo",
+      "role": "",
+      "since": "2026-12-14"
+     },
+     {
+      "flag": "in",
+      "name": "Destro",
+      "role": "Mentor",
+      "since": "2026-12-14"
+     },
+     {
+      "flag": "in",
+      "name": "Robin",
+      "role": "Coach",
+      "since": "2026-12-14"
      },
      {
       "flag": "in",
@@ -3416,10 +3452,12 @@
  },
  {
   "active": true,
+  "color": "#6B01FC",
   "games": [
    "valorant"
   ],
   "logo": "/assets/logos/extra/armaros.png",
+  "logo_plate": true,
   "name": "Armaros",
   "short": "",
   "slug": "armaros",
@@ -3640,6 +3678,7 @@
  },
  {
   "active": true,
+  "color": "#365A99",
   "games": [
    "valorant"
   ],
@@ -3888,6 +3927,7 @@
  },
  {
   "active": true,
+  "color": "#E9A017",
   "games": [
    "valorant"
   ],
@@ -4541,72 +4581,6 @@
  },
  {
   "active": true,
-  "games": [
-   "bgmi"
-  ],
-  "logo": "/assets/logos/gladiators.png",
-  "logo_dark": "/assets/logos/gladiators-dark.png",
-  "name": "Gladiators Esports",
-  "short": "",
-  "slug": "gladiators",
-  "teams": [
-   {
-    "created": "2023-06-09",
-    "disbanded": "",
-    "doc": true,
-    "game": "bgmi",
-    "links": {
-     "instagram": "godsreign.in",
-     "twitter": "Gladiators_esp",
-     "website": "https://gladiators.co.in/",
-     "youtube": "@GladiatorsEsports"
-    },
-    "name": "Gladiators Esports",
-    "page": "Gladiators Esports",
-    "roster": [
-     {
-      "flag": "in",
-      "name": "AquaNox",
-      "role": "",
-      "since": "2026-07-24"
-     },
-     {
-      "flag": "in",
-      "name": "DeltaPG",
-      "role": "",
-      "since": "2026-07-24"
-     },
-     {
-      "flag": "in",
-      "name": "Justin",
-      "role": "",
-      "since": "2026-07-24"
-     },
-     {
-      "flag": "in",
-      "name": "Neyo",
-      "role": "",
-      "since": "2026-07-24"
-     },
-     {
-      "flag": "in",
-      "name": "Destro",
-      "role": "Inactive",
-      "since": "2026-07-25"
-     },
-     {
-      "flag": "in",
-      "name": "Robin",
-      "role": "Coach",
-      "since": "2026-07-24"
-     }
-    ],
-    "url": "https://liquipedia.net/pubgmobile/Gladiators_Esports"
-   }
-  ]
- },
- {
-  "active": true,
   "color": "#30579A",
   "games": [
    "unite"
@@ -4735,6 +4709,7 @@
  },
  {
   "active": true,
+  "color": "#564B8C",
   "games": [
    "valorant"
   ],
@@ -5176,6 +5151,7 @@
  },
  {
   "active": true,
+  "color": "#F93C40",
   "games": [
    "valorant"
   ],
@@ -5841,6 +5817,7 @@
  },
  {
   "active": true,
+  "color": "#13A7E1",
   "games": [
    "valorant"
   ],
@@ -7253,6 +7230,7 @@
    "valorant"
   ],
   "logo": "/assets/logos/extra/luna.png",
+  "logo_plate": true,
   "name": "Team Luna",
   "short": "",
   "slug": "luna",
@@ -7294,12 +7272,6 @@
     "name": "Team Outrage",
     "page": "Team Outrage",
     "roster": [
-     {
-      "flag": "in",
-      "name": "JDGamingYT",
-      "role": "",
-      "since": "2026-11-03"
-     },
      {
       "flag": "",
       "name": "NinjaBoi",
@@ -8210,6 +8182,7 @@
  },
  {
   "active": true,
+  "color": "#2B759B",
   "games": [
    "valorant"
   ],
@@ -8233,6 +8206,7 @@
  },
  {
   "active": true,
+  "color": "#3D7D9B",
   "games": [
    "valorant"
   ],
@@ -8281,10 +8255,12 @@
  },
  {
   "active": true,
+  "color": "#D60041",
   "games": [
    "valorant"
   ],
   "logo": "/assets/logos/extra/zexar-rose.png",
+  "logo_plate": true,
   "name": "ZEXAR ROSE",
   "short": "",
   "slug": "zexar-rose",
@@ -9609,6 +9585,34 @@
     "page": "FutureStation Esports",
     "roster": [],
     "url": "https://liquipedia.net/pubgmobile/FutureStation_Esports"
+   }
+  ]
+ },
+ {
+  "active": false,
+  "games": [
+   "bgmi"
+  ],
+  "logo": "/assets/logos/gladiators.png",
+  "logo_dark": "/assets/logos/gladiators-dark.png",
+  "name": "Gladiators Esports",
+  "short": "",
+  "slug": "gladiators",
+  "teams": [
+   {
+    "created": "2023-06-09",
+    "disbanded": "2026-12-14",
+    "doc": true,
+    "game": "bgmi",
+    "links": {
+     "instagram": "godsreign.in",
+     "twitter": "Gladiators_esp",
+     "youtube": "@GladiatorsEsports"
+    },
+    "name": "Gladiators Esports",
+    "page": "Gladiators Esports",
+    "roster": [],
+    "url": "https://liquipedia.net/pubgmobile/Gladiators_Esports"
    }
   ]
  },

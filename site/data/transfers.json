@@ -1,5 +1,85 @@
 [
  {
+  "date": "2026-12-14",
+  "from": "team outrage",
+  "from_org": "outrage",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "JDGamingYT"
+   }
+  ],
+  "source": "",
+  "to": "",
+  "to_org": "",
+  "to_role": ""
+ },
+ {
+  "date": "2026-12-14",
+  "from": "gladiators esports",
+  "from_org": "gladiators",
+  "from_role": "coach",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Robin"
+   }
+  ],
+  "source": "https://www.instagram.com/p/Dg7jGi1Kd20/",
+  "to": "Team Apex Gaming",
+  "to_org": "apex",
+  "to_role": "Coach"
+ },
+ {
+  "date": "2026-12-14",
+  "from": "gladiators esports",
+  "from_org": "gladiators",
+  "from_role": "inactive",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Destro"
+   }
+  ],
+  "source": "https://www.instagram.com/p/Dg7jGi1Kd20/",
+  "to": "Team Apex Gaming",
+  "to_org": "apex",
+  "to_role": "Mentor"
+ },
+ {
+  "date": "2026-12-14",
+  "from": "gladiators esports",
+  "from_org": "gladiators",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Neyo"
+   },
+   {
+    "flag": "in",
+    "name": "Justin"
+   },
+   {
+    "flag": "in",
+    "name": "DeltaPG"
+   },
+   {
+    "flag": "in",
+    "name": "AquaNox"
+   }
+  ],
+  "source": "https://www.instagram.com/p/Dg7jGi1Kd20/",
+  "to": "Team Apex Gaming",
+  "to_org": "apex",
+  "to_role": ""
+ },
+ {
   "date": "2026-12-13",
   "from": "Team Apex Gaming",
   "from_org": "apex",

@@ -13,6 +13,19 @@
   "url": "https://liquipedia.net/pubgmobile/IESF/World_Esports_Championship/2026"
  },
  {
+  "country": "Bangladesh",
+  "end": "2027-01-04",
+  "game": "bgmi",
+  "india": false,
+  "name": "CMF Star Hunt",
+  "orgs": [],
+  "prize": "",
+  "start": "2027-01-02",
+  "state": "upcoming",
+  "tier": "3",
+  "url": "https://liquipedia.net/pubgmobile/CMF_Star_Hunt"
+ },
+ {
   "country": "Indonesia",
   "end": "2027-01-10",
   "game": "bgmi",
@@ -48,10 +61,23 @@
    "vasista"
   ],
   "prize": "",
-  "start": "2026-12-14",
+  "start": "2026-12-15",
   "state": "ongoing",
   "tier": "3",
   "url": "https://liquipedia.net/pubgmobile/Google_Play_Arena/2026"
+ },
+ {
+  "country": "Bangladesh",
+  "end": "2026-12-19",
+  "game": "bgmi",
+  "india": false,
+  "name": "A1RG Community Stars Season 1",
+  "orgs": [],
+  "prize": "",
+  "start": "2026-12-15",
+  "state": "ongoing",
+  "tier": "3",
+  "url": "https://liquipedia.net/pubgmobile/A1RG/Community_Stars/Season_1"
  },
  {
   "country": "Turkey",
@@ -347,19 +373,6 @@
  },
  {
   "country": "World",
-  "end": "",
-  "game": "codm",
-  "india": false,
-  "name": "WTF Knockout!",
-  "orgs": [],
-  "prize": "25000",
-  "start": "2026-12-15",
-  "state": "upcoming",
-  "tier": "3",
-  "url": "https://liquipedia.net/callofduty/Warzone_Total_Frenzy/Knockout!"
- },
- {
-  "country": "World",
   "end": "2027-01-10",
   "game": "codm",
   "india": false,
@@ -422,6 +435,19 @@
   "state": "ongoing",
   "tier": "3",
   "url": "https://liquipedia.net/callofduty/Taiwan_CODM_7th_Anniversary_Birthday_Cup"
+ },
+ {
+  "country": "World",
+  "end": "",
+  "game": "codm",
+  "india": false,
+  "name": "WTF Knockout!",
+  "orgs": [],
+  "prize": "25000",
+  "start": "2026-12-15",
+  "state": "ongoing",
+  "tier": "3",
+  "url": "https://liquipedia.net/callofduty/Warzone_Total_Frenzy/Knockout!"
  },
  {
   "country": "World",
@@ -966,13 +992,13 @@
   "end": "2027-01-24",
   "game": "cs2",
   "india": false,
-  "name": "BLAST Bounty Winter 2027",
+  "name": "BLAST Bounty Season 1 2027",
   "orgs": [],
   "prize": "500000",
   "start": "2027-01-14",
   "state": "upcoming",
   "tier": "A-Tier",
-  "url": "https://liquipedia.net/counterstrike/BLAST/Bounty/2027/Winter"
+  "url": "https://liquipedia.net/counterstrike/BLAST/Bounty/2027/Season_1"
  },
  {
   "country": "Singapore",
@@ -1005,7 +1031,7 @@
   "end": "2026-11-15",
   "game": "cs2",
   "india": false,
-  "name": "BLAST Rivals Fall 2026",
+  "name": "BLAST Rivals Hong Kong 2026",
   "orgs": [],
   "prize": "1000000",
   "start": "2026-11-11",
@@ -1157,19 +1183,6 @@
   "url": "https://liquipedia.net/brawlstars/Brawl_Stars_World_Finals/2026"
  },
  {
-  "country": "",
-  "end": "",
-  "game": "brawl",
-  "india": false,
-  "name": "BSEN Champions Invitational 2026",
-  "orgs": [],
-  "prize": "",
-  "start": "2026-11-15",
-  "state": "completed",
-  "tier": "",
-  "url": "https://liquipedia.net/brawlstars/BSEN_Champions_Invitational/2026"
- },
- {
   "country": "Indonesia",
   "end": "2026-12-20",
   "game": "dota2",
@@ -1209,6 +1222,19 @@
   "url": "https://liquipedia.net/dota2/EPL/Masters/4"
  },
  {
+  "country": "Peru",
+  "end": "",
+  "game": "dota2",
+  "india": false,
+  "name": "El Clásico",
+  "orgs": [],
+  "prize": "3000",
+  "start": "2026-12-16",
+  "state": "upcoming",
+  "tier": "3",
+  "url": "https://liquipedia.net/dota2/1xBet/El_Clásico"
+ },
+ {
   "country": "China",
   "end": "2026-12-27",
   "game": "dota2",
@@ -1246,19 +1272,6 @@
   "state": "upcoming",
   "tier": "3",
   "url": "https://liquipedia.net/dota2/DreamLeague/Division_2/6"
- },
- {
-  "country": "Europe",
-  "end": "2027-01-31",
-  "game": "dota2",
-  "india": false,
-  "name": "DreamLeague S31",
-  "orgs": [],
-  "prize": "500000",
-  "start": "2027-01-20",
-  "state": "upcoming",
-  "tier": "1",
-  "url": "https://liquipedia.net/dota2/DreamLeague/31"
  },
  {
   "country": "Europe",
@@ -1339,32 +1352,6 @@
   "url": "https://liquipedia.net/dota2/ESL/Challenger_China/4/Open_Qualifier_1"
  },
  {
-  "country": "Indonesia",
-  "end": "2026-12-20",
-  "game": "mlbb",
-  "india": false,
-  "name": "IESF WEC 2026",
-  "orgs": [],
-  "prize": "50000",
-  "start": "2026-12-15",
-  "state": "upcoming",
-  "tier": "3",
-  "url": "https://liquipedia.net/mobilelegends/IESF/World_Esports_Championship/2026"
- },
- {
-  "country": "Indonesia",
-  "end": "2026-12-20",
-  "game": "mlbb",
-  "india": false,
-  "name": "IESF WEC 2026 - Women",
-  "orgs": [],
-  "prize": "30000",
-  "start": "2026-12-15",
-  "state": "upcoming",
-  "tier": "3",
-  "url": "https://liquipedia.net/mobilelegends/IESF/World_Esports_Championship/2026/Women"
- },
- {
   "country": "tr",
   "end": "2027-01-23",
   "game": "mlbb",
@@ -1425,6 +1412,32 @@
   "url": "https://liquipedia.net/mobilelegends/ML_Masters_Series/Season_2"
  },
  {
+  "country": "Indonesia",
+  "end": "2026-12-20",
+  "game": "mlbb",
+  "india": false,
+  "name": "IESF WEC 2026",
+  "orgs": [],
+  "prize": "50000",
+  "start": "2026-12-15",
+  "state": "ongoing",
+  "tier": "3",
+  "url": "https://liquipedia.net/mobilelegends/IESF/World_Esports_Championship/2026"
+ },
+ {
+  "country": "Indonesia",
+  "end": "2026-12-20",
+  "game": "mlbb",
+  "india": false,
+  "name": "IESF WEC 2026 - Women",
+  "orgs": [],
+  "prize": "30000",
+  "start": "2026-12-15",
+  "state": "ongoing",
+  "tier": "3",
+  "url": "https://liquipedia.net/mobilelegends/IESF/World_Esports_Championship/2026/Women"
+ },
+ {
   "country": "Thailand",
   "end": "2026-12-13",
   "game": "mlbb",
@@ -1462,45 +1475,6 @@
   "state": "completed",
   "tier": "3",
   "url": "https://liquipedia.net/mobilelegends/GG_Gaming_Festival/2026/Men"
- },
- {
-  "country": "Cambodia",
-  "end": "2026-11-15",
-  "game": "mlbb",
-  "india": false,
-  "name": "MPL Cambodia Season 11",
-  "orgs": [],
-  "prize": "50000",
-  "start": "2026-09-18",
-  "state": "completed",
-  "tier": "2",
-  "url": "https://liquipedia.net/mobilelegends/MPL/Cambodia/Season_11"
- },
- {
-  "country": "CIS",
-  "end": "2026-11-15",
-  "game": "mlbb",
-  "india": false,
-  "name": "BetBoom Rise of Legends S11",
-  "orgs": [],
-  "prize": "",
-  "start": "2026-11-02",
-  "state": "completed",
-  "tier": "3",
-  "url": "https://liquipedia.net/mobilelegends/BetBoom_Rise_of_Legends/Season_11"
- },
- {
-  "country": "Myanmar",
-  "end": "2026-11-15",
-  "game": "mlbb",
-  "india": false,
-  "name": "MIC Season 3",
-  "orgs": [],
-  "prize": "",
-  "start": "2026-11-02",
-  "state": "completed",
-  "tier": "3",
-  "url": "https://liquipedia.net/mobilelegends/Mahar_Invitational_Cup/2026/Season_3"
  },
  {
   "country": "World",
@@ -1542,7 +1516,7 @@
   "url": "https://liquipedia.net/easportsfc/FC_Pro_27/Play-Ins"
  },
  {
-  "country": "Europe",
+  "country": "United Kingdom",
   "end": "2027-01-25",
   "game": "fc",
   "india": false,
