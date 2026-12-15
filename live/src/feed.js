@@ -17,6 +17,7 @@ const FILE = 'https://raw.githubusercontent.com/t4zc4t/igc-hq/main/site/data/';
 const BACK = 3 * 86400, AHEAD = 21 * 86400;
 const FORCE = 6 * 3600, SOON = 20 * 60, LIVE = 5 * 3600;
 const QUIET = 5 * 60e3, BUSY = 60e3;
+const SITTING = 4 * 3600;
 
 const key = s => String(s || '').replace(/_/g, ' ').replace(/\s+/g, ' ').trim().toLowerCase();
 const vkey = s => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
@@ -29,7 +30,70 @@ const pageOf = url => {
 const istDay = t => new Date((t + 19800) * 1000).toISOString().slice(0, 10);
 // one id per match row, the same however it was read
 const rowKey = m => m.ffa ? `${m.game}|ffa|${m.event}|${m.stage}|${istDay(m.time)}` : `${m.game}|${m.time}|${m.teams.map(t => vkey(t.name)).sort().join('|')}`;
-const pair = m => m.teams.map(t => vkey(t.name)).sort().join('|');
+// one row per real match, whichever feed it came from (same rules as pipeline/wiki.py collapse)
+const FILLER = new Set(['esports', 'esport', 'gaming', 'team', 'club', 'gg', 'official']);
+const TBD = new Set(['', 'tbd', 'tba', 'tbc', 'bye']);
+const compact = s => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+const core = n => { const w = String(n || '').toLowerCase().match(/[a-z0-9]+/g) || []; return w.filter(x => !FILLER.has(x)).join('') || w.join(''); };
+const tbd = t => TBD.has(core(t?.name));
+const sameTeam = (a, b) => {
+  if (tbd(a) || tbd(b)) return false;
+  if (a.org && a.org === b.org) return true;
+  if (core(a.name) === core(b.name)) return true;
+  const tags = t => [compact(t.short)].filter(x => x && x !== compact(t.name));
+  const names = t => [compact(t.name), core(t.name)];
+  return tags(a).some(x => tags(b).includes(x) || names(b).includes(x)) || tags(b).some(x => names(a).includes(x));
+};
+const pairing = (a, b) => {
+  if (a.ffa || b.ffa || a.teams?.length !== 2 || b.teams?.length !== 2) return null;
+  const gap = Math.abs(a.time - b.time);
+  if (a.game !== b.game || gap >= 6 * 3600) return null;
+  if (a.vlr && b.vlr) return a.vlr !== b.vlr ? null : core(a.teams[0].name) !== core(b.teams[1].name) ? [0, 1] : [1, 0];
+  for (const order of [[0, 1], [1, 0]]) {
+    let real = 0, ok = true;
+    order.forEach((j, i) => {
+      const x = a.teams[i], y = b.teams[j];
+      if (sameTeam(x, y)) real++;
+      else if (!((tbd(x) || tbd(y)) && gap <= 5400)) ok = false;
+    });
+    if (ok && real) return order;
+  }
+  return null;
+};
+const rankOf = m => ({ vlr: 0, pandascore: 2 })[m.source || (m.vlr ? 'vlr' : '')] ?? 1;
+const stageOf = m => m.done ? 2 : m.live ? 1 : 0;
+function absorb(keep, other, order) {
+  order.forEach((j, i) => {
+    const y = other.teams[j];
+    if (tbd(keep.teams[i]) && !tbd(y)) keep.teams[i] = { ...y, score: keep.teams[i].score ?? '', won: keep.teams[i].won ?? false };
+    keep.teams[i].org = keep.teams[i].org || y.org || '';
+  });
+  if (rankOf(other) === 1 && other.event) { keep.event = other.event; keep.event_url = other.event_url || ''; }
+  for (const k of ['event_url', 'maps', 'stage', 'format', 'event']) if (!(keep[k]?.length) && other[k]?.length) keep[k] = other[k];
+  const s1 = stageOf(other), s0 = stageOf(keep);
+  if (s1 > s0 || (s1 === 1 && s0 === 1 && rankOf(keep) === 1 && rankOf(other) > 1)) {
+    order.forEach((j, i) => { keep.teams[i].score = other.teams[j].score ?? ''; keep.teams[i].won = other.teams[j].won ?? false; });
+    keep.done = !!other.done; keep.live = !!other.live;
+  }
+}
+function collapse(rows) {
+  const kept = [], by = {}, from = new Map();
+  for (const m0 of [...rows].sort((a, b) => rankOf(a) - rankOf(b) || a.time - b.time)) {
+    if (m0.ffa || m0.teams?.length !== 2) { kept.push(m0); continue; }
+    let best = null;
+    for (const k of by[m0.game] || []) {
+      if (rankOf(k) === rankOf(m0) || from.get(k).has(rankOf(m0))) continue;
+      const order = pairing(k, m0);
+      if (order && (!best || Math.abs(k.time - m0.time) < Math.abs(best[0].time - m0.time))) best = [k, order];
+    }
+    if (best) { absorb(best[0], m0, best[1]); from.get(best[0]).add(rankOf(m0)); continue; }
+    const m = { ...m0, teams: m0.teams.map(t => ({ ...t })) };
+    from.set(m, new Set());
+    (by[m.game] ??= []).push(m);
+    kept.push(m);
+  }
+  return kept.sort((a, b) => a.time - b.time);
+}
 
 export class Feed extends DurableObject {
   constructor(ctx, env) {
@@ -209,16 +273,18 @@ export class Feed extends DurableObject {
     const cond = 'AND (' + [...sq.names].sort().map(p => `[[opponent::${p.replace(/_/g, ' ')}]]`).join(' OR ') + ')';
     const got = cards(await lp.render(WIKI[game], TICKER(kind, kind === 'upcoming' ? 40 : 30, cond)));
     const org = (page, name) => sq.keys[key(page)] || sq.keys[key(name)] || '';
-    const rows = [], days = {};
-    for (const m of got) {
+    const rows = [], days = {}, last = {};
+    for (const m of got.sort((a, b) => a.time - b.time)) {
       if (m.ffa) {
+        // one row per stage and sitting; a sitting past midnight stays one row (same as the pipeline)
         const stage = m.stage.replace(/\s*-\s*Game #\d+.*$/, '') || m.format;
-        const k = `${m.event}|${stage}|${istDay(m.time)}`;
-        if (!days[k]) {
+        const k = `${m.event}|${stage}`;
+        if (!days[k] || m.time - last[k] > SITTING) {
           days[k] = { ...m, stage, games: 0, game, places: m.places.map(p => ({ name: p.name, short: p.short, org: org(p.page, p.name) })) };
           rows.push(days[k]);
         }
         const d = days[k];
+        last[k] = m.time;
         d.games++; d.done = d.done && m.done; d.time = Math.min(d.time, m.time);
         continue;
       }
@@ -243,21 +309,21 @@ export class Feed extends DurableObject {
     // a game we just read replaces the file's coming rows for it
     const read = this.get('titles', {});
     for (const [k, m] of by) if (!m.done && m.time > t && read[m.game]?.read && !this.has('lp', m)) by.delete(k);
-    let out = [...by.values()];
     const vorg = {};
     for (const [g, s] of Object.entries(squads)) for (const [k, o] of Object.entries(s.keys)) if (g === 'valorant' || !vorg[vkey(k)]) vorg[vkey(k)] = o;
+    // the file's own VLR rows have map scores and Liquipedia's event name; the live read has the fresher score
+    const saved = new Map(file.filter(m => m.source === 'vlr' && m.time >= from && m.time <= to).map(m => [m.vlr, m]));
+    const live = [];
     for (const v of this.rows('vlr')) {
       if (v.time < from || v.time > to) continue;
       v.teams.forEach(x => { x.org = vorg[vkey(x.name)] || ''; });
-      const i = out.findIndex(m => m.game === 'valorant' && (m.vlr === v.vlr || (!m.ffa && pair(m) === pair(v) && Math.abs(m.time - v.time) < 6 * 3600)));
-      if (i < 0) { out.push(v); continue; }
-      const old = out[i];
-      out[i] = { ...old, ...v, event: old.event || v.event, event_url: old.event_url, maps: old.maps,
-        teams: v.teams.map(x => ({ ...x, org: x.org || old.teams.find(y => vkey(y.name) === vkey(x.name))?.org || '' })) };
+      const f = saved.get(v.vlr);
+      saved.delete(v.vlr);
+      live.push(f ? { ...f, ...v, event: f.event || v.event, event_url: f.event_url, maps: f.maps, stage: f.stage || v.stage,
+        teams: v.teams.map(x => ({ ...x, org: x.org || f.teams.find(y => vkey(y.name) === vkey(x.name))?.org || '' })) } : v);
     }
-    // the file's own VLR rows (with map scores) stay for matches the live feed no longer lists
-    for (const m of file) if (m.source === 'vlr' && m.time >= from && m.time <= to && !out.some(x => x.vlr === m.vlr)) out.push(m);
-    out = out.filter(m => m.ffa || (m.teams?.length === 2 && m.teams.every(x => x?.name))).sort((a, b) => a.time - b.time);
+    // one row per match, whichever feed had it
+    const out = collapse([...by.values(), ...live, ...saved.values()].filter(m => m.ffa || (m.teams?.length === 2 && m.teams.every(x => x?.name))));
     const sig = out.map(m => [rowKey(m), m.done ? 1 : 0, m.live ? 1 : 0, m.teams?.map(x => x.score).join('-'), m.games || 0].join(',')).join(';');
     if (sig === this.get('sig', '')) return;
     const msg = JSON.stringify({ at: t, from, to, rows: out });

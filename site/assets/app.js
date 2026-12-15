@@ -86,19 +86,82 @@ const orgByName = n => {
   return VORG[vkey(n)] || '';
 };
 const pair = m => m.teams.map(t => vkey(t.name)).sort().join('|');
+// one row per real match, whichever feed it came from (same rules as pipeline/wiki.py collapse)
+const FILLER = new Set(['esports', 'esport', 'gaming', 'team', 'club', 'gg', 'official']);
+const TBD = new Set(['', 'tbd', 'tba', 'tbc', 'bye']);
+const compact = s => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+const core = n => { const w = String(n || '').toLowerCase().match(/[a-z0-9]+/g) || []; return w.filter(x => !FILLER.has(x)).join('') || w.join(''); };
+const tbd = t => TBD.has(core(t?.name));
+const sameTeam = (a, b) => {
+  if (tbd(a) || tbd(b)) return false;
+  if (a.org && a.org === b.org) return true;
+  if (core(a.name) === core(b.name)) return true;
+  const tags = t => [compact(t.short)].filter(x => x && x !== compact(t.name));
+  const names = t => [compact(t.name), core(t.name)];
+  return tags(a).some(x => tags(b).includes(x) || names(b).includes(x)) || tags(b).some(x => names(a).includes(x));
+};
+const pairing = (a, b) => {
+  if (a.ffa || b.ffa || a.teams?.length !== 2 || b.teams?.length !== 2) return null;
+  const gap = Math.abs(a.time - b.time);
+  if (a.game !== b.game || gap >= 6 * 3600) return null;
+  if (a.vlr && b.vlr) return a.vlr !== b.vlr ? null : core(a.teams[0].name) !== core(b.teams[1].name) ? [0, 1] : [1, 0];
+  for (const order of [[0, 1], [1, 0]]) {
+    let real = 0, ok = true;
+    order.forEach((j, i) => {
+      const x = a.teams[i], y = b.teams[j];
+      if (sameTeam(x, y)) real++;
+      else if (!((tbd(x) || tbd(y)) && gap <= 5400)) ok = false;
+    });
+    if (ok && real) return order;
+  }
+  return null;
+};
+const rankOf = m => ({ vlr: 0, pandascore: 2 })[m.source || (m.vlr ? 'vlr' : '')] ?? 1;
+const stageOf = m => m.done ? 2 : m.live ? 1 : 0;
+function absorb(keep, other, order) {
+  order.forEach((j, i) => {
+    const y = other.teams[j];
+    if (tbd(keep.teams[i]) && !tbd(y)) keep.teams[i] = { ...y, score: keep.teams[i].score ?? '', won: keep.teams[i].won ?? false };
+    keep.teams[i].org = keep.teams[i].org || y.org || '';
+  });
+  if (rankOf(other) === 1 && other.event) { keep.event = other.event; keep.event_url = other.event_url || ''; }
+  for (const k of ['event_url', 'maps', 'stage', 'format', 'event']) if (!(keep[k]?.length) && other[k]?.length) keep[k] = other[k];
+  const s1 = stageOf(other), s0 = stageOf(keep);
+  if (s1 > s0 || (s1 === 1 && s0 === 1 && rankOf(keep) === 1 && rankOf(other) > 1)) {
+    order.forEach((j, i) => { keep.teams[i].score = other.teams[j].score ?? ''; keep.teams[i].won = other.teams[j].won ?? false; });
+    keep.done = !!other.done; keep.live = !!other.live;
+  }
+}
+function collapse(rows) {
+  const kept = [], by = {}, from = new Map();
+  for (const m0 of [...rows].sort((a, b) => rankOf(a) - rankOf(b) || a.time - b.time)) {
+    if (m0.ffa || m0.teams?.length !== 2) { kept.push(m0); continue; }
+    let best = null;
+    for (const k of by[m0.game] || []) {
+      if (rankOf(k) === rankOf(m0) || from.get(k).has(rankOf(m0))) continue;
+      const order = pairing(k, m0);
+      if (order && (!best || Math.abs(k.time - m0.time) < Math.abs(best[0].time - m0.time))) best = [k, order];
+    }
+    if (best) { absorb(best[0], m0, best[1]); from.get(best[0]).add(rankOf(m0)); continue; }
+    const m = { ...m0, teams: m0.teams.map(t => ({ ...t })) };
+    from.set(m, new Set());
+    (by[m.game] ??= []).push(m);
+    kept.push(m);
+  }
+  return kept.sort((a, b) => a.time - b.time);
+}
 async function withValo(list) {
   const f = await fetch('/api/valo/feed').then(r => r.ok ? r.json() : null).catch(() => null);
   if (!f?.matches) return list;
-  const out = list.slice();
-  for (const v of f.matches) {
+  const saved = new Map(list.filter(m => m.vlr).map(m => [m.vlr, m]));
+  const live = f.matches.map(v => {
     v.teams.forEach(t => { t.org = orgByName(t.name); });
-    const i = out.findIndex(m => m.game === 'valorant' && (m.vlr === v.vlr || (!m.ffa && pair(m) === pair(v) && Math.abs(m.time - v.time) < 6 * 3600)));
-    if (i < 0) { out.push(v); continue; }
-    const old = out[i];
-    out[i] = { ...old, ...v, event: old.event || v.event, event_url: old.event_url, maps: old.maps,
-      teams: v.teams.map(t => ({ ...t, org: t.org || old.teams.find(x => vkey(x.name) === vkey(t.name))?.org || '' })) };
-  }
-  return out.sort((a, b) => a.time - b.time);
+    const old = saved.get(v.vlr);
+    return old ? { ...old, ...v, event: old.event || v.event, event_url: old.event_url, maps: old.maps,
+      teams: v.teams.map(t => ({ ...t, org: t.org || old.teams.find(x => vkey(x.name) === vkey(t.name))?.org || '' })) } : v;
+  });
+  const ids = new Set(live.map(v => v.vlr));
+  return collapse([...list.filter(m => !ids.has(m.vlr) || !m.vlr), ...live]);
 }
 // keep a board fresh while the tab is open
 const every = (ms, fn) => setInterval(() => { if (!document.hidden) fn(); }, ms);
@@ -111,7 +174,7 @@ const Matches = (() => {
   let base = null, win = null, list = null, sig = '', ws = null, tries = 0, poll = null, started = false;
   const subs = new Set();
   const stamp = l => l.length + ':' + l.reduce((a, m) => a + (m.done ? 1 : 0) + (+(m.teams?.[0]?.score) || 0) + (+(m.teams?.[1]?.score) || 0) + (m.live ? 7 : 0) + (m.games || 0), 0) + ':' + (l.at(-1)?.time || 0);
-  const join = () => win ? [...base.filter(m => m.time < win.from || m.time > win.to), ...win.rows].sort((a, b) => a.time - b.time) : base;
+  const join = () => collapse(win ? [...base.filter(m => m.time < win.from || m.time > win.to), ...win.rows] : base);
   function set(next, tell) {
     const s2 = stamp(next);
     const changed = s2 !== sig;

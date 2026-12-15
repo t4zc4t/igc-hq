@@ -13,6 +13,8 @@ import time
 import urllib.request
 from zoneinfo import ZoneInfo
 
+import wiki
+
 BASE = "https://www.vlr.gg"
 UA = "IGCHQ/1.0 (+https://igc-hq.pages.dev/bot)"
 # VLR prints list times in the visitor's own zone (worked out from the IP), while the
@@ -215,26 +217,7 @@ def rows(orgs, key):
 
 def merge(liquipedia, vlr):
     """Valorant: VLR's row wins where both have the match (fresher, has maps); Liquipedia keeps the rest."""
-    def sig(m):
-        return frozenset(norm(x["name"]) for x in m["teams"])
-    by = {}
-    for m in vlr:
-        by.setdefault(sig(m), []).append(m)
-    out = []
-    for m in liquipedia:
-        if m["game"] == "valorant" and not m.get("ffa"):
-            same = [v for v in by.get(sig(m), []) if abs(v["time"] - m["time"]) < 6 * 3600]
-            if same:
-                v = same[0]
-                for x, y in zip(sorted(v["teams"], key=lambda t: norm(t["name"])), sorted(m["teams"], key=lambda t: norm(t["name"]))):
-                    x["org"] = x["org"] or y["org"]
-                v["event_url"] = m.get("event_url", "")
-                v["event"] = m.get("event") or v["event"]
-                continue
-        out.append(m)
-    out += vlr
-    out.sort(key=lambda m: m["time"])
-    return out
+    return wiki.collapse(list(liquipedia) + list(vlr))
 
 
 def _side(cell):

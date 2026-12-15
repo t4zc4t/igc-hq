@@ -11,6 +11,8 @@ import time
 import urllib.parse
 import urllib.request
 
+import wiki
+
 API = "https://api.pandascore.co"
 # our title id -> PandaScore videogame slug
 GAMES = {"cs2": "csgo", "valorant": "valorant", "mlbb": "mlbb", "dota2": "dota2", "rl": "rl", "fc": "fifa"}
@@ -108,26 +110,4 @@ def matches(orgs, today):
 
 def merge(liquipedia, panda):
     """Liquipedia rows stay; PandaScore adds matches it lacks and fresher scores for ones both have."""
-    def sig(m):
-        return (m["game"], frozenset(x["name"].lower() for x in m["teams"]))
-    by = {}
-    for m in liquipedia:
-        if not m.get("ffa"):
-            by.setdefault(sig(m), []).append(m)
-    out = list(liquipedia)
-    for p in panda:
-        same = [m for m in by.get(sig(p), []) if abs(m["time"] - p["time"]) < 6 * 3600]
-        if not same:
-            out.append(p)
-            continue
-        m = same[0]
-        if p.get("live") or (p["done"] and not m["done"]):
-            names = {x["name"].lower(): x for x in p["teams"]}
-            for x in m["teams"]:
-                y = names.get(x["name"].lower())
-                if y:
-                    x["score"], x["won"] = y["score"], y["won"]
-            m["done"] = p["done"]
-            m["live"] = p.get("live", False)
-    out.sort(key=lambda m: m["time"])
-    return out
+    return wiki.collapse(list(liquipedia) + list(panda))

@@ -414,6 +414,7 @@ def full_date(boxed, short, today):
 
 # ----- matches -----
 
+SITTING = 4 * 3600  # battle royale maps this close together are one sitting
 TICKER = ("{{#invoke:Lua|invoke|module=MatchTicker/Custom|fn=mainPage|type=%s|limit=%d"
           "|filterGroupPrefix=fb|fb-liquipediatier=1,2,3,4,5|additionalConditions=%s}}")
 
@@ -427,20 +428,24 @@ def matches(t, team_keys, pages):
     cards = []
     for kind, limit in (("upcoming", 80), ("recent", 200)):
         cards += wiki.match_cards(lp.render(t["wiki"], TICKER % (kind, limit, cond)))
-    out, seen, days = [], set(), {}
-    for m in cards:
+    out, seen, days, last = [], set(), {}, {}
+    for m in sorted(cards, key=lambda m: m["time"]):
         if m.get("ffa"):
-            # one row per event stage and day instead of one per map
-            ist = dt.datetime.fromtimestamp(m["time"] + 19800, dt.timezone.utc).date().isoformat()
+            # one row per event stage and sitting instead of one per map; a sitting that runs past
+            # midnight stays one row, the next day's maps start a new one
             stage = re.sub(r"\s*-\s*Game #\d+.*$", "", m["stage"]) or m["format"]
-            k = (m["event"], stage, ist)
-            if k not in days:
+            k = (m["event"], stage)
+            if k not in days or m["time"] - last[k] > SITTING:
                 days[k] = dict(m, stage=stage, games=0, game=t["id"])
                 for o in m["places"]:
                     o["org"] = team_keys.get(wiki.key(o["page"])) or team_keys.get(wiki.key(o["name"])) or ""
                     del o["page"]
                 out.append(days[k])
+            elif m["time"] == last[k] and m["stage"] in days[k].setdefault("_maps", set()):
+                continue  # the same map from both lists
             d = days[k]
+            d.setdefault("_maps", set()).add(m["stage"])
+            last[k] = m["time"]
             d["games"] += 1
             d["done"] = d["done"] and m["done"]
             d["time"] = min(d["time"], m["time"])
@@ -457,6 +462,8 @@ def matches(t, team_keys, pages):
             del o["page"]
         m["game"] = t["id"]
         out.append(m)
+    for d in out:
+        d.pop("_maps", None)
     return out
 
 
@@ -558,7 +565,7 @@ def with_vlr(rows, orgs):
 
 
 def tidy(rows):
-    """Only well-formed rows reach the site: a head-to-head needs its two teams, a VLR match appears once."""
+    """Only well-formed rows reach the site: a head-to-head needs its two teams, each match appears once."""
     out, seen = [], set()
     for m in sorted(rows, key=lambda m: m.get("source") != "vlr"):
         teams = m.get("teams")
@@ -569,8 +576,8 @@ def tidy(rows):
                 continue
             seen.add(m["vlr"])
         out.append(m)
-    out.sort(key=lambda m: m["time"])
-    return out
+    # the same match from two feeds (tags on one, full names on the other) shows once
+    return wiki.collapse(out)
 
 
 def feeds(rows, orgs):
