@@ -581,7 +581,14 @@ def tidy(rows):
 
 
 def feeds(rows, orgs):
-    return tidy(with_vlr(with_panda(tidy(rows), orgs), orgs))
+    out = tidy(with_vlr(with_panda(tidy(rows), orgs), orgs))
+    # between Liquipedia reads its row is gone, but the event name and link it gave a VLR match stay
+    known = {m["vlr"]: m for m in load("matches.json", []) if m.get("vlr") and m.get("event_url")}
+    for m in out:
+        k = known.get(m.get("vlr"))
+        if k and not m.get("event_url"):
+            m["event"], m["event_url"] = k["event"], k["event_url"]
+    return out
 
 
 def live_matches():
