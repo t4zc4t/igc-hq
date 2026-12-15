@@ -21,6 +21,7 @@ import os
 import re
 import time
 
+import valo
 import vlr
 
 DATA = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "site", "data")
@@ -372,6 +373,13 @@ def valorant_players(matches, orgs, now):
     """Per-player numbers from VLR match pages of Indian Valorant matches (cached, a few new pages per run)."""
     cache = load("vlr-maps.json", {})
     indian = {o["slug"] for o in orgs}
+    # scorecards from our nightly VLR export first, VLR pages only for what it doesn't have
+    for m in matches:
+        if m["game"] == "valorant" and m.get("vlr") and m.get("done"):
+            sc = valo.card(m["vlr"])
+            got = valo.players(sc) if sc else []
+            if got:
+                cache[str(m["vlr"])] = got
     todo = [m for m in matches if m["game"] == "valorant" and m.get("vlr") and m.get("done")
             and any(t.get("org") in indian for t in m["teams"])
             and not all(p.get("team_name") for p in cache.get(str(m["vlr"])) or [{}])]
@@ -396,15 +404,18 @@ def valorant_players(matches, orgs, now):
         for p in rows:
             team_k = sides.get(key(p.get("team_name"))) or next((v for k, v in sides.items() if k.startswith(key(p["team"]))), None)
             org = team_k if team_k and not team_k.startswith("~") else ""
-            if not org or org not in indian:
+            # Indian players on foreign teams count too (their country comes from our VLR export)
+            if (not org or org not in indian) and p.get("country") != "in":
                 continue
+            if org not in indian:
+                org = ""
             opp = next((v for v in sides.values() if v != team_k), None)
             strength = max(0.85, min(1.15, (r.get(opp, 1500) / 1500) ** 2))
             maps = max(1, p.get("maps", 1))
-            a = agg.setdefault(p["name"], {"name": p["name"], "org": org, "maps": 0, "sum": 0.0, "r": 0.0, "acs": 0.0, "kast": 0.0,
+            a = agg.setdefault(p["name"], {"name": p["name"], "org": org, "team": p.get("team_name") or p.get("team") or "", "maps": 0, "sum": 0.0, "r": 0.0, "acs": 0.0, "kast": 0.0,
                                            "adr": 0.0, "k": 0, "d": 0, "fk": 0, "fd": 0, "abroad": 0, "last": 0})
             if m["time"] > a["last"]:
-                a["last"], a["org"] = m["time"], org
+                a["last"], a["org"], a["team"] = m["time"], org, p.get("team_name") or p.get("team") or a["team"]
             score = 0.45 * p["r"] + 0.25 * p["acs"] / 220 + 0.15 * p["kast"] / 72 + 0.15 * p["adr"] / 140
             a["sum"] += score * strength * maps
             a["maps"] += maps
@@ -419,7 +430,7 @@ def valorant_players(matches, orgs, now):
             continue
         m0 = 10  # pull toward 1.0 until there are enough maps
         rating = (a["sum"] + 1.0 * m0) / (a["maps"] + m0)
-        out.append({"name": a["name"], "org": a["org"], "maps": a["maps"], "abroad": a["abroad"], "rating": round(rating, 3),
+        out.append({"name": a["name"], "org": a["org"], "team": a["team"] if not a["org"] else "", "maps": a["maps"], "abroad": a["abroad"], "rating": round(rating, 3),
                     "r": round(a["r"] / a["maps"], 2), "acs": round(a["acs"] / a["maps"]), "kast": round(a["kast"] / a["maps"]),
                     "adr": round(a["adr"] / a["maps"]), "kd": round(a["k"] / max(1, a["d"]), 2), "fkd": a["fk"] - a["fd"]})
     out.sort(key=lambda x: -x["rating"])

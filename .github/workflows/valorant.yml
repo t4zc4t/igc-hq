@@ -1,0 +1,96 @@
+name: Valorant
+
+# Nightly VLR read with our own exporter (private repo valo-api): Indian matches back to
+# January 2025, scorecards, event leaderboards and rosters into site/data/vlr/.
+# The database and the last export are kept in the Actions cache so each night carries on.
+# Runs before the daily Update, which merges the matches and rebuilds ratings.
+on:
+  schedule:
+    - cron: "3 20 * * *"
+    - cron: "33 22 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: valorant
+  cancel-in-progress: false
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 50
+      - name: Skip if tonight's run already landed
+        id: done
+        if: github.event_name == 'schedule'
+        run: |
+          if [ -n "$(git log -1 --since='20 hours ago' --grep='^Valorant data$' --format=%H)" ]; then
+            echo "skip=1" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        if: steps.done.outputs.skip != '1'
+        with:
+          repository: t4zc4t/valo-api
+          token: ${{ secrets.VALO_REPO_TOKEN }}
+          path: valo-api
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        if: steps.done.outputs.skip != '1'
+        with:
+          python-version: "3.14"
+      - name: Install packages
+        if: steps.done.outputs.skip != '1'
+        run: pip install -r valo-api/requirements.txt
+      - uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        if: steps.done.outputs.skip != '1'
+        with:
+          path: |
+            valo-api/valo.sqlite3
+            valo-out
+          key: valo-${{ github.run_id }}
+          restore-keys: valo-
+      - name: Start from the published export if the cache is empty
+        if: steps.done.outputs.skip != '1'
+        run: |
+          if [ ! -d valo-out ] && [ -d site/data/vlr ]; then cp -a site/data/vlr valo-out; fi
+      - name: Read VLR
+        id: read
+        if: steps.done.outputs.skip != '1'
+        working-directory: valo-api
+        env:
+          HISTORY_START: "2025-01-01"
+          VALO_DB: ${{ github.workspace }}/valo-api/valo.sqlite3
+          VLR_CONTACT_URL: https://igc-hq.pages.dev/bot
+        run: |
+          set +e
+          python app.py --once --team-history 5 --minutes 25 --india --export ../valo-out
+          echo "code=$?" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        if: always() && steps.done.outputs.skip != '1' && hashFiles('valo-api/valo.sqlite3') != ''
+        with:
+          path: |
+            valo-api/valo.sqlite3
+            valo-out
+          key: valo-${{ github.run_id }}
+      - name: Publish when the export is good
+        if: steps.done.outputs.skip != '1'
+        run: |
+          ok=$(python -c "import json;d=json.load(open('valo-out/index.json'));print('yes' if d.get('ok') and d['counts']['matches'] else 'no')" 2>/dev/null || echo no)
+          echo "exit ${{ steps.read.outputs.code }}, ok $ok"
+          if [ "$ok" != "yes" ]; then
+            echo "keeping the last good export"
+            exit 1
+          fi
+          rm -rf site/data/vlr
+          mkdir -p site/data/vlr
+          cp -a valo-out/. site/data/vlr/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          pipeline/push.sh "Valorant data" site/data/vlr

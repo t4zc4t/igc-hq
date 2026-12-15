@@ -15,6 +15,7 @@ import lp  # noqa: E402
 import wiki  # noqa: E402
 import deep  # noqa: E402
 import changes  # noqa: E402
+import valo  # noqa: E402
 import panda  # noqa: E402
 import vlr  # noqa: E402
 import ratings  # noqa: E402
@@ -543,13 +544,17 @@ def with_vlr(rows, orgs):
             for k in (s["name"], s.get("page") or ""):
                 if k and (s["game"] == "valorant" or vlr.norm(k) not in keys):
                     keys[vlr.norm(k)] = o["slug"]
+    key = lambda n: keys.get(vlr.norm(n), "")
     try:
-        got, _ = vlr.rows(orgs, lambda n: keys.get(vlr.norm(n), ""))
+        got, _ = vlr.rows(orgs, key)
         log("vlr", len(got))
-        return vlr.merge(rows, got)
     except Exception as e:
         log("vlr skipped:", e)
-        return rows
+        got = []
+    # history and scorecards from our nightly VLR export
+    got = valo.add(got, key)
+    log("vlr with export", len(got))
+    return vlr.merge(rows, got) if got else rows
 
 
 def tidy(rows):

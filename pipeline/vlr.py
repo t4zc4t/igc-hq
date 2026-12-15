@@ -14,7 +14,7 @@ import urllib.request
 from zoneinfo import ZoneInfo
 
 BASE = "https://www.vlr.gg"
-UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140 Safari/537.36"
+UA = "IGCHQ/1.0 (+https://igc-hq.pages.dev/bot)"
 # VLR prints list times in the visitor's own zone (worked out from the IP), while the
 # data-utc-ts stamp on a match page is always US Eastern; one match page tells us the gap
 STAMP_TZ = ZoneInfo("America/New_York")

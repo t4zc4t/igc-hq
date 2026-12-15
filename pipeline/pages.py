@@ -151,6 +151,8 @@ PAGES = {
                              + '      <div class="seg" data-seg="s"><button data-s="all" class="on">All</button><button data-s="world">Global</button><button data-s="asia">Regional</button></div>\n'
                              + '      <div class="seg" data-seg="y"><button data-y="1">1 year</button><button data-y="2" class="on">2 years</button><button data-y="10">All time</button></div>\n    </div>\n'
                              + '    <div data-intl></div>\n')),
+    "bot": ("Crawler", head("IGCHQ crawler")
+            + wrap('    <p>IGC HQ reads public Liquipedia and VLR.gg pages for Indian esports coverage: match lists through the day, plus a nightly read of results, events, teams and players. Requests are spaced out and follow each site\'s rules.</p>\n')),
     "404": ("Not found", head("Page not found")
             + wrap('    <a class="btn" href="/">Home</a>\n')),
 }
@@ -273,7 +275,7 @@ def build():
             os.remove(p)
     for d in ("team", "event"):
         shutil.rmtree(os.path.join(SITE, d), ignore_errors=True)
-    urls = [BASE + ("/" if p == "index" else "/" + p) for p in PAGES if p not in ("404", "org", "tournament", "player", "match")]
+    urls = [BASE + ("/" if p == "index" else "/" + p) for p in PAGES if p not in ("404", "bot", "org", "tournament", "player", "match")]
     urls += team_pages(titles) + event_pages(titles)
     with open(os.path.join(SITE, "_redirects"), "w", encoding="utf-8", newline="\n") as f:
         f.write("/events /tournaments 301\n/schedule /matches 301\n")

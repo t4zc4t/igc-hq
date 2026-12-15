@@ -1,6 +1,6 @@
 // Liquipedia's API on their terms: a named agent, gzip, one request every 2 s, one render every 30 s.
 // Only the Feed object calls this, so these gaps hold for the whole site.
-const AGENT = 'IGCHQ/1.0 (https://igc-hq.pages.dev; https://github.com/t4zc4t/igc-hq)';
+const AGENT = 'IGCHQ/1.0 (+https://igc-hq.pages.dev/bot)';
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 let last = 0, lastRender = 0;
 

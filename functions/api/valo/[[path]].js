@@ -2,7 +2,7 @@
 //   /api/valo/feed       fixtures, live and recent results of Indian teams
 //   /api/valo/match/<id> one match: maps, scores, vetoes, player stats
 const VLR = 'https://www.vlr.gg';
-const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140 Safari/537.36';
+const UA = 'IGCHQ/1.0 (+https://igc-hq.pages.dev/bot)';
 
 const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', ndash: '–', mdash: '—', sdot: '⋅', rsaquo: '›' };
 const unent = s => s.replace(/&(#x?[0-9a-f]+|\w+);/gi, (m, e) =>

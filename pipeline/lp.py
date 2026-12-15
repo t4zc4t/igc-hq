@@ -9,7 +9,7 @@ import time
 import urllib.parse
 import urllib.request
 
-AGENT = "IGCHQ/1.0 (https://igc-hq.pages.dev; https://github.com/t4zc4t/igc-hq)"
+AGENT = "IGCHQ/1.0 (+https://igc-hq.pages.dev/bot)"
 BASE = "https://liquipedia.net/{wiki}/api.php"
 
 _last = 0.0
