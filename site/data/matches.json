@@ -33513,6 +33513,19 @@
  },
  {
   "done": false,
+  "event": "GPA BGMI 2026",
+  "event_url": "https://liquipedia.net/pubgmobile/Google_Play_Arena/2026",
+  "ffa": true,
+  "format": "",
+  "game": "bgmi",
+  "games": 6,
+  "places": [],
+  "stage": "Standings",
+  "teams": [],
+  "time": 1797413700
+ },
+ {
+  "done": false,
   "event": "ECL Season 52: North America",
   "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_52/North_America#Results",
   "format": "Bo3",
@@ -33629,6 +33642,19 @@
   "stage": "Grand Finals",
   "teams": [],
   "time": 1797679800
+ },
+ {
+  "done": false,
+  "event": "GPA BGMI 2026",
+  "event_url": "https://liquipedia.net/pubgmobile/Google_Play_Arena/2026",
+  "ffa": true,
+  "format": "",
+  "game": "bgmi",
+  "games": 6,
+  "places": [],
+  "stage": "Standings",
+  "teams": [],
+  "time": 1797759300
  },
  {
   "done": false,
