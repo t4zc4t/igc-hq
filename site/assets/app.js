@@ -1,5 +1,5 @@
 // every page reads the same json files and draws from them
-import { hbar, stacked, diverging, PALETTE, wire, size } from './charts.js?v=cccf35ae';
+import { hbar, stacked, diverging, PALETTE, wire, size, pager } from './charts.js?v=b133c8c7';
 
 const $ = (sel, root = document) => root.querySelector(sel);
 const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
@@ -860,10 +860,10 @@ async function statsPage() {
     return ids.length ? `<section class="chart wide"><h2>Players</h2><div class="rate-grid">${ids.map(id => `<div><h3><button type="button" data-go="${id}">${esc(GAMES[id])}</button></h3><table class="t rate"><tbody>${rt.achievers[id].filter(x => counts(x.org)).slice(0, 5).map(row).join('')}</tbody></table></div>`).join('')}</div></section>` : '';
   };
   const players = () => {
-    const ps = (rt?.players?.valorant || []).filter(p => counts(p.org)).slice(0, 15);
+    const ps = (rt?.players?.valorant || []).filter(p => counts(p.org)).slice(0, 60);
     if (!ps.length) return '';
     return `<section class="chart wide"><h2>Valorant players</h2><div class="table-wrap"><table class="t ps"><thead><tr><th></th><th>Player</th><th>Team</th><th>Rating</th><th>Maps</th><th>R</th><th>ACS</th><th>K/D</th><th>KAST</th><th>ADR</th><th>FK-FD</th></tr></thead><tbody>
-      ${ps.map((p, i) => `<tr><td class="rk">${i + 1}</td><td><a href="${pHref('valorant', p.name)}">${esc(p.name)}</a></td><td>${teamCell(p.org)}</td><td class="n hi">${p.rating.toFixed(2)}</td><td class="n">${p.maps}</td><td class="n">${p.r.toFixed(2)}</td><td class="n">${p.acs}</td><td class="n">${p.kd.toFixed(2)}</td><td class="n">${p.kast}%</td><td class="n">${p.adr}</td><td class="n">${p.fkd > 0 ? '+' : ''}${p.fkd}</td></tr>`).join('')}</tbody></table></div></section>`;
+      ${ps.map((p, i) => `<tr${i >= 10 ? ' class="extra"' : ''}><td class="rk">${i + 1}</td><td><a href="${pHref('valorant', p.name)}">${esc(p.name)}</a></td><td>${teamCell(p.org)}</td><td class="n hi">${p.rating.toFixed(2)}</td><td class="n">${p.maps}</td><td class="n">${p.r.toFixed(2)}</td><td class="n">${p.acs}</td><td class="n">${p.kd.toFixed(2)}</td><td class="n">${p.kast}%</td><td class="n">${p.adr}</td><td class="n">${p.fkd > 0 ? '+' : ''}${p.fkd}</td></tr>`).join('')}</tbody></table></div>${pager(ps.length, 10)}</section>`;
   };
   const draw = () => {
     const g = game(), months = +period(), since = monthsBack(months), min = +minSel.value, tier = +tierSel.value;
@@ -1010,13 +1010,13 @@ async function intlPage() {
     const carry = carriers.length ? `<section class="chart wide"><h2>Players who carried India</h2><div class="table-wrap"><table class="t ps"><thead><tr><th></th><th>Player</th>${g ? '' : '<th>Title</th>'}<th>Team</th><th data-tip="Whole career at B-tier and bigger events abroad, world events count double">Points</th><th>Events</th><th>Won</th><th>Podiums</th><th>Best</th><th>Prize share</th>${!g || g === 'valorant' ? '<th>Rating</th>' : ''}</tr></thead><tbody>
       ${carriers.map((c, i) => `<tr class="${i >= 15 ? 'extra' : ''}"><td class="rk">${i + 1}</td><td><a href="${pHref(c.game, c.id)}"><b>${esc(c.id)}</b></a></td>${g ? '' : `<td>${gameTag(c.game)}</td>`}<td>${ORGS[c.org] ? `<a class="tm" href="${orgHref(c.org)}">${logo(c.org, '')}<span>${esc(nameOf(c.org))}</span></a>` : `<span class="dim">${esc(c.team || 'No team')}</span>`}</td>
         <td class="n hi"${c.teams > 1 ? ` data-tip="${c.teams} different teams abroad"` : ''}>${c.abroad}</td><td class="n">${c.events}</td><td class="n">${c.wins || ''}</td><td class="n">${c.pods || ''}</td><td class="n"${c.big ? ` data-tip="${esc(c.big)}"` : ''}>${c.best ? ord(c.best) : ''}</td><td class="n">${c.usd ? money(c.usd) : ''}</td>${!g || g === 'valorant' ? `<td class="n">${c.rating ? c.rating.toFixed(2) : ''}</td>` : ''}</tr>`).join('')}</tbody></table></div>
-      ${carriers.length > 15 ? `<button type="button" class="more-rows" data-rows>Show all ${carriers.length}</button>` : ''}</section>` : '';
+      ${pager(carriers.length, 15)}</section>` : '';
     box.innerHTML = `
       <div class="itiles">${tile(tot.ev, 'Finishes abroad')}${tile(tot.wins, 'Titles')}${tile(tot.pods, 'Podiums')}<div class="itile"><b>${money(Math.round(tot.usd))}</b><span>Prize money</span></div>${W + L ? `<div class="itile" data-tip="Matches at international events against foreign teams"><b>${W}<i>-</i>${L}</b><span>vs foreign teams, ${Math.round(100 * W / (W + L))}%</span></div>` : ''}</div>
       ${carry}
       <section class="chart wide"><h2>Every finish abroad</h2>
         <div class="wkey"><span><i class="p1"></i>Won</span><span><i class="p3"></i>Podium</span><span><i class="p8"></i>Top 8</span><span><i class="p16"></i>Top 16</span><span><i class="pout"></i>Out early</span><span><i class="p1 t1 big"></i>Bigger dot, bigger event</span></div>
-        <div class="wall">${wall || empty('No finishes abroad in this period.')}</div>${teams.length > 15 ? `<button type="button" class="more-bars" data-more>Show all ${teams.length}</button>` : ''}</section>
+        <div class="wall">${wall || empty('No finishes abroad in this period.')}</div>${pager(teams.length, 15)}</section>
       <div class="charts mt16">
         <section class="chart"><h2>Who carried India</h2><p class="note">Points from finishes abroad</p>${teams.length ? hbar(teams.map((t, i) => ({ label: nameOf(t.org), value: Math.round(t.pts), note: [t.wins && `${t.wins} won`, t.pods && `${t.pods} podium${t.pods > 1 ? 's' : ''}`].filter(Boolean).join(', '), href: orgHref(t.org), color: colorOf(t.org, i) })), v => v) : empty('Nothing yet.')}</section>
         <section class="chart"><h2>Deep runs and early exits</h2><p class="note">Top 8 / out before top 16</p>${teams.length ? diverging(teams.filter(t => t.good + t.out).sort((a, b) => (b.good - b.out) - (a.good - a.out)).map(t => ({ label: nameOf(t.org), a: t.out, b: t.good })), 'Out early', 'Top 8') : empty('Nothing yet.')}</section>

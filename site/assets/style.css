@@ -634,3 +634,19 @@ table.ps th.who .tm b { font-weight: 700; }
 .form-pair .tm b { font-weight: 600; }
 body { display: flex; flex-direction: column; min-height: 100vh; min-height: 100dvh; }
 body > main { flex: 1 0 auto; }
+.pager { display: flex; align-items: center; gap: 8px; align-self: flex-end; margin-top: auto; padding-top: 14px; font: 12px var(--mono); color: var(--dim); font-variant-numeric: tabular-nums; }
+.pager .pg-at { color: var(--text); min-width: 5.5ch; text-align: right; }
+.pager button { display: grid; place-items: center; width: 28px; height: 28px; padding: 0; color: var(--soft); background: none; border: 1px solid var(--line-2); border-radius: 3px; cursor: pointer; transition: border-color .2s, color .2s; }
+.pager button:hover:not(:disabled) { color: var(--gold); border-color: var(--gold); }
+.pager button:disabled { opacity: .35; cursor: default; }
+.pager svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.table-wrap + .pager, .wall + .pager { margin-top: 0; }
+@keyframes pg-next { from { opacity: 0; translate: 16px 0; } }
+@keyframes pg-prev { from { opacity: 0; translate: -16px 0; } }
+.pgn { animation: pg-next .32s var(--ease) backwards; animation-delay: calc(var(--k, 0) * 22ms); }
+.pgp { animation: pg-prev .32s var(--ease) backwards; animation-delay: calc(var(--k, 0) * 22ms); }
+.chart > .bars, .chart > .dvs { flex: 1 0 auto; }
+.chart > .bars:not([data-fixed]) > .br:not(.extra) { flex: 1 1 auto; max-height: 64px; }
+.chart.solo { grid-column: 1 / -1; }
+.rate-grid { display: block; columns: 300px; column-gap: 36px; }
+.rate-grid > div { break-inside: avoid; margin-bottom: 22px; }

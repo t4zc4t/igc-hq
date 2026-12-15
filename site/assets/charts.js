@@ -5,68 +5,48 @@ export const PALETTE = ['#E8475B', '#C8A97E', '#7FA7A0', '#B48AD0', '#A9C48A', '
   '#9C8C6E', '#CFC6B8', '#C8875A', '#6FB3C4', '#8E6FB8'];
 
 const SHOWN = 8;
-// past this many rows an opened list scrolls inside its card instead of stretching the page
-const CAP = 24;
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const ITEMS = ':scope > .br, :scope > .dv:not(.head), :scope > .wrow, :scope > table > tbody > tr';
 const itemsOf = box => [...box.querySelectorAll(ITEMS)];
-const baseOf = box => +(box.dataset.base ||= itemsOf(box).filter(x => !x.classList.contains('extra')).length);
-const glide = (el, from) => {
-  const to = el.offsetHeight;
-  if (calm || Math.abs(to - from) < 2) return Promise.resolve();
-  return el.animate([{ height: from + 'px', overflow: 'hidden' }, { height: to + 'px', overflow: 'hidden' }], { duration: 380, easing: 'cubic-bezier(.2, .7, .2, 1)' }).finished.catch(() => {});
-};
-function openList(box, btn) {
-  const items = itemsOf(box), from = box.offsetHeight;
+
+// long lists page through in place: the card keeps its size, the rows slide over
+export const pager = (total, per = SHOWN) => total > per
+  ? `<div class="pager" data-pager data-per="${per}" data-at="0"><button type="button" data-step="-1" aria-label="Previous" disabled><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg></button><span class="pg-at">1–${per}</span><span class="pg-of">of ${total}</span><button type="button" data-step="1" aria-label="Next"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></button></div>`
+  : '';
+function turn(pg, step) {
+  const box = pg.previousElementSibling, items = itemsOf(box), per = +pg.dataset.per;
+  const pages = Math.ceil(items.length / per);
+  const at = Math.min(pages - 1, Math.max(0, +pg.dataset.at + step));
+  if (at === +pg.dataset.at) return;
+  // the first page sets the height, so a short last page never shrinks the card
+  if (!box.dataset.fixed) { box.style.minHeight = box.offsetHeight + 'px'; box.dataset.fixed = 1; }
+  pg.dataset.at = at;
   let k = 0;
-  items.forEach(x => { if (x.classList.contains('extra')) { x.classList.remove('extra'); x.classList.add('came'); x.style.setProperty('--k', Math.min(k++, 16)); } });
-  // never taller than most of the screen, and the cut goes through a row so it reads as more to scroll
-  const top = box.getBoundingClientRect().top;
-  const room = Math.max(innerHeight * .7, from + 140);
-  const cutAt = items.find((x, i) => i >= CAP || x.getBoundingClientRect().bottom - top > room);
-  if (cutAt) {
-    const r = cutAt.getBoundingClientRect();
-    box.style.maxHeight = Math.round(r.top + r.height / 2 - top) + 'px';
-    box.classList.add('scroll');
-    box.classList.remove('end');
-  }
-  box.classList.add('open');
-  btn.textContent = 'Show fewer';
-  glide(box, from).then(balance);
+  items.forEach((x, i) => {
+    const show = i >= at * per && i < (at + 1) * per;
+    x.classList.toggle('extra', !show);
+    x.classList.remove('pgn', 'pgp');
+    if (show && !calm) { void x.offsetWidth; x.classList.add(step > 0 ? 'pgn' : 'pgp'); x.style.setProperty('--k', k++); }
+  });
+  $$q(pg, 'button')[0].disabled = at === 0;
+  $$q(pg, 'button')[1].disabled = at === pages - 1;
+  pg.querySelector('.pg-at').textContent = `${at * per + 1}–${Math.min(items.length, (at + 1) * per)}`;
 }
-function closeList(box, btn) {
-  const items = itemsOf(box), from = box.offsetHeight, keep = +box.dataset.keep || baseOf(box);
-  box.classList.remove('open', 'scroll', 'end');
-  box.style.maxHeight = '';
-  box.scrollTop = 0;
-  items.forEach((x, i) => { x.classList.remove('came'); x.classList.toggle('extra', i >= keep); });
-  btn.textContent = `Show all ${items.length}`;
-  glide(box, from).then(balance);
-  const card = box.closest('section') || box;
-  if (card.getBoundingClientRect().top < 0) card.scrollIntoView({ block: 'start', behavior: calm ? 'auto' : 'smooth' });
-}
-// two charts side by side end level: the shorter one shows more of its rows instead of an empty card
-let pend = 0;
-export function balance() { cancelAnimationFrame(pend); pend = requestAnimationFrame(level); }
-function level() {
-  const cards = [...document.querySelectorAll('.chart')].map(card => {
-    const box = card.querySelector('.bars, .dvs');
-    const btn = box?.nextElementSibling?.matches('[data-more]') ? box.nextElementSibling : null;
-    return box && btn && card.offsetHeight && !box.classList.contains('open') ? { card, box, btn } : null;
-  }).filter(Boolean);
-  // everyone back to the plain fold first, then fill whatever room the row leaves
-  for (const c of cards) { const base = baseOf(c.box); itemsOf(c.box).forEach((x, i) => x.classList.toggle('extra', i >= base)); c.btn.hidden = false; }
-  for (const { card, box, btn } of cards) {
-    const items = itemsOf(box);
-    let n = baseOf(box);
-    while (n < items.length) {
-      const h = card.offsetHeight;
-      items[n].classList.remove('extra');
-      if (card.offsetHeight > h) { items[n].classList.add('extra'); break; }
-      n++;
+const $$q = (el, s) => [...el.querySelectorAll(s)];
+
+// a half-width card left alone at the end of a run takes the whole row instead of leaving a hole
+function pairUp(root) {
+  const up = root.closest?.('.charts');
+  const grids = up ? [up] : [...root.querySelectorAll('.charts')];
+  for (const g of grids) {
+    let open = null;
+    for (const c of g.children) {
+      c.classList.remove('solo');
+      if (!c.offsetParent && getComputedStyle(c).display === 'none') continue;
+      if (c.classList.contains('wide')) { open?.classList.add('solo'); open = null; continue; }
+      open = open ? null : c;
     }
-    box.dataset.keep = n;
-    btn.hidden = n >= items.length;
+    open?.classList.add('solo');
   }
 }
 
@@ -82,8 +62,7 @@ export function hbar(items, fmt = v => v, max) {
       <span class="bt"><i data-w="${pct}" data-c="${esc(it.color || 'var(--gold)')}" data-d="${Math.min(i, 12) * 35}"></i></span>
       <span class="bv">${esc(fmt(it.value))}${it.note && it.label ? ` <em>${esc(it.note)}</em>` : ''}</span></div>`;
   }).join('');
-  const more = items.length > SHOWN ? `<button type="button" class="more-bars" data-more>Show all ${items.length}</button>` : '';
-  return `<div class="bars" data-n="${Math.min(items.length, SHOWN)}">${rows}</div>${more}`;
+  return `<div class="bars" data-n="${Math.min(items.length, SHOWN)}">${rows}</div>${pager(items.length)}`;
 }
 
 // stacked columns, one per label; legend entries switch a series on and off
@@ -106,7 +85,7 @@ export function diverging(items, aName, bName) {
       <span class="bl">${esc(it.label)}</span>
       <span class="dl"><em>${it.a || ''}</em><i data-w="${100 * it.a / max}"></i></span>
       <span class="dr"><i data-w="${100 * it.b / max}"></i><em>${it.b || ''}</em></span></div>`).join('');
-  const more = items.length > SHOWN ? `<button type="button" class="more-bars" data-more>Show all ${items.length}</button>` : '';
+  const more = pager(items.length);
   return `<div class="dvs"><div class="dv head"><span></span><span class="dl">${esc(aName)}</span><span class="dr">${esc(bName)}</span></div>${rows}</div>${more}`;
 }
 
@@ -117,7 +96,7 @@ export function size(root = document) {
   root.querySelectorAll('[data-f]').forEach(el => { el.style.flexGrow = el.dataset.f; });
   root.querySelectorAll('[data-n]').forEach(el => el.style.setProperty('--n', el.dataset.n));
   root.querySelectorAll('[data-d]').forEach(el => el.style.setProperty('--d', el.dataset.d + 'ms'));
-  balance();
+  pairUp(root === document ? document.body : root);
 }
 
 // one floating tip for every chart, plus the fold and legend switches
@@ -145,21 +124,9 @@ export function wire() {
     tip.style.transform = `translate(${x}px, ${y}px)`;
   });
   document.addEventListener('scroll', () => { on = null; tip.classList.remove('show'); }, { passive: true });
-  // the fade at the bottom of a scrolling list goes once the end is reached
-  document.addEventListener('scroll', e => {
-    const box = e.target.classList?.contains('scroll') ? e.target : null;
-    if (box) box.classList.toggle('end', box.scrollTop + box.clientHeight >= box.scrollHeight - 4);
-  }, { passive: true, capture: true });
-  addEventListener('resize', balance, { passive: true });
-  document.fonts?.ready.then(balance);
   document.addEventListener('click', e => {
-    const more = e.target.closest('[data-rows], [data-more]');
-    if (more) {
-      const box = more.previousElementSibling;
-      baseOf(box);
-      (box.classList.contains('open') ? closeList : openList)(box, more);
-      return;
-    }
+    const step = e.target.closest('[data-pager] [data-step]');
+    if (step) { turn(step.parentElement, +step.dataset.step); return; }
     const t = e.target.closest('[data-toggle]');
     if (t) {
       t.classList.toggle('off');
