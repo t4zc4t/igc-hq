@@ -33565,7 +33565,33 @@
  },
  {
   "done": false,
-  "event": "VCT 2027: Pacific Kickoff - Last Chance",
+  "event": "VCT Pacific Kickoff - Last Chance Qualifier 2026",
+  "event_url": "",
+  "format": "Bo3",
+  "game": "valorant",
+  "live": false,
+  "source": "pandascore",
+  "teams": [
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "",
+    "short": "RXS",
+    "won": false
+   },
+   {
+    "name": "Sharper Esport",
+    "org": "",
+    "score": "",
+    "short": "SPE",
+    "won": false
+   }
+  ],
+  "time": 1797494400
+ },
+ {
+  "done": false,
+  "event": "VCT Pacific Kickoff - Last Chance Qualifier 2026",
   "event_url": "",
   "format": "",
   "game": "valorant",
