@@ -720,7 +720,7 @@ async function orgPage() {
     if (tab === 'overview') {
       const per = o.games.map(g => ({ g, r: record(matches, slug, g) })).filter(x => x.r.n);
       out.innerHTML = `<div class="two-col">
-        <div class="stack"><section class="chart"><h2>Form</h2>${formStrip(rec.form)}
+        <div class="side-col"><section class="chart"><h2>Form</h2>${formStrip(rec.form)}
           ${per.length ? `<div class="mt16">${hbar(per.map(x => ({ label: GAMES[x.g], value: Math.round(x.r.rate * 100), note: `${x.r.w}-${x.r.l}`, color: o.color || 'var(--gold)' })), v => v + '%', 100)}</div>` : ''}</section>
         ${standing()}</div>
         <section><h2 class="h2">Playing now</h2><div class="events">${live.map(t => evRow(t, true, slug)).join('') || empty('Not playing right now.')}</div></section></div>
