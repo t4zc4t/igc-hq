@@ -1,38 +1,62 @@
 {
  "apex": {
+  "checked": 1797293906,
   "read": 1797293415
  },
  "bgmi": {
+  "checked": 1797293887,
   "read": 1797292866
  },
  "brawl": {
+  "checked": 1797293900,
   "read": 1797293232
  },
  "codm": {
+  "checked": 1797293890,
   "read": 1797292989
  },
  "cs2": {
+  "checked": 1797293898,
   "read": 1797293180
  },
  "fc": {
+  "checked": 1797293908,
   "read": 1797293475
  },
  "fgc": {
+  "checked": 1797293911,
   "read": 1797293536
  },
  "freefire": {
+  "brackets": {
+   "Google Play Arena/2026": [
+    "3dyw6z9ELC",
+    "gpa2026cqs"
+   ],
+   "Liga Ascensao de Free Fire/2026/Split 2/Group Stage": [
+    "laff26s2gs"
+   ],
+   "Mr Triple R/Asian League: 7M Edition/2026/Knockout Stage": [
+    "rrral26kos"
+   ]
+  },
+  "checked": 1797293892,
   "read": 1797293049
  },
  "mlbb": {
+  "checked": 1797293902,
   "read": 1797293294
  },
  "rl": {
+  "checked": 1797293904,
   "read": 1797293353
  },
  "unite": {
+  "checked": 1797293896,
   "read": 1797293109
  },
  "valorant": {
+  "checked": 1797293887,
   "read": 1797292937
  }
 }
