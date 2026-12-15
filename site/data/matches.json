@@ -15606,50 +15606,6 @@
   "live": false,
   "maps": [
    {
-    "map": "Haven",
-    "score": [
-     10,
-     13
-    ]
-   },
-   {
-    "map": "Bind",
-    "score": [
-     12,
-     14
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "UBF",
-  "teams": [
-   {
-    "name": "Team Luna",
-    "org": "luna",
-    "score": "0",
-    "short": "LUNA",
-    "won": false
-   },
-   {
-    "name": "SIGN Stellar",
-    "org": "",
-    "score": "2",
-    "short": "SGN",
-    "won": true
-   }
-  ],
-  "time": 1777285800,
-  "vlr": 660675
- },
- {
-  "done": true,
-  "event": "GC 26: SA Split 1",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
     "map": "Breeze",
     "score": [
      13,
@@ -15684,6 +15640,50 @@
   ],
   "time": 1777285800,
   "vlr": 660684
+ },
+ {
+  "done": true,
+  "event": "GC 26: SA Split 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Haven",
+    "score": [
+     10,
+     13
+    ]
+   },
+   {
+    "map": "Bind",
+    "score": [
+     12,
+     14
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "UBF",
+  "teams": [
+   {
+    "name": "Team Luna",
+    "org": "luna",
+    "score": "0",
+    "short": "LUNA",
+    "won": false
+   },
+   {
+    "name": "SIGN Stellar",
+    "org": "",
+    "score": "2",
+    "short": "SGN",
+    "won": true
+   }
+  ],
+  "time": 1777285800,
+  "vlr": 660675
  },
  {
   "done": true,
@@ -33534,6 +33534,62 @@
    }
   ],
   "time": 1797472800
+ },
+ {
+  "done": false,
+  "event": "VCT 2027: Pacific Kickoff - Last Chance",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "source": "vlr",
+  "stage": "Main Event–Upper Semifinals",
+  "teams": [
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "",
+    "short": "Revenant XSpark",
+    "won": false
+   },
+   {
+    "name": "Sharper Esports",
+    "org": "",
+    "score": "",
+    "short": "Sharper Esports",
+    "won": false
+   }
+  ],
+  "time": 1797494400,
+  "vlr": 801733
+ },
+ {
+  "done": false,
+  "event": "VCT 2027: Pacific Kickoff - Last Chance",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "source": "vlr",
+  "stage": "Main Event–Upper Semifinals",
+  "teams": [
+   {
+    "name": "Kryon Esports",
+    "org": "kryon",
+    "score": "",
+    "short": "Kryon Esports",
+    "won": false
+   },
+   {
+    "name": "MeatZn",
+    "org": "",
+    "score": "",
+    "short": "MeatZn",
+    "won": false
+   }
+  ],
+  "time": 1797501600,
+  "vlr": 801734
  },
  {
   "done": false,
