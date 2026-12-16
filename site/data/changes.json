@@ -2,7 +2,7 @@
  "apex": {
   "brackets": {},
   "checked": 1797424136,
-  "read": 1797402615
+  "read": 1797424645
  },
  "bgmi": {
   "brackets": {
@@ -23,16 +23,16 @@
    ]
   },
   "checked": 1797412371,
-  "read": 1797423890
+  "read": 1797424523
  },
  "brawl": {
   "brackets": {},
-  "checked": 1797423499,
+  "checked": 1797424534,
   "read": 1797424134
  },
  "codm": {
   "brackets": {},
-  "checked": 1797423490,
+  "checked": 1797424524,
   "read": 1797423952
  },
  "cs2": {
@@ -41,21 +41,25 @@
     "rdqHpafJsQ"
    ]
   },
-  "checked": 1797423497,
+  "checked": 1797424532,
   "read": 1797424080
  },
  "fc": {
   "brackets": {},
   "checked": 1797424138,
-  "read": 1797402675
+  "read": 1797424705
  },
  "fgc": {
   "brackets": {},
   "checked": 1797424140,
-  "read": 1797402736
+  "read": 1797424765
  },
  "freefire": {
   "brackets": {
+   "Google Play Arena/2026": [
+    "gpa2026cqs",
+    "gpa26gfcrs"
+   ],
    "Liga Ascensao de Free Fire/2026/Split 2/Group Stage": [
     "laff26s2gs"
    ],
@@ -63,7 +67,7 @@
     "rrral26kos"
    ]
   },
-  "checked": 1797423952,
+  "checked": 1797424526,
   "read": 1797412867
  },
  "mlbb": {
@@ -76,17 +80,17 @@
     "MLMSPL2026"
    ]
   },
-  "checked": 1797424134,
+  "checked": 1797424536,
   "read": 1797421101
  },
  "rl": {
   "brackets": {},
   "checked": 1797424134,
-  "read": 1797402553
+  "read": 1797424583
  },
  "unite": {
   "brackets": {},
-  "checked": 1797423494,
+  "checked": 1797424530,
   "read": 1797424010
  },
  "valorant": {
@@ -95,7 +99,7 @@
     "KickO27LCQ"
    ]
   },
-  "checked": 1797423890,
+  "checked": 1797424523,
   "read": 1797420602
  }
 }
