@@ -1129,6 +1129,246 @@
  },
  {
   "done": true,
+  "event": "SPS S6 IN Chall.S",
+  "event_url": "https://liquipedia.net/callofduty/ESL/Snapdragon_Pro_Series/Season_6/India/Challenge_Season#Day_2",
+  "format": "Day 2 - Bo3",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "XLR8",
+    "org": "xlr8",
+    "score": "2",
+    "short": "XLR8",
+    "won": true
+   },
+   {
+    "name": "Team Strike",
+    "org": "",
+    "score": "0",
+    "short": "Strike",
+    "won": false
+   }
+  ],
+  "time": 1728831000
+ },
+ {
+  "done": true,
+  "event": "SPS S6 IN Chall.S",
+  "event_url": "https://liquipedia.net/callofduty/ESL/Snapdragon_Pro_Series/Season_6/India/Challenge_Season#Day_3",
+  "format": "Day 3 - Bo3",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "XLR8",
+    "org": "xlr8",
+    "score": "2",
+    "short": "XLR8",
+    "won": true
+   },
+   {
+    "name": "Team Felines",
+    "org": "",
+    "score": "0",
+    "short": "Felines",
+    "won": false
+   }
+  ],
+  "time": 1729948200
+ },
+ {
+  "done": true,
+  "event": "SPS S6 IN Chall. Fin.",
+  "event_url": "https://liquipedia.net/callofduty/ESL/Snapdragon_Pro_Series/Season_6/India/Challenge_Finals#Group_A",
+  "format": "Group A - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "XLR8",
+    "org": "xlr8",
+    "score": "3",
+    "short": "XLR8",
+    "won": true
+   },
+   {
+    "name": "Vibrance Esports",
+    "org": "",
+    "score": "0",
+    "short": "Vibrance",
+    "won": false
+   }
+  ],
+  "time": 1731650400
+ },
+ {
+  "done": true,
+  "event": "SPS S6 IN Chall. Fin.",
+  "event_url": "https://liquipedia.net/callofduty/ESL/Snapdragon_Pro_Series/Season_6/India/Challenge_Finals#Group_A",
+  "format": "Group A - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "XLR8",
+    "org": "xlr8",
+    "score": "3",
+    "short": "XLR8",
+    "won": true
+   },
+   {
+    "name": "Team NS",
+    "org": "",
+    "score": "0",
+    "short": "NS",
+    "won": false
+   }
+  ],
+  "time": 1731654000
+ },
+ {
+  "done": true,
+  "event": "SPS S6 IN Chall. Fin.",
+  "event_url": "https://liquipedia.net/callofduty/ESL/Snapdragon_Pro_Series/Season_6/India/Challenge_Finals#Group_A",
+  "format": "Group A - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "XLR8",
+    "org": "xlr8",
+    "score": "3",
+    "short": "XLR8",
+    "won": true
+   },
+   {
+    "name": "Vibrance Esports",
+    "org": "",
+    "score": "0",
+    "short": "Vibrance",
+    "won": false
+   }
+  ],
+  "time": 1731736800
+ },
+ {
+  "done": true,
+  "event": "SPS S6 IN Chall. Fin.",
+  "event_url": "https://liquipedia.net/callofduty/ESL/Snapdragon_Pro_Series/Season_6/India/Challenge_Finals#Group_A",
+  "format": "Group A - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "XLR8",
+    "org": "xlr8",
+    "score": "3",
+    "short": "XLR8",
+    "won": true
+   },
+   {
+    "name": "Team NS",
+    "org": "",
+    "score": "0",
+    "short": "NS",
+    "won": false
+   }
+  ],
+  "time": 1731740400
+ },
+ {
+  "done": true,
+  "event": "SPS S6 IN Chall. Fin.",
+  "event_url": "https://liquipedia.net/callofduty/ESL/Snapdragon_Pro_Series/Season_6/India/Challenge_Finals#Playoffs",
+  "format": "Playoffs - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "XLR8",
+    "org": "xlr8",
+    "score": "3",
+    "short": "XLR8",
+    "won": true
+   },
+   {
+    "name": "Anthem",
+    "org": "",
+    "score": "0",
+    "short": "ANT",
+    "won": false
+   }
+  ],
+  "time": 1731821400
+ },
+ {
+  "done": true,
+  "event": "SPS S6 IN Chall. Fin.",
+  "event_url": "https://liquipedia.net/callofduty/ESL/Snapdragon_Pro_Series/Season_6/India/Challenge_Finals#Playoffs",
+  "format": "Playoffs - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "XLR8",
+    "org": "xlr8",
+    "score": "0",
+    "short": "XLR8",
+    "won": false
+   },
+   {
+    "name": "GodLike",
+    "org": "",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   }
+  ],
+  "time": 1731834060
+ },
+ {
+  "done": true,
+  "event": "SPS S6 IN Chall. Fin.",
+  "event_url": "https://liquipedia.net/callofduty/ESL/Snapdragon_Pro_Series/Season_6/India/Challenge_Finals#Playoffs",
+  "format": "Playoffs - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "XLR8",
+    "org": "xlr8",
+    "score": "3",
+    "short": "XLR8",
+    "won": true
+   },
+   {
+    "name": "Anthem",
+    "org": "",
+    "score": "0",
+    "short": "ANT",
+    "won": false
+   }
+  ],
+  "time": 1731837660
+ },
+ {
+  "done": true,
+  "event": "SPS S6 IN Chall. Fin.",
+  "event_url": "https://liquipedia.net/callofduty/ESL/Snapdragon_Pro_Series/Season_6/India/Challenge_Finals#Playoffs",
+  "format": "Playoffs - Bo7",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "",
+    "score": "4",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "XLR8",
+    "org": "xlr8",
+    "score": "0",
+    "short": "XLR8",
+    "won": false
+   }
+  ],
+  "time": 1731841620
+ },
+ {
+  "done": true,
   "event": "VCT 2025: Pacific Kickoff",
   "event_url": "",
   "format": "",
@@ -3552,6 +3792,30 @@
  },
  {
   "done": true,
+  "event": "CDM 2025 Stage 1",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2025/Stage_1#Day_2",
+  "format": "Day 2 - Bo3",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Kingzone",
+    "org": "",
+    "score": "0",
+    "short": "KZ",
+    "won": false
+   },
+   {
+    "name": "XLR8",
+    "org": "xlr8",
+    "score": "3",
+    "short": "XLR8",
+    "won": true
+   }
+  ],
+  "time": 1752831900
+ },
+ {
+  "done": true,
   "event": "Game Changers 2025: South Asia Split 2",
   "event_url": "",
   "format": "",
@@ -3593,6 +3857,102 @@
   ],
   "time": 1752834600,
   "vlr": 518235
+ },
+ {
+  "done": true,
+  "event": "CDM 2025 Stage 1",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2025/Stage_1#Day_2",
+  "format": "Day 2 - Bo3",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "S8UL",
+    "org": "s8ul",
+    "score": "3",
+    "short": "S8UL",
+    "won": true
+   },
+   {
+    "name": "XLR8",
+    "org": "xlr8",
+    "score": "0",
+    "short": "XLR8",
+    "won": false
+   }
+  ],
+  "time": 1752841800
+ },
+ {
+  "done": true,
+  "event": "CODM Champs 2025 IN Qual",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_World_Championship/2025/India/Qualifier#Stage_3_Finals",
+  "format": "Stage 3 Finals - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "XLR8",
+    "org": "xlr8",
+    "score": "3",
+    "short": "XLR8",
+    "won": true
+   },
+   {
+    "name": "eliteTITANS",
+    "org": "",
+    "score": "0",
+    "short": "eliteTITANS",
+    "won": false
+   }
+  ],
+  "time": 1752906600
+ },
+ {
+  "done": true,
+  "event": "CODM Champs 2025 IN Qual",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_World_Championship/2025/India/Qualifier#Stage_3_Finals",
+  "format": "Stage 3 Finals - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "XLR8",
+    "org": "xlr8",
+    "score": "3",
+    "short": "XLR8",
+    "won": true
+   },
+   {
+    "name": "Team Summit",
+    "org": "",
+    "score": "",
+    "short": "Summit",
+    "won": false
+   }
+  ],
+  "time": 1752906600
+ },
+ {
+  "done": true,
+  "event": "CODM Champs 2025 IN Qual",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_World_Championship/2025/India/Qualifier#Stage_3_Finals",
+  "format": "Stage 3 Finals - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "XLR8",
+    "org": "xlr8",
+    "score": "3",
+    "short": "XLR8",
+    "won": true
+   },
+   {
+    "name": "S8UL",
+    "org": "s8ul",
+    "score": "2",
+    "short": "S8UL",
+    "won": false
+   }
+  ],
+  "time": 1752906600
  },
  {
   "done": true,
@@ -3698,6 +4058,102 @@
  },
  {
   "done": true,
+  "event": "CODM Champs 2025 IN Qual",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_World_Championship/2025/India/Qualifier#Stage_3_Finals",
+  "format": "Stage 3 Finals - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "XLR8",
+    "org": "xlr8",
+    "score": "0",
+    "short": "XLR8",
+    "won": false
+   }
+  ],
+  "time": 1752993000
+ },
+ {
+  "done": true,
+  "event": "CODM Champs 2025 IN Qual",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_World_Championship/2025/India/Qualifier#Stage_3_Finals",
+  "format": "Stage 3 Finals - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "XLR8",
+    "org": "xlr8",
+    "score": "0",
+    "short": "XLR8",
+    "won": false
+   },
+   {
+    "name": "S8UL",
+    "org": "s8ul",
+    "score": "3",
+    "short": "S8UL",
+    "won": true
+   }
+  ],
+  "time": 1753003800
+ },
+ {
+  "done": true,
+  "event": "CDM 2025 Stage 1",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2025/Stage_1#Day_5",
+  "format": "Day 5 - Bo3",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Wolves",
+    "org": "",
+    "score": "3",
+    "short": "WOL",
+    "won": true
+   },
+   {
+    "name": "XLR8",
+    "org": "xlr8",
+    "score": "0",
+    "short": "XLR8",
+    "won": false
+   }
+  ],
+  "time": 1753345500
+ },
+ {
+  "done": true,
+  "event": "CDM 2025 Stage 1",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2025/Stage_1#Day_5",
+  "format": "Day 5 - Bo3",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "XLR8",
+    "org": "xlr8",
+    "score": "1",
+    "short": "XLR8",
+    "won": false
+   },
+   {
+    "name": "Xceed",
+    "org": "",
+    "score": "2",
+    "short": "XC",
+    "won": true
+   }
+  ],
+  "time": 1753354500
+ },
+ {
+  "done": true,
   "event": "VCT 2025: Pacific Stage 2",
   "event_url": "",
   "format": "",
@@ -3749,6 +4205,78 @@
  },
  {
   "done": true,
+  "event": "CDM 2025 Stage 1",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2025/Stage_1#Day_6",
+  "format": "Day 6 - Bo3",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Stand Point Gaming",
+    "org": "",
+    "score": "3",
+    "short": "SPG",
+    "won": true
+   },
+   {
+    "name": "XLR8",
+    "org": "xlr8",
+    "score": "0",
+    "short": "XLR8",
+    "won": false
+   }
+  ],
+  "time": 1753441500
+ },
+ {
+  "done": true,
+  "event": "CDM 2025 Stage 2",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2025/Stage_2#Day_1",
+  "format": "Day 1 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "All Gamers",
+    "org": "",
+    "score": "3",
+    "short": "AG",
+    "won": true
+   },
+   {
+    "name": "XLR8",
+    "org": "xlr8",
+    "score": "0",
+    "short": "XLR8",
+    "won": false
+   }
+  ],
+  "time": 1753952400
+ },
+ {
+  "done": true,
+  "event": "CDM 2025 Stage 2",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2025/Stage_2#Day_3",
+  "format": "Day 3 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "XLR8",
+    "org": "xlr8",
+    "score": "1",
+    "short": "XLR8",
+    "won": false
+   },
+   {
+    "name": "S8UL",
+    "org": "s8ul",
+    "score": "3",
+    "short": "S8UL",
+    "won": true
+   }
+  ],
+  "time": 1754143200
+ },
+ {
+  "done": true,
   "event": "LPL S5 SEA MF",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2025/LPL/Season_5/Southeast_Asia/Monthly_Finals#Results",
   "format": "Bo5",
@@ -3797,6 +4325,30 @@
  },
  {
   "done": true,
+  "event": "CDM 2025 Stage 2",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2025/Stage_2#Day_4",
+  "format": "Day 4 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "XLR8",
+    "org": "xlr8",
+    "score": "2",
+    "short": "XLR8",
+    "won": false
+   },
+   {
+    "name": "Xceed",
+    "org": "",
+    "score": "3",
+    "short": "XC",
+    "won": true
+   }
+  ],
+  "time": 1754204400
+ },
+ {
+  "done": true,
   "event": "VCT 2025: Pacific Stage 2",
   "event_url": "",
   "format": "",
@@ -3841,6 +4393,78 @@
  },
  {
   "done": true,
+  "event": "CDM 2025 Stage 2",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2025/Stage_2#Day_6",
+  "format": "Day 6 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Diavolos",
+    "org": "",
+    "score": "3",
+    "short": "DvS",
+    "won": true
+   },
+   {
+    "name": "XLR8",
+    "org": "xlr8",
+    "score": "0",
+    "short": "XLR8",
+    "won": false
+   }
+  ],
+  "time": 1754564400
+ },
+ {
+  "done": true,
+  "event": "CDM 2025 Stage 2",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2025/Stage_2#Day_7",
+  "format": "Day 7 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "XLR8",
+    "org": "xlr8",
+    "score": "0",
+    "short": "XLR8",
+    "won": false
+   },
+   {
+    "name": "WL Esports",
+    "org": "",
+    "score": "3",
+    "short": "WL",
+    "won": true
+   }
+  ],
+  "time": 1754659800
+ },
+ {
+  "done": true,
+  "event": "CODM Champs 2025 IN",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_World_Championship/2025/India#Group_B",
+  "format": "Group B - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "XLR8",
+    "org": "xlr8",
+    "score": "3",
+    "short": "XLR8",
+    "won": true
+   },
+   {
+    "name": "Team Abyss",
+    "org": "",
+    "score": "1",
+    "short": "ABYS",
+    "won": false
+   }
+  ],
+  "time": 1754722800
+ },
+ {
+  "done": true,
   "event": "VCT 2025: Pacific Stage 2",
   "event_url": "",
   "format": "",
@@ -3882,6 +4506,150 @@
   ],
   "time": 1754726400,
   "vlr": 508842
+ },
+ {
+  "done": true,
+  "event": "CODM Champs 2025 IN",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_World_Championship/2025/India#Group_B",
+  "format": "Group B - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "S8UL",
+    "org": "s8ul",
+    "score": "3",
+    "short": "S8UL",
+    "won": true
+   },
+   {
+    "name": "XLR8",
+    "org": "xlr8",
+    "score": "0",
+    "short": "XLR8",
+    "won": false
+   }
+  ],
+  "time": 1754807400
+ },
+ {
+  "done": true,
+  "event": "CDM 2025 Stage 3",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2025/Stage_3#Day_1",
+  "format": "Day 1 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Diavolos",
+    "org": "",
+    "score": "3",
+    "short": "DvS",
+    "won": true
+   },
+   {
+    "name": "XLR8",
+    "org": "xlr8",
+    "score": "0",
+    "short": "XLR8",
+    "won": false
+   }
+  ],
+  "time": 1755176400
+ },
+ {
+  "done": true,
+  "event": "CDM 2025 Stage 3",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2025/Stage_3#Day_2",
+  "format": "Day 2 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "GodLike",
+    "org": "",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   },
+   {
+    "name": "XLR8",
+    "org": "xlr8",
+    "score": "0",
+    "short": "XLR8",
+    "won": false
+   }
+  ],
+  "time": 1755270000
+ },
+ {
+  "done": true,
+  "event": "CDM 2025 Stage 3",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2025/Stage_3#Day_3",
+  "format": "Day 3 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Xceed",
+    "org": "",
+    "score": "3",
+    "short": "XC",
+    "won": true
+   },
+   {
+    "name": "XLR8",
+    "org": "xlr8",
+    "score": "0",
+    "short": "XLR8",
+    "won": false
+   }
+  ],
+  "time": 1755352200
+ },
+ {
+  "done": true,
+  "event": "CDM 2025 Stage 3",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2025/Stage_3#Day_4",
+  "format": "Day 4 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "XLR8",
+    "org": "xlr8",
+    "score": "0",
+    "short": "XLR8",
+    "won": false
+   },
+   {
+    "name": "S8UL",
+    "org": "s8ul",
+    "score": "3",
+    "short": "S8UL",
+    "won": true
+   }
+  ],
+  "time": 1755435600
+ },
+ {
+  "done": true,
+  "event": "CDM 2025 Stage 3",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2025/Stage_3#Day_5",
+  "format": "Day 5 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "All Gamers",
+    "org": "",
+    "score": "3",
+    "short": "AG",
+    "won": true
+   },
+   {
+    "name": "XLR8",
+    "org": "xlr8",
+    "score": "0",
+    "short": "XLR8",
+    "won": false
+   }
+  ],
+  "time": 1755697800
  },
  {
   "done": true,
@@ -5878,7 +6646,7 @@
   "teams": [
    {
     "name": "True Rippers Esports",
-    "org": "true-rippers",
+    "org": "",
     "score": "1",
     "short": "TR",
     "won": false
@@ -7611,6 +8379,30 @@
  },
  {
   "done": true,
+  "event": "CCTC 2026 Super 8",
+  "event_url": "https://liquipedia.net/callofduty/Chandni_Chowk_To_China/2026/Super_8#Day_1",
+  "format": "Day 1 - Bo3",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Elite Titans Esports",
+    "org": "elite-titans",
+    "score": "3",
+    "short": "ETS",
+    "won": true
+   },
+   {
+    "name": "NEMESIS (India Team)",
+    "org": "",
+    "score": "0",
+    "short": "NEMESIS",
+    "won": false
+   }
+  ],
+  "time": 1770742800
+ },
+ {
+  "done": true,
   "event": "IEM Atlanta 2026: AME Qual",
   "event_url": "https://liquipedia.net/counterstrike/Intel_Extreme_Masters/2026/Atlanta/Qualifier/Americas#Results",
   "format": "Bo3",
@@ -7683,6 +8475,30 @@
  },
  {
   "done": true,
+  "event": "CCTC 2026 Super 8",
+  "event_url": "https://liquipedia.net/callofduty/Chandni_Chowk_To_China/2026/Super_8#Day_2",
+  "format": "Day 2 - Bo3",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Tandoori",
+    "org": "",
+    "score": "0",
+    "short": "Tandoori",
+    "won": false
+   },
+   {
+    "name": "Elite Titans Esports",
+    "org": "elite-titans",
+    "score": "3",
+    "short": "ETS",
+    "won": true
+   }
+  ],
+  "time": 1770817500
+ },
+ {
+  "done": true,
   "event": "IEM Atlanta 2026: AME Qual",
   "event_url": "https://liquipedia.net/counterstrike/Intel_Extreme_Masters/2026/Atlanta/Qualifier/Americas#Results",
   "format": "Bo3",
@@ -7752,6 +8568,30 @@
    }
   ],
   "time": 1770861300
+ },
+ {
+  "done": true,
+  "event": "CCTC 2026 Super 8",
+  "event_url": "https://liquipedia.net/callofduty/Chandni_Chowk_To_China/2026/Super_8#Day_3",
+  "format": "Day 3 - Bo3",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Elite Titans Esports",
+    "org": "elite-titans",
+    "score": "3",
+    "short": "ETS",
+    "won": true
+   },
+   {
+    "name": "Stellar Prime",
+    "org": "",
+    "score": "0",
+    "short": "SP",
+    "won": false
+   }
+  ],
+  "time": 1770903900
  },
  {
   "done": true,
@@ -7891,6 +8731,30 @@
  },
  {
   "done": true,
+  "event": "CCTC 2026 Super 8",
+  "event_url": "https://liquipedia.net/callofduty/Chandni_Chowk_To_China/2026/Super_8#Day_4",
+  "format": "Day 4 - Bo3",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "TG Versatile",
+    "org": "",
+    "score": "0",
+    "short": "TGV",
+    "won": false
+   },
+   {
+    "name": "Elite Titans Esports",
+    "org": "elite-titans",
+    "score": "3",
+    "short": "ETS",
+    "won": true
+   }
+  ],
+  "time": 1770998400
+ },
+ {
+  "done": true,
   "event": "RxG Cup",
   "event_url": "https://liquipedia.net/mobilelegends/Rai_Star_x_Gyan_Gaming_Cup#Group_B",
   "format": "Group B - Bo7",
@@ -7915,6 +8779,30 @@
  },
  {
   "done": true,
+  "event": "CCTC 2026 Super 8",
+  "event_url": "https://liquipedia.net/callofduty/Chandni_Chowk_To_China/2026/Super_8#Day_5",
+  "format": "Day 5 - Bo3",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Elite Titans Esports",
+    "org": "elite-titans",
+    "score": "3",
+    "short": "ETS",
+    "won": true
+   },
+   {
+    "name": "Revival",
+    "org": "",
+    "score": "0",
+    "short": "Revival",
+    "won": false
+   }
+  ],
+  "time": 1771080900
+ },
+ {
+  "done": true,
   "event": "RxG Cup",
   "event_url": "https://liquipedia.net/mobilelegends/Rai_Star_x_Gyan_Gaming_Cup#Group_A",
   "format": "Group A - Bo7",
@@ -7936,6 +8824,54 @@
    }
   ],
   "time": 1771164000
+ },
+ {
+  "done": true,
+  "event": "CCTC 2026 Super 8",
+  "event_url": "https://liquipedia.net/callofduty/Chandni_Chowk_To_China/2026/Super_8#Day_6",
+  "format": "Day 6 - Bo3",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Siu Esports",
+    "org": "",
+    "score": "1",
+    "short": "siu",
+    "won": false
+   },
+   {
+    "name": "Elite Titans Esports",
+    "org": "elite-titans",
+    "score": "2",
+    "short": "ETS",
+    "won": true
+   }
+  ],
+  "time": 1771174800
+ },
+ {
+  "done": true,
+  "event": "CCTC 2026 Super 8",
+  "event_url": "https://liquipedia.net/callofduty/Chandni_Chowk_To_China/2026/Super_8#Day_7",
+  "format": "Day 7 - Bo3",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Team Felines",
+    "org": "",
+    "score": "2",
+    "short": "FLN",
+    "won": true
+   },
+   {
+    "name": "Elite Titans Esports",
+    "org": "elite-titans",
+    "score": "1",
+    "short": "ETS",
+    "won": false
+   }
+  ],
+  "time": 1771253700
  },
  {
   "done": true,
@@ -10621,6 +11557,30 @@
  },
  {
   "done": true,
+  "event": "FRONTIER League - Asia Season 1",
+  "event_url": "https://liquipedia.net/callofduty/FRONTIER_League/2021/Season_1/Asia#Group_B_Matches",
+  "format": "Group B Matches - Bo3",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Revenant Supreme",
+    "org": "",
+    "score": "2",
+    "short": "sRe",
+    "won": true
+   },
+   {
+    "name": "Blind eSports",
+    "org": "blind",
+    "score": "1",
+    "short": "BLIND",
+    "won": false
+   }
+  ],
+  "time": 1773227400
+ },
+ {
+  "done": true,
   "event": "Roman Imperium Cup VI",
   "event_url": "https://liquipedia.net/counterstrike/Roman_Imperium_Cup/6#Group_B",
   "format": "Group B - Bo1",
@@ -10714,6 +11674,78 @@
    }
   ],
   "time": 1773355200
+ },
+ {
+  "done": true,
+  "event": "CDM Spring 2026",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Spring/Group_Stage#Day_2",
+  "format": "Day 2 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Elite Titans Esports",
+    "org": "elite-titans",
+    "score": "0",
+    "short": "ETS",
+    "won": false
+   },
+   {
+    "name": "OUG",
+    "org": "",
+    "score": "3",
+    "short": "OUG",
+    "won": true
+   }
+  ],
+  "time": 1773385200
+ },
+ {
+  "done": true,
+  "event": "CDM Spring 2026",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Spring/Group_Stage#Day_3",
+  "format": "Day 3 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Elite Titans Esports",
+    "org": "elite-titans",
+    "score": "0",
+    "short": "ETS",
+    "won": false
+   },
+   {
+    "name": "GodLike",
+    "org": "",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   }
+  ],
+  "time": 1773480000
+ },
+ {
+  "done": true,
+  "event": "CDM Spring 2026",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Spring/Group_Stage#Day_4",
+  "format": "Day 4 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Elite Titans Esports",
+    "org": "elite-titans",
+    "score": "0",
+    "short": "ETS",
+    "won": false
+   },
+   {
+    "name": "Elevate",
+    "org": "",
+    "score": "3",
+    "short": "ELV",
+    "won": true
+   }
+  ],
+  "time": 1773558000
  },
  {
   "done": true,
@@ -11083,6 +12115,30 @@
  },
  {
   "done": true,
+  "event": "CDM Spring 2026",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Spring/Group_Stage#Day_5",
+  "format": "Day 5 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Elite Titans Esports",
+    "org": "elite-titans",
+    "score": "3",
+    "short": "ETS",
+    "won": true
+   },
+   {
+    "name": "Team Felines",
+    "org": "",
+    "score": "1",
+    "short": "FLN",
+    "won": false
+   }
+  ],
+  "time": 1773923400
+ },
+ {
+  "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_5_&_6",
   "format": "",
@@ -11335,6 +12391,30 @@
  },
  {
   "done": true,
+  "event": "CDM Spring 2026",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Spring/Group_Stage#Day_8",
+  "format": "Day 8 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Elite Titans Esports",
+    "org": "elite-titans",
+    "score": "0",
+    "short": "ETS",
+    "won": false
+   },
+   {
+    "name": "Stand Point Gaming",
+    "org": "",
+    "score": "3",
+    "short": "SPG",
+    "won": true
+   }
+  ],
+  "time": 1774162800
+ },
+ {
+  "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_7_&_8",
   "format": "",
@@ -11454,6 +12534,30 @@
  },
  {
   "done": true,
+  "event": "CDM Spring 2026",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Spring/Group_Stage#Day_9",
+  "format": "Day 9 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Galorys",
+    "org": "",
+    "score": "3",
+    "short": "GC",
+    "won": true
+   },
+   {
+    "name": "Elite Titans Esports",
+    "org": "elite-titans",
+    "score": "0",
+    "short": "ETS",
+    "won": false
+   }
+  ],
+  "time": 1774508400
+ },
+ {
+  "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_7_&_8",
   "format": "",
@@ -11519,6 +12623,30 @@
    }
   ],
   "time": 1774524600
+ },
+ {
+  "done": true,
+  "event": "CDM Spring 2026",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Spring/Group_Stage#Day_10",
+  "format": "Day 10 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Elite Titans Esports",
+    "org": "elite-titans",
+    "score": "0",
+    "short": "ETS",
+    "won": false
+   },
+   {
+    "name": "Team StarMagic",
+    "org": "",
+    "score": "3",
+    "short": "TSM",
+    "won": true
+   }
+  ],
+  "time": 1774599900
  },
  {
   "done": true,
@@ -12265,6 +13393,30 @@
  },
  {
   "done": true,
+  "event": "CDM Spring 2026",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Spring/Group_Stage#Day_13",
+  "format": "Day 13 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Elite Titans Esports",
+    "org": "elite-titans",
+    "score": "0",
+    "short": "ETS",
+    "won": false
+   },
+   {
+    "name": "Al-Ula Club",
+    "org": "",
+    "score": "3",
+    "short": "Al-Ula",
+    "won": true
+   }
+  ],
+  "time": 1775113200
+ },
+ {
+  "done": true,
   "event": "MDL Indonesia Season 13",
   "event_url": "https://liquipedia.net/mobilelegends/MDL/Indonesia/Season_13/Regular_Season#Round_1",
   "format": "Round 1 - Bo5",
@@ -12359,6 +13511,30 @@
   "stage": "Round 1: A vs B",
   "teams": [],
   "time": 1775280600
+ },
+ {
+  "done": true,
+  "event": "CDM Spring 2026",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Spring/Group_Stage#Day_15",
+  "format": "Day 15 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Elite Titans Esports",
+    "org": "elite-titans",
+    "score": "0",
+    "short": "ETS",
+    "won": false
+   },
+   {
+    "name": "XROCK",
+    "org": "",
+    "score": "3",
+    "short": "XROCK",
+    "won": true
+   }
+  ],
+  "time": 1775286000
  },
  {
   "done": true,
@@ -12745,6 +13921,30 @@
  },
  {
   "done": true,
+  "event": "CDM Spring 2026",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Spring/Group_Stage#Day_18",
+  "format": "Day 18 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Elite Titans Esports",
+    "org": "elite-titans",
+    "score": "0",
+    "short": "ETS",
+    "won": false
+   },
+   {
+    "name": "Diavolos",
+    "org": "",
+    "score": "3",
+    "short": "DvS",
+    "won": true
+   }
+  ],
+  "time": 1775809800
+ },
+ {
+  "done": true,
   "event": "VCT 2026: Pacific Stage 1",
   "event_url": "",
   "format": "",
@@ -12882,6 +14082,30 @@
    }
   ],
   "time": 1775914500
+ },
+ {
+  "done": true,
+  "event": "CDM Spring 2026",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Spring/Group_Stage#Day_20",
+  "format": "Day 20 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "HF",
+    "org": "",
+    "score": "1",
+    "short": "HF",
+    "won": false
+   },
+   {
+    "name": "Elite Titans Esports",
+    "org": "elite-titans",
+    "score": "3",
+    "short": "ETS",
+    "won": true
+   }
+  ],
+  "time": 1775977200
  },
  {
   "done": true,
@@ -13391,6 +14615,54 @@
   ],
   "time": 1776335400,
   "vlr": 660673
+ },
+ {
+  "done": true,
+  "event": "CDM Spring 2026",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Spring/Group_Stage#Day_21",
+  "format": "Day 21 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Elite Titans Esports",
+    "org": "elite-titans",
+    "score": "0",
+    "short": "ETS",
+    "won": false
+   },
+   {
+    "name": "Wolves",
+    "org": "",
+    "score": "3",
+    "short": "WOL",
+    "won": true
+   }
+  ],
+  "time": 1776337200
+ },
+ {
+  "done": true,
+  "event": "CDM Spring 2026",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Spring/Group_Stage#Day_22",
+  "format": "Day 22 - Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Elite Titans Esports",
+    "org": "elite-titans",
+    "score": "0",
+    "short": "ETS",
+    "won": false
+   },
+   {
+    "name": "Qing Jiu Club",
+    "org": "",
+    "score": "3",
+    "short": "Q9",
+    "won": true
+   }
+  ],
+  "time": 1776409200
  },
  {
   "done": true,
@@ -17291,6 +18563,294 @@
  },
  {
   "done": true,
+  "event": "Summer Open Qual. 1 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Qualifier/2026/1/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "ETS Integrity",
+    "org": "ets-integrity",
+    "score": "3",
+    "short": "ETS Int.",
+    "won": true
+   },
+   {
+    "name": "GeN",
+    "org": "",
+    "score": "2",
+    "short": "GeN",
+    "won": false
+   }
+  ],
+  "time": 1780149600
+ },
+ {
+  "done": true,
+  "event": "Summer Open Qual. 1 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Qualifier/2026/1/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Elite Titans Esports",
+    "org": "elite-titans",
+    "score": "3",
+    "short": "ETS",
+    "won": true
+   },
+   {
+    "name": "DEAD BULLS",
+    "org": "",
+    "score": "0",
+    "short": "DB",
+    "won": false
+   }
+  ],
+  "time": 1780149600
+ },
+ {
+  "done": true,
+  "event": "Summer Open Qual. 1 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Qualifier/2026/1/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Prodigies",
+    "org": "",
+    "score": "0",
+    "short": "Prodigies",
+    "won": false
+   },
+   {
+    "name": "XLR8",
+    "org": "xlr8",
+    "score": "3",
+    "short": "XLR8",
+    "won": true
+   }
+  ],
+  "time": 1780149600
+ },
+ {
+  "done": true,
+  "event": "Summer Open Qual. 1 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Qualifier/2026/1/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Imperion 7",
+    "org": "imperion-7",
+    "score": "3",
+    "short": "i7",
+    "won": true
+   },
+   {
+    "name": "Killzite",
+    "org": "",
+    "score": "1",
+    "short": "Killzite",
+    "won": false
+   }
+  ],
+  "time": 1780149600
+ },
+ {
+  "done": true,
+  "event": "Summer Open Qual. 1 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Qualifier/2026/1/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "ETS Integrity",
+    "org": "ets-integrity",
+    "score": "1",
+    "short": "ETS Int.",
+    "won": false
+   },
+   {
+    "name": "Elite Titans Esports",
+    "org": "elite-titans",
+    "score": "3",
+    "short": "ETS",
+    "won": true
+   }
+  ],
+  "time": 1780155000
+ },
+ {
+  "done": true,
+  "event": "Summer Open Qual. 1 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Qualifier/2026/1/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Incite",
+    "org": "incite-indian",
+    "score": "3",
+    "short": "Incite",
+    "won": true
+   },
+   {
+    "name": "XLR8",
+    "org": "xlr8",
+    "score": "0",
+    "short": "XLR8",
+    "won": false
+   }
+  ],
+  "time": 1780155000
+ },
+ {
+  "done": true,
+  "event": "Summer Open Qual. 1 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Qualifier/2026/1/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Zero Two",
+    "org": "",
+    "score": "0",
+    "short": "Zero Two",
+    "won": false
+   },
+   {
+    "name": "Imperion 7",
+    "org": "imperion-7",
+    "score": "3",
+    "short": "i7",
+    "won": true
+   }
+  ],
+  "time": 1780155000
+ },
+ {
+  "done": true,
+  "event": "Summer Open Qual. 1 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Qualifier/2026/1/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "XLR8",
+    "org": "xlr8",
+    "score": "3",
+    "short": "XLR8",
+    "won": true
+   },
+   {
+    "name": "GeN",
+    "org": "",
+    "score": "0",
+    "short": "GeN",
+    "won": false
+   }
+  ],
+  "time": 1780159860
+ },
+ {
+  "done": true,
+  "event": "Summer Open Qual. 1 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Qualifier/2026/1/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "ETS Integrity",
+    "org": "ets-integrity",
+    "score": "2",
+    "short": "ETS Int.",
+    "won": false
+   },
+   {
+    "name": "Prodigies",
+    "org": "",
+    "score": "3",
+    "short": "Prodigies",
+    "won": true
+   }
+  ],
+  "time": 1780161000
+ },
+ {
+  "done": true,
+  "event": "Summer Open Qual. 1 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Qualifier/2026/1/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Elite Titans Esports",
+    "org": "elite-titans",
+    "score": "1",
+    "short": "ETS",
+    "won": false
+   },
+   {
+    "name": "Incite",
+    "org": "incite-indian",
+    "score": "3",
+    "short": "Incite",
+    "won": true
+   }
+  ],
+  "time": 1780161000
+ },
+ {
+  "done": true,
+  "event": "Summer Open Qual. 1 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Qualifier/2026/1/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Imperion 7",
+    "org": "imperion-7",
+    "score": "0",
+    "short": "i7",
+    "won": false
+   },
+   {
+    "name": "Galorys",
+    "org": "",
+    "score": "3",
+    "short": "GC",
+    "won": true
+   }
+  ],
+  "time": 1780161000
+ },
+ {
+  "done": true,
+  "event": "Summer Open Qual. 1 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Qualifier/2026/1/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "XLR8",
+    "org": "xlr8",
+    "score": "W",
+    "short": "XLR8",
+    "won": true
+   },
+   {
+    "name": "Prodigies",
+    "org": "",
+    "score": "FF",
+    "short": "Prodigies",
+    "won": false
+   }
+  ],
+  "time": 1780168260
+ },
+ {
+  "done": true,
   "event": "Dream Ez Cup #1",
   "event_url": "https://liquipedia.net/apexlegends/Dream_Ez/Cup_1",
   "ffa": true,
@@ -17317,6 +18877,54 @@
   "stage": "Grand Final",
   "teams": [],
   "time": 1780217340
+ },
+ {
+  "done": true,
+  "event": "Summer Open Qual. 1 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Qualifier/2026/1/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Imperion 7",
+    "org": "imperion-7",
+    "score": "3",
+    "short": "i7",
+    "won": true
+   },
+   {
+    "name": "XLR8",
+    "org": "xlr8",
+    "score": "1",
+    "short": "XLR8",
+    "won": false
+   }
+  ],
+  "time": 1780221000
+ },
+ {
+  "done": true,
+  "event": "Summer Open Qual. 1 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Qualifier/2026/1/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Elite Titans Esports",
+    "org": "elite-titans",
+    "score": "0",
+    "short": "ETS",
+    "won": false
+   },
+   {
+    "name": "GodLike",
+    "org": "",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   }
+  ],
+  "time": 1780221000
  },
  {
   "done": true,
@@ -17385,6 +18993,30 @@
    }
   ],
   "time": 1780226100
+ },
+ {
+  "done": true,
+  "event": "Summer Open Qual. 1 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Qualifier/2026/1/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Imperion 7",
+    "org": "imperion-7",
+    "score": "0",
+    "short": "i7",
+    "won": false
+   },
+   {
+    "name": "GodLike",
+    "org": "",
+    "score": "3",
+    "short": "GodL",
+    "won": true
+   }
+  ],
+  "time": 1780227000
  },
  {
   "done": true,
@@ -17970,30 +19602,6 @@
   "game": "codm",
   "teams": [
    {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "3",
-    "short": "GodL",
-    "won": true
-   },
-   {
-    "name": "GeN",
-    "org": "",
-    "score": "0",
-    "short": "GeN",
-    "won": false
-   }
-  ],
-  "time": 1781357400
- },
- {
-  "done": true,
-  "event": "Summer Open Qual. 2 '26 IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Qualifier/2026/2/India#Results",
-  "format": "Bo5",
-  "game": "codm",
-  "teams": [
-   {
     "name": "ETS Integrity",
     "org": "ets-integrity",
     "score": "3",
@@ -18042,8 +19650,32 @@
   "game": "codm",
   "teams": [
    {
+    "name": "Elite Titans Esports",
+    "org": "elite-titans",
+    "score": "3",
+    "short": "ETS",
+    "won": true
+   },
+   {
+    "name": "Airport Return",
+    "org": "",
+    "score": "0",
+    "short": "Airport Return",
+    "won": false
+   }
+  ],
+  "time": 1781357400
+ },
+ {
+  "done": true,
+  "event": "Summer Open Qual. 2 '26 IN",
+  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Qualifier/2026/2/India#Results",
+  "format": "Bo5",
+  "game": "codm",
+  "teams": [
+   {
     "name": "GodLike",
-    "org": "godlike",
+    "org": "",
     "score": "3",
     "short": "GodL",
     "won": true
@@ -18115,7 +19747,7 @@
   "teams": [
    {
     "name": "GodLike",
-    "org": "godlike",
+    "org": "",
     "score": "3",
     "short": "GodL",
     "won": true
@@ -18162,30 +19794,6 @@
   "game": "codm",
   "teams": [
    {
-    "name": "Incite",
-    "org": "incite-indian",
-    "score": "3",
-    "short": "Incite",
-    "won": true
-   },
-   {
-    "name": "Killzite",
-    "org": "",
-    "score": "0",
-    "short": "Killzite",
-    "won": false
-   }
-  ],
-  "time": 1781368800
- },
- {
-  "done": true,
-  "event": "Summer Open Qual. 2 '26 IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Qualifier/2026/2/India#Results",
-  "format": "Bo5",
-  "game": "codm",
-  "teams": [
-   {
     "name": "Galorys",
     "org": "",
     "score": "3",
@@ -18201,30 +19809,6 @@
    }
   ],
   "time": 1781368800
- },
- {
-  "done": true,
-  "event": "Summer Open Qual. 2 '26 IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Qualifier/2026/2/India#Results",
-  "format": "Bo5",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "Incite",
-    "org": "incite-indian",
-    "score": "3",
-    "short": "Incite",
-    "won": true
-   },
-   {
-    "name": "Team Spectalar",
-    "org": "",
-    "score": "1",
-    "short": "Spectalar",
-    "won": false
-   }
-  ],
-  "time": 1781372400
  },
  {
   "done": true,
@@ -18354,30 +19938,6 @@
   "game": "codm",
   "teams": [
    {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "2",
-    "short": "GodL",
-    "won": false
-   },
-   {
-    "name": "Galorys",
-    "org": "",
-    "score": "3",
-    "short": "GC",
-    "won": true
-   }
-  ],
-  "time": 1781431200
- },
- {
-  "done": true,
-  "event": "Summer Open Qual. 2 '26 IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Qualifier/2026/2/India#Results",
-  "format": "Bo5",
-  "game": "codm",
-  "teams": [
-   {
     "name": "Elite Titans Esports",
     "org": "elite-titans",
     "score": "2",
@@ -18403,7 +19963,7 @@
   "teams": [
    {
     "name": "GodLike",
-    "org": "godlike",
+    "org": "",
     "score": "3",
     "short": "GodL",
     "won": true
@@ -18417,30 +19977,6 @@
    }
   ],
   "time": 1781445000
- },
- {
-  "done": true,
-  "event": "Summer Open Qual. 2 '26 IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Qualifier/2026/2/India#Results",
-  "format": "Bo5",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "Galorys",
-    "org": "",
-    "score": "4",
-    "short": "GC",
-    "won": true
-   },
-   {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "3",
-    "short": "GodL",
-    "won": false
-   }
-  ],
-  "time": 1781449800
  },
  {
   "done": true,
@@ -18860,54 +20396,6 @@
   "game": "codm",
   "teams": [
    {
-    "name": "Incite",
-    "org": "incite-indian",
-    "score": "3",
-    "short": "Incite",
-    "won": true
-   },
-   {
-    "name": "Airport Return",
-    "org": "",
-    "score": "0",
-    "short": "Airport Return",
-    "won": false
-   }
-  ],
-  "time": 1782567000
- },
- {
-  "done": true,
-  "event": "Summer Open Qual. 3 '26 IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Split/2026/Qualifier_3/India#Results",
-  "format": "Bo5",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "3",
-    "short": "GodL",
-    "won": true
-   },
-   {
-    "name": "Smooth Criminals",
-    "org": "",
-    "score": "0",
-    "short": "SC",
-    "won": false
-   }
-  ],
-  "time": 1782567000
- },
- {
-  "done": true,
-  "event": "Summer Open Qual. 3 '26 IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Split/2026/Qualifier_3/India#Results",
-  "format": "Bo5",
-  "game": "codm",
-  "teams": [
-   {
     "name": "ETS Integrity",
     "org": "ets-integrity",
     "score": "3",
@@ -18981,7 +20469,7 @@
   "teams": [
    {
     "name": "GodLike",
-    "org": "godlike",
+    "org": "",
     "score": "3",
     "short": "GodL",
     "won": true
@@ -19077,7 +20565,7 @@
   "teams": [
    {
     "name": "GodLike",
-    "org": "godlike",
+    "org": "",
     "score": "3",
     "short": "GodL",
     "won": true
@@ -19124,30 +20612,6 @@
   "game": "codm",
   "teams": [
    {
-    "name": "Incite",
-    "org": "incite-indian",
-    "score": "3",
-    "short": "Incite",
-    "won": true
-   },
-   {
-    "name": "Team XO",
-    "org": "",
-    "score": "0",
-    "short": "XO",
-    "won": false
-   }
-  ],
-  "time": 1782581400
- },
- {
-  "done": true,
-  "event": "Summer Open Qual. 3 '26 IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Split/2026/Qualifier_3/India#Results",
-  "format": "Bo5",
-  "game": "codm",
-  "teams": [
-   {
     "name": "Team Spectalar",
     "org": "",
     "score": "1",
@@ -19163,30 +20627,6 @@
    }
   ],
   "time": 1782583620
- },
- {
-  "done": true,
-  "event": "CDM Summer 2026 Stage 1",
-  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Summer/Stage_1#Day_4",
-  "format": "Day 4 - Bo3",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "1",
-    "short": "GodL",
-    "won": false
-   },
-   {
-    "name": "OUG",
-    "org": "",
-    "score": "2",
-    "short": "OUG",
-    "won": true
-   }
-  ],
-  "time": 1782630000
  },
  {
   "done": true,
@@ -19286,30 +20726,6 @@
  },
  {
   "done": true,
-  "event": "Summer Open Qual. 3 '26 IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Split/2026/Qualifier_3/India#Results",
-  "format": "Bo5",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "Galorys",
-    "org": "",
-    "score": "1",
-    "short": "GC",
-    "won": false
-   },
-   {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "3",
-    "short": "GodL",
-    "won": true
-   }
-  ],
-  "time": 1782641400
- },
- {
-  "done": true,
   "event": "BS Chal SEA S2 MF",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Challengers/Southeast_Asia/Season_2/Monthly_Finals#Results",
   "format": "Bo5",
@@ -19358,30 +20774,6 @@
  },
  {
   "done": true,
-  "event": "Summer Open Qual. 3 '26 IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Split/2026/Qualifier_3/India#Results",
-  "format": "Bo5",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "Galorys",
-    "org": "",
-    "score": "3",
-    "short": "GC",
-    "won": true
-   },
-   {
-    "name": "Incite",
-    "org": "incite-indian",
-    "score": "0",
-    "short": "Incite",
-    "won": false
-   }
-  ],
-  "time": 1782652500
- },
- {
-  "done": true,
   "event": "Mythic Showdown Season 3",
   "event_url": "https://liquipedia.net/mobilelegends/Mythic_Showdown/Season_3/Swiss_Stage#Mid_(1-1)",
   "format": "Mid (1-1) - Bo1",
@@ -19403,30 +20795,6 @@
    }
   ],
   "time": 1782655800
- },
- {
-  "done": true,
-  "event": "Summer Open Qual. 3 '26 IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Split/2026/Qualifier_3/India#Results",
-  "format": "Bo7",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "3",
-    "short": "GodL",
-    "won": false
-   },
-   {
-    "name": "Galorys",
-    "org": "",
-    "score": "4",
-    "short": "GC",
-    "won": true
-   }
-  ],
-  "time": 1782657900
  },
  {
   "done": true,
@@ -19671,54 +21039,6 @@
   "game": "codm",
   "teams": [
    {
-    "name": "Wolves",
-    "org": "",
-    "score": "2",
-    "short": "WOL",
-    "won": true
-   },
-   {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "1",
-    "short": "GodL",
-    "won": false
-   }
-  ],
-  "time": 1782982800
- },
- {
-  "done": true,
-  "event": "CDM Summer 2026 Stage 1",
-  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Summer/Stage_1#Day_5",
-  "format": "Day 5 - Bo3",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "Elevate",
-    "org": "",
-    "score": "0",
-    "short": "ELV",
-    "won": false
-   },
-   {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "3",
-    "short": "GodL",
-    "won": true
-   }
-  ],
-  "time": 1782989400
- },
- {
-  "done": true,
-  "event": "CDM Summer 2026 Stage 1",
-  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Summer/Stage_1#Day_5",
-  "format": "Day 5 - Bo3",
-  "game": "codm",
-  "teams": [
-   {
     "name": "Elite Titans Esports",
     "org": "elite-titans",
     "score": "3",
@@ -19734,54 +21054,6 @@
    }
   ],
   "time": 1782994800
- },
- {
-  "done": true,
-  "event": "CDM Summer 2026 Stage 1",
-  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Summer/Stage_1#Day_6",
-  "format": "Day 6 - Bo3",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "Qing Jiu Club",
-    "org": "",
-    "score": "2",
-    "short": "Q9",
-    "won": true
-   },
-   {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "1",
-    "short": "GodL",
-    "won": false
-   }
-  ],
-  "time": 1783068300
- },
- {
-  "done": true,
-  "event": "CDM Summer 2026 Stage 1",
-  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Summer/Stage_1#Day_6",
-  "format": "Day 6 - Bo3",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "2",
-    "short": "GodL",
-    "won": true
-   },
-   {
-    "name": "Galorys",
-    "org": "",
-    "score": "1",
-    "short": "GC",
-    "won": false
-   }
-  ],
-  "time": 1783073700
  },
  {
   "done": true,
@@ -19898,30 +21170,6 @@
    }
   ],
   "time": 1783087200
- },
- {
-  "done": true,
-  "event": "CDM Summer 2026 Stage 1",
-  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Summer/Stage_1#Day_7",
-  "format": "Day 7 - Bo3",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "3",
-    "short": "GodL",
-    "won": true
-   },
-   {
-    "name": "Diavolos",
-    "org": "",
-    "score": "0",
-    "short": "DvS",
-    "won": false
-   }
-  ],
-  "time": 1783158900
  },
  {
   "done": true,
@@ -20086,30 +21334,6 @@
    }
   ],
   "time": 1783249200
- },
- {
-  "done": true,
-  "event": "CDM Summer 2026 Stage 1",
-  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Summer/Stage_1#Day_8",
-  "format": "Day 8 - Bo3",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "Al-Ula Club",
-    "org": "",
-    "score": "1",
-    "short": "Al-Ula",
-    "won": false
-   },
-   {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "2",
-    "short": "GodL",
-    "won": true
-   }
-  ],
-  "time": 1783253100
  },
  {
   "done": true,
@@ -20904,8 +22128,8 @@
  },
  {
   "done": true,
-  "event": "BLAST Open Fall '26 NA Qual",
-  "event_url": "https://liquipedia.net/counterstrike/BLAST/Open/2026/Fall/North_America#Results",
+  "event": "BLAST Open Prto '26 NA Qual",
+  "event_url": "https://liquipedia.net/counterstrike/BLAST/Open/2026/Porto/North_America#Results",
   "format": "Bo3",
   "game": "cs2",
   "teams": [
@@ -20982,30 +22206,6 @@
   "game": "codm",
   "teams": [
    {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "3",
-    "short": "GodL",
-    "won": true
-   },
-   {
-    "name": "ChaosZero",
-    "org": "",
-    "score": "0",
-    "short": "C0",
-    "won": false
-   }
-  ],
-  "time": 1783690200
- },
- {
-  "done": true,
-  "event": "Points Major 26' IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM/Points_Major/2026/India#Group_B",
-  "format": "Group B - Bo5",
-  "game": "codm",
-  "teams": [
-   {
     "name": "ETS Integrity",
     "org": "ets-integrity",
     "score": "3",
@@ -21017,30 +22217,6 @@
     "org": "",
     "score": "2",
     "short": "GeN",
-    "won": false
-   }
-  ],
-  "time": 1783690200
- },
- {
-  "done": true,
-  "event": "Points Major 26' IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM/Points_Major/2026/India#Group_C",
-  "format": "Group C - Bo5",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "Incite",
-    "org": "incite-indian",
-    "score": "3",
-    "short": "Incite",
-    "won": true
-   },
-   {
-    "name": "Vyomyn Xtreme gamers",
-    "org": "",
-    "score": "0",
-    "short": "VXg",
     "won": false
    }
   ],
@@ -21144,30 +22320,6 @@
  },
  {
   "done": true,
-  "event": "Points Major 26' IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM/Points_Major/2026/India#Group_C",
-  "format": "Group C - Bo5",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "Incite",
-    "org": "incite-indian",
-    "score": "3",
-    "short": "Incite",
-    "won": true
-   },
-   {
-    "name": "Team Spectalar",
-    "org": "",
-    "score": "0",
-    "short": "Spectalar",
-    "won": false
-   }
-  ],
-  "time": 1783695600
- },
- {
-  "done": true,
   "event": "Mythic Showdown Season 3",
   "event_url": "https://liquipedia.net/mobilelegends/Mythic_Showdown/Season_3/Regular_Season#Regular_Season",
   "format": "Regular Season - Bo3",
@@ -21199,7 +22351,7 @@
   "teams": [
    {
     "name": "GodLike",
-    "org": "godlike",
+    "org": "",
     "score": "3",
     "short": "GodL",
     "won": true
@@ -21288,8 +22440,8 @@
  },
  {
   "done": true,
-  "event": "BLAST Open Fall '26 NA Qual",
-  "event_url": "https://liquipedia.net/counterstrike/BLAST/Open/2026/Fall/North_America#Results",
+  "event": "BLAST Open Prto '26 NA Qual",
+  "event_url": "https://liquipedia.net/counterstrike/BLAST/Open/2026/Porto/North_America#Results",
   "format": "Bo3",
   "game": "cs2",
   "teams": [
@@ -21390,30 +22542,6 @@
   "game": "codm",
   "teams": [
    {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "3",
-    "short": "GodL",
-    "won": true
-   },
-   {
-    "name": "ETS.PRODIGIES",
-    "org": "",
-    "score": "0",
-    "short": "PROD",
-    "won": false
-   }
-  ],
-  "time": 1783776600
- },
- {
-  "done": true,
-  "event": "Points Major 26' IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM/Points_Major/2026/India#Playoffs",
-  "format": "Playoffs - Bo5",
-  "game": "codm",
-  "teams": [
-   {
     "name": "Elite Titans Esports",
     "org": "elite-titans",
     "score": "3",
@@ -21491,32 +22619,8 @@
   "game": "codm",
   "teams": [
    {
-    "name": "Galorys",
-    "org": "",
-    "score": "3",
-    "short": "GC",
-    "won": true
-   },
-   {
-    "name": "Incite",
-    "org": "incite-indian",
-    "score": "0",
-    "short": "Incite",
-    "won": false
-   }
-  ],
-  "time": 1783782000
- },
- {
-  "done": true,
-  "event": "Points Major 26' IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM/Points_Major/2026/India#Playoffs",
-  "format": "Playoffs - Bo5",
-  "game": "codm",
-  "teams": [
-   {
     "name": "GodLike",
-    "org": "godlike",
+    "org": "",
     "score": "3",
     "short": "GodL",
     "won": true
@@ -21563,30 +22667,6 @@
   "game": "codm",
   "teams": [
    {
-    "name": "Incite",
-    "org": "incite-indian",
-    "score": "3",
-    "short": "Incite",
-    "won": true
-   },
-   {
-    "name": "ETS.PRODIGIES",
-    "org": "",
-    "score": "0",
-    "short": "PROD",
-    "won": false
-   }
-  ],
-  "time": 1783786500
- },
- {
-  "done": true,
-  "event": "Points Major 26' IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM/Points_Major/2026/India#Playoffs",
-  "format": "Playoffs - Bo5",
-  "game": "codm",
-  "teams": [
-   {
     "name": "Elite Titans Esports",
     "org": "elite-titans",
     "score": "3",
@@ -21605,8 +22685,8 @@
  },
  {
   "done": true,
-  "event": "BLAST Open Fall '26 NA Qual",
-  "event_url": "https://liquipedia.net/counterstrike/BLAST/Open/2026/Fall/North_America#Results",
+  "event": "BLAST Open Prto '26 NA Qual",
+  "event_url": "https://liquipedia.net/counterstrike/BLAST/Open/2026/Porto/North_America#Results",
   "format": "Bo3",
   "game": "cs2",
   "teams": [
@@ -21650,30 +22730,6 @@
    }
   ],
   "time": 1783846800
- },
- {
-  "done": true,
-  "event": "Points Major 26' IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM/Points_Major/2026/India#Playoffs",
-  "format": "Playoffs - Bo5",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "Galorys",
-    "org": "",
-    "score": "0",
-    "short": "GC",
-    "won": false
-   },
-   {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "3",
-    "short": "GodL",
-    "won": true
-   }
-  ],
-  "time": 1783848600
  },
  {
   "done": true,
@@ -21722,30 +22778,6 @@
    }
   ],
   "time": 1783853100
- },
- {
-  "done": true,
-  "event": "Points Major 26' IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM/Points_Major/2026/India#Playoffs",
-  "format": "Playoffs - Bo7",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "4",
-    "short": "GodL",
-    "won": true
-   },
-   {
-    "name": "Galorys",
-    "org": "",
-    "score": "0",
-    "short": "GC",
-    "won": false
-   }
-  ],
-  "time": 1783857600
  },
  {
   "done": true,
@@ -22015,30 +23047,6 @@
  },
  {
   "done": true,
-  "event": "CDM 2026 Summer Stage 2",
-  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Summer/Stage_2#Day_2",
-  "format": "Day 2 - Bo5",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "3",
-    "short": "GodL",
-    "won": true
-   },
-   {
-    "name": "Galorys",
-    "org": "",
-    "score": "2",
-    "short": "GC",
-    "won": false
-   }
-  ],
-  "time": 1784292000
- },
- {
-  "done": true,
   "event": "ENC 2026: SAS-EAS Qual",
   "event_url": "https://liquipedia.net/counterstrike/Esports_Nations_Cup/2026/South_%26_East_Asia#Results",
   "format": "Bo3",
@@ -22128,30 +23136,6 @@
    }
   ],
   "time": 1784365200
- },
- {
-  "done": true,
-  "event": "CDM 2026 Summer Stage 2",
-  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Summer/Stage_2#Day_3",
-  "format": "Day 3 - Bo5",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "Qing Jiu Club",
-    "org": "",
-    "score": "3",
-    "short": "Q9",
-    "won": true
-   },
-   {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "0",
-    "short": "GodL",
-    "won": false
-   }
-  ],
-  "time": 1784373600
  },
  {
   "done": true,
@@ -22253,30 +23237,6 @@
   "game": "codm",
   "teams": [
    {
-    "name": "Wolves",
-    "org": "",
-    "score": "3",
-    "short": "WOL",
-    "won": true
-   },
-   {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "0",
-    "short": "GodL",
-    "won": false
-   }
-  ],
-  "time": 1784804400
- },
- {
-  "done": true,
-  "event": "CDM 2026 Summer Stage 2",
-  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Summer/Stage_2#Day_5",
-  "format": "Day 5 - Bo5",
-  "game": "codm",
-  "teams": [
-   {
     "name": "Elite Titans Esports",
     "org": "elite-titans",
     "score": "0",
@@ -22292,30 +23252,6 @@
    }
   ],
   "time": 1784808600
- },
- {
-  "done": true,
-  "event": "CDM 2026 Summer Stage 2",
-  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Summer/Stage_2#Day_6",
-  "format": "Day 6 - Bo5",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "Elevate",
-    "org": "",
-    "score": "1",
-    "short": "ELV",
-    "won": false
-   },
-   {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "3",
-    "short": "GodL",
-    "won": true
-   }
-  ],
-  "time": 1784883600
  },
  {
   "done": true,
@@ -22415,54 +23351,6 @@
   ],
   "time": 1784966400,
   "vlr": 698897
- },
- {
-  "done": true,
-  "event": "Fall Open Qual. 1 '26 IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM_Fall_Split/2026/Qualifier_1/India#Results",
-  "format": "Bo5",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "3",
-    "short": "GodL",
-    "won": true
-   },
-   {
-    "name": "Frame One eSports",
-    "org": "",
-    "score": "0",
-    "short": "F1",
-    "won": false
-   }
-  ],
-  "time": 1784986200
- },
- {
-  "done": true,
-  "event": "Fall Open Qual. 1 '26 IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM_Fall_Split/2026/Qualifier_1/India#Results",
-  "format": "Bo5",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "Incite",
-    "org": "incite-indian",
-    "score": "3",
-    "short": "Incite",
-    "won": true
-   },
-   {
-    "name": "Vyomyn Xtreme gamers",
-    "org": "",
-    "score": "0",
-    "short": "VXg",
-    "won": false
-   }
-  ],
-  "time": 1784986200
  },
  {
   "done": true,
@@ -22592,30 +23480,6 @@
   "game": "codm",
   "teams": [
    {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "3",
-    "short": "GodL",
-    "won": true
-   },
-   {
-    "name": "Team XO",
-    "org": "",
-    "score": "0",
-    "short": "XO",
-    "won": false
-   }
-  ],
-  "time": 1784992200
- },
- {
-  "done": true,
-  "event": "Fall Open Qual. 1 '26 IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM_Fall_Split/2026/Qualifier_1/India#Results",
-  "format": "Bo5",
-  "game": "codm",
-  "teams": [
-   {
     "name": "Elite Titans Esports",
     "org": "elite-titans",
     "score": "3",
@@ -22675,30 +23539,6 @@
     "org": "",
     "score": "0",
     "short": "Prodigies",
-    "won": false
-   }
-  ],
-  "time": 1784997000
- },
- {
-  "done": true,
-  "event": "Fall Open Qual. 1 '26 IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM_Fall_Split/2026/Qualifier_1/India#Results",
-  "format": "Bo5",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "3",
-    "short": "GodL",
-    "won": true
-   },
-   {
-    "name": "Incite",
-    "org": "incite-indian",
-    "score": "0",
-    "short": "Incite",
     "won": false
    }
   ],
@@ -22856,30 +23696,6 @@
   "game": "codm",
   "teams": [
    {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "2",
-    "short": "GodL",
-    "won": false
-   },
-   {
-    "name": "Galorys",
-    "org": "",
-    "score": "3",
-    "short": "GC",
-    "won": true
-   }
-  ],
-  "time": 1785058200
- },
- {
-  "done": true,
-  "event": "Fall Open Qual. 1 '26 IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM_Fall_Split/2026/Qualifier_1/India#Results",
-  "format": "Bo5",
-  "game": "codm",
-  "teams": [
-   {
     "name": "Elite Titans Esports",
     "org": "elite-titans",
     "score": "3",
@@ -22905,7 +23721,7 @@
   "teams": [
    {
     "name": "GodLike",
-    "org": "godlike",
+    "org": "",
     "score": "3",
     "short": "GodL",
     "won": true
@@ -22919,30 +23735,6 @@
    }
   ],
   "time": 1785072000
- },
- {
-  "done": true,
-  "event": "Fall Open Qual. 1 '26 IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM_Fall_Split/2026/Qualifier_1/India#Results",
-  "format": "Bo7",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "Galorys",
-    "org": "",
-    "score": "2",
-    "short": "GC",
-    "won": false
-   },
-   {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "4",
-    "short": "GodL",
-    "won": true
-   }
-  ],
-  "time": 1785074400
  },
  {
   "done": true,
@@ -22967,30 +23759,6 @@
    }
   ],
   "time": 1785287400
- },
- {
-  "done": true,
-  "event": "CDM 2026 Summer Stage 2",
-  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Summer/Stage_2#Day_9",
-  "format": "Day 9 - Bo5",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "OUG",
-    "org": "",
-    "score": "3",
-    "short": "OUG",
-    "won": true
-   },
-   {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "1",
-    "short": "GodL",
-    "won": false
-   }
-  ],
-  "time": 1785402000
  },
  {
   "done": true,
@@ -23127,30 +23895,6 @@
  },
  {
   "done": true,
-  "event": "CDM 2026 Summer Bracket Decider",
-  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Summer/Bracket_Decider#Stage_2_Bracket_Decider",
-  "format": "Stage 2 Bracket Decider - Bo5",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "3",
-    "short": "GodL",
-    "won": true
-   },
-   {
-    "name": "Rival Esports",
-    "org": "",
-    "score": "1",
-    "short": "RVL",
-    "won": false
-   }
-  ],
-  "time": 1785583800
- },
- {
-  "done": true,
   "event": "EWC 2026 Warzone",
   "event_url": "https://liquipedia.net/callofduty/Warzone_Resurgence_Series/2026",
   "ffa": true,
@@ -23204,30 +23948,6 @@
  },
  {
   "done": true,
-  "event": "CDM 2026 Summer Bracket Decider",
-  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Summer/Bracket_Decider#Stage_2_Bracket_Decider",
-  "format": "Stage 2 Bracket Decider - Bo5",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "Elevate",
-    "org": "",
-    "score": "0",
-    "short": "ELV",
-    "won": false
-   },
-   {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "3",
-    "short": "GodL",
-    "won": true
-   }
-  ],
-  "time": 1785658080
- },
- {
-  "done": true,
   "event": "StarSeries Fall '26 NA Qual",
   "event_url": "https://liquipedia.net/counterstrike/StarLadder/StarSeries/2026/Fall/North_America#Results",
   "format": "Bo3",
@@ -23249,78 +23969,6 @@
    }
   ],
   "time": 1785717600
- },
- {
-  "done": true,
-  "event": "CDM 2026 Summer Playoffs",
-  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Summer/Playoffs#Results",
-  "format": "Bo7",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "Wolves",
-    "org": "",
-    "score": "4",
-    "short": "WOL",
-    "won": true
-   },
-   {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "0",
-    "short": "GodL",
-    "won": false
-   }
-  ],
-  "time": 1786014180
- },
- {
-  "done": true,
-  "event": "Fall Open Qual. 2 '26 IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM_Fall_Split/2026/Qualifier_2/India#Results",
-  "format": "Bo5",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "3",
-    "short": "GodL",
-    "won": true
-   },
-   {
-    "name": "Frame One eSports",
-    "org": "",
-    "score": "0",
-    "short": "F1",
-    "won": false
-   }
-  ],
-  "time": 1786109400
- },
- {
-  "done": true,
-  "event": "Fall Open Qual. 2 '26 IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM_Fall_Split/2026/Qualifier_2/India#Results",
-  "format": "Bo5",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "Incite",
-    "org": "incite-indian",
-    "score": "3",
-    "short": "Incite",
-    "won": true
-   },
-   {
-    "name": "Eclipse Esports",
-    "org": "",
-    "score": "0",
-    "short": "EC",
-    "won": false
-   }
-  ],
-  "time": 1786109400
  },
  {
   "done": true,
@@ -23440,54 +24088,6 @@
  },
  {
   "done": true,
-  "event": "CDM 2026 Summer Playoffs",
-  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Summer/Playoffs#Results",
-  "format": "Bo7",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "2",
-    "short": "GodL",
-    "won": false
-   },
-   {
-    "name": "Qing Jiu Club",
-    "org": "",
-    "score": "4",
-    "short": "Q9",
-    "won": true
-   }
-  ],
-  "time": 1786189500
- },
- {
-  "done": true,
-  "event": "Fall Open Qual. 2 '26 IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM_Fall_Split/2026/Qualifier_2/India#Results",
-  "format": "Bo5",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "3",
-    "short": "GodL",
-    "won": true
-   },
-   {
-    "name": "Team XO",
-    "org": "",
-    "score": "0",
-    "short": "XO",
-    "won": false
-   }
-  ],
-  "time": 1786195800
- },
- {
-  "done": true,
   "event": "Fall Open Qual. 2 '26 IN",
   "event_url": "https://liquipedia.net/callofduty/CODM_Fall_Split/2026/Qualifier_2/India#Results",
   "format": "Bo5",
@@ -23614,30 +24214,6 @@
   "game": "codm",
   "teams": [
    {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "3",
-    "short": "GodL",
-    "won": true
-   },
-   {
-    "name": "Incite",
-    "org": "incite-indian",
-    "score": "0",
-    "short": "Incite",
-    "won": false
-   }
-  ],
-  "time": 1786203600
- },
- {
-  "done": true,
-  "event": "Fall Open Qual. 2 '26 IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM_Fall_Split/2026/Qualifier_2/India#Results",
-  "format": "Bo5",
-  "game": "codm",
-  "teams": [
-   {
     "name": "ETS Integrity",
     "org": "ets-integrity",
     "score": "3",
@@ -23734,30 +24310,6 @@
   "game": "codm",
   "teams": [
    {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "3",
-    "short": "GodL",
-    "won": true
-   },
-   {
-    "name": "Galorys",
-    "org": "",
-    "score": "1",
-    "short": "GC",
-    "won": false
-   }
-  ],
-  "time": 1786282200
- },
- {
-  "done": true,
-  "event": "Fall Open Qual. 2 '26 IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM_Fall_Split/2026/Qualifier_2/India#Results",
-  "format": "Bo5",
-  "game": "codm",
-  "teams": [
-   {
     "name": "Elite Titans Esports",
     "org": "elite-titans",
     "score": "0",
@@ -23773,54 +24325,6 @@
    }
   ],
   "time": 1786287600
- },
- {
-  "done": true,
-  "event": "Fall Open Qual. 2 '26 IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM_Fall_Split/2026/Qualifier_2/India#Results",
-  "format": "Bo5",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "Galorys",
-    "org": "",
-    "score": "3",
-    "short": "GC",
-    "won": true
-   },
-   {
-    "name": "Incite",
-    "org": "incite-indian",
-    "score": "0",
-    "short": "Incite",
-    "won": false
-   }
-  ],
-  "time": 1786293000
- },
- {
-  "done": true,
-  "event": "Fall Open Qual. 2 '26 IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM_Fall_Split/2026/Qualifier_2/India#Results",
-  "format": "Bo7",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "4",
-    "short": "GodL",
-    "won": true
-   },
-   {
-    "name": "Galorys",
-    "org": "",
-    "score": "2",
-    "short": "GC",
-    "won": false
-   }
-  ],
-  "time": 1786298400
  },
  {
   "done": true,
@@ -23936,54 +24440,6 @@
   "game": "codm",
   "teams": [
    {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "3",
-    "short": "GodL",
-    "won": true
-   },
-   {
-    "name": "Mystic Legion",
-    "org": "",
-    "score": "0",
-    "short": "MAT",
-    "won": false
-   }
-  ],
-  "time": 1787324400
- },
- {
-  "done": true,
-  "event": "Fall Open Qual. 3 '26 IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM_Fall_Split/2026/Qualifier_3/India#Results",
-  "format": "Bo5",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "Incite",
-    "org": "incite-indian",
-    "score": "3",
-    "short": "Incite",
-    "won": true
-   },
-   {
-    "name": "Vyomyn Xtreme gamers",
-    "org": "",
-    "score": "0",
-    "short": "VXg",
-    "won": false
-   }
-  ],
-  "time": 1787324400
- },
- {
-  "done": true,
-  "event": "Fall Open Qual. 3 '26 IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM_Fall_Split/2026/Qualifier_3/India#Results",
-  "format": "Bo5",
-  "game": "codm",
-  "teams": [
-   {
     "name": "Imperion 7",
     "org": "imperion-7",
     "score": "W",
@@ -24047,30 +24503,6 @@
    }
   ],
   "time": 1787324400
- },
- {
-  "done": true,
-  "event": "Fall Open Qual. 3 '26 IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM_Fall_Split/2026/Qualifier_3/India#Results",
-  "format": "Bo5",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "3",
-    "short": "GodL",
-    "won": true
-   },
-   {
-    "name": "Zero Two",
-    "org": "",
-    "score": "0",
-    "short": "Zero Two",
-    "won": false
-   }
-  ],
-  "time": 1787405400
  },
  {
   "done": true,
@@ -24163,30 +24595,6 @@
     "org": "",
     "score": "0",
     "short": "XO",
-    "won": false
-   }
-  ],
-  "time": 1787410200
- },
- {
-  "done": true,
-  "event": "Fall Open Qual. 3 '26 IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM_Fall_Split/2026/Qualifier_3/India#Results",
-  "format": "Bo5",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "3",
-    "short": "GodL",
-    "won": true
-   },
-   {
-    "name": "Incite",
-    "org": "incite-indian",
-    "score": "0",
-    "short": "Incite",
     "won": false
    }
   ],
@@ -24349,30 +24757,6 @@
   "game": "codm",
   "teams": [
    {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "3",
-    "short": "GodL",
-    "won": true
-   },
-   {
-    "name": "Galorys",
-    "org": "",
-    "score": "1",
-    "short": "GC",
-    "won": false
-   }
-  ],
-  "time": 1787477400
- },
- {
-  "done": true,
-  "event": "Fall Open Qual. 3 '26 IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM_Fall_Split/2026/Qualifier_3/India#Results",
-  "format": "Bo5",
-  "game": "codm",
-  "teams": [
-   {
     "name": "Elite Titans Esports",
     "org": "elite-titans",
     "score": "3",
@@ -24412,30 +24796,6 @@
    }
   ],
   "time": 1787489400
- },
- {
-  "done": true,
-  "event": "Fall Open Qual. 3 '26 IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM_Fall_Split/2026/Qualifier_3/India#Results",
-  "format": "Bo7",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "4",
-    "short": "GodL",
-    "won": true
-   },
-   {
-    "name": "Galorys",
-    "org": "",
-    "score": "2",
-    "short": "GC",
-    "won": false
-   }
-  ],
-  "time": 1787493600
  },
  {
   "done": true,
@@ -24846,30 +25206,6 @@
  {
   "done": true,
   "event": "Regional Finals 26' IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM/Regional_Championship/2026/India#Group_A",
-  "format": "Group A - Bo5",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "3",
-    "short": "GodL",
-    "won": true
-   },
-   {
-    "name": "Mystic Legion",
-    "org": "",
-    "score": "0",
-    "short": "MAT",
-    "won": false
-   }
-  ],
-  "time": 1788528600
- },
- {
-  "done": true,
-  "event": "Regional Finals 26' IN",
   "event_url": "https://liquipedia.net/callofduty/CODM/Regional_Championship/2026/India#Group_C",
   "format": "Group C - Bo5",
   "game": "codm",
@@ -24918,30 +25254,6 @@
  {
   "done": true,
   "event": "Regional Finals 26' IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM/Regional_Championship/2026/India#Group_D",
-  "format": "Group D - Bo5",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "Incite",
-    "org": "incite-indian",
-    "score": "3",
-    "short": "Incite",
-    "won": true
-   },
-   {
-    "name": "Vyomyn Xtreme gamers",
-    "org": "",
-    "score": "0",
-    "short": "VXg",
-    "won": false
-   }
-  ],
-  "time": 1788528600
- },
- {
-  "done": true,
-  "event": "Regional Finals 26' IN",
   "event_url": "https://liquipedia.net/callofduty/CODM/Regional_Championship/2026/India#Group_C",
   "format": "Group C - Bo5",
   "game": "codm",
@@ -24962,54 +25274,6 @@
    }
   ],
   "time": 1788532200
- },
- {
-  "done": true,
-  "event": "Regional Finals 26' IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM/Regional_Championship/2026/India#Group_D",
-  "format": "Group D - Bo5",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "Incite",
-    "org": "incite-indian",
-    "score": "3",
-    "short": "Incite",
-    "won": true
-   },
-   {
-    "name": "Sicarios Reborn",
-    "org": "",
-    "score": "0",
-    "short": "SIC",
-    "won": false
-   }
-  ],
-  "time": 1788532800
- },
- {
-  "done": true,
-  "event": "Regional Finals 26' IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM/Regional_Championship/2026/India#Group_A",
-  "format": "Group A - Bo5",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "3",
-    "short": "GodL",
-    "won": true
-   },
-   {
-    "name": "Team XO",
-    "org": "",
-    "score": "0",
-    "short": "XO",
-    "won": false
-   }
-  ],
-  "time": 1788535800
  },
  {
   "done": true,
@@ -25149,30 +25413,6 @@
   "game": "codm",
   "teams": [
    {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "3",
-    "short": "GodL",
-    "won": true
-   },
-   {
-    "name": "Team Spectalar",
-    "org": "",
-    "score": "0",
-    "short": "Spectalar",
-    "won": false
-   }
-  ],
-  "time": 1788615000
- },
- {
-  "done": true,
-  "event": "Regional Finals 26' IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM/Regional_Championship/2026/India#Playoffs",
-  "format": "Playoffs - Bo5",
-  "game": "codm",
-  "teams": [
-   {
     "name": "Elite Titans Esports",
     "org": "elite-titans",
     "score": "3",
@@ -25245,32 +25485,8 @@
   "game": "codm",
   "teams": [
    {
-    "name": "Galorys",
-    "org": "",
-    "score": "3",
-    "short": "GC",
-    "won": true
-   },
-   {
-    "name": "Incite",
-    "org": "incite-indian",
-    "score": "0",
-    "short": "Incite",
-    "won": false
-   }
-  ],
-  "time": 1788619800
- },
- {
-  "done": true,
-  "event": "Regional Finals 26' IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM/Regional_Championship/2026/India#Playoffs",
-  "format": "Playoffs - Bo5",
-  "game": "codm",
-  "teams": [
-   {
     "name": "GodLike",
-    "org": "godlike",
+    "org": "",
     "score": "3",
     "short": "GodL",
     "won": true
@@ -25284,30 +25500,6 @@
    }
   ],
   "time": 1788623400
- },
- {
-  "done": true,
-  "event": "Regional Finals 26' IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM/Regional_Championship/2026/India#Playoffs",
-  "format": "Playoffs - Bo5",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "Incite",
-    "org": "incite-indian",
-    "score": "1",
-    "short": "Incite",
-    "won": false
-   },
-   {
-    "name": "Sicarios Reborn",
-    "org": "",
-    "score": "3",
-    "short": "SIC",
-    "won": true
-   }
-  ],
-  "time": 1788627600
  },
  {
   "done": true,
@@ -25453,30 +25645,6 @@
  },
  {
   "done": true,
-  "event": "Regional Finals 26' IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM/Regional_Championship/2026/India#Playoffs",
-  "format": "Playoffs - Bo5",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "1",
-    "short": "GodL",
-    "won": false
-   },
-   {
-    "name": "Galorys",
-    "org": "",
-    "score": "3",
-    "short": "GC",
-    "won": true
-   }
-  ],
-  "time": 1788687000
- },
- {
-  "done": true,
   "event": "BS Chal: Finals",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Challengers/Finals#Playoffs",
   "format": "Playoffs - Bo5",
@@ -25498,54 +25666,6 @@
    }
   ],
   "time": 1788688800
- },
- {
-  "done": true,
-  "event": "Regional Finals 26' IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM/Regional_Championship/2026/India#Playoffs",
-  "format": "Playoffs - Bo5",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "3",
-    "short": "GodL",
-    "won": true
-   },
-   {
-    "name": "Sicarios Reborn",
-    "org": "",
-    "score": "0",
-    "short": "SIC",
-    "won": false
-   }
-  ],
-  "time": 1788693300
- },
- {
-  "done": true,
-  "event": "Regional Finals 26' IN",
-  "event_url": "https://liquipedia.net/callofduty/CODM/Regional_Championship/2026/India#Playoffs",
-  "format": "Playoffs - Bo7",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "Galorys",
-    "org": "",
-    "score": "4",
-    "short": "GC",
-    "won": true
-   },
-   {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "0",
-    "short": "GodL",
-    "won": false
-   }
-  ],
-  "time": 1788697800
  },
  {
   "done": true,
@@ -32316,54 +32436,6 @@
  },
  {
   "done": true,
-  "event": "CODM WC 26 Group Stage",
-  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_World_Championship/2026/Group_Stage#Group_A",
-  "format": "Group A - Bo5",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "Diavolos",
-    "org": "",
-    "score": "0",
-    "short": "DvS",
-    "won": false
-   },
-   {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "3",
-    "short": "GodL",
-    "won": true
-   }
-  ],
-  "time": 1796400000
- },
- {
-  "done": true,
-  "event": "CODM WC 26 Group Stage",
-  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_World_Championship/2026/Group_Stage#Group_A",
-  "format": "Group A - Bo5",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "One Coin",
-    "org": "",
-    "score": "3",
-    "short": "OC",
-    "won": true
-   },
-   {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "0",
-    "short": "GodL",
-    "won": false
-   }
-  ],
-  "time": 1796420400
- },
- {
-  "done": true,
   "event": "ECL Season 52: NA Cup #4",
   "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_52/North_America/Cup_4#Results",
   "format": "Bo3",
@@ -32385,78 +32457,6 @@
    }
   ],
   "time": 1796436000
- },
- {
-  "done": true,
-  "event": "CODM WC 26 Group Stage",
-  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_World_Championship/2026/Group_Stage#Group_A",
-  "format": "Group A - Bo5",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "3",
-    "short": "GodL",
-    "won": true
-   },
-   {
-    "name": "Diavolos",
-    "org": "",
-    "score": "0",
-    "short": "DvS",
-    "won": false
-   }
-  ],
-  "time": 1796436600
- },
- {
-  "done": true,
-  "event": "CODM WC 26 Playoffs",
-  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_World_Championship/2026/Playoffs#Results",
-  "format": "Bo5",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "Wolves",
-    "org": "",
-    "score": "3",
-    "short": "WOL",
-    "won": true
-   },
-   {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "1",
-    "short": "GodL",
-    "won": false
-   }
-  ],
-  "time": 1796495400
- },
- {
-  "done": true,
-  "event": "CODM WC 26 Playoffs",
-  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_World_Championship/2026/Playoffs#Results",
-  "format": "Bo5",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "Al-Ula Club",
-    "org": "",
-    "score": "3",
-    "short": "Al-Ula",
-    "won": true
-   },
-   {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "1",
-    "short": "GodL",
-    "won": false
-   }
-  ],
-  "time": 1796502780
  },
  {
   "done": true,
