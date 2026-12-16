@@ -1,5 +1,22 @@
 [
  {
+  "date": "2026-12-15",
+  "from": "",
+  "from_org": "",
+  "from_role": "",
+  "game": "bgmi",
+  "players": [
+   {
+    "flag": "in",
+    "name": "Harsh"
+   }
+  ],
+  "source": "https://www.instagram.com/p/Dg-avQDo9i3/",
+  "to": "8bit",
+  "to_org": "8bit",
+  "to_role": ""
+ },
+ {
   "date": "2026-12-14",
   "from": "team outrage",
   "from_org": "outrage",
@@ -2821,23 +2838,6 @@
   "source": "https://x.com/GodLike_in/status/2110724876717674825",
   "to": "GodLike Esports",
   "to_org": "godlike",
-  "to_role": ""
- },
- {
-  "date": "2026-10-14",
-  "from": "Madkings Esports",
-  "from_org": "madkings",
-  "from_role": "",
-  "game": "bgmi",
-  "players": [
-   {
-    "flag": "in",
-    "name": "SIMP"
-   }
-  ],
-  "source": "https://www.instagram.com/p/DeefKQTAXi7/",
-  "to": "",
-  "to_org": "",
   "to_role": ""
  }
 ]
