@@ -13493,14 +13493,14 @@
   "games": 3,
   "places": [
    {
-    "name": "VK Gaming",
+    "name": "BearClaw Gaming",
     "org": "",
-    "short": "VKG"
+    "short": "BCG"
    },
    {
-    "name": "2C1M",
+    "name": "MaMa Clubs",
     "org": "",
-    "short": "2C1M"
+    "short": "MMC"
    },
    {
     "name": "HAVOC",
@@ -13570,14 +13570,14 @@
   "games": 6,
   "places": [
    {
-    "name": "Deep Cross Gaming",
-    "org": "",
-    "short": "DCG"
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "short": "S8UL"
    },
    {
-    "name": "BearClaw Gaming",
+    "name": "GoaT",
     "org": "",
-    "short": "BCG"
+    "short": "GT"
    },
    {
     "name": "ARAM",
@@ -13743,19 +13743,19 @@
   "games": 9,
   "places": [
    {
-    "name": "S8UL Esports",
-    "org": "s8ul",
-    "short": "S8UL"
-   },
-   {
-    "name": "VK Gaming",
+    "name": "BearClaw Gaming",
     "org": "",
-    "short": "VKG"
+    "short": "BCG"
    },
    {
     "name": "Peaky Blinders",
     "org": "",
     "short": "PLBL"
+   },
+   {
+    "name": "Grape Soda",
+    "org": "",
+    "short": "GRSD"
    }
   ],
   "stage": "Grand Final",
@@ -14813,19 +14813,19 @@
   "games": 6,
   "places": [
    {
-    "name": "Team Orchid",
+    "name": "ARAM",
     "org": "",
-    "short": "ORC"
+    "short": "ARAM"
    },
    {
-    "name": "Victory Esports",
+    "name": "MaMa Clubs",
     "org": "",
-    "short": "VTR"
+    "short": "MMC"
    },
    {
-    "name": "Autobotz eSports",
-    "org": "autobotz",
-    "short": "ABz"
+    "name": "Gen.G Esports",
+    "org": "",
+    "short": "GEN"
    }
   ],
   "stage": "Round 2: A vs B",
@@ -15146,19 +15146,19 @@
   "games": 6,
   "places": [
    {
-    "name": "Team Orchid",
-    "org": "",
-    "short": "ORC"
-   },
-   {
-    "name": "Wolves Esports",
-    "org": "",
-    "short": "WOL"
-   },
-   {
     "name": "Rex Regum Qeon",
     "org": "",
     "short": "RRQ"
+   },
+   {
+    "name": "UBI CILEMBU",
+    "org": "",
+    "short": "UBIC"
+   },
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "short": "S8UL"
    }
   ],
   "stage": "Round 2: A vs C",
@@ -17972,19 +17972,19 @@
   "games": 6,
   "places": [
    {
-    "name": "BearClaw Gaming",
-    "org": "",
-    "short": "BCG"
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "short": "S8UL"
    },
    {
-    "name": "2C1M",
+    "name": "Team Orchid",
     "org": "",
-    "short": "2C1M"
+    "short": "ORC"
    },
    {
-    "name": "ARAM",
+    "name": "Titan Esports Club",
     "org": "",
-    "short": "ARAM"
+    "short": "TEC"
    }
   ],
   "stage": "Round 3: A vs B",
@@ -18096,19 +18096,19 @@
   "games": 6,
   "places": [
    {
-    "name": "HABNW",
+    "name": "Dogred",
     "org": "",
-    "short": "HAB"
+    "short": "DOG"
    },
    {
-    "name": "S8UL Esports",
-    "org": "s8ul",
-    "short": "S8UL"
+    "name": "Veneno",
+    "org": "",
+    "short": "VNN"
    },
    {
-    "name": "Deep Cross Gaming",
+    "name": "Black Hole",
     "org": "",
-    "short": "DCG"
+    "short": "BH"
    }
   ],
   "stage": "Round 3: A vs C",
@@ -18859,19 +18859,19 @@
   "games": 9,
   "places": [
    {
-    "name": "Rex Regum Qeon",
-    "org": "",
-    "short": "RRQ"
-   },
-   {
     "name": "Gen.G Esports",
     "org": "",
     "short": "GEN"
    },
    {
-    "name": "GoaT",
+    "name": "TuBoShu",
     "org": "",
-    "short": "GT"
+    "short": "TBS"
+   },
+   {
+    "name": "Victory Esports",
+    "org": "",
+    "short": "VTR"
    }
   ],
   "stage": "Grand Final",
@@ -19398,9 +19398,9 @@
   "games": 8,
   "places": [
    {
-    "name": "Deep Cross Gaming",
+    "name": "Victory Esports",
     "org": "",
-    "short": "DCG"
+    "short": "VTR"
    },
    {
     "name": "Dogred",
@@ -19408,9 +19408,9 @@
     "short": "DOG"
    },
    {
-    "name": "Pork Xiaolongbao Xpert",
+    "name": "Team Orchid",
     "org": "",
-    "short": "PXX"
+    "short": "ORC"
    }
   ],
   "stage": "Grand Final",
@@ -21929,19 +21929,19 @@
   "games": 6,
   "places": [
    {
-    "name": "Elite Esports Europe",
+    "name": "Aurora Gaming",
     "org": "",
-    "short": "EE.EU"
+    "short": "AUR"
    },
    {
-    "name": "REJECT",
+    "name": "Sentinels",
     "org": "",
-    "short": "RC"
+    "short": "SEN"
    },
    {
-    "name": "VK Gaming",
+    "name": "Team Liquid",
     "org": "",
-    "short": "VKG"
+    "short": "TL"
    }
   ],
   "stage": "C vs D",
@@ -21958,19 +21958,19 @@
   "games": 6,
   "places": [
    {
-    "name": "Shopify Rebellion",
+    "name": "Team Falcons",
     "org": "",
-    "short": "SR"
+    "short": "FLCN"
    },
    {
-    "name": "Team Vision",
+    "name": "Team Liquid",
     "org": "",
-    "short": "VSN"
+    "short": "TL"
    },
    {
-    "name": "Virtus.pro",
+    "name": "Gen.G Esports",
     "org": "",
-    "short": "VP"
+    "short": "GEN"
    }
   ],
   "stage": "B vs D",
@@ -22080,22 +22080,22 @@
   "ffa": true,
   "format": "Group Stage",
   "game": "apex",
-  "games": 5,
+  "games": 6,
   "places": [
    {
-    "name": "Team Vision",
+    "name": "ZiPLine Mafia",
     "org": "",
-    "short": "VSN"
+    "short": "ZIP"
    },
    {
-    "name": "Team Liquid",
+    "name": "ZETA DIVISION",
     "org": "",
-    "short": "TL"
+    "short": "ZETA"
    },
    {
-    "name": "Aurora Gaming",
+    "name": "JD Gaming",
     "org": "",
-    "short": "AUR"
+    "short": "JDG"
    }
   ],
   "stage": "A vs D",
@@ -22125,35 +22125,6 @@
    }
   ],
   "time": 1783614600
- },
- {
-  "done": true,
-  "event": "ALGS: 2026 S1 Playoffs",
-  "event_url": "https://liquipedia.net/apexlegends/Apex_Legends_Global_Series/2026/Split_1/Playoffs/Group_Stage",
-  "ffa": true,
-  "format": "Group Stage",
-  "game": "apex",
-  "games": 1,
-  "places": [
-   {
-    "name": "ZETA DIVISION",
-    "org": "",
-    "short": "ZETA"
-   },
-   {
-    "name": "Team Liquid",
-    "org": "",
-    "short": "TL"
-   },
-   {
-    "name": "ENTER FORCE.36",
-    "org": "",
-    "short": "E36"
-   }
-  ],
-  "stage": "A vs D",
-  "teams": [],
-  "time": 1783621800
  },
  {
   "done": true,
@@ -22594,22 +22565,22 @@
   "ffa": true,
   "format": "Finals",
   "game": "apex",
-  "games": 9,
+  "games": 10,
   "places": [
    {
-    "name": "UNLIMIT",
+    "name": "Team Vision",
     "org": "",
-    "short": "UNL"
+    "short": "VSN"
    },
    {
-    "name": "All Gamers Global",
-    "org": "",
-    "short": "AGG"
+    "name": "ZEDI ESPORTS",
+    "org": "zedi",
+    "short": "ZEDI"
    },
    {
-    "name": "Team Nemesis",
+    "name": "For Fun Esports",
     "org": "",
-    "short": "NEM"
+    "short": "FF"
    }
   ],
   "stage": "Grand Final",
@@ -22711,35 +22682,6 @@
    }
   ],
   "time": 1783791000
- },
- {
-  "done": true,
-  "event": "ALGS: 2026 S1 Playoffs",
-  "event_url": "https://liquipedia.net/apexlegends/Apex_Legends_Global_Series/2026/Split_1/Playoffs/Finals",
-  "ffa": true,
-  "format": "Finals",
-  "game": "apex",
-  "games": 1,
-  "places": [
-   {
-    "name": "UNLIMIT",
-    "org": "",
-    "short": "UNL"
-   },
-   {
-    "name": "ZETA DIVISION",
-    "org": "",
-    "short": "ZETA"
-   },
-   {
-    "name": "Wolves Esports",
-    "org": "",
-    "short": "WOL"
-   }
-  ],
-  "stage": "Grand Final",
-  "teams": [],
-  "time": 1783794600
  },
  {
   "done": true,
@@ -23825,17 +23767,17 @@
   "ffa": true,
   "format": "Group Stage",
   "game": "codm",
-  "games": 4,
+  "games": 6,
   "places": [
    {
-    "name": "JD Gaming",
+    "name": "Gentle Mates",
     "org": "",
-    "short": "JDG"
+    "short": "M8"
    },
    {
-    "name": "AG.AL",
+    "name": "Team Falcons",
     "org": "",
-    "short": "AG.AL"
+    "short": "FLCN"
    },
    {
     "name": "Ninjas In Pyjamas eStar",
@@ -23846,35 +23788,6 @@
   "stage": "Group B",
   "teams": [],
   "time": 1785429600
- },
- {
-  "done": true,
-  "event": "EWC 2026 Warzone",
-  "event_url": "https://liquipedia.net/callofduty/Warzone_Resurgence_Series/2026",
-  "ffa": true,
-  "format": "Group Stage",
-  "game": "codm",
-  "games": 6,
-  "places": [
-   {
-    "name": "AG.AL",
-    "org": "",
-    "short": "AG.AL"
-   },
-   {
-    "name": "Team Orchid",
-    "org": "",
-    "short": "ORC"
-   },
-   {
-    "name": "Ninjas In Pyjamas eStar",
-    "org": "",
-    "short": "NIP.eStar"
-   }
-  ],
-  "stage": "Group B",
-  "teams": [],
-  "time": 1785437400
  },
  {
   "done": true,
@@ -23958,7 +23871,7 @@
   "ffa": true,
   "format": "Group Stage",
   "game": "codm",
-  "games": 2,
+  "games": 6,
   "places": [
    {
     "name": "Gentle Mates",
@@ -23966,19 +23879,19 @@
     "short": "M8"
    },
    {
-    "name": "Team Nemesis",
+    "name": "G2 Esports",
     "org": "",
-    "short": "NEM"
+    "short": "G2"
    },
    {
-    "name": "Team Falcons",
+    "name": "JD Gaming",
     "org": "",
-    "short": "FLCN"
+    "short": "JDG"
    }
   ],
   "stage": "Group B",
   "teams": [],
-  "time": 1785523800
+  "time": 1785516000
  },
  {
   "done": true,
@@ -23990,19 +23903,19 @@
   "games": 10,
   "places": [
    {
-    "name": "Team Falcons",
-    "org": "",
-    "short": "FLCN"
-   },
-   {
-    "name": "Team Nemesis",
-    "org": "",
-    "short": "NEM"
+    "name": "Team Vitality",
+    "org": "vitality",
+    "short": "VIT"
    },
    {
     "name": "H1",
     "org": "",
     "short": "H1"
+   },
+   {
+    "name": "For Fun Esports",
+    "org": "",
+    "short": "FF"
    }
   ],
   "stage": "Grand Final",
@@ -24452,14 +24365,14 @@
     "short": "RRQ"
    },
    {
-    "name": "RIDDLE",
+    "name": "VK Gaming",
     "org": "",
-    "short": "RID"
+    "short": "VKG"
    },
    {
-    "name": "Gen.G Esports",
+    "name": "ZETA DIVISION",
     "org": "",
-    "short": "GEN"
+    "short": "ZETA"
    }
   ],
   "stage": "Grand Final",
@@ -24500,9 +24413,9 @@
   "games": 6,
   "places": [
    {
-    "name": "Gen.G Esports",
+    "name": "HABNW",
     "org": "",
-    "short": "GEN"
+    "short": "HAB"
    },
    {
     "name": "S8UL Esports",
@@ -24510,9 +24423,9 @@
     "short": "S8UL"
    },
    {
-    "name": "2C1M",
+    "name": "Wolves Esports",
     "org": "",
-    "short": "2C1M"
+    "short": "WOL"
    }
   ],
   "stage": "Round 1: A vs B",
@@ -24769,19 +24682,19 @@
   "games": 6,
   "places": [
    {
-    "name": "Deep Cross Gaming",
-    "org": "",
-    "short": "DCG"
-   },
-   {
     "name": "S8UL Esports",
     "org": "s8ul",
     "short": "S8UL"
    },
    {
-    "name": "Rex Regum Qeon",
+    "name": "CPR",
     "org": "",
-    "short": "RRQ"
+    "short": "CPR"
+   },
+   {
+    "name": "Titan Esports Club",
+    "org": "",
+    "short": "TEC"
    }
   ],
   "stage": "Round 1: B vs C",
@@ -25061,19 +24974,19 @@
   "games": 6,
   "places": [
    {
-    "name": "Pork Xiaolongbao Xpert",
+    "name": "Titan Esports Club Academy",
     "org": "",
-    "short": "PXX"
+    "short": "TEC.A"
    },
    {
-    "name": "TuBoShu",
+    "name": "SMP",
     "org": "",
-    "short": "TBS"
+    "short": "SMP"
    },
    {
-    "name": "Kirisame",
+    "name": "Deep Cross Gaming",
     "org": "",
-    "short": "KS"
+    "short": "DCG"
    }
   ],
   "stage": "Round 2: A vs B",
@@ -25114,19 +25027,19 @@
   "games": 6,
   "places": [
    {
-    "name": "Deep Cross Gaming",
+    "name": "MaMa Clubs",
     "org": "",
-    "short": "DCG"
+    "short": "MMC"
+   },
+   {
+    "name": "Rex Regum Qeon",
+    "org": "",
+    "short": "RRQ"
    },
    {
     "name": "Dogred",
     "org": "",
     "short": "DOG"
-   },
-   {
-    "name": "Orange",
-    "org": "",
-    "short": "ORA"
    }
   ],
   "stage": "Round 2: B vs C",
@@ -25191,19 +25104,19 @@
   "games": 7,
   "places": [
    {
+    "name": "Wolves Esports",
+    "org": "",
+    "short": "WOL"
+   },
+   {
     "name": "Rex Regum Qeon",
     "org": "",
     "short": "RRQ"
    },
    {
-    "name": "DaBing SaWeiQi",
+    "name": "VK Gaming",
     "org": "",
-    "short": "SWQ"
-   },
-   {
-    "name": "Dogred",
-    "org": "",
-    "short": "DOG"
+    "short": "VKG"
    }
   ],
   "stage": "Grand Final",
@@ -25271,19 +25184,19 @@
   "games": 6,
   "places": [
    {
-    "name": "Black Hole",
+    "name": "Wolves Esports",
     "org": "",
-    "short": "BH"
+    "short": "WOL"
    },
    {
-    "name": "UBI CILEMBU",
+    "name": "Gen.G Esports",
     "org": "",
-    "short": "UBIC"
+    "short": "GEN"
    },
    {
-    "name": "Finishers Esports",
+    "name": "TuBoShu",
     "org": "",
-    "short": "FIN"
+    "short": "TBS"
    }
   ],
   "stage": "Round 3: A vs B",
@@ -25651,9 +25564,9 @@
     "short": "SMP"
    },
    {
-    "name": "Rex Regum Qeon",
+    "name": "Void Esports OCE",
     "org": "",
-    "short": "RRQ"
+    "short": "VOID.O"
    },
    {
     "name": "Daylight Savings",
@@ -25764,19 +25677,19 @@
   "games": 6,
   "places": [
    {
-    "name": "VK Gaming",
+    "name": "Dogred",
     "org": "",
-    "short": "VKG"
+    "short": "DOG"
    },
    {
-    "name": "Kirisame",
+    "name": "Wolves Esports",
     "org": "",
-    "short": "KS"
+    "short": "WOL"
    },
    {
-    "name": "2C1M",
+    "name": "HABNW",
     "org": "",
-    "short": "2C1M"
+    "short": "HAB"
    }
   ],
   "stage": "Grand Final",
@@ -25841,19 +25754,19 @@
   "games": 7,
   "places": [
    {
-    "name": "Wolves Esports",
-    "org": "",
-    "short": "WOL"
-   },
-   {
     "name": "Kirisame",
     "org": "",
     "short": "KS"
    },
    {
-    "name": "Daylight Savings",
+    "name": "Gen.G Esports",
     "org": "",
-    "short": "DAYS"
+    "short": "GEN"
+   },
+   {
+    "name": "Deep Cross Gaming",
+    "org": "",
+    "short": "DCG"
    }
   ],
   "stage": "Grand Final",
@@ -25918,19 +25831,19 @@
   "games": 9,
   "places": [
    {
-    "name": "Rex Regum Qeon",
+    "name": "TuBoShu",
     "org": "",
-    "short": "RRQ"
+    "short": "TBS"
    },
    {
-    "name": "SMP",
+    "name": "VK Gaming",
     "org": "",
-    "short": "SMP"
+    "short": "VKG"
    },
    {
-    "name": "S8UL Esports",
-    "org": "s8ul",
-    "short": "S8UL"
+    "name": "Kirisame",
+    "org": "",
+    "short": "KS"
    }
   ],
   "stage": "Grand Final",
@@ -26117,19 +26030,19 @@
   "games": 6,
   "places": [
    {
-    "name": "CMG",
+    "name": "VK Gaming",
     "org": "",
-    "short": "CMG"
+    "short": "VKG"
    },
    {
-    "name": "Wolves Esports",
+    "name": "Daylight Savings",
     "org": "",
-    "short": "WOL"
+    "short": "DAYS"
    },
    {
-    "name": "DreamFire",
+    "name": "Rex Regum Qeon",
     "org": "",
-    "short": "DF"
+    "short": "RRQ"
    }
   ],
   "stage": "A vs B",
@@ -26257,14 +26170,14 @@
     "short": "TEC.A"
    },
    {
-    "name": "Wolves Esports",
+    "name": "Gen.G Esports",
     "org": "",
-    "short": "WOL"
+    "short": "GEN"
    },
    {
-    "name": "Titan Esports Club",
+    "name": "Void Esports OCE",
     "org": "",
-    "short": "TEC"
+    "short": "VOID.O"
    }
   ],
   "stage": "B vs C",
@@ -26747,19 +26660,19 @@
   "games": 6,
   "places": [
    {
-    "name": "Steel ball run",
+    "name": "GoaT",
     "org": "",
-    "short": "SBR"
+    "short": "GT"
    },
    {
-    "name": "Dogred",
-    "org": "",
-    "short": "DOG"
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "short": "S8UL"
    },
    {
-    "name": "HABNW",
+    "name": "ZD gaming",
     "org": "",
-    "short": "HAB"
+    "short": "ZDG"
    }
   ],
   "stage": "Grand Final",
@@ -26849,19 +26762,19 @@
   "games": 9,
   "places": [
    {
+    "name": "DreamFire",
+    "org": "",
+    "short": "DF"
+   },
+   {
+    "name": "HABNW",
+    "org": "",
+    "short": "HAB"
+   },
+   {
     "name": "Rex Regum Qeon",
     "org": "",
     "short": "RRQ"
-   },
-   {
-    "name": "Dogred",
-    "org": "",
-    "short": "DOG"
-   },
-   {
-    "name": "Gen.G Esports",
-    "org": "",
-    "short": "GEN"
    }
   ],
   "stage": "Grand Final",
