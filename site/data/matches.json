@@ -3885,6 +3885,198 @@
  },
  {
   "done": true,
+  "event": "LEN 2025 - Liga 2",
+  "event_url": "https://liquipedia.net/mobilelegends/Liga_Esports_Nasional/2025/Liga/2/Group_Stage#Week_1",
+  "format": "Week 1 - Bo2",
+  "game": "mlbb",
+  "teams": [
+   {
+    "name": "Sanubari Etam Esports",
+    "org": "",
+    "score": "0",
+    "short": "SNET",
+    "won": false
+   },
+   {
+    "name": "Shadow Esports",
+    "org": "shadow-indian",
+    "score": "2",
+    "short": "SDW",
+    "won": true
+   }
+  ],
+  "time": 1758783600
+ },
+ {
+  "done": true,
+  "event": "LEN 2025 - Liga 2",
+  "event_url": "https://liquipedia.net/mobilelegends/Liga_Esports_Nasional/2025/Liga/2/Group_Stage#Week_1",
+  "format": "Week 1 - Bo2",
+  "game": "mlbb",
+  "teams": [
+   {
+    "name": "Shadow Esports",
+    "org": "shadow-indian",
+    "score": "1",
+    "short": "SDW",
+    "won": false
+   },
+   {
+    "name": "Super Ninety",
+    "org": "",
+    "score": "1",
+    "short": "S90",
+    "won": false
+   }
+  ],
+  "time": 1758868200
+ },
+ {
+  "done": true,
+  "event": "LEN 2025 - Liga 2",
+  "event_url": "https://liquipedia.net/mobilelegends/Liga_Esports_Nasional/2025/Liga/2/Group_Stage#Week_1",
+  "format": "Week 1 - Bo2",
+  "game": "mlbb",
+  "teams": [
+   {
+    "name": "ANO VL",
+    "org": "",
+    "score": "1",
+    "short": "ANVL",
+    "won": false
+   },
+   {
+    "name": "Shadow Esports",
+    "org": "shadow-indian",
+    "score": "1",
+    "short": "SDW",
+    "won": false
+   }
+  ],
+  "time": 1758967200
+ },
+ {
+  "done": true,
+  "event": "LEN 2025 - Liga 2",
+  "event_url": "https://liquipedia.net/mobilelegends/Liga_Esports_Nasional/2025/Liga/2/Group_Stage#Week_1",
+  "format": "Week 1 - Bo2",
+  "game": "mlbb",
+  "teams": [
+   {
+    "name": "Shadow Esports",
+    "org": "shadow-indian",
+    "score": "0",
+    "short": "SDW",
+    "won": false
+   },
+   {
+    "name": "Lucky Esports",
+    "org": "",
+    "score": "2",
+    "short": "LCKE",
+    "won": true
+   }
+  ],
+  "time": 1759032000
+ },
+ {
+  "done": true,
+  "event": "LEN 2025 - Liga 2",
+  "event_url": "https://liquipedia.net/mobilelegends/Liga_Esports_Nasional/2025/Liga/2/Group_Stage#Week_2",
+  "format": "Week 2 - Bo2",
+  "game": "mlbb",
+  "teams": [
+   {
+    "name": "Shadow Esports",
+    "org": "shadow-indian",
+    "score": "1",
+    "short": "SDW",
+    "won": false
+   },
+   {
+    "name": "Cosmic Frogs",
+    "org": "",
+    "score": "1",
+    "short": "CFG",
+    "won": false
+   }
+  ],
+  "time": 1759226400
+ },
+ {
+  "done": true,
+  "event": "LEN 2025 - Liga 2",
+  "event_url": "https://liquipedia.net/mobilelegends/Liga_Esports_Nasional/2025/Liga/2/Group_Stage#Week_2",
+  "format": "Week 2 - Bo2",
+  "game": "mlbb",
+  "teams": [
+   {
+    "name": "Team Gryffin",
+    "org": "",
+    "score": "0",
+    "short": "GRFN",
+    "won": false
+   },
+   {
+    "name": "Shadow Esports",
+    "org": "shadow-indian",
+    "score": "2",
+    "short": "SDW",
+    "won": true
+   }
+  ],
+  "time": 1759291200
+ },
+ {
+  "done": true,
+  "event": "LEN 2025 - Liga 2",
+  "event_url": "https://liquipedia.net/mobilelegends/Liga_Esports_Nasional/2025/Liga/2/Group_Stage#Week_2",
+  "format": "Week 2 - Bo2",
+  "game": "mlbb",
+  "teams": [
+   {
+    "name": "Shadow Esports",
+    "org": "shadow-indian",
+    "score": "2",
+    "short": "SDW",
+    "won": true
+   },
+   {
+    "name": "Gelkasa Sixth Hour",
+    "org": "",
+    "score": "0",
+    "short": "GLKS",
+    "won": false
+   }
+  ],
+  "time": 1759393800
+ },
+ {
+  "done": true,
+  "event": "LEN 2025 - Liga 2",
+  "event_url": "https://liquipedia.net/mobilelegends/Liga_Esports_Nasional/2025/Liga/2/Group_Stage#Week_2",
+  "format": "Week 2 - Bo2",
+  "game": "mlbb",
+  "teams": [
+   {
+    "name": "HFX Esports",
+    "org": "",
+    "score": "1",
+    "short": "HFX",
+    "won": false
+   },
+   {
+    "name": "Shadow Esports",
+    "org": "shadow-indian",
+    "score": "1",
+    "short": "SDW",
+    "won": false
+   }
+  ],
+  "time": 1759478400
+ },
+ {
+  "done": true,
   "event": "Game Changers 2025: Pacific",
   "event_url": "",
   "format": "",
@@ -3926,6 +4118,30 @@
   ],
   "time": 1759737600,
   "vlr": 555492
+ },
+ {
+  "done": true,
+  "event": "LEN 2025 - Liga 2",
+  "event_url": "https://liquipedia.net/mobilelegends/Liga_Esports_Nasional/2025/Liga/2/Group_Stage#Week_3",
+  "format": "Week 3 - Bo2",
+  "game": "mlbb",
+  "teams": [
+   {
+    "name": "Shadow Esports",
+    "org": "shadow-indian",
+    "score": "2",
+    "short": "SDW",
+    "won": true
+   },
+   {
+    "name": "Borneo FC Esports",
+    "org": "",
+    "score": "0",
+    "short": "BOR",
+    "won": false
+   }
+  ],
+  "time": 1759912200
  },
  {
   "done": true,
@@ -3973,6 +4189,54 @@
  },
  {
   "done": true,
+  "event": "LEN 2025 - Liga 2",
+  "event_url": "https://liquipedia.net/mobilelegends/Liga_Esports_Nasional/2025/Liga/2/Group_Stage#Week_3",
+  "format": "Week 3 - Bo2",
+  "game": "mlbb",
+  "teams": [
+   {
+    "name": "Navi Youth",
+    "org": "",
+    "score": "2",
+    "short": "NVY",
+    "won": true
+   },
+   {
+    "name": "Shadow Esports",
+    "org": "shadow-indian",
+    "score": "0",
+    "short": "SDW",
+    "won": false
+   }
+  ],
+  "time": 1759987800
+ },
+ {
+  "done": true,
+  "event": "LEN 2025 - Liga 2",
+  "event_url": "https://liquipedia.net/mobilelegends/Liga_Esports_Nasional/2025/Liga/2/Group_Stage#Week_3",
+  "format": "Week 3 - Bo2",
+  "game": "mlbb",
+  "teams": [
+   {
+    "name": "Shadow Esports",
+    "org": "shadow-indian",
+    "score": "1",
+    "short": "SDW",
+    "won": false
+   },
+   {
+    "name": "Bigetron Youth",
+    "org": "",
+    "score": "1",
+    "short": "BTRY",
+    "won": false
+   }
+  ],
+  "time": 1760088600
+ },
+ {
+  "done": true,
   "event": "BSC 2025: LCQ",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2025/Last_Chance_Qualifier#Group_A",
   "format": "Group A - Bo5",
@@ -3994,6 +4258,30 @@
    }
   ],
   "time": 1760122800
+ },
+ {
+  "done": true,
+  "event": "LEN 2025 - Liga 2",
+  "event_url": "https://liquipedia.net/mobilelegends/Liga_Esports_Nasional/2025/Liga/2/Group_Stage#Week_3",
+  "format": "Week 3 - Bo2",
+  "game": "mlbb",
+  "teams": [
+   {
+    "name": "Holy Esports",
+    "org": "",
+    "score": "0",
+    "short": "HOL",
+    "won": false
+   },
+   {
+    "name": "Shadow Esports",
+    "org": "shadow-indian",
+    "score": "2",
+    "short": "SDW",
+    "won": true
+   }
+  ],
+  "time": 1760166000
  },
  {
   "done": true,
@@ -4021,6 +4309,30 @@
  },
  {
   "done": true,
+  "event": "LEN 2025 - Liga 2",
+  "event_url": "https://liquipedia.net/mobilelegends/Liga_Esports_Nasional/2025/Liga/2/Group_Stage#Week_3",
+  "format": "Week 3 - Bo2",
+  "game": "mlbb",
+  "teams": [
+   {
+    "name": "Shadow Esports",
+    "org": "shadow-indian",
+    "score": "1",
+    "short": "SDW",
+    "won": false
+   },
+   {
+    "name": "Metor Pegasus",
+    "org": "",
+    "score": "1",
+    "short": "MEPG",
+    "won": false
+   }
+  ],
+  "time": 1760263200
+ },
+ {
+  "done": true,
   "event": "BSC 2025: LCQ",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2025/Last_Chance_Qualifier#Elimination_Matches",
   "format": "Elimination Matches - Bo5",
@@ -4042,6 +4354,102 @@
    }
   ],
   "time": 1760290200
+ },
+ {
+  "done": true,
+  "event": "LEN 2025 - Liga 2",
+  "event_url": "https://liquipedia.net/mobilelegends/Liga_Esports_Nasional/2025/Liga/2/Group_Stage#Week_4",
+  "format": "Week 4 - Bo2",
+  "game": "mlbb",
+  "teams": [
+   {
+    "name": "ASF VL",
+    "org": "",
+    "score": "2",
+    "short": "ASFVL",
+    "won": true
+   },
+   {
+    "name": "Shadow Esports",
+    "org": "shadow-indian",
+    "score": "0",
+    "short": "SDW",
+    "won": false
+   }
+  ],
+  "time": 1760517000
+ },
+ {
+  "done": true,
+  "event": "LEN 2025 - Liga 2",
+  "event_url": "https://liquipedia.net/mobilelegends/Liga_Esports_Nasional/2025/Liga/2/Group_Stage#Week_4",
+  "format": "Week 4 - Bo2",
+  "game": "mlbb",
+  "teams": [
+   {
+    "name": "Shadow Esports",
+    "org": "shadow-indian",
+    "score": "2",
+    "short": "SDW",
+    "won": true
+   },
+   {
+    "name": "Rakuzan Evolve",
+    "org": "",
+    "score": "0",
+    "short": "RKEV",
+    "won": false
+   }
+  ],
+  "time": 1760596200
+ },
+ {
+  "done": true,
+  "event": "LEN 2025 - Liga 2",
+  "event_url": "https://liquipedia.net/mobilelegends/Liga_Esports_Nasional/2025/Liga/2/Group_Stage#Week_4",
+  "format": "Week 4 - Bo2",
+  "game": "mlbb",
+  "teams": [
+   {
+    "name": "Team Vagos",
+    "org": "",
+    "score": "1",
+    "short": "VGS",
+    "won": false
+   },
+   {
+    "name": "Shadow Esports",
+    "org": "shadow-indian",
+    "score": "1",
+    "short": "SDW",
+    "won": false
+   }
+  ],
+  "time": 1760684400
+ },
+ {
+  "done": true,
+  "event": "LEN 2025 - Liga 2",
+  "event_url": "https://liquipedia.net/mobilelegends/Liga_Esports_Nasional/2025/Liga/2/Group_Stage#Week_4",
+  "format": "Week 4 - Bo2",
+  "game": "mlbb",
+  "teams": [
+   {
+    "name": "Shadow Esports",
+    "org": "shadow-indian",
+    "score": "0",
+    "short": "SDW",
+    "won": false
+   },
+   {
+    "name": "RAPS Esports",
+    "org": "",
+    "score": "2",
+    "short": "RAPS",
+    "won": true
+   }
+  ],
+  "time": 1760770800
  },
  {
   "done": true,
@@ -4213,6 +4621,54 @@
  },
  {
   "done": true,
+  "event": "LEN 2025 - Liga 1",
+  "event_url": "https://liquipedia.net/mobilelegends/Liga_Esports_Nasional/2025/Liga/1/Group_Stage#Week_1_Day_1",
+  "format": "Week 1 Day 1 - Bo2",
+  "game": "mlbb",
+  "teams": [
+   {
+    "name": "404 JKT",
+    "org": "",
+    "score": "0",
+    "short": "404",
+    "won": false
+   },
+   {
+    "name": "Shadow Esports",
+    "org": "shadow-indian",
+    "score": "2",
+    "short": "SDW",
+    "won": true
+   }
+  ],
+  "time": 1761892200
+ },
+ {
+  "done": true,
+  "event": "LEN 2025 - Liga 1",
+  "event_url": "https://liquipedia.net/mobilelegends/Liga_Esports_Nasional/2025/Liga/1/Group_Stage#Week_1_Day_2",
+  "format": "Week 1 Day 2 - Bo2",
+  "game": "mlbb",
+  "teams": [
+   {
+    "name": "Shadow Esports",
+    "org": "shadow-indian",
+    "score": "1",
+    "short": "SDW",
+    "won": false
+   },
+   {
+    "name": "Mahadewa",
+    "org": "",
+    "score": "1",
+    "short": "MHDW",
+    "won": false
+   }
+  ],
+  "time": 1761985800
+ },
+ {
+  "done": true,
   "event": "ESEA S55 - NA Elite #1",
   "event_url": "https://liquipedia.net/counterstrike/ESEA/Season_55/Elite/North_America/1#Playoffs",
   "format": "Playoffs - Bo3",
@@ -4234,6 +4690,30 @@
    }
   ],
   "time": 1762030800
+ },
+ {
+  "done": true,
+  "event": "LEN 2025 - Liga 1",
+  "event_url": "https://liquipedia.net/mobilelegends/Liga_Esports_Nasional/2025/Liga/1/Group_Stage#Week_1_Day_3",
+  "format": "Week 1 Day 3 - Bo2",
+  "game": "mlbb",
+  "teams": [
+   {
+    "name": "Dewa United Osiris",
+    "org": "",
+    "score": "1",
+    "short": "DUO",
+    "won": false
+   },
+   {
+    "name": "Shadow Esports",
+    "org": "shadow-indian",
+    "score": "1",
+    "short": "SDW",
+    "won": false
+   }
+  ],
+  "time": 1762061400
  },
  {
   "done": true,
@@ -4261,6 +4741,30 @@
  },
  {
   "done": true,
+  "event": "LEN 2025 - Liga 1",
+  "event_url": "https://liquipedia.net/mobilelegends/Liga_Esports_Nasional/2025/Liga/1/Group_Stage#Week_2_Day_1",
+  "format": "Week 2 Day 1 - Bo2",
+  "game": "mlbb",
+  "teams": [
+   {
+    "name": "Shadow Esports",
+    "org": "shadow-indian",
+    "score": "1",
+    "short": "SDW",
+    "won": false
+   },
+   {
+    "name": "Kings x Alter Ego",
+    "org": "",
+    "score": "1",
+    "short": "KAE",
+    "won": false
+   }
+  ],
+  "time": 1762326000
+ },
+ {
+  "done": true,
   "event": "Eagle Masters Series #4",
   "event_url": "https://liquipedia.net/counterstrike/Dust2.us/Eagle_Masters_Series/4#Playoffs",
   "format": "Playoffs - Bo3",
@@ -4285,6 +4789,54 @@
  },
  {
   "done": true,
+  "event": "LEN 2025 - Liga 1",
+  "event_url": "https://liquipedia.net/mobilelegends/Liga_Esports_Nasional/2025/Liga/1/Group_Stage#Week_2_Day_2",
+  "format": "Week 2 Day 2 - Bo2",
+  "game": "mlbb",
+  "teams": [
+   {
+    "name": "VL Team",
+    "org": "",
+    "score": "2",
+    "short": "VL",
+    "won": true
+   },
+   {
+    "name": "Shadow Esports",
+    "org": "shadow-indian",
+    "score": "0",
+    "short": "SDW",
+    "won": false
+   }
+  ],
+  "time": 1762412400
+ },
+ {
+  "done": true,
+  "event": "LEN 2025 - Liga 1",
+  "event_url": "https://liquipedia.net/mobilelegends/Liga_Esports_Nasional/2025/Liga/1/Group_Stage#Week_2_Day_3",
+  "format": "Week 2 Day 3 - Bo2",
+  "game": "mlbb",
+  "teams": [
+   {
+    "name": "Shadow Esports",
+    "org": "shadow-indian",
+    "score": "2",
+    "short": "SDW",
+    "won": true
+   },
+   {
+    "name": "Pendekar CosmicXon",
+    "org": "",
+    "score": "0",
+    "short": "PCX",
+    "won": false
+   }
+  ],
+  "time": 1762493400
+ },
+ {
+  "done": true,
   "event": "ESEA S55 - NA Elite #1",
   "event_url": "https://liquipedia.net/counterstrike/ESEA/Season_55/Elite/North_America/1#Playoffs",
   "format": "Playoffs - Bo3",
@@ -4306,6 +4858,30 @@
    }
   ],
   "time": 1762560000
+ },
+ {
+  "done": true,
+  "event": "LEN 2025 - Liga 1",
+  "event_url": "https://liquipedia.net/mobilelegends/Liga_Esports_Nasional/2025/Liga/1/Group_Stage#Week_2_Day_4",
+  "format": "Week 2 Day 4 - Bo2",
+  "game": "mlbb",
+  "teams": [
+   {
+    "name": "Kagendra VL",
+    "org": "",
+    "score": "1",
+    "short": "KVL",
+    "won": false
+   },
+   {
+    "name": "Shadow Esports",
+    "org": "shadow-indian",
+    "score": "1",
+    "short": "SDW",
+    "won": false
+   }
+  ],
+  "time": 1762590600
  },
  {
   "done": true,
@@ -4408,6 +4984,30 @@
  },
  {
   "done": true,
+  "event": "LEN 2025 - Liga 1",
+  "event_url": "https://liquipedia.net/mobilelegends/Liga_Esports_Nasional/2025/Liga/1/Group_Stage#Week_3_Day_1",
+  "format": "Week 3 Day 1 - Bo2",
+  "game": "mlbb",
+  "teams": [
+   {
+    "name": "Shadow Esports",
+    "org": "shadow-indian",
+    "score": "2",
+    "short": "SDW",
+    "won": true
+   },
+   {
+    "name": "Pajajaran Esports",
+    "org": "",
+    "score": "0",
+    "short": "PJRN",
+    "won": false
+   }
+  ],
+  "time": 1762920000
+ },
+ {
+  "done": true,
   "event": "SOOP Valorant League 2025",
   "event_url": "",
   "format": "",
@@ -4473,6 +5073,30 @@
    }
   ],
   "time": 1762972200
+ },
+ {
+  "done": true,
+  "event": "LEN 2025 - Liga 1",
+  "event_url": "https://liquipedia.net/mobilelegends/Liga_Esports_Nasional/2025/Liga/1/Group_Stage#Week_3_Day_2",
+  "format": "Week 3 Day 2 - Bo2",
+  "game": "mlbb",
+  "teams": [
+   {
+    "name": "RAPS Esports",
+    "org": "",
+    "score": "0",
+    "short": "RAPS",
+    "won": false
+   },
+   {
+    "name": "Shadow Esports",
+    "org": "shadow-indian",
+    "score": "2",
+    "short": "SDW",
+    "won": true
+   }
+  ],
+  "time": 1763028000
  },
  {
   "done": true,
@@ -4644,6 +5268,30 @@
    }
   ],
   "time": 1763172000
+ },
+ {
+  "done": true,
+  "event": "LEN 2025 - Liga 1",
+  "event_url": "https://liquipedia.net/mobilelegends/Liga_Esports_Nasional/2025/Liga/1/Group_Stage#Week_3_Day_4",
+  "format": "Week 3 Day 4 - Bo2",
+  "game": "mlbb",
+  "teams": [
+   {
+    "name": "Shadow Esports",
+    "org": "shadow-indian",
+    "score": "1",
+    "short": "SDW",
+    "won": false
+   },
+   {
+    "name": "EVOS Holy",
+    "org": "",
+    "score": "1",
+    "short": "EVHL",
+    "won": false
+   }
+  ],
+  "time": 1763200800
  },
  {
   "done": true,
@@ -5436,6 +6084,30 @@
    }
   ],
   "time": 1764638100
+ },
+ {
+  "done": true,
+  "event": "LEN 2025 - Liga 1 Playoffs",
+  "event_url": "https://liquipedia.net/mobilelegends/Liga_Esports_Nasional/2025/Liga/1/Playoffs#Results",
+  "format": "Bo3",
+  "game": "mlbb",
+  "teams": [
+   {
+    "name": "Shadow Esports",
+    "org": "shadow-indian",
+    "score": "1",
+    "short": "SDW",
+    "won": false
+   },
+   {
+    "name": "RAPS Esports",
+    "org": "",
+    "score": "2",
+    "short": "RAPS",
+    "won": true
+   }
+  ],
+  "time": 1764658800
  },
  {
   "done": true,
@@ -10135,7 +10807,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_1_&_2",
-  "format": "",
+  "format": "Day 1 & 2 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -10166,7 +10838,7 @@
   "teams": [
    {
     "name": "xCrew",
-    "org": "",
+    "org": "xcrew",
     "score": "1",
     "short": "XRE",
     "won": false
@@ -10186,7 +10858,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_1_&_2",
-  "format": "",
+  "format": "Day 1 & 2 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -10237,7 +10909,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_3_&_4",
-  "format": "",
+  "format": "Day 3 & 4 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -10325,7 +10997,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_3_&_4",
-  "format": "",
+  "format": "Day 3 & 4 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -10369,7 +11041,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_3_&_4",
-  "format": "",
+  "format": "Day 3 & 4 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -10413,7 +11085,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_5_&_6",
-  "format": "",
+  "format": "Day 5 & 6 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -10437,7 +11109,7 @@
   "teams": [
    {
     "name": "xCrew",
-    "org": "",
+    "org": "xcrew",
     "score": "0",
     "short": "XRE",
     "won": false
@@ -10457,7 +11129,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_5_&_6",
-  "format": "",
+  "format": "Day 5 & 6 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -10597,7 +11269,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_5_&_6",
-  "format": "",
+  "format": "Day 5 & 6 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -10665,7 +11337,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_7_&_8",
-  "format": "",
+  "format": "Day 7 & 8 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -10716,7 +11388,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_7_&_8",
-  "format": "",
+  "format": "Day 7 & 8 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -10740,7 +11412,7 @@
   "teams": [
    {
     "name": "xCrew",
-    "org": "",
+    "org": "xcrew",
     "score": "0",
     "short": "XRE",
     "won": false
@@ -10784,7 +11456,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_7_&_8",
-  "format": "",
+  "format": "Day 7 & 8 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -10852,7 +11524,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_9_&_10",
-  "format": "",
+  "format": "Day 9 & 10 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -10876,7 +11548,7 @@
   "teams": [
    {
     "name": "xCrew",
-    "org": "",
+    "org": "xcrew",
     "score": "0",
     "short": "XRE",
     "won": false
@@ -10896,7 +11568,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_9_&_10",
-  "format": "",
+  "format": "Day 9 & 10 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -10971,7 +11643,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_9_&_10",
-  "format": "",
+  "format": "Day 9 & 10 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -11111,7 +11783,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_11_&_12",
-  "format": "",
+  "format": "Day 11 & 12 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -11323,7 +11995,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_11_&_12",
-  "format": "",
+  "format": "Day 11 & 12 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -11354,7 +12026,7 @@
    },
    {
     "name": "xCrew",
-    "org": "",
+    "org": "xcrew",
     "score": "0",
     "short": "XRE",
     "won": false
@@ -11386,30 +12058,6 @@
    }
   ],
   "time": 1774871400
- },
- {
-  "done": true,
-  "event": "MLMS Season 1 - Open Qualifiers",
-  "event_url": "https://liquipedia.net/mobilelegends/ML_Masters_Series/Season_1/Qualifiers#Top_16",
-  "format": "Top 16 - Bo3",
-  "game": "mlbb",
-  "teams": [
-   {
-    "name": "PEAK",
-    "org": "",
-    "score": "DQ",
-    "short": "PEAK",
-    "won": false
-   },
-   {
-    "name": "Shadow Esports",
-    "org": "shadow-indian",
-    "score": "W",
-    "short": "SDES",
-    "won": true
-   }
-  ],
-  "time": 1774945800
  },
  {
   "done": true,
@@ -11463,7 +12111,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_13_&_14",
-  "format": "",
+  "format": "Day 13 & 14 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -11487,7 +12135,7 @@
   "teams": [
    {
     "name": "xCrew",
-    "org": "",
+    "org": "xcrew",
     "score": "2",
     "short": "XRE",
     "won": true
@@ -11507,7 +12155,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_13_&_14",
-  "format": "",
+  "format": "Day 13 & 14 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -11575,7 +12223,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_13_&_14",
-  "format": "",
+  "format": "Day 13 & 14 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -11614,6 +12262,30 @@
   ],
   "time": 1775047200,
   "vlr": 642904
+ },
+ {
+  "done": true,
+  "event": "MDL Indonesia Season 13",
+  "event_url": "https://liquipedia.net/mobilelegends/MDL/Indonesia/Season_13/Regular_Season#Round_1",
+  "format": "Round 1 - Bo5",
+  "game": "mlbb",
+  "teams": [
+   {
+    "name": "Shadow Esports",
+    "org": "shadow-indian",
+    "score": "3",
+    "short": "SDW",
+    "won": true
+   },
+   {
+    "name": "SMA Zion Mks",
+    "org": "",
+    "score": "0",
+    "short": "ZION",
+    "won": false
+   }
+  ],
+  "time": 1775129400
  },
  {
   "done": true,
@@ -11940,9 +12612,33 @@
  },
  {
   "done": true,
+  "event": "MDL Indonesia Season 13",
+  "event_url": "https://liquipedia.net/mobilelegends/MDL/Indonesia/Season_13/Regular_Season#Round_2",
+  "format": "Round 2 - Bo5",
+  "game": "mlbb",
+  "teams": [
+   {
+    "name": "Dewa United Heka",
+    "org": "",
+    "score": "3",
+    "short": "DUH",
+    "won": true
+   },
+   {
+    "name": "Shadow Esports",
+    "org": "shadow-indian",
+    "score": "1",
+    "short": "SDW",
+    "won": false
+   }
+  ],
+  "time": 1775647800
+ },
+ {
+  "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Playoffs",
-  "format": "",
+  "format": "Playoffs - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -11986,7 +12682,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Playoffs",
-  "format": "",
+  "format": "Playoffs - Bo5",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -12503,7 +13199,7 @@
   "done": true,
   "event": "VCT GC: SA S1",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
-  "format": "",
+  "format": "Knockouts - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -12554,7 +13250,7 @@
   "done": true,
   "event": "VCT GC: SA S1",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
-  "format": "",
+  "format": "Knockouts - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -12605,7 +13301,7 @@
   "done": true,
   "event": "VCT GC: SA S1",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
-  "format": "",
+  "format": "Knockouts - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -12649,7 +13345,7 @@
   "done": true,
   "event": "VCT GC: SA S1",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
-  "format": "",
+  "format": "Knockouts - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -12700,7 +13396,7 @@
   "done": true,
   "event": "VCT GC: SA S1",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
-  "format": "",
+  "format": "Knockouts - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -12744,7 +13440,7 @@
   "done": true,
   "event": "VCT GC: SA S1",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
-  "format": "",
+  "format": "Knockouts - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -12788,7 +13484,7 @@
   "done": true,
   "event": "VCT GC: SA S1",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
-  "format": "",
+  "format": "Knockouts - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -13099,6 +13795,30 @@
    }
   ],
   "time": 1776609300
+ },
+ {
+  "done": true,
+  "event": "MDL Indonesia Season 13",
+  "event_url": "https://liquipedia.net/mobilelegends/MDL/Indonesia/Season_13/Regular_Season#Round_3",
+  "format": "Round 3 - Bo5",
+  "game": "mlbb",
+  "teams": [
+   {
+    "name": "Shadow Esports",
+    "org": "shadow-indian",
+    "score": "2",
+    "short": "SDW",
+    "won": false
+   },
+   {
+    "name": "Cosmic Frogs",
+    "org": "",
+    "score": "3",
+    "short": "CFG",
+    "won": true
+   }
+  ],
+  "time": 1776756600
  },
  {
   "done": true,
@@ -13465,51 +14185,7 @@
   "done": true,
   "event": "VCT GC: SA S1",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Breeze",
-    "score": [
-     13,
-     9
-    ]
-   },
-   {
-    "map": "Haven",
-    "score": [
-     13,
-     3
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "LBF",
-  "teams": [
-   {
-    "name": "Team Luna",
-    "org": "luna",
-    "score": "2",
-    "short": "LUNA",
-    "won": true
-   },
-   {
-    "name": "ZEXAR ROSE",
-    "org": "zexar-rose",
-    "score": "0",
-    "short": "ZEXAR ROSE",
-    "won": false
-   }
-  ],
-  "time": 1777285800,
-  "vlr": 660684
- },
- {
-  "done": true,
-  "event": "VCT GC: SA S1",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
-  "format": "",
+  "format": "Knockouts - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -13551,6 +14227,50 @@
  },
  {
   "done": true,
+  "event": "VCT GC: SA S1",
+  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
+  "format": "Knockouts - Bo3",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Breeze",
+    "score": [
+     13,
+     9
+    ]
+   },
+   {
+    "map": "Haven",
+    "score": [
+     13,
+     3
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "LBF",
+  "teams": [
+   {
+    "name": "Team Luna",
+    "org": "luna",
+    "score": "2",
+    "short": "LUNA",
+    "won": true
+   },
+   {
+    "name": "ZEXAR ROSE",
+    "org": "zexar-rose",
+    "score": "0",
+    "short": "ZEXAR ROSE",
+    "won": false
+   }
+  ],
+  "time": 1777285800,
+  "vlr": 660684
+ },
+ {
+  "done": true,
   "event": "ECL Season 51: NA Cup #4",
   "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_51/North_America/Cup_4#Results",
   "format": "Bo3",
@@ -13577,7 +14297,7 @@
   "done": true,
   "event": "VCT GC: SA S1",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
-  "format": "",
+  "format": "Knockouts - Bo5",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -13623,6 +14343,30 @@
   ],
   "time": 1777372200,
   "vlr": 660676
+ },
+ {
+  "done": true,
+  "event": "MDL Indonesia Season 13",
+  "event_url": "https://liquipedia.net/mobilelegends/MDL/Indonesia/Season_13/Regular_Season#Round_4",
+  "format": "Round 4 - Bo5",
+  "game": "mlbb",
+  "teams": [
+   {
+    "name": "Kagendra",
+    "org": "",
+    "score": "3",
+    "short": "KAGE",
+    "won": true
+   },
+   {
+    "name": "Shadow Esports",
+    "org": "shadow-indian",
+    "score": "2",
+    "short": "SDW",
+    "won": false
+   }
+  ],
+  "time": 1777447800
  },
  {
   "done": true,
@@ -13887,7 +14631,7 @@
   "done": true,
   "event": "VCL SA: Split 1 Rele.",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Relegation#Phase_1",
-  "format": "",
+  "format": "Phase 1 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -14033,7 +14777,7 @@
   "done": true,
   "event": "VCL SA: Split 1 Rele.",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Relegation#Phase_1",
-  "format": "",
+  "format": "Phase 1 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -14077,7 +14821,7 @@
   "done": true,
   "event": "VCL SA: Split 1 Rele.",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Relegation#Phase_1",
-  "format": "",
+  "format": "Phase 1 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -14165,7 +14909,7 @@
   "done": true,
   "event": "VCL SA: Split 1 Rele.",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Relegation#Phase_1",
-  "format": "",
+  "format": "Phase 1 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -14209,7 +14953,7 @@
   "done": true,
   "event": "VCL SA: Split 1 Rele.",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Relegation#Phase_1",
-  "format": "",
+  "format": "Phase 1 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -14304,7 +15048,7 @@
   "done": true,
   "event": "VCL SA: Split 1 Rele.",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Relegation#Phase_1",
-  "format": "",
+  "format": "Phase 1 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -14614,7 +15358,7 @@
   "done": true,
   "event": "VCL SA: Split 1 Rele.",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Relegation#Phase_1",
-  "format": "",
+  "format": "Phase 1 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -14709,7 +15453,7 @@
   "done": true,
   "event": "VCL SA: Split 1 Rele.",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Relegation#Phase_2",
-  "format": "",
+  "format": "Phase 2 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -14753,7 +15497,7 @@
   "done": true,
   "event": "VCL SA: Split 1 Rele.",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Relegation#Phase_2",
-  "format": "",
+  "format": "Phase 2 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -14797,7 +15541,7 @@
   "done": true,
   "event": "VCL SA: Split 1 Rele.",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Relegation#Phase_2",
-  "format": "",
+  "format": "Phase 2 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -14841,7 +15585,7 @@
   "done": true,
   "event": "VCL SA: Split 1 Rele.",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Relegation#Phase_2",
-  "format": "",
+  "format": "Phase 2 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -15641,7 +16385,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_1_&_2",
-  "format": "",
+  "format": "Day 1 & 2 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -15709,7 +16453,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_1_&_2",
-  "format": "",
+  "format": "Day 1 & 2 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -15760,7 +16504,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_1_&_2",
-  "format": "",
+  "format": "Day 1 & 2 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -15899,7 +16643,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_3_&_4",
-  "format": "",
+  "format": "Day 3 & 4 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -15979,7 +16723,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_3_&_4",
-  "format": "",
+  "format": "Day 3 & 4 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -16023,7 +16767,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_3_&_4",
-  "format": "",
+  "format": "Day 3 & 4 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -16168,7 +16912,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_5_&_6",
-  "format": "",
+  "format": "Day 5 & 6 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -16243,7 +16987,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_5_&_6",
-  "format": "",
+  "format": "Day 5 & 6 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -16287,7 +17031,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_5_&_6",
-  "format": "",
+  "format": "Day 5 & 6 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -16338,7 +17082,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_7_&_8",
-  "format": "",
+  "format": "Day 7 & 8 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -16389,7 +17133,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_7_&_8",
-  "format": "",
+  "format": "Day 7 & 8 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -16481,7 +17225,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_7_&_8",
-  "format": "",
+  "format": "Day 7 & 8 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -16578,7 +17322,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_9_&_10",
-  "format": "",
+  "format": "Day 9 & 10 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -16646,7 +17390,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_9_&_10",
-  "format": "",
+  "format": "Day 9 & 10 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -16758,7 +17502,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_11_&_12",
-  "format": "",
+  "format": "Day 11 & 12 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -16809,7 +17553,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_11_&_12",
-  "format": "",
+  "format": "Day 11 & 12 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -16853,7 +17597,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_13_&_14",
-  "format": "",
+  "format": "Day 13 & 14 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -16904,7 +17648,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_13_&_14",
-  "format": "",
+  "format": "Day 13 & 14 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -16948,7 +17692,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_13_&_14",
-  "format": "",
+  "format": "Day 13 & 14 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -17706,30 +18450,6 @@
   "game": "mlbb",
   "teams": [
    {
-    "name": "Yellow Stone",
-    "org": "",
-    "score": "0",
-    "short": "YS",
-    "won": false
-   },
-   {
-    "name": "Shadow Esports",
-    "org": "shadow-indian",
-    "score": "1",
-    "short": "SDES",
-    "won": true
-   }
-  ],
-  "time": 1782048600
- },
- {
-  "done": true,
-  "event": "Mythic Showdown Season 3",
-  "event_url": "https://liquipedia.net/mobilelegends/Mythic_Showdown/Season_3/Swiss_Stage#Round_1",
-  "format": "Round 1 - Bo1",
-  "game": "mlbb",
-  "teams": [
-   {
     "name": "S8UL Esports",
     "org": "s8ul",
     "score": "1",
@@ -17798,7 +18518,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Playoffs",
-  "format": "",
+  "format": "Playoffs - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -17962,7 +18682,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Playoffs",
-  "format": "",
+  "format": "Playoffs - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -18061,7 +18781,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Playoffs",
-  "format": "",
+  "format": "Playoffs - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -18638,30 +19358,6 @@
  },
  {
   "done": true,
-  "event": "Mythic Showdown Season 3",
-  "event_url": "https://liquipedia.net/mobilelegends/Mythic_Showdown/Season_3/Swiss_Stage#High_(2-0)",
-  "format": "High (2-0) - Bo3",
-  "game": "mlbb",
-  "teams": [
-   {
-    "name": "Shadow Esports",
-    "org": "shadow-indian",
-    "score": "0",
-    "short": "SDES",
-    "won": false
-   },
-   {
-    "name": "IGN Esports",
-    "org": "",
-    "score": "2",
-    "short": "IGN",
-    "won": true
-   }
-  ],
-  "time": 1782646200
- },
- {
-  "done": true,
   "event": "Summer Open Qual. 3 '26 IN",
   "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Split/2026/Qualifier_3/India#Results",
   "format": "Bo5",
@@ -18808,7 +19504,7 @@
   "done": true,
   "event": "VCT GC: SA S2 OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2/Open_Qualifier#Results",
-  "format": "",
+  "format": "Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -18852,7 +19548,7 @@
   "done": true,
   "event": "VCT GC: SA S2 OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2/Open_Qualifier#Results",
-  "format": "",
+  "format": "Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -18903,7 +19599,7 @@
   "done": true,
   "event": "VCT GC: SA S2 OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2/Open_Qualifier#Results",
-  "format": "",
+  "format": "Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -19419,7 +20115,7 @@
   "done": true,
   "event": "VCT GC: SA S2",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
-  "format": "",
+  "format": "Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -19463,7 +20159,7 @@
   "done": true,
   "event": "VCT GC: SA S2",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
-  "format": "",
+  "format": "Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -19507,7 +20203,7 @@
   "done": true,
   "event": "VCT GC: SA S2",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
-  "format": "",
+  "format": "Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -19551,7 +20247,7 @@
   "done": true,
   "event": "VCT GC: SA S2",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
-  "format": "",
+  "format": "Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -19643,7 +20339,7 @@
   "done": true,
   "event": "VCT GC: SA S2",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
-  "format": "",
+  "format": "Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -19687,7 +20383,7 @@
   "done": true,
   "event": "VCT GC: SA S2",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
-  "format": "",
+  "format": "Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -19731,7 +20427,7 @@
   "done": true,
   "event": "VCT GC: SA S2",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
-  "format": "",
+  "format": "Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -19823,7 +20519,7 @@
   "done": true,
   "event": "VCT GC: SA S2",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
-  "format": "",
+  "format": "Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -19867,7 +20563,7 @@
   "done": true,
   "event": "VCT GC: SA S2",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
-  "format": "",
+  "format": "Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -19935,7 +20631,7 @@
   "done": true,
   "event": "VCT GC: SA S2",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
-  "format": "",
+  "format": "Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -20030,30 +20726,6 @@
  },
  {
   "done": true,
-  "event": "Mythic Showdown Season 3",
-  "event_url": "https://liquipedia.net/mobilelegends/Mythic_Showdown/Season_3/Regular_Season#Regular_Season",
-  "format": "Regular Season - Bo3",
-  "game": "mlbb",
-  "teams": [
-   {
-    "name": "Muniya ka club",
-    "org": "",
-    "score": "0",
-    "short": "MKC",
-    "won": false
-   },
-   {
-    "name": "Shadow Esports",
-    "org": "shadow-indian",
-    "score": "2",
-    "short": "SDES",
-    "won": true
-   }
-  ],
-  "time": 1783441800
- },
- {
-  "done": true,
   "event": "ALGS: 2026 S1 Playoffs",
   "event_url": "https://liquipedia.net/apexlegends/Apex_Legends_Global_Series/2026/Split_1/Playoffs/Group_Stage",
   "ffa": true,
@@ -20089,30 +20761,6 @@
   "game": "mlbb",
   "teams": [
    {
-    "name": "Crux Requiem",
-    "org": "",
-    "score": "2",
-    "short": "CRQ",
-    "won": true
-   },
-   {
-    "name": "Shadow Esports",
-    "org": "shadow-indian",
-    "score": "1",
-    "short": "SDES",
-    "won": false
-   }
-  ],
-  "time": 1783512000
- },
- {
-  "done": true,
-  "event": "Mythic Showdown Season 3",
-  "event_url": "https://liquipedia.net/mobilelegends/Mythic_Showdown/Season_3/Regular_Season#Regular_Season",
-  "format": "Regular Season - Bo3",
-  "game": "mlbb",
-  "teams": [
-   {
     "name": "IGN Esports",
     "org": "",
     "score": "1",
@@ -20128,30 +20776,6 @@
    }
   ],
   "time": 1783517400
- },
- {
-  "done": true,
-  "event": "Mythic Showdown Season 3",
-  "event_url": "https://liquipedia.net/mobilelegends/Mythic_Showdown/Season_3/Regular_Season#Regular_Season",
-  "format": "Regular Season - Bo3",
-  "game": "mlbb",
-  "teams": [
-   {
-    "name": "Crux Requiem Prime",
-    "org": "",
-    "score": "0",
-    "short": "CRP",
-    "won": false
-   },
-   {
-    "name": "Shadow Esports",
-    "org": "shadow-indian",
-    "score": "2",
-    "short": "SDES",
-    "won": true
-   }
-  ],
-  "time": 1783522800
  },
  {
   "done": true,
@@ -20349,30 +20973,6 @@
    }
   ],
   "time": 1783679400
- },
- {
-  "done": true,
-  "event": "Mythic Showdown Season 3",
-  "event_url": "https://liquipedia.net/mobilelegends/Mythic_Showdown/Season_3/Regular_Season#Regular_Season",
-  "format": "Regular Season - Bo3",
-  "game": "mlbb",
-  "teams": [
-   {
-    "name": "IGN Esports",
-    "org": "",
-    "score": "1",
-    "short": "IGN",
-    "won": false
-   },
-   {
-    "name": "Shadow Esports",
-    "org": "shadow-indian",
-    "score": "2",
-    "short": "SDES",
-    "won": true
-   }
-  ],
-  "time": 1783684800
  },
  {
   "done": true,
@@ -21151,7 +21751,7 @@
   "done": true,
   "event": "VCT GC: SA S2",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
-  "format": "",
+  "format": "Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -21195,7 +21795,7 @@
   "done": true,
   "event": "VCT GC: SA S2",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
-  "format": "",
+  "format": "Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -21239,7 +21839,7 @@
   "done": true,
   "event": "VCT GC: SA S2",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
-  "format": "",
+  "format": "Bo5",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -21391,30 +21991,6 @@
  },
  {
   "done": true,
-  "event": "Mythic Showdown Season 3",
-  "event_url": "https://liquipedia.net/mobilelegends/Mythic_Showdown/Season_3/Playoffs#Round_Robin",
-  "format": "Round Robin - Bo3",
-  "game": "mlbb",
-  "teams": [
-   {
-    "name": "Shadow Esports",
-    "org": "shadow-indian",
-    "score": "2",
-    "short": "SDES",
-    "won": true
-   },
-   {
-    "name": "IGN Esports",
-    "org": "",
-    "score": "0",
-    "short": "IGN",
-    "won": false
-   }
-  ],
-  "time": 1784280600
- },
- {
-  "done": true,
   "event": "ENC 2026: SAS-EAS Qual",
   "event_url": "https://liquipedia.net/counterstrike/Esports_Nations_Cup/2026/South_%26_East_Asia#Results",
   "format": "Bo3",
@@ -21436,30 +22012,6 @@
    }
   ],
   "time": 1784282400
- },
- {
-  "done": true,
-  "event": "Mythic Showdown Season 3",
-  "event_url": "https://liquipedia.net/mobilelegends/Mythic_Showdown/Season_3/Playoffs#Round_Robin",
-  "format": "Round Robin - Bo3",
-  "game": "mlbb",
-  "teams": [
-   {
-    "name": "Crux Requiem",
-    "org": "",
-    "score": "2",
-    "short": "CRQ",
-    "won": true
-   },
-   {
-    "name": "Shadow Esports",
-    "org": "shadow-indian",
-    "score": "1",
-    "short": "SDES",
-    "won": false
-   }
-  ],
-  "time": 1784291400
  },
  {
   "done": true,
@@ -21579,30 +22131,6 @@
  },
  {
   "done": true,
-  "event": "Mythic Showdown Season 3",
-  "event_url": "https://liquipedia.net/mobilelegends/Mythic_Showdown/Season_3/Playoffs#Round_Robin",
-  "format": "Round Robin - Bo3",
-  "game": "mlbb",
-  "teams": [
-   {
-    "name": "IGN Esports",
-    "org": "",
-    "score": "1",
-    "short": "IGN",
-    "won": false
-   },
-   {
-    "name": "Shadow Esports",
-    "org": "shadow-indian",
-    "score": "2",
-    "short": "SDES",
-    "won": true
-   }
-  ],
-  "time": 1784367000
- },
- {
-  "done": true,
   "event": "CDM 2026 Summer Stage 2",
   "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Summer/Stage_2#Day_3",
   "format": "Day 3 - Bo5",
@@ -21627,54 +22155,6 @@
  },
  {
   "done": true,
-  "event": "Mythic Showdown Season 3",
-  "event_url": "https://liquipedia.net/mobilelegends/Mythic_Showdown/Season_3/Playoffs#Round_Robin",
-  "format": "Round Robin - Bo3",
-  "game": "mlbb",
-  "teams": [
-   {
-    "name": "Shadow Esports",
-    "org": "shadow-indian",
-    "score": "0",
-    "short": "SDES",
-    "won": false
-   },
-   {
-    "name": "Crux Requiem",
-    "org": "",
-    "score": "2",
-    "short": "CRQ",
-    "won": true
-   }
-  ],
-  "time": 1784377800
- },
- {
-  "done": true,
-  "event": "Mythic Showdown Season 3",
-  "event_url": "https://liquipedia.net/mobilelegends/Mythic_Showdown/Season_3/Playoffs#Playoffs",
-  "format": "Playoffs - Bo5",
-  "game": "mlbb",
-  "teams": [
-   {
-    "name": "Shadow Esports",
-    "org": "shadow-indian",
-    "score": "3",
-    "short": "SDES",
-    "won": true
-   },
-   {
-    "name": "IGN Esports",
-    "org": "",
-    "score": "0",
-    "short": "IGN",
-    "won": false
-   }
-  ],
-  "time": 1784453400
- },
- {
-  "done": true,
   "event": "CDM 2026 Summer Stage 2",
   "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Summer/Stage_2#Day_4",
   "format": "Day 4 - Bo5",
@@ -21696,30 +22176,6 @@
    }
   ],
   "time": 1784457900
- },
- {
-  "done": true,
-  "event": "Mythic Showdown Season 3",
-  "event_url": "https://liquipedia.net/mobilelegends/Mythic_Showdown/Season_3/Playoffs#Playoffs",
-  "format": "Playoffs - Bo5",
-  "game": "mlbb",
-  "teams": [
-   {
-    "name": "Crux Requiem",
-    "org": "",
-    "score": "4",
-    "short": "CRQ",
-    "won": true
-   },
-   {
-    "name": "Shadow Esports",
-    "org": "shadow-indian",
-    "score": "0",
-    "short": "SDES",
-    "won": false
-   }
-  ],
-  "time": 1784462400
  },
  {
   "done": true,
@@ -23368,6 +23824,30 @@
  },
  {
   "done": true,
+  "event": "MDL Indonesia Season 14",
+  "event_url": "https://liquipedia.net/mobilelegends/MDL/Indonesia/Season_14/Regular_Season#Round_1",
+  "format": "Round 1 - Bo5",
+  "game": "mlbb",
+  "teams": [
+   {
+    "name": "Kagendra",
+    "org": "",
+    "score": "3",
+    "short": "KAGE",
+    "won": true
+   },
+   {
+    "name": "Shadow Esports",
+    "org": "shadow-indian",
+    "score": "1",
+    "short": "SDW",
+    "won": false
+   }
+  ],
+  "time": 1786347000
+ },
+ {
+  "done": true,
   "event": "Reignite Cup #11",
   "event_url": "https://liquipedia.net/apexlegends/Reignite_Cup/11",
   "ffa": true,
@@ -23394,6 +23874,30 @@
   "stage": "Grand Final",
   "teams": [],
   "time": 1786860000
+ },
+ {
+  "done": true,
+  "event": "MDL Indonesia Season 14",
+  "event_url": "https://liquipedia.net/mobilelegends/MDL/Indonesia/Season_14/Regular_Season#Round_2",
+  "format": "Round 2 - Bo5",
+  "game": "mlbb",
+  "teams": [
+   {
+    "name": "Shadow Esports",
+    "org": "shadow-indian",
+    "score": "0",
+    "short": "SDW",
+    "won": false
+   },
+   {
+    "name": "Vesakha Esports",
+    "org": "",
+    "score": "3",
+    "short": "VESA",
+    "won": true
+   }
+  ],
+  "time": 1786966200
  },
  {
   "done": true,
@@ -24075,6 +24579,30 @@
   ],
   "time": 1787829000,
   "vlr": 742479
+ },
+ {
+  "done": true,
+  "event": "MDL Indonesia Season 14",
+  "event_url": "https://liquipedia.net/mobilelegends/MDL/Indonesia/Season_14/Regular_Season#Round_3",
+  "format": "Round 3 - Bo5",
+  "game": "mlbb",
+  "teams": [
+   {
+    "name": "Shadow Esports",
+    "org": "shadow-indian",
+    "score": "1",
+    "short": "SDW",
+    "won": false
+   },
+   {
+    "name": "Dewa United Heka",
+    "org": "",
+    "score": "3",
+    "short": "DUH",
+    "won": true
+   }
+  ],
+  "time": 1787830200
  },
  {
   "done": true,
@@ -25230,7 +25758,7 @@
   "done": true,
   "event": "VCT GC: Pacific",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/Pacific#Results",
-  "format": "",
+  "format": "Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -25274,7 +25802,7 @@
   "done": true,
   "event": "VCT GC: Pacific",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/Pacific#Results",
-  "format": "",
+  "format": "Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -27852,7 +28380,7 @@
   "done": true,
   "event": "Predator League India",
   "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India#Playoffs",
-  "format": "",
+  "format": "Playoffs - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -27896,7 +28424,7 @@
   "done": true,
   "event": "Predator League India",
   "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India#Playoffs",
-  "format": "",
+  "format": "Playoffs - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -27940,7 +28468,7 @@
   "done": true,
   "event": "Predator League India",
   "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India#Playoffs",
-  "format": "",
+  "format": "Playoffs - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -27984,7 +28512,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
-  "format": "",
+  "format": "Round 1 - Bo1",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -28021,7 +28549,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
-  "format": "",
+  "format": "Round 1 - Bo1",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -28058,7 +28586,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
-  "format": "",
+  "format": "Round 1 - Bo1",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -28095,7 +28623,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
-  "format": "",
+  "format": "Round 1 - Bo1",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -28132,7 +28660,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
-  "format": "",
+  "format": "Round 1 - Bo1",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -28169,7 +28697,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
-  "format": "",
+  "format": "Round 1 - Bo1",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -28206,7 +28734,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
-  "format": "",
+  "format": "Round 1 - Bo1",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -28243,7 +28771,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
-  "format": "",
+  "format": "Round 1 - Bo1",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -28280,7 +28808,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
-  "format": "",
+  "format": "Round 1 - Bo1",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -28354,7 +28882,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
-  "format": "",
+  "format": "Round 1 - Bo1",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -28391,7 +28919,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
-  "format": "",
+  "format": "Round 1 - Bo1",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -28452,7 +28980,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(1-0)",
-  "format": "",
+  "format": "High (1-0) - Bo1",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -28489,7 +29017,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(1-0)",
-  "format": "",
+  "format": "High (1-0) - Bo1",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -28526,7 +29054,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(1-0)",
-  "format": "",
+  "format": "High (1-0) - Bo1",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -28563,7 +29091,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(1-0)",
-  "format": "",
+  "format": "High (1-0) - Bo1",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -28600,7 +29128,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(1-0)",
-  "format": "",
+  "format": "High (1-0) - Bo1",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -28637,7 +29165,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(1-0)",
-  "format": "",
+  "format": "High (1-0) - Bo1",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -28674,7 +29202,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(1-0)",
-  "format": "",
+  "format": "High (1-0) - Bo1",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -28711,7 +29239,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(0-1)",
-  "format": "",
+  "format": "Low (0-1) - Bo1",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -28785,7 +29313,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(1-0)",
-  "format": "",
+  "format": "High (1-0) - Bo1",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -28822,7 +29350,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(1-0)",
-  "format": "",
+  "format": "High (1-0) - Bo1",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -28896,7 +29424,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(0-1)",
-  "format": "",
+  "format": "Low (0-1) - Bo1",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -28933,7 +29461,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(2-0)",
-  "format": "",
+  "format": "High (2-0) - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -28977,7 +29505,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(2-0)",
-  "format": "",
+  "format": "High (2-0) - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -29028,7 +29556,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(2-0)",
-  "format": "",
+  "format": "High (2-0) - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -29072,7 +29600,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(1-1)",
-  "format": "",
+  "format": "Low (1-1) - Bo1",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -29109,7 +29637,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(2-0)",
-  "format": "",
+  "format": "High (2-0) - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -29153,7 +29681,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(1-1)",
-  "format": "",
+  "format": "Low (1-1) - Bo1",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -29190,7 +29718,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(2-0)",
-  "format": "",
+  "format": "High (2-0) - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -29285,7 +29813,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(1-1)",
-  "format": "",
+  "format": "Low (1-1) - Bo1",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -29322,7 +29850,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(2-0)",
-  "format": "",
+  "format": "High (2-0) - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -29366,7 +29894,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(1-1)",
-  "format": "",
+  "format": "Low (1-1) - Bo1",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -29403,7 +29931,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(2-1)",
-  "format": "",
+  "format": "Low (2-1) - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -29447,7 +29975,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(2-1)",
-  "format": "",
+  "format": "Low (2-1) - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -29491,7 +30019,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(2-1)",
-  "format": "",
+  "format": "Low (2-1) - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -29535,7 +30063,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(2-1)",
-  "format": "",
+  "format": "Low (2-1) - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -29579,7 +30107,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(2-1)",
-  "format": "",
+  "format": "Low (2-1) - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -29623,7 +30151,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(2-1)",
-  "format": "",
+  "format": "Low (2-1) - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -29667,7 +30195,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(3-0)",
-  "format": "",
+  "format": "High (3-0) - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -29711,7 +30239,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(3-0)",
-  "format": "",
+  "format": "High (3-0) - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -29755,7 +30283,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(3-0)",
-  "format": "",
+  "format": "High (3-0) - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -29799,7 +30327,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(3-0)",
-  "format": "",
+  "format": "High (3-0) - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -29843,7 +30371,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_5",
-  "format": "",
+  "format": "Round 5 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -29887,7 +30415,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_5",
-  "format": "",
+  "format": "Round 5 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -29931,7 +30459,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_5",
-  "format": "",
+  "format": "Round 5 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -29975,7 +30503,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_5",
-  "format": "",
+  "format": "Round 5 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -30070,7 +30598,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_5",
-  "format": "",
+  "format": "Round 5 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -30143,7 +30671,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_6",
-  "format": "",
+  "format": "Round 6 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -30187,7 +30715,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_6",
-  "format": "",
+  "format": "Round 6 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -30231,7 +30759,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_6",
-  "format": "",
+  "format": "Round 6 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -30282,7 +30810,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_6",
-  "format": "",
+  "format": "Round 6 - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -30326,7 +30854,7 @@
   "done": true,
   "event": "Predator League India",
   "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India#Playoffs",
-  "format": "",
+  "format": "Playoffs - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -30377,7 +30905,7 @@
   "done": true,
   "event": "Predator League India",
   "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India#Playoffs",
-  "format": "",
+  "format": "Playoffs - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -30450,7 +30978,7 @@
   "done": true,
   "event": "Predator League India",
   "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India#Playoffs",
-  "format": "",
+  "format": "Playoffs - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -30494,7 +31022,7 @@
   "done": true,
   "event": "Predator League India",
   "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India#Playoffs",
-  "format": "",
+  "format": "Playoffs - Bo3",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -32675,6 +33203,30 @@
  },
  {
   "done": false,
+  "event": "MLMS Season 2",
+  "event_url": "https://liquipedia.net/mobilelegends/ML_Masters_Series/Season_2/Playoffs#Playoffs",
+  "format": "Playoffs - Bo5",
+  "game": "mlbb",
+  "teams": [
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "score": "",
+    "short": "S8UL",
+    "won": false
+   },
+   {
+    "name": "Orangutan",
+    "org": "orangutan",
+    "score": "",
+    "short": "OG",
+    "won": false
+   }
+  ],
+  "time": 1797665400
+ },
+ {
+  "done": false,
   "event": "GPA 2026",
   "event_url": "https://liquipedia.net/freefire/Google_Play_Arena/2026",
   "ffa": true,
@@ -32684,6 +33236,30 @@
   "places": [],
   "stage": "Grand Finals",
   "teams": [],
+  "time": 1797679800
+ },
+ {
+  "done": false,
+  "event": "MLMS Season 2",
+  "event_url": "https://liquipedia.net/mobilelegends/ML_Masters_Series/Season_2/Playoffs#Playoffs",
+  "format": "Playoffs - Bo5",
+  "game": "mlbb",
+  "teams": [
+   {
+    "name": "GodLike Esports",
+    "org": "godlike",
+    "score": "",
+    "short": "GODL",
+    "won": false
+   },
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "",
+    "short": "RNTX",
+    "won": false
+   }
+  ],
   "time": 1797679800
  },
  {
