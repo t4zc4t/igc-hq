@@ -15462,50 +15462,6 @@
   "live": false,
   "maps": [
    {
-    "map": "Breeze",
-    "score": [
-     13,
-     9
-    ]
-   },
-   {
-    "map": "Haven",
-    "score": [
-     13,
-     3
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "LBF",
-  "teams": [
-   {
-    "name": "Team Luna",
-    "org": "luna",
-    "score": "2",
-    "short": "LUNA",
-    "won": true
-   },
-   {
-    "name": "ZEXAR ROSE",
-    "org": "zexar-rose",
-    "score": "0",
-    "short": "ZEXAR ROSE",
-    "won": false
-   }
-  ],
-  "time": 1777285800,
-  "vlr": 660684
- },
- {
-  "done": true,
-  "event": "VCT GC: SA S1",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
     "map": "Haven",
     "score": [
      10,
@@ -15540,6 +15496,50 @@
   ],
   "time": 1777285800,
   "vlr": 660675
+ },
+ {
+  "done": true,
+  "event": "VCT GC: SA S1",
+  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Breeze",
+    "score": [
+     13,
+     9
+    ]
+   },
+   {
+    "map": "Haven",
+    "score": [
+     13,
+     3
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "LBF",
+  "teams": [
+   {
+    "name": "Team Luna",
+    "org": "luna",
+    "score": "2",
+    "short": "LUNA",
+    "won": true
+   },
+   {
+    "name": "ZEXAR ROSE",
+    "org": "zexar-rose",
+    "score": "0",
+    "short": "ZEXAR ROSE",
+    "won": false
+   }
+  ],
+  "time": 1777285800,
+  "vlr": 660684
  },
  {
   "done": true,
@@ -27341,53 +27341,24 @@
   "games": 3,
   "places": [
    {
-    "name": "All Gamers Global",
+    "name": "Fluxo W7M",
     "org": "",
-    "short": "AG"
+    "short": "FX"
    },
-   {
-    "name": "Team Flash",
-    "org": "",
-    "short": "FL"
-   },
-   {
-    "name": "LYON",
-    "org": "",
-    "short": "LYON"
-   }
-  ],
-  "stage": "Day 1 Session 2: CxD",
-  "teams": [],
-  "time": 1793973000
- },
- {
-  "done": true,
-  "event": "FFWS Global Finals 2026: Knockout P1 W1",
-  "event_url": "https://liquipedia.net/freefire/Free_Fire_World_Series/2026/Knockout_Stage/Phase_1/Week_1",
-  "ffa": true,
-  "format": "",
-  "game": "freefire",
-  "games": 6,
-  "places": [
    {
     "name": "Buriram United Esports",
     "org": "",
     "short": "BRU"
    },
    {
-    "name": "Resurrection Esports",
-    "org": "resurrection",
-    "short": "RES"
-   },
-   {
-    "name": "Total Winner Esports",
+    "name": "GunDynasty",
     "org": "",
-    "short": "TW"
+    "short": "GD"
    }
   ],
   "stage": "Day 2 Session 1: AxC",
   "teams": [],
-  "time": 1794035700
+  "time": 1794041400
  },
  {
   "done": true,
@@ -33107,6 +33078,35 @@
   "stage": "Day 2",
   "teams": [],
   "time": 1797262200
+ },
+ {
+  "done": true,
+  "event": "Triple R Asian League: Knockout",
+  "event_url": "https://liquipedia.net/freefire/Mr_Triple_R/Asian_League:_7M_Edition/2026/Knockout_Stage",
+  "ffa": true,
+  "format": "",
+  "game": "freefire",
+  "games": 6,
+  "places": [
+   {
+    "name": "Titanic",
+    "org": "",
+    "short": "TTN"
+   },
+   {
+    "name": "Falcons Academy",
+    "org": "",
+    "short": "FAL"
+   },
+   {
+    "name": "EVOS Divine",
+    "org": "",
+    "short": "EVOS"
+   }
+  ],
+  "stage": "Day 3",
+  "teams": [],
+  "time": 1797348600
  },
  {
   "done": false,
