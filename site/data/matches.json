@@ -14421,203 +14421,6 @@
  },
  {
   "done": true,
-  "event": "VCT GC: SA S1",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Pearl",
-    "score": [
-     11,
-     13
-    ]
-   },
-   {
-    "map": "Lotus",
-    "score": [
-     13,
-     4
-    ]
-   },
-   {
-    "map": "Bind",
-    "score": [
-     13,
-     1
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "UBQF",
-  "teams": [
-   {
-    "name": "Team Luna",
-    "org": "luna",
-    "score": "2",
-    "short": "LUNA",
-    "won": true
-   },
-   {
-    "name": "Zentrix Jinx",
-    "org": "",
-    "score": "1",
-    "short": "Zentrix Jinx",
-    "won": false
-   }
-  ],
-  "time": 1776259800,
-  "vlr": 660672
- },
- {
-  "done": true,
-  "event": "VCT GC: SA S1",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Lotus",
-    "score": [
-     12,
-     14
-    ]
-   },
-   {
-    "map": "Breeze",
-    "score": [
-     13,
-     10
-    ]
-   },
-   {
-    "map": "Haven",
-    "score": [
-     13,
-     9
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "UBQF",
-  "teams": [
-   {
-    "name": "Leosun Leona",
-    "org": "leosun-leona",
-    "score": "2",
-    "short": "Leosun Leona",
-    "won": true
-   },
-   {
-    "name": "The Covenant GC",
-    "org": "",
-    "score": "1",
-    "short": "TC.GC",
-    "won": false
-   }
-  ],
-  "time": 1776259800,
-  "vlr": 660669
- },
- {
-  "done": true,
-  "event": "VCT GC: SA S1",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Haven",
-    "score": [
-     13,
-     10
-    ]
-   },
-   {
-    "map": "Bind",
-    "score": [
-     14,
-     12
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "UBSF",
-  "teams": [
-   {
-    "name": "Team Luna",
-    "org": "luna",
-    "score": "2",
-    "short": "LUNA",
-    "won": true
-   },
-   {
-    "name": "ZEXAR ROSE",
-    "org": "zexar-rose",
-    "score": "0",
-    "short": "ZEXAR ROSE",
-    "won": false
-   }
-  ],
-  "time": 1776335400,
-  "vlr": 660674
- },
- {
-  "done": true,
-  "event": "VCT GC: SA S1",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Breeze",
-    "score": [
-     7,
-     13
-    ]
-   },
-   {
-    "map": "Lotus",
-    "score": [
-     13,
-     11
-    ]
-   },
-   {
-    "map": "Haven",
-    "score": [
-     10,
-     13
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "UBSF",
-  "teams": [
-   {
-    "name": "Leosun Leona",
-    "org": "leosun-leona",
-    "score": "1",
-    "short": "Leosun Leona",
-    "won": false
-   },
-   {
-    "name": "SIGN Stellar",
-    "org": "",
-    "score": "2",
-    "short": "SGN",
-    "won": true
-   }
-  ],
-  "time": 1776335400,
-  "vlr": 660673
- },
- {
-  "done": true,
   "event": "CDM Spring 2026",
   "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Spring/Group_Stage#Day_21",
   "format": "Day 21 - Bo5",
@@ -14663,145 +14466,6 @@
    }
   ],
   "time": 1776409200
- },
- {
-  "done": true,
-  "event": "VCT GC: SA S1",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Pearl",
-    "score": [
-     16,
-     14
-    ]
-   },
-   {
-    "map": "Lotus",
-    "score": [
-     13,
-     2
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "LR3",
-  "teams": [
-   {
-    "name": "Leosun Leona",
-    "org": "leosun-leona",
-    "score": "2",
-    "short": "Leosun Leona",
-    "won": true
-   },
-   {
-    "name": "Zentrix Jinx",
-    "org": "",
-    "score": "0",
-    "short": "Zentrix Jinx",
-    "won": false
-   }
-  ],
-  "time": 1776422700,
-  "vlr": 660682
- },
- {
-  "done": true,
-  "event": "VCT GC: SA S1",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Bind",
-    "score": [
-     13,
-     6
-    ]
-   },
-   {
-    "map": "Split",
-    "score": [
-     13,
-     11
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "LR3",
-  "teams": [
-   {
-    "name": "ZEXAR ROSE",
-    "org": "zexar-rose",
-    "score": "2",
-    "short": "ZEXAR ROSE",
-    "won": true
-   },
-   {
-    "name": "The Covenant GC",
-    "org": "",
-    "score": "0",
-    "short": "TC.GC",
-    "won": false
-   }
-  ],
-  "time": 1776422700,
-  "vlr": 660681
- },
- {
-  "done": true,
-  "event": "VCT GC: SA S1",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Lotus",
-    "score": [
-     11,
-     13
-    ]
-   },
-   {
-    "map": "Fracture",
-    "score": [
-     13,
-     5
-    ]
-   },
-   {
-    "map": "Haven",
-    "score": [
-     9,
-     13
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "LR4",
-  "teams": [
-   {
-    "name": "Leosun Leona",
-    "org": "leosun-leona",
-    "score": "1",
-    "short": "Leosun Leona",
-    "won": false
-   },
-   {
-    "name": "ZEXAR ROSE",
-    "org": "zexar-rose",
-    "score": "2",
-    "short": "ZEXAR ROSE",
-    "won": true
-   }
-  ],
-  "time": 1776432600,
-  "vlr": 660683
  },
  {
   "done": true,
@@ -15455,94 +15119,6 @@
  },
  {
   "done": true,
-  "event": "VCT GC: SA S1",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Haven",
-    "score": [
-     10,
-     13
-    ]
-   },
-   {
-    "map": "Bind",
-    "score": [
-     12,
-     14
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "UBF",
-  "teams": [
-   {
-    "name": "Team Luna",
-    "org": "luna",
-    "score": "0",
-    "short": "LUNA",
-    "won": false
-   },
-   {
-    "name": "SIGN Stellar",
-    "org": "",
-    "score": "2",
-    "short": "SGN",
-    "won": true
-   }
-  ],
-  "time": 1777285800,
-  "vlr": 660675
- },
- {
-  "done": true,
-  "event": "VCT GC: SA S1",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Breeze",
-    "score": [
-     13,
-     9
-    ]
-   },
-   {
-    "map": "Haven",
-    "score": [
-     13,
-     3
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "LBF",
-  "teams": [
-   {
-    "name": "Team Luna",
-    "org": "luna",
-    "score": "2",
-    "short": "LUNA",
-    "won": true
-   },
-   {
-    "name": "ZEXAR ROSE",
-    "org": "zexar-rose",
-    "score": "0",
-    "short": "ZEXAR ROSE",
-    "won": false
-   }
-  ],
-  "time": 1777285800,
-  "vlr": 660684
- },
- {
-  "done": true,
   "event": "ECL Season 51: NA Cup #4",
   "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_51/North_America/Cup_4#Results",
   "format": "Bo3",
@@ -15564,57 +15140,6 @@
    }
   ],
   "time": 1777338000
- },
- {
-  "done": true,
-  "event": "VCT GC: SA S1",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Lotus",
-    "score": [
-     7,
-     13
-    ]
-   },
-   {
-    "map": "Haven",
-    "score": [
-     7,
-     13
-    ]
-   },
-   {
-    "map": "Split",
-    "score": [
-     6,
-     13
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "GF",
-  "teams": [
-   {
-    "name": "Team Luna",
-    "org": "luna",
-    "score": "0",
-    "short": "LUNA",
-    "won": false
-   },
-   {
-    "name": "SIGN Stellar",
-    "org": "",
-    "score": "3",
-    "short": "SGN",
-    "won": true
-   }
-  ],
-  "time": 1777372200,
-  "vlr": 660676
  },
  {
   "done": true,
@@ -20870,145 +20395,6 @@
  },
  {
   "done": true,
-  "event": "VCT GC: SA S2 OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2/Open_Qualifier#Results",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Lotus",
-    "score": [
-     13,
-     5
-    ]
-   },
-   {
-    "map": "Breeze",
-    "score": [
-     13,
-     4
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Open Qualifier ⋅ UBQF",
-  "teams": [
-   {
-    "name": "GOC Aurora",
-    "org": "goc-aurora",
-    "score": "2",
-    "short": "GOCA",
-    "won": true
-   },
-   {
-    "name": "Zentrix Jinx",
-    "org": "",
-    "score": "0",
-    "short": "Zentrix Jinx",
-    "won": false
-   }
-  ],
-  "time": 1782909000,
-  "vlr": 708121
- },
- {
-  "done": true,
-  "event": "VCT GC: SA S2 OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2/Open_Qualifier#Results",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Split",
-    "score": [
-     13,
-     8
-    ]
-   },
-   {
-    "map": "Haven",
-    "score": [
-     3,
-     13
-    ]
-   },
-   {
-    "map": "Ascent",
-    "score": [
-     13,
-     8
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Open Qualifier ⋅ UBQF",
-  "teams": [
-   {
-    "name": "Leosun Leona",
-    "org": "leosun-leona",
-    "score": "2",
-    "short": "Leosun Leona",
-    "won": true
-   },
-   {
-    "name": "The Covenant GC",
-    "org": "",
-    "score": "1",
-    "short": "TC.GC",
-    "won": false
-   }
-  ],
-  "time": 1782909000,
-  "vlr": 708122
- },
- {
-  "done": true,
-  "event": "VCT GC: SA S2 OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2/Open_Qualifier#Results",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Sunset",
-    "score": [
-     13,
-     8
-    ]
-   },
-   {
-    "map": "Lotus",
-    "score": [
-     13,
-     6
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Open Qualifier ⋅ UBQF",
-  "teams": [
-   {
-    "name": "ZEXAR ROSE",
-    "org": "zexar-rose",
-    "score": "2",
-    "short": "ZEXAR ROSE",
-    "won": true
-   },
-   {
-    "name": "Beans",
-    "org": "",
-    "score": "0",
-    "short": "Beans",
-    "won": false
-   }
-  ],
-  "time": 1782909000,
-  "vlr": 708123
- },
- {
-  "done": true,
   "event": "Mythic Showdown Season 3",
   "event_url": "https://liquipedia.net/mobilelegends/Mythic_Showdown/Season_3/Swiss_Stage#Round_5",
   "format": "Round 5 - Bo3",
@@ -21359,7 +20745,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "UBQF",
+  "stage": "Main Event: Upper Quarterfinals",
   "teams": [
    {
     "name": "Rising Esports GC",
@@ -21372,144 +20758,12 @@
     "name": "7SENSITIVE VALKYRIES",
     "org": "",
     "score": "0",
-    "short": "7SENSITIVE VALKYRIES",
+    "short": "7SEN",
     "won": false
    }
   ],
-  "time": 1783254600,
+  "time": 1783251000,
   "vlr": 710985
- },
- {
-  "done": true,
-  "event": "VCT GC: SA S2",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Lotus",
-    "score": [
-     13,
-     4
-    ]
-   },
-   {
-    "map": "Split",
-    "score": [
-     13,
-     3
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "UBQF",
-  "teams": [
-   {
-    "name": "Team Luna",
-    "org": "luna",
-    "score": "2",
-    "short": "LUNA",
-    "won": true
-   },
-   {
-    "name": "The Covenant GC",
-    "org": "",
-    "score": "0",
-    "short": "TC.GC",
-    "won": false
-   }
-  ],
-  "time": 1783254600,
-  "vlr": 710987
- },
- {
-  "done": true,
-  "event": "VCT GC: SA S2",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Haven",
-    "score": [
-     13,
-     7
-    ]
-   },
-   {
-    "map": "Lotus",
-    "score": [
-     13,
-     1
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "UBQF",
-  "teams": [
-   {
-    "name": "GOC Aurora",
-    "org": "goc-aurora",
-    "score": "2",
-    "short": "GOCA",
-    "won": true
-   },
-   {
-    "name": "Aurus GC",
-    "org": "",
-    "score": "0",
-    "short": "Aurus GC",
-    "won": false
-   }
-  ],
-  "time": 1783254600,
-  "vlr": 710988
- },
- {
-  "done": true,
-  "event": "VCT GC: SA S2",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Lotus",
-    "score": [
-     13,
-     6
-    ]
-   },
-   {
-    "map": "Split",
-    "score": [
-     13,
-     9
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "UBQF",
-  "teams": [
-   {
-    "name": "Leosun Leona",
-    "org": "leosun-leona",
-    "score": "2",
-    "short": "Leosun Leona",
-    "won": true
-   },
-   {
-    "name": "ZEXAR ROSE",
-    "org": "zexar-rose",
-    "score": "0",
-    "short": "ZEXAR ROSE",
-    "won": false
-   }
-  ],
-  "time": 1783254600,
-  "vlr": 710986
  },
  {
   "done": true,
@@ -21537,30 +20791,6 @@
  },
  {
   "done": true,
-  "event": "Mythic Showdown Season 3",
-  "event_url": "https://liquipedia.net/mobilelegends/Mythic_Showdown/Season_3/Regular_Season#Regular_Season",
-  "format": "Regular Season - Bo3",
-  "game": "mlbb",
-  "teams": [
-   {
-    "name": "IGN Esports",
-    "org": "",
-    "score": "2",
-    "short": "IGN",
-    "won": true
-   },
-   {
-    "name": "Noctura Esports",
-    "org": "noctura",
-    "score": "0",
-    "short": "NOC",
-    "won": false
-   }
-  ],
-  "time": 1783339200
- },
- {
-  "done": true,
   "event": "VCT GC: SA S2",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
   "format": "",
@@ -21583,7 +20813,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "UBSF",
+  "stage": "Main Event: Upper Semifinals",
   "teams": [
    {
     "name": "Rising Esports GC",
@@ -21596,100 +20826,36 @@
     "name": "Leosun Leona",
     "org": "leosun-leona",
     "score": "0",
-    "short": "Leosun Leona",
+    "short": "LEOS",
     "won": false
    }
   ],
-  "time": 1783341000,
+  "time": 1783337400,
   "vlr": 710989
  },
  {
   "done": true,
-  "event": "VCT GC: SA S2",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Lotus",
-    "score": [
-     13,
-     3
-    ]
-   },
-   {
-    "map": "Split",
-    "score": [
-     14,
-     12
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "UBSF",
+  "event": "Mythic Showdown Season 3",
+  "event_url": "https://liquipedia.net/mobilelegends/Mythic_Showdown/Season_3/Regular_Season#Regular_Season",
+  "format": "Regular Season - Bo3",
+  "game": "mlbb",
   "teams": [
    {
-    "name": "Team Luna",
-    "org": "luna",
-    "score": "2",
-    "short": "LUNA",
-    "won": true
-   },
-   {
-    "name": "GOC Aurora",
-    "org": "goc-aurora",
-    "score": "0",
-    "short": "GOCA",
-    "won": false
-   }
-  ],
-  "time": 1783341000,
-  "vlr": 710990
- },
- {
-  "done": true,
-  "event": "VCT GC: SA S2",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Split",
-    "score": [
-     13,
-     11
-    ]
-   },
-   {
-    "map": "Lotus",
-    "score": [
-     13,
-     3
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "LR1",
-  "teams": [
-   {
-    "name": "ZEXAR ROSE",
-    "org": "zexar-rose",
-    "score": "2",
-    "short": "ZEXAR ROSE",
-    "won": true
-   },
-   {
-    "name": "7SENSITIVE VALKYRIES",
+    "name": "IGN Esports",
     "org": "",
+    "score": "2",
+    "short": "IGN",
+    "won": true
+   },
+   {
+    "name": "Noctura Esports",
+    "org": "noctura",
     "score": "0",
-    "short": "7SENSITIVE VALKYRIES",
+    "short": "NOC",
     "won": false
    }
   ],
-  "time": 1783341000,
-  "vlr": 710993
+  "time": 1783339200
  },
  {
   "done": true,
@@ -21741,94 +20907,6 @@
  },
  {
   "done": true,
-  "event": "VCT GC: SA S2",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Split",
-    "score": [
-     13,
-     5
-    ]
-   },
-   {
-    "map": "Lotus",
-    "score": [
-     13,
-     7
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "LR2",
-  "teams": [
-   {
-    "name": "GOC Aurora",
-    "org": "goc-aurora",
-    "score": "2",
-    "short": "GOCA",
-    "won": true
-   },
-   {
-    "name": "ZEXAR ROSE",
-    "org": "zexar-rose",
-    "score": "0",
-    "short": "ZEXAR ROSE",
-    "won": false
-   }
-  ],
-  "time": 1783423800,
-  "vlr": 710995
- },
- {
-  "done": true,
-  "event": "VCT GC: SA S2",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Summit",
-    "score": [
-     15,
-     13
-    ]
-   },
-   {
-    "map": "Lotus",
-    "score": [
-     13,
-     6
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "LR2",
-  "teams": [
-   {
-    "name": "Leosun Leona",
-    "org": "leosun-leona",
-    "score": "2",
-    "short": "Leosun Leona",
-    "won": true
-   },
-   {
-    "name": "The Covenant GC",
-    "org": "",
-    "score": "0",
-    "short": "TC.GC",
-    "won": false
-   }
-  ],
-  "time": 1783423800,
-  "vlr": 710996
- },
- {
-  "done": true,
   "event": "Mythic Showdown Season 3",
   "event_url": "https://liquipedia.net/mobilelegends/Mythic_Showdown/Season_3/Regular_Season#Regular_Season",
   "format": "Regular Season - Bo3",
@@ -21850,50 +20928,6 @@
    }
   ],
   "time": 1783425600
- },
- {
-  "done": true,
-  "event": "VCT GC: SA S2",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Ascent",
-    "score": [
-     13,
-     6
-    ]
-   },
-   {
-    "map": "Lotus",
-    "score": [
-     14,
-     12
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "LR3",
-  "teams": [
-   {
-    "name": "GOC Aurora",
-    "org": "goc-aurora",
-    "score": "2",
-    "short": "GOCA",
-    "won": true
-   },
-   {
-    "name": "Leosun Leona",
-    "org": "leosun-leona",
-    "score": "0",
-    "short": "Leosun Leona",
-    "won": false
-   }
-  ],
-  "time": 1783431000,
-  "vlr": 710997
  },
  {
   "done": true,
@@ -22803,7 +21837,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "UBF",
+  "stage": "Main Event: Upper Final",
   "teams": [
    {
     "name": "Rising Esports GC",
@@ -22820,52 +21854,8 @@
     "won": false
    }
   ],
-  "time": 1784025000,
+  "time": 1784021400,
   "vlr": 710991
- },
- {
-  "done": true,
-  "event": "VCT GC: SA S2",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Lotus",
-    "score": [
-     13,
-     4
-    ]
-   },
-   {
-    "map": "Split",
-    "score": [
-     13,
-     1
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "LBF",
-  "teams": [
-   {
-    "name": "Team Luna",
-    "org": "luna",
-    "score": "2",
-    "short": "LUNA",
-    "won": true
-   },
-   {
-    "name": "GOC Aurora",
-    "org": "goc-aurora",
-    "score": "0",
-    "short": "GOCA",
-    "won": false
-   }
-  ],
-  "time": 1784034000,
-  "vlr": 710998
  },
  {
   "done": true,
@@ -22905,7 +21895,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "GF",
+  "stage": "Main Event: Grand Final",
   "teams": [
    {
     "name": "Rising Esports GC",
@@ -22922,7 +21912,7 @@
     "won": false
    }
   ],
-  "time": 1784111400,
+  "time": 1784107800,
   "vlr": 710992
  },
  {
@@ -25885,37 +24875,37 @@
    {
     "map": "Sunset",
     "score": [
-     5,
-     13
+     13,
+     5
     ]
    },
    {
     "map": "Split",
     "score": [
-     2,
-     13
+     13,
+     2
     ]
    }
   ],
   "source": "vlr",
-  "stage": "UBQF",
+  "stage": "Main Event: Upper Quarterfinals",
   "teams": [
-   {
-    "name": "Rising Esports GC",
-    "org": "rising",
-    "score": "0",
-    "short": "RIE",
-    "won": false
-   },
    {
     "name": "Gen.G GC",
     "org": "",
     "score": "2",
     "short": "GEN.GC",
     "won": true
+   },
+   {
+    "name": "Rising Esports GC",
+    "org": "rising",
+    "score": "0",
+    "short": "RIE",
+    "won": false
    }
   ],
-  "time": 1789372800,
+  "time": 1789369200,
   "vlr": 743596
  },
  {
@@ -25942,7 +24932,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "LR1",
+  "stage": "Main Event–Lower Round 1",
   "teams": [
    {
     "name": "Rising Esports GC",
@@ -25959,7 +24949,7 @@
     "won": true
    }
   ],
-  "time": 1789546800,
+  "time": 1789543200,
   "vlr": 743604
  },
  {
