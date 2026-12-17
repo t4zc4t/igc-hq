@@ -27341,53 +27341,24 @@
   "games": 3,
   "places": [
    {
-    "name": "Fluxo W7M",
+    "name": "Team Flash",
     "org": "",
-    "short": "FX"
+    "short": "FL"
    },
    {
-    "name": "Buriram United Esports",
+    "name": "RRQ Kazu",
     "org": "",
-    "short": "BRU"
+    "short": "RRQ"
    },
-   {
-    "name": "GunDynasty",
-    "org": "",
-    "short": "GD"
-   }
-  ],
-  "stage": "Day 2 Session 1: AxC",
-  "teams": [],
-  "time": 1794041400
- },
- {
-  "done": true,
-  "event": "FFWS Global Finals 2026: Knockout P1 W1",
-  "event_url": "https://liquipedia.net/freefire/Free_Fire_World_Series/2026/Knockout_Stage/Phase_1/Week_1",
-  "ffa": true,
-  "format": "",
-  "game": "freefire",
-  "games": 6,
-  "places": [
    {
     "name": "Team Apex Gaming",
     "org": "apex",
     "short": "TAG"
-   },
-   {
-    "name": "LOS",
-    "org": "",
-    "short": "LOS"
-   },
-   {
-    "name": "Team Infinity",
-    "org": "",
-    "short": "INF"
    }
   ],
   "stage": "Day 2 Session 2: BxD",
   "teams": [],
-  "time": 1794053700
+  "time": 1794059400
  },
  {
   "done": true,
@@ -33107,6 +33078,35 @@
   "stage": "Day 3",
   "teams": [],
   "time": 1797348600
+ },
+ {
+  "done": true,
+  "event": "Triple R Asian League: Knockout",
+  "event_url": "https://liquipedia.net/freefire/Mr_Triple_R/Asian_League:_7M_Edition/2026/Knockout_Stage",
+  "ffa": true,
+  "format": "",
+  "game": "freefire",
+  "games": 6,
+  "places": [
+   {
+    "name": "Acrux",
+    "org": "",
+    "short": "ACUX"
+   },
+   {
+    "name": "Falcons Academy",
+    "org": "",
+    "short": "FAL"
+   },
+   {
+    "name": "Horaa Esports",
+    "org": "",
+    "short": "HORA"
+   }
+  ],
+  "stage": "Day 4",
+  "teams": [],
+  "time": 1797435000
  },
  {
   "done": true,
