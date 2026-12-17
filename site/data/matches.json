@@ -11890,7 +11890,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_1_&_2",
-  "format": "Day 1 & 2 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -11941,7 +11941,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_3_&_4",
-  "format": "Day 3 & 4 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -12029,7 +12029,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_3_&_4",
-  "format": "Day 3 & 4 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -12073,7 +12073,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_3_&_4",
-  "format": "Day 3 & 4 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -12141,7 +12141,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_5_&_6",
-  "format": "Day 5 & 6 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -12165,7 +12165,7 @@
   "teams": [
    {
     "name": "xCrew",
-    "org": "xcrew",
+    "org": "",
     "score": "0",
     "short": "XRE",
     "won": false
@@ -12185,7 +12185,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_5_&_6",
-  "format": "Day 5 & 6 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -12325,7 +12325,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_5_&_6",
-  "format": "Day 5 & 6 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -12417,7 +12417,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_7_&_8",
-  "format": "Day 7 & 8 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -12468,7 +12468,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_7_&_8",
-  "format": "Day 7 & 8 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -12492,7 +12492,7 @@
   "teams": [
    {
     "name": "xCrew",
-    "org": "xcrew",
+    "org": "",
     "score": "0",
     "short": "XRE",
     "won": false
@@ -12560,7 +12560,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_7_&_8",
-  "format": "Day 7 & 8 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -12652,7 +12652,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_9_&_10",
-  "format": "Day 9 & 10 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -12676,7 +12676,7 @@
   "teams": [
    {
     "name": "xCrew",
-    "org": "xcrew",
+    "org": "",
     "score": "0",
     "short": "XRE",
     "won": false
@@ -12696,7 +12696,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_9_&_10",
-  "format": "Day 9 & 10 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -12771,7 +12771,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_9_&_10",
-  "format": "Day 9 & 10 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -12911,7 +12911,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_11_&_12",
-  "format": "Day 11 & 12 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -13123,7 +13123,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_11_&_12",
-  "format": "Day 11 & 12 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -13154,7 +13154,7 @@
    },
    {
     "name": "xCrew",
-    "org": "xcrew",
+    "org": "",
     "score": "0",
     "short": "XRE",
     "won": false
@@ -13239,7 +13239,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_13_&_14",
-  "format": "Day 13 & 14 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -13263,7 +13263,7 @@
   "teams": [
    {
     "name": "xCrew",
-    "org": "xcrew",
+    "org": "",
     "score": "2",
     "short": "XRE",
     "won": true
@@ -13283,7 +13283,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_13_&_14",
-  "format": "Day 13 & 14 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -13351,7 +13351,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_13_&_14",
-  "format": "Day 13 & 14 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -13814,7 +13814,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Playoffs",
-  "format": "Playoffs - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -13858,7 +13858,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Playoffs",
-  "format": "Playoffs - Bo5",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -14423,7 +14423,7 @@
   "done": true,
   "event": "VCT GC: SA S1",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
-  "format": "Knockouts - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -14474,7 +14474,7 @@
   "done": true,
   "event": "VCT GC: SA S1",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
-  "format": "Knockouts - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -14525,7 +14525,7 @@
   "done": true,
   "event": "VCT GC: SA S1",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
-  "format": "Knockouts - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -14569,7 +14569,7 @@
   "done": true,
   "event": "VCT GC: SA S1",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
-  "format": "Knockouts - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -14668,7 +14668,7 @@
   "done": true,
   "event": "VCT GC: SA S1",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
-  "format": "Knockouts - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -14712,7 +14712,7 @@
   "done": true,
   "event": "VCT GC: SA S1",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
-  "format": "Knockouts - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -14756,7 +14756,7 @@
   "done": true,
   "event": "VCT GC: SA S1",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
-  "format": "Knockouts - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -15457,7 +15457,7 @@
   "done": true,
   "event": "VCT GC: SA S1",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
-  "format": "Knockouts - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -15501,7 +15501,7 @@
   "done": true,
   "event": "VCT GC: SA S1",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
-  "format": "Knockouts - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -15569,7 +15569,7 @@
   "done": true,
   "event": "VCT GC: SA S1",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
-  "format": "Knockouts - Bo5",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -15903,7 +15903,7 @@
   "done": true,
   "event": "VCL SA: Split 1 Rele.",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Relegation#Phase_1",
-  "format": "Phase 1 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -16049,7 +16049,7 @@
   "done": true,
   "event": "VCL SA: Split 1 Rele.",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Relegation#Phase_1",
-  "format": "Phase 1 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -16093,7 +16093,7 @@
   "done": true,
   "event": "VCL SA: Split 1 Rele.",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Relegation#Phase_1",
-  "format": "Phase 1 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -16181,7 +16181,7 @@
   "done": true,
   "event": "VCL SA: Split 1 Rele.",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Relegation#Phase_1",
-  "format": "Phase 1 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -16225,7 +16225,7 @@
   "done": true,
   "event": "VCL SA: Split 1 Rele.",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Relegation#Phase_1",
-  "format": "Phase 1 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -16320,7 +16320,7 @@
   "done": true,
   "event": "VCL SA: Split 1 Rele.",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Relegation#Phase_1",
-  "format": "Phase 1 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -16630,7 +16630,7 @@
   "done": true,
   "event": "VCL SA: Split 1 Rele.",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Relegation#Phase_1",
-  "format": "Phase 1 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -16725,7 +16725,7 @@
   "done": true,
   "event": "VCL SA: Split 1 Rele.",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Relegation#Phase_2",
-  "format": "Phase 2 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -16769,7 +16769,7 @@
   "done": true,
   "event": "VCL SA: Split 1 Rele.",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Relegation#Phase_2",
-  "format": "Phase 2 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -16813,7 +16813,7 @@
   "done": true,
   "event": "VCL SA: Split 1 Rele.",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Relegation#Phase_2",
-  "format": "Phase 2 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -16857,7 +16857,7 @@
   "done": true,
   "event": "VCL SA: Split 1 Rele.",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Relegation#Phase_2",
-  "format": "Phase 2 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -17657,7 +17657,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_1_&_2",
-  "format": "Day 1 & 2 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -17725,7 +17725,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_1_&_2",
-  "format": "Day 1 & 2 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -17776,7 +17776,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_1_&_2",
-  "format": "Day 1 & 2 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -17915,7 +17915,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_3_&_4",
-  "format": "Day 3 & 4 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -17995,7 +17995,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_3_&_4",
-  "format": "Day 3 & 4 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -18039,7 +18039,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_3_&_4",
-  "format": "Day 3 & 4 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -18184,7 +18184,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_5_&_6",
-  "format": "Day 5 & 6 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -18259,7 +18259,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_5_&_6",
-  "format": "Day 5 & 6 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -18303,7 +18303,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_5_&_6",
-  "format": "Day 5 & 6 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -18354,7 +18354,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_7_&_8",
-  "format": "Day 7 & 8 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -18405,7 +18405,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_7_&_8",
-  "format": "Day 7 & 8 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -18497,7 +18497,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_7_&_8",
-  "format": "Day 7 & 8 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -18930,7 +18930,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_9_&_10",
-  "format": "Day 9 & 10 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -19022,7 +19022,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_9_&_10",
-  "format": "Day 9 & 10 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -19134,7 +19134,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_11_&_12",
-  "format": "Day 11 & 12 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -19185,7 +19185,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_11_&_12",
-  "format": "Day 11 & 12 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -19229,7 +19229,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_13_&_14",
-  "format": "Day 13 & 14 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -19280,7 +19280,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_13_&_14",
-  "format": "Day 13 & 14 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -19324,7 +19324,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_13_&_14",
-  "format": "Day 13 & 14 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -20054,7 +20054,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Playoffs",
-  "format": "Playoffs - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -20218,7 +20218,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Playoffs",
-  "format": "Playoffs - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -20317,7 +20317,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Playoffs",
-  "format": "Playoffs - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -20872,7 +20872,7 @@
   "done": true,
   "event": "VCT GC: SA S2 OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2/Open_Qualifier#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -20916,7 +20916,7 @@
   "done": true,
   "event": "VCT GC: SA S2 OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2/Open_Qualifier#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -20967,7 +20967,7 @@
   "done": true,
   "event": "VCT GC: SA S2 OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2/Open_Qualifier#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -21339,7 +21339,7 @@
   "done": true,
   "event": "VCT GC: SA S2",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -21383,7 +21383,7 @@
   "done": true,
   "event": "VCT GC: SA S2",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -21427,7 +21427,7 @@
   "done": true,
   "event": "VCT GC: SA S2",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -21471,7 +21471,7 @@
   "done": true,
   "event": "VCT GC: SA S2",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -21563,7 +21563,7 @@
   "done": true,
   "event": "VCT GC: SA S2",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -21607,7 +21607,7 @@
   "done": true,
   "event": "VCT GC: SA S2",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -21651,7 +21651,7 @@
   "done": true,
   "event": "VCT GC: SA S2",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -21743,7 +21743,7 @@
   "done": true,
   "event": "VCT GC: SA S2",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -21787,7 +21787,7 @@
   "done": true,
   "event": "VCT GC: SA S2",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -21855,7 +21855,7 @@
   "done": true,
   "event": "VCT GC: SA S2",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -22783,7 +22783,7 @@
   "done": true,
   "event": "VCT GC: SA S2",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -22827,7 +22827,7 @@
   "done": true,
   "event": "VCT GC: SA S2",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -22871,7 +22871,7 @@
   "done": true,
   "event": "VCT GC: SA S2",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
-  "format": "Bo5",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -25878,7 +25878,7 @@
   "done": true,
   "event": "VCT GC: Pacific",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/Pacific#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -25922,7 +25922,7 @@
   "done": true,
   "event": "VCT GC: Pacific",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/Pacific#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -28355,7 +28355,7 @@
   "done": true,
   "event": "Predator League India",
   "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India#Playoffs",
-  "format": "Playoffs - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -28399,7 +28399,7 @@
   "done": true,
   "event": "Predator League India",
   "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India#Playoffs",
-  "format": "Playoffs - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -28443,7 +28443,7 @@
   "done": true,
   "event": "Predator League India",
   "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India#Playoffs",
-  "format": "Playoffs - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -28487,7 +28487,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
-  "format": "Round 1 - Bo1",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -28524,7 +28524,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
-  "format": "Round 1 - Bo1",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -28561,7 +28561,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
-  "format": "Round 1 - Bo1",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -28598,7 +28598,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
-  "format": "Round 1 - Bo1",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -28635,7 +28635,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
-  "format": "Round 1 - Bo1",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -28672,7 +28672,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
-  "format": "Round 1 - Bo1",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -28709,7 +28709,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
-  "format": "Round 1 - Bo1",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -28746,7 +28746,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
-  "format": "Round 1 - Bo1",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -28783,7 +28783,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
-  "format": "Round 1 - Bo1",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -28857,7 +28857,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
-  "format": "Round 1 - Bo1",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -28894,7 +28894,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
-  "format": "Round 1 - Bo1",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -28955,7 +28955,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(1-0)",
-  "format": "High (1-0) - Bo1",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -28992,7 +28992,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(1-0)",
-  "format": "High (1-0) - Bo1",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -29029,7 +29029,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(1-0)",
-  "format": "High (1-0) - Bo1",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -29066,7 +29066,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(1-0)",
-  "format": "High (1-0) - Bo1",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -29103,7 +29103,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(1-0)",
-  "format": "High (1-0) - Bo1",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -29140,7 +29140,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(1-0)",
-  "format": "High (1-0) - Bo1",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -29177,7 +29177,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(1-0)",
-  "format": "High (1-0) - Bo1",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -29214,7 +29214,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(0-1)",
-  "format": "Low (0-1) - Bo1",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -29288,7 +29288,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(1-0)",
-  "format": "High (1-0) - Bo1",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -29325,7 +29325,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(1-0)",
-  "format": "High (1-0) - Bo1",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -29399,7 +29399,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(0-1)",
-  "format": "Low (0-1) - Bo1",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -29436,7 +29436,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(2-0)",
-  "format": "High (2-0) - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -29480,7 +29480,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(2-0)",
-  "format": "High (2-0) - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -29531,7 +29531,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(2-0)",
-  "format": "High (2-0) - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -29575,7 +29575,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(1-1)",
-  "format": "Low (1-1) - Bo1",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -29612,7 +29612,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(2-0)",
-  "format": "High (2-0) - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -29656,7 +29656,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(1-1)",
-  "format": "Low (1-1) - Bo1",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -29693,7 +29693,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(2-0)",
-  "format": "High (2-0) - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -29788,7 +29788,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(1-1)",
-  "format": "Low (1-1) - Bo1",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -29825,7 +29825,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(2-0)",
-  "format": "High (2-0) - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -29869,7 +29869,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(1-1)",
-  "format": "Low (1-1) - Bo1",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -29906,7 +29906,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(2-1)",
-  "format": "Low (2-1) - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -29950,7 +29950,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(2-1)",
-  "format": "Low (2-1) - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -29994,7 +29994,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(2-1)",
-  "format": "Low (2-1) - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -30038,7 +30038,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(2-1)",
-  "format": "Low (2-1) - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -30082,7 +30082,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(2-1)",
-  "format": "Low (2-1) - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -30126,7 +30126,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(2-1)",
-  "format": "Low (2-1) - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -30170,7 +30170,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(3-0)",
-  "format": "High (3-0) - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -30214,7 +30214,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(3-0)",
-  "format": "High (3-0) - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -30258,7 +30258,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(3-0)",
-  "format": "High (3-0) - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -30302,7 +30302,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(3-0)",
-  "format": "High (3-0) - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -30346,7 +30346,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_5",
-  "format": "Round 5 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -30390,7 +30390,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_5",
-  "format": "Round 5 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -30434,7 +30434,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_5",
-  "format": "Round 5 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -30478,7 +30478,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_5",
-  "format": "Round 5 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -30573,7 +30573,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_5",
-  "format": "Round 5 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -30646,7 +30646,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_6",
-  "format": "Round 6 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -30690,7 +30690,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_6",
-  "format": "Round 6 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -30734,7 +30734,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_6",
-  "format": "Round 6 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -30785,7 +30785,7 @@
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_6",
-  "format": "Round 6 - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -30829,7 +30829,7 @@
   "done": true,
   "event": "Predator League India",
   "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India#Playoffs",
-  "format": "Playoffs - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -30880,7 +30880,7 @@
   "done": true,
   "event": "Predator League India",
   "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India#Playoffs",
-  "format": "Playoffs - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -30953,7 +30953,7 @@
   "done": true,
   "event": "Predator League India",
   "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India#Playoffs",
-  "format": "Playoffs - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -30997,7 +30997,7 @@
   "done": true,
   "event": "Predator League India",
   "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India#Playoffs",
-  "format": "Playoffs - Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
@@ -33221,7 +33221,7 @@
   "done": false,
   "event": "VCT Pacific: Kickoff LCQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/Last_Chance_Qualifier#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "valorant",
   "live": false,
   "source": "vlr",
