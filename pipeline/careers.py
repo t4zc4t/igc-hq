@@ -58,7 +58,7 @@ def parse(html):
                 continue
             if event and td.select_one(".block-team, .team-template-team-short, .team-template-text, a"):
                 a = td.select_one(".name a") or td.find("a")
-                team = clean((a.get("title") if a else "") or td.get("data-sort-value") or td.get_text())
+                team = clean((a.get("title") if a else "") or td.get("data-sort-value") or td.get_text()).replace(" (page does not exist)", "")
                 break
         prize = clean(tds[-1].get_text())
         usd = re.sub(r"[^0-9.]", "", prize.split("₹")[0]) if prize.startswith("$") else ""

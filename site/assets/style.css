@@ -661,3 +661,49 @@ body > main { flex: 1 0 auto; }
 .gpane .pager { margin-top: auto; }
 table.rate td.gt { font: 600 11px var(--mono); letter-spacing: .04em; color: var(--dim); }
 .chart > .cols { flex: 1 0 220px; height: auto; }
+
+/* event page: a calmer header, the name is the short one */
+.t-slab .slab-in { padding-bottom: 28px; }
+.t-slab h1 { font-size: clamp(34px, 4.6vw, 60px); overflow-wrap: anywhere; }
+.ev-row h3 { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* paged match lists keep their height, the pager sits at the bottom right */
+.board.paged { display: flex; flex-direction: column; }
+.board.paged > .pager { justify-content: flex-end; margin-top: auto; }
+
+/* points tables read as place and points chips with the scoring notes under them */
+.pts { display: grid; grid-template-columns: repeat(auto-fill, minmax(112px, 1fr)); gap: 8px; }
+.pt { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 10px 12px; background: var(--s2, var(--s1)); border: 1px solid var(--line); border-radius: 4px; font: 13px var(--mono); color: var(--soft); white-space: nowrap; }
+.pt b { color: var(--text); font-size: 15px; }
+.pts-note { margin-top: 12px; font-size: 13px; color: var(--dim); }
+
+/* both team tables on a match line up column for column */
+.map-sum ~ section table.ps, [data-m-maps] table.ps { table-layout: fixed; }
+[data-m-maps] table.ps th:first-child { width: 17%; }
+[data-m-maps] table.ps th:nth-child(2) { width: 19%; }
+[data-m-maps] table.ps td { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+.crests.paged > .pager, .crests.paged > .empty { grid-column: 1 / -1; }
+.crest .nm { max-width: 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.crest .tg { max-width: 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.roll.paged > .pager, .roll.paged > .empty { grid-column: 1 / -1; }
+/* fixtures: rows always end full, a lone last card takes the whole row */
+@media (min-width: 1000px) {
+  .fixtures { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .fixtures > * { grid-column: span 2; }
+  .fixtures > :last-child:nth-child(3n+1) { grid-column: 1 / -1; }
+  .fixtures > :nth-last-child(2):nth-child(3n+1), .fixtures > :last-child:nth-child(3n+2) { grid-column: span 3; }
+  /* four cards read better as two pairs than three and one */
+  .fixtures > :first-child:nth-last-child(4), .fixtures > :first-child:nth-last-child(4) ~ * { grid-column: span 3; }
+}
+@media (min-width: 681px) and (max-width: 999px) {
+  .fixtures { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .fixtures > :last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
+
+.two-col > .side-col > :last-child { flex: 1; }
+.events.fill > .ev-row { flex: 1; align-content: center; }
+.two-col.level > * { height: 100%; }
+.stack > .tabs { margin-bottom: calc(-1 * clamp(36px, 5vw, 60px)); }
+.tabbed.fit { align-self: stretch; width: 100%; box-sizing: border-box; }
+.tabbed.fit .gpane.hide { display: none; }

@@ -108,7 +108,7 @@ PAGES = {
               '  <section class="board-wrap"><div class="wrap"><div class="board" data-board aria-label="Live and next matches"></div></div></section>\n'
               + wrap('    <div class="split">\n      <section data-feature class="feature-slot"></section>\n'
                      '      <section><h2 class="h2">Transfers</h2><div class="moves" data-list="moves"></div><a class="more" href="/transfers">All transfers</a></section>\n    </div>\n'
-                     '    <section><h2 class="h2">Running now</h2><div class="events" data-list="t-now"></div></section>\n'
+                     '    <section><h2 class="h2">Events</h2><div class="events" data-list="t-now"></div></section>\n'
                      '    <section><h2 class="h2">Teams</h2><div class="crests" data-list="orgs"></div><a class="more" href="/orgs">All teams</a></section>\n')),
     "matches": ("Matches", head("Matches", "Times in IST")
                 + wrap('    <div class="bar">\n' + GAMES
@@ -122,9 +122,9 @@ PAGES = {
     "tournament": ("Tournament", '  <div data-t-head></div>\n' + wrap('    <div class="tabs" data-tabs></div>\n    <div data-t-body></div>\n')),
     "orgs": ("Teams", head("Teams")
              + wrap('    <div class="bar">\n' + GAMES
-                    + '      <input class="search" type="search" placeholder="Search a team or tag" aria-label="Search teams" data-search>\n    </div>\n'
-                    + '    <div class="crests big" data-list="orgs-all"></div>\n'
-                    + '    <label class="check"><input type="checkbox" data-gone> Show disbanded orgs</label>\n')),
+                    + '      <input class="search" type="search" placeholder="Search a team or tag" aria-label="Search teams" data-search>\n'
+                    + '      <label class="check"><input type="checkbox" data-gone> Disbanded too</label>\n    </div>\n'
+                    + '    <div class="crests big" data-list="orgs-all"></div>\n')),
     "org": ("Team", '  <div data-o-head></div>\n' + wrap('    <div class="tabs" data-tabs></div>\n    <div data-o-body></div>\n')),
     "players": ("Players", head("Players")
                 + wrap('    <div class="bar">\n' + GAMES

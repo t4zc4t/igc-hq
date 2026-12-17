@@ -1,5 +1,5 @@
 // every page reads the same json files and draws from them
-import { hbar, stacked, diverging, PALETTE, wire, size, pager } from './charts.js?v=99cb810f';
+import { hbar, stacked, diverging, PALETTE, wire, size, pager } from './charts.js?v=83a028e0';
 
 const $ = (sel, root = document) => root.querySelector(sel);
 const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
@@ -38,6 +38,8 @@ const isoDay = s => s && /^\d{4}-\d\d-\d\d$/.test(s) ? new Date(s + 'T00:00:00')
 const now = () => Date.now() / 1000;
 const ago = ts => { const m = Math.round((now() - ts) / 60); return m < 60 ? m + ' minutes ago' : m < 1440 ? Math.round(m / 60) + ' hours ago' : Math.round(m / 1440) + ' days ago'; };
 const money = n => '$' + Math.round(n).toLocaleString('en-US');
+// red links on the wiki carry this tail, it never belongs on screen
+const wikiName = s => (s || '').replace(/\s*\(page does not exist\)/g, '').replace(/^(\S+) \1$/i, '$1');
 const empty = t => `<p class="empty">${esc(t)}</p>`;
 const fill = (key, html) => { const el = $(`[data-list="${key}"]`); if (el) { el.innerHTML = html; ease(el); paint(el); } };
 const ease = el => { if (calm) return; el.classList.add('rise'); [...el.children].forEach((k, i) => k.style.setProperty('--i', Math.min(i, 14))); };
@@ -153,7 +155,15 @@ function collapse(rows) {
     (by[m.game] ??= []).push(m);
     kept.push(m);
   }
-  return kept.sort((a, b) => a.time - b.time);
+  return kept.map(closeSeries).sort((a, b) => a.time - b.time);
+}
+// a best-of series is over once one side has the majority, even if the feed hasn't flagged it yet
+function closeSeries(m) {
+  if (m.done || m.ffa || m.teams?.length !== 2) return m;
+  const bo = +(String(m.format || '').match(/bo(\d)/i) || [])[1] || 0;
+  const sc = m.teams.map(t => +t.score || 0);
+  if (!bo || Math.max(...sc) <= bo / 2) return m;
+  return { ...m, done: true, live: false, teams: m.teams.map((t, i) => ({ ...t, won: sc[i] > sc[1 - i] })) };
 }
 async function withValo(list) {
   const f = await fetch('/api/valo/feed').then(r => r.ok ? r.json() : null).catch(() => null);
@@ -222,6 +232,7 @@ const Matches = (() => {
   let first = null;
   return {
     get: () => first ??= (async () => { base = await load('matches') || []; return pull(false); })(),
+    cur: () => list || [],
     // pages hand over their redraw; it runs whenever new scores or fixtures land
     watch(fn) {
       subs.add(fn);
@@ -259,9 +270,10 @@ const sumBy = (rows, val) => rows.reduce((acc, f) => { acc[f[0]] = (acc[f[0]] ||
 
 const ord = p => p ? p + (['th', 'st', 'nd', 'rd'][(p % 100 > 10 && p % 100 < 14) ? 0 : p % 10] || 'th') : '?';
 
-const isLive = m => !m.done && (m.live || (m.time <= now() && now() - m.time < 6 * 3600));
+// VLR rows carry their own live flag; other feeds only have a start time, so a few hours after it counts
+const isLive = m => !m.done && (m.live || (!m.vlr && m.time <= now() && now() - m.time < 4 * 3600));
 // a fixture whose time is long gone but never got a result is over, not coming up
-const over = m => !!m.done || (!isLive(m) && !m.allDay && m.time < now() - 6 * 3600);
+const over = m => !!m.done || (!isLive(m) && !m.allDay && m.time < now() - (m.vlr ? 3 : 4) * 3600);
 const until = ts => {
   const s = ts - now();
   if (s <= 0) return 'soon';
@@ -287,13 +299,14 @@ const SHORT = { bgmi: 'BGMI', valorant: 'VAL', codm: 'CODM', freefire: 'FF', uni
 // event names lose the year and the "VCT 2027:" style lead, the board only needs a hint
 const evShort = n => String(n || '').replace(/\b20\d\d\b:?\s*/g, '').replace(/\s{2,}/g, ' ').trim();
 
-function boardRow(m, i) {
+function boardRow(m, i, inside = false) {
   const live = isLive(m);
   const st = live ? '<span class="pill">Live</span>' : m.done ? '<span class="ft">FT</span>' : over(m) ? '<span class="ft">Ended</span>'
     : m.allDay ? '' : `<span class="cd" data-at="${m.time}">${until(m.time)}</span>`;
   const when = m.allDay ? '' : clock(m.time);
   const game = `<span class="g" title="${esc(GAMES[m.game] || m.game)}">${esc(SHORT[m.game] || m.game)}</span>`;
-  const ev = m.tid || m.event_url ? eventLink({ ...m, event: evShort(m.event) }) : esc(evShort(m.event));
+  // inside an event's own page the event name is the page title, so the row names the stage instead
+  const ev = inside ? esc(m.stage || m.format || '') : m.tid || m.event_url ? eventLink({ ...m, event: evShort(m.event) }) : esc(evShort(m.event));
   if (m.ffa) {
     const what = m.allDay ? ev : `${esc(m.stage || m.format || 'Lobby')}`;
     const go = mHref(m);
@@ -314,11 +327,11 @@ function boardRow(m, i) {
     <span class="mid"><span class="teams">${team(a)}${mid}${team(b, true)}</span><span class="ev">${ev}</span></span><span class="st">${st}</span></div>`;
 }
 
-function board(list, { title = '', byDay = false } = {}) {
+function board(list, { title = '', byDay = false, inside = false } = {}) {
   let rows = '', last = '', i = 0;
   for (const m of list) {
     if (byDay && dayKey(m.time) !== last) { last = dayKey(m.time); rows += `<div class="b-day">${esc(dayName(last))}</div>`; }
-    rows += boardRow(m, i++);
+    rows += boardRow(m, i++, inside);
   }
   const top = title ? `<div class="board-top"><h2>${esc(title)}</h2><span class="clock" data-clock></span></div>` : '';
   return top + (rows || '<p class="empty">Nothing on right now.</p>');
@@ -336,6 +349,54 @@ function mountBoard(el, html) {
     clearInterval(ticking);
     ticking = setInterval(tick, 1000);
   }
+}
+
+// a long match list pages through in place, a fixed number of rows per page, so the card never grows
+function pagedBoard(el, list, { per = 14, byDay = true, inside = false, empty: none = 'Nothing here.' } = {}) {
+  const pages = Math.max(1, Math.ceil(list.length / per));
+  let at = Math.min(+(el.dataset.at || 0), pages - 1);
+  const draw = () => {
+    const rows = list.slice(at * per, (at + 1) * per);
+    const bar = pages > 1 ? `<div class="pager" data-bpg><button type="button" data-bstep="-1" aria-label="Previous"${at ? '' : ' disabled'}><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg></button><span class="pg-at">${at * per + 1}–${Math.min(list.length, (at + 1) * per)}</span><span class="pg-of">of ${list.length}</span><button type="button" data-bstep="1" aria-label="Next"${at < pages - 1 ? '' : ' disabled'}><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></button></div>` : '';
+    mountBoard(el, (rows.length ? board(rows, { byDay, inside }) : `<p class="empty">${esc(none)}</p>`) + bar);
+    el.dataset.at = at;
+  };
+  el.classList.add('paged');
+  if (!el._paged) {
+    el._paged = true;
+    el.addEventListener('click', e => {
+      const b = e.target.closest('[data-bstep]');
+      if (!b || b.disabled) return;
+      if (!el.style.minHeight) el.style.minHeight = el.offsetHeight + 'px';
+      el._turn(+b.dataset.bstep);
+    });
+  }
+  el._turn = step => { at = Math.min(pages - 1, Math.max(0, at + step)); draw(); };
+  draw();
+}
+
+// a plain list that pages in place, same pager as the boards
+function pagedList(el, rows, per = 8, none = 'Nothing here.') {
+  if (!el) return;
+  const pages = Math.max(1, Math.ceil(rows.length / per));
+  let at = Math.min(+(el.dataset.at || 0), pages - 1);
+  const draw = () => {
+    const bar = pages > 1 ? `<div class="pager" data-bpg><button type="button" data-bstep="-1" aria-label="Previous"${at ? '' : ' disabled'}><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg></button><span class="pg-at">${at * per + 1}–${Math.min(rows.length, (at + 1) * per)}</span><span class="pg-of">of ${rows.length}</span><button type="button" data-bstep="1" aria-label="Next"${at < pages - 1 ? '' : ' disabled'}><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></button></div>` : '';
+    el.innerHTML = (rows.length ? rows.slice(at * per, (at + 1) * per).join('') : empty(none)) + bar;
+    el.dataset.at = at;
+  };
+  el.classList.add('paged');
+  if (!el._paged) {
+    el._paged = true;
+    el.addEventListener('click', e => {
+      const b = e.target.closest('[data-bstep]');
+      if (!b || b.disabled) return;
+      if (!el.style.minHeight) el.style.minHeight = el.offsetHeight + 'px';
+      el._turn(+b.dataset.bstep);
+    });
+  }
+  el._turn = step => { at = Math.min(pages - 1, Math.max(0, at + step)); draw(); };
+  draw();
 }
 
 function fixture(m, me) {
@@ -415,6 +476,30 @@ function tabs(list, onPick) {
   onPick(cur);
 }
 // a stage page ("…-season-2-group-stage") is folded into its event when we have the event itself
+// feeds name the same event three ways ("VCT 2027: Pacific Kickoff - Last Chance", "VCT Pacific: Kickoff LCQ"),
+// so a match takes its tournament's own name whenever it can be placed in one
+const istDay = ts => new Date((ts + 19800) * 1000).toISOString().slice(0, 10);
+const shift = (d, n) => new Date(Date.parse(d + 'T00:00:00Z') + n * 86400000).toISOString().slice(0, 10);
+const NOISE = new Set(['2025', '2026', '2027', 'esports', 'india', 'indian', 'series', 'season', 'stage', 'main', 'event']);
+const words = n => new Set((String(n || '').toLowerCase().match(/[a-z0-9]+/g) || []).filter(w => w.length >= 4 && !NOISE.has(w)));
+function placeIn(m, ts) {
+  if (m.tid) return m.tid;
+  const e = evId(m);
+  const hit = e && ts.find(t => inEvent(e, t));
+  if (hit) return hit.id;
+  if (m.ffa || !m.time) return '';
+  const d = istDay(m.time), mine = words(m.event), orgs = (m.teams || []).map(t => t.org).filter(Boolean);
+  const t = ts.find(t => t.game === m.game && t.start && shift(t.start, -1) <= d && d <= shift(t.end || t.start, 1)
+    && orgs.some(o => t.orgs?.includes(o)) && [...words(t.full + ' ' + t.name)].some(w => mine.has(w)));
+  return t ? t.id : '';
+}
+// the live VLR feed also carries other regions' games in the same events; the site only follows ours
+const ours = m => m.ffa || !m.teams?.length || m.teams.some(t => t.org);
+const tagEvents = (list, ts) => list.filter(ours).map(m => {
+  const id = placeIn(m, ts);
+  const t = id && ts.find(x => x.id === id);
+  return t && !m.ffa ? { ...m, tid: id, event: t.name || m.event } : id && !m.tid ? { ...m, tid: id } : m;
+});
 const topLevel = ts => ts.filter(t => !ts.some(p => p !== t && t.id.startsWith(p.id + '-')));
 const used = list => Object.keys(GAMES).filter(id => list.some(x => x.game === id || (Array.isArray(x.games) && x.games.includes(id))));
 
@@ -433,15 +518,20 @@ function moveRow(t) {
 
 function crest(o) {
   return `<a class="crest${o.active ? '' : ' gone'}" href="${orgHref(o.slug)}"${tint(o.slug)}>${logo(o.slug, o.name, 'l')}
-    <span class="nm">${esc(o.name)}</span><span class="tg">${o.games.length} ${o.games.length === 1 ? 'title' : 'titles'}${o.short && o.short !== o.name ? ', ' + esc(o.short) : ''}</span></a>`;
+    <span class="nm" title="${esc(o.name)}">${esc(o.name)}</span><span class="tg">${o.games.length} ${o.games.length === 1 ? 'title' : 'titles'}${o.short && o.short !== o.name ? ', ' + esc(o.short) : ''}</span></a>`;
 }
+
+// some events only carry a country code like "bd"; show the country's name
+const REGION = (() => { try { return new Intl.DisplayNames(['en'], { type: 'region' }); } catch { return null; } })();
+const place = s => /^[a-z]{2}$/i.test(s) && REGION ? (REGION.of(s.toUpperCase()) || s) : s;
 
 function evRow(t, linked = true, skip = '') {
   const dates = [isoDay(t.start), isoDay(t.end)].filter(Boolean).join(' to ');
-  const name = esc(t.full || t.name);
+  // short names keep a row of these on one line each; the full name sits in the tooltip
+  const name = esc(t.name || t.full);
   return `<div class="ev-row${t.state === 'ongoing' ? ' live' : ''}"><span class="rail"></span>
-    <div class="min0"><h3>${linked ? `<a href="${tHref(t.id)}">${name}</a>` : name}</h3>
-      <div class="facts">${gameTag(t.game)}<span>${esc(dates)}</span>${t.tier ? `<span>${/^\d$/.test(t.tier) ? 'Tier ' + esc(t.tier) : esc(t.tier)}</span>` : ''}${+t.prize ? `<span><b>${money(+t.prize)}</b></span>` : ''}${t.location || t.country ? `<span>${esc(t.location || t.country)}</span>` : ''}${t.state === 'ongoing' ? '<span class="live-tag">Live</span>' : ''}</div></div>
+    <div class="min0"><h3 title="${esc(t.full || t.name)}">${linked ? `<a href="${tHref(t.id)}">${name}</a>` : name}</h3>
+      <div class="facts">${gameTag(t.game)}<span>${esc(dates)}</span>${t.tier ? `<span>${/^\d$/.test(t.tier) ? 'Tier ' + esc(t.tier) : esc(t.tier)}</span>` : ''}${+t.prize ? `<span><b>${money(+t.prize)}</b></span>` : ''}${t.location || t.country ? `<span>${esc(place(t.location || t.country))}</span>` : ''}${t.state === 'ongoing' ? '<span class="live-tag">Live</span>' : ''}</div></div>
     <div class="crowd">${(t.orgs || []).filter(s => ORGS[s] && s !== skip).slice(0, 14).map(s => logo(s, '', 'm')).join('')}</div></div>`;
 }
 
@@ -484,16 +574,42 @@ function featureStanding(t) {
   return (done.length ? done : st).slice(-1)[0];
 }
 
+// Liquipedia lays points tables out as two place/points pairs side by side and repeats cells to fill
+// row spans, with the scoring notes dropped into the last cell. Read it back as one list plus short notes.
+function pairedTable(s) {
+  const h = s.heads || [], n = h.length / 2;
+  if (h.length < 4 || h.length % 2 || h.slice(0, n).join('|').toLowerCase() !== h.slice(n).join('|').toLowerCase()) return '';
+  const val = c => String(c?.v ?? c?.team ?? '').trim();
+  const num = v => /^[-+$₹\d,.: ]*$/.test(v);
+  const seen = new Set(), left = [], right = [], notes = [];
+  for (const r of s.rows || []) [r.slice(0, n), r.slice(n)].forEach((half, k) => {
+    const vals = half.map(val), key = vals.join('|');
+    if (!vals[0] || seen.has(key)) return;
+    seen.add(key);
+    if (vals.slice(1).every(num)) (k ? right : left).push(vals);
+    else { const note = vals.at(-1); if (note.length <= 60 && !notes.includes(note)) notes.push(note); }
+  });
+  const all = [...left, ...right];
+  if (!all.length) return '';
+  return `<div class="pts">${all.map(v => `<div class="pt"><span>${esc(v[0])}</span>${v.slice(1).map(x => `<b>${esc(x)}</b>`).join('')}</div>`).join('')}</div>
+    ${notes.length ? `<p class="pts-note">${notes.map(esc).join(' · ')}</p>` : ''}`;
+}
+
 function tableHtml(s, limit) {
+  const paired = pairedTable(s);
+  if (paired) return paired;
   const heads = s.heads;
+  // a header that only repeats the section title says nothing, and short rows fill out to the full width
+  const bare = heads.filter(Boolean).every(h => h.toLowerCase() === (s.title || '').toLowerCase());
+  const pad = r => r.length < heads.length ? [...r, ...Array(heads.length - r.length).fill({ v: '' })] : r;
   const rankCol = heads.findIndex(h => /^(#|place|rank)$/i.test(h));
-  const rows = (limit ? s.rows.slice(0, limit) : s.rows).map(r => `<tr>${r.map((c, i) => {
+  const rows = (limit ? s.rows.slice(0, limit) : s.rows).map(pad).map(r => `<tr>${r.map((c, i) => {
     if (c.team) return `<td><span class="tm"${tint(c.org)}>${logo(c.org, c.team)}${named(c.org, c.team)}</span></td>`;
     if (i === rankCol) { const n = parseInt(c.v); return `<td class="rk ${n <= 3 ? 'p' + n : ''}">${esc(c.v)}</td>`; }
     return `<td class="${/^[-+$₹\d,.: ]+$/.test(c.v) && c.v ? 'n' : ''}">${esc(c.v)}</td>`;
   }).join('')}</tr>`).join('');
   const th = heads.map((h, i) => `<th>${esc(h || (/place points/i.test(heads[i + 1] || '') ? 'Wins' : ''))}</th>`).join('');
-  return `<div class="table-wrap"><table class="t"><thead><tr>${th}</tr></thead><tbody>${rows}</tbody></table></div>`;
+  return `<div class="table-wrap"><table class="t">${bare ? '' : `<thead><tr>${th}</tr></thead>`}<tbody>${rows}</tbody></table></div>`;
 }
 
 const WINS = { bgmi: 'Chicken dinners', freefire: 'Booyahs' };
@@ -521,19 +637,23 @@ const panel = (s, game) => `<section class="panel"><h2>${esc(s.title || 'Table')
 
 async function home() {
   const [saved, moves, ts, orgs, vev] = await Promise.all([Matches.get(), load('transfers'), load('tournaments'), load('orgs'), get('/data/vlr-events.json')]);
-  const drawBoard = matches => {
-    const next = matches.filter(m => !over(m) && m.time < now() + 14 * 86400).slice(0, 10);
-    const recent = matches.filter(m => over(m) && m.time > now() - 2 * 86400).slice(-6);
+  const drawBoard = all => {
+    const matches = tagEvents(all, ts);
+    const next = matches.filter(m => !over(m) && m.time < now() + 7 * 86400).slice(0, 8);
+    const recent = matches.filter(m => over(m) && m.time > now() - 36 * 3600).slice(-4);
     // events with Indian teams that run without a match schedule (battle royale points tables) still get a live row
-    const mid = evId;
-    const ids = matches.map(mid).filter(Boolean);
-    const scheduled = t => ids.some(i => i === t.id || i.startsWith(t.id + '-') || t.id.startsWith(i));
-    const running = topLevel(ts).filter(t => t.state === 'ongoing' && t.orgs?.length && !scheduled(t))
-      .map(t => ({ ffa: true, tid: t.id, event: t.full || t.name, game: t.game, stage: '', games: 0, done: false, allDay: true, time: Math.floor(now() / 3600) * 3600 }));
-    // a Valorant event with our teams in it but no fixtures yet (bracket not seeded) still shows up
-    const soon = (vev || []).filter(e => e.start && e.start < now() + 7 * 86400 && e.start > now() - 86400
-      && !matches.some(m => m.game === 'valorant' && !m.done && m.event === e.name))
-      .map(e => ({ ffa: true, tid: ts.find(t => t.game === 'valorant' && vkey(t.full || t.name).startsWith(vkey(e.name)))?.id, event: e.name, game: 'valorant', stage: e.teams.map(n => ORGS[orgByName(n)]?.short || n).join(', '), games: 0, done: false, time: e.start }));
+    const placed = new Set(matches.map(m => m.tid).filter(Boolean));
+    const running = topLevel(ts).filter(t => t.state === 'ongoing' && t.orgs?.length && ![...placed].some(i => inEvent(i, t)))
+      .map(t => ({ ffa: true, tid: t.id, event: t.name || t.full, game: t.game, stage: '', games: 0, done: false, allDay: true, time: Math.floor(now() / 3600) * 3600 }));
+    // a Valorant event with our teams in it but no fixtures yet (bracket not seeded) still shows up,
+    // but never next to real matches of those same teams around its dates
+    const soon = (vev || []).filter(e => e.start && e.start > now() - 3600 && e.start < now() + 7 * 86400).filter(e => {
+      const orgs = e.teams.map(orgByName).filter(Boolean);
+      return !matches.some(m => m.game === 'valorant' && Math.abs(m.time - e.start) < 8 * 86400 && m.teams?.some(t => orgs.includes(t.org)));
+    }).map(e => {
+      const t = ts.find(t => t.game === 'valorant' && vkey(t.full || t.name).startsWith(vkey(e.name)));
+      return { ffa: true, tid: t?.id, event: t?.name || e.name, game: 'valorant', stage: e.teams.map(n => ORGS[orgByName(n)]?.short || n).join(', '), games: 0, done: false, time: e.start };
+    });
     const rows = [...recent, ...next, ...running, ...soon].sort((a, b) => a.time - b.time);
     mountBoard($('[data-board]'), board(rows, { title: 'Live and next', byDay: true }));
   };
@@ -560,24 +680,30 @@ async function home() {
   const week = new Date(Date.now() - 7 * 86400000).toISOString().slice(0, 10);
   const fresh = moves.filter(t => t.date >= week);
   fill('moves', (fresh.length >= 4 ? fresh : moves).slice(0, 7).map(moveRow).join('') || empty('No transfers yet.'));
-  fill('t-now', live.slice(0, 6).map(t => evRow(t)).join('') || empty('Nothing running.'));
+  // the featured event already has its card above, so this list carries the others and what's next
+  const nextUp = topLevel(ts).filter(t => t.state === 'upcoming').sort((a, b) => (a.start || '').localeCompare(b.start || ''));
+  fill('t-now', [...live.filter(t => t !== top), ...nextUp].slice(0, 6).map(t => evRow(t)).join('') || empty('Nothing running.'));
   fill('orgs', orgs.filter(o => o.active).slice(0, 24).map(crest).join(''));
   fitRows($('[data-list="orgs"]'));
 }
 
 async function matchesPage() {
-  let all = await Matches.get();
+  const ts = await load('tournaments');
+  let all = tagEvents(await Matches.get(), ts);
   const el = $('[data-list="matches"]');
+  let key = '';
   const draw = () => {
     const g = game(), done = when() === 'done';
     let list = all.filter(m => (!g || m.game === g) && over(m) === done);
-    if (done) list = list.reverse().slice(0, 150);
-    mountBoard(el, board(list, { byDay: true }));
+    if (done) list = list.reverse();
+    // a new filter starts from the first page, a score update keeps the page you're on
+    if (key !== g + done) { key = g + done; el.dataset.at = 0; el.style.minHeight = ''; }
+    pagedBoard(el, list, { per: 14, empty: done ? 'No results yet.' : 'Nothing coming up.' });
   };
   const game = gameChips(used(all), draw);
   const when = seg('v', draw);
   draw();
-  Matches.watch(l => { all = l; draw(); });
+  Matches.watch(l => { all = tagEvents(l, ts); draw(); });
 }
 
 async function tournamentsPage() {
@@ -586,11 +712,13 @@ async function tournamentsPage() {
     const g = game(), s = state();
     const list = topLevel(ts).filter(t => (!g || t.game === g) && t.state === s)
       .sort((a, b) => s === 'completed' ? (b.end || '').localeCompare(a.end || '') : (b.orgs?.length || 0) - (a.orgs?.length || 0));
-    fill('tournaments', list.map(t => evRow(t)).join('') || empty('Nothing here.'));
+    const at = q => { const el = $(`[data-list="${q}"]`); if (el && key !== el._key) { el.dataset.at = 0; el.style.minHeight = ''; el._key = key; } return el; };
+    const key = g + '|' + s;
+    pagedList(at('tournaments'), list.map(t => evRow(t)), 6);
     const copied = new Set(ts.flatMap(t => [t.full, t.name]));
     const more = events.filter(e => (!g || e.game === g) && e.state === s && !copied.has(e.name))
-      .sort((a, b) => (b.india - a.india) || (a.start || '').localeCompare(b.start || '')).slice(0, 30);
-    fill('events', more.map(e => evRow(e, false)).join('') || empty('No other events.'));
+      .sort((a, b) => (b.india - a.india) || (a.start || '').localeCompare(b.start || ''));
+    pagedList(at('events'), more.map(e => evRow(e, false)), 8, 'No other events.');
   };
   const game = gameChips(used([...ts, ...events]), draw);
   const state = seg('s', draw);
@@ -606,24 +734,53 @@ async function tournamentPage() {
   const meta = ts.find(x => x.id === id) || t;
   const dates = [isoDay(t.start), isoDay(t.end)].filter(Boolean).join(' to ');
   $('[data-pre]')?.remove();
-  $('[data-t-head]').innerHTML = `<section class="slab"><div class="slab-in"><div class="min0 full">
-      <h1>${esc(t.full || t.name)}</h1>
-      <div class="facts">${gameTag(t.game)}${meta.state === 'ongoing' ? '<span class="live-tag">Live</span>' : ''}<span>${esc(dates)}</span>${+t.prize ? `<span><b>${money(+t.prize)}</b> prize pool</span>` : ''}${t.tier ? `<span>Tier ${esc(t.tier)}</span>` : ''}${t.location ? `<span>${esc(t.location)}</span>` : ''}${t.organizer ? `<span>by ${esc(t.organizer)}</span>` : ''}</div>
-      <div class="crowd mt16">${(meta.orgs || []).map(s => `<a href="${orgHref(s)}" title="${esc(ORGS[s]?.name || s)}">${logo(s, '', 'm')}</a>`).join('')}</div>
-      <p class="src">Updated ${ago(t.fetched)} from <a href="${esc(t.url)}" rel="noopener" target="_blank">Liquipedia</a></p></div></div></section>`;
+  const crowd = meta.orgs || [];
+  $('[data-t-head]').innerHTML = `<section class="slab t-slab"><div class="slab-in"><div class="min0 full">
+      <h1 title="${esc(t.full || t.name)}">${esc(t.name || t.full)}</h1>
+      <div class="facts">${gameTag(t.game)}${meta.state === 'ongoing' ? '<span class="live-tag">Live</span>' : ''}<span>${esc(dates)}</span>${+t.prize ? `<span><b>${money(+t.prize)}</b> prize pool</span>` : ''}${t.tier ? `<span>${esc(/tier/i.test(t.tier) ? t.tier : 'Tier ' + t.tier)}</span>` : ''}${t.location ? `<span>${esc(t.location)}</span>` : ''}${t.organizer ? `<span>by ${esc(t.organizer)}</span>` : ''}</div>
+      ${crowd.length ? `<div class="crowd mt16">${crowd.map(s => `<a href="${orgHref(s)}" title="${esc(ORGS[s]?.name || s)}">${logo(s, '', 'm')}</a>`).join('')}</div>` : ''}</div></div></section>`;
   paint($('[data-t-head]'));
   const secs = t.sections || [];
   const stand = secs.filter(STAND), br = secs.filter(s => s.kind === 'bracket');
-  const prize = secs.filter(s => s.kind === 'prize' || /prize/i.test(s.title));
-  const other = secs.filter(s => !stand.includes(s) && !br.includes(s) && !prize.includes(s));
+  // a prize table that's all TBD says nothing yet
+  const known = s => (s.rows || []).some(r => r.some(c => !c.team && /\d/.test(c.v || '') && !/^(\d+(st|nd|rd|th)?(-\d+(st|nd|rd|th)?)?)$/i.test(c.v || '')));
+  const prize = secs.filter(s => (s.kind === 'prize' || /prize/i.test(s.title)) && known(s));
+  const other = secs.filter(s => !stand.includes(s) && !br.includes(s) && !secs.filter(x => x.kind === 'prize' || /prize/i.test(x.title)).includes(s));
+  // the event's own matches from the live feed, so scores show here as soon as they land
+  await Matches.get();
+  const games = () => tagEvents(Matches.cur(), ts).filter(m => m.tid && inEvent(m.tid, meta) && !m.ffa);
+  let mine = games();
+  // the copied bracket lags behind; fill its scores from the feed when the same pair has played
+  const scoreBracket = s => ({ ...s, games: s.games.map(g => {
+    const m = mine.find(m => m.done || isLive(m) ? [0, 1].every(i => m.teams.some(t => sameTeam(t, { name: g[i].team, org: g[i].org }))) : false);
+    if (!m || (g[0].score && g[1].score)) return g;
+    return g.map(p => { const t = m.teams.find(t => sameTeam(t, { name: p.team, org: p.org })); return { ...p, score: t?.score ?? p.score, won: m.done ? !!t?.won : false }; });
+  }) });
   const list = [];
+  if (mine.length) list.push(['matches', 'Matches']);
   if (stand.length) list.push(['standings', 'Standings']);
   if (br.length) list.push(['bracket', 'Bracket']);
   list.push(['teams', 'Teams']);
   if (prize.length) list.push(['prize', 'Prize pool']);
   if (other.length) list.push(['more', 'More tables']);
   const out = $('[data-t-body]');
+  let tabNow = '';
+  // live first, then what's next, then results newest first
+  const drawGames = () => {
+    const el = $('[data-t-games]', out);
+    if (!el) return;
+    const rank = m => isLive(m) ? 0 : over(m) ? 2 : 1;
+    pagedBoard(el, [...mine].sort((a, b) => rank(a) - rank(b) || (rank(a) === 2 ? b.time - a.time : a.time - b.time)), { per: 8, inside: true, empty: 'No matches yet.' });
+  };
+  Matches.watch(() => { mine = games(); if (tabNow === 'matches') drawGames(); });
   tabs(list, tab => {
+    tabNow = tab;
+    out.style.minHeight = '';
+    if (tab === 'matches') {
+      out.innerHTML = '<div class="board tall" data-t-games></div>';
+      drawGames();
+      return;
+    }
     if (tab === 'standings') {
       const pick = Math.max(0, stand.indexOf(featureStanding(t)));
       out.innerHTML = `${stand.length > 1 ? `<div class="chips stage" data-stage>${stand.map((s, i) => `<button class="chip${i === pick ? ' on' : ''}" type="button" data-s2="${i}">${esc(s.title || 'Stage ' + (i + 1))}</button>`).join('')}</div>` : ''}<div data-stage-body>${panel(stand[pick], t.game)}</div>`;
@@ -634,7 +791,7 @@ async function tournamentPage() {
         $('[data-stage-body]').innerHTML = panel(stand[+b.dataset.s2], t.game);
         paint($('[data-stage-body]'));
       });
-    } else if (tab === 'bracket') out.innerHTML = br.map(panel).join('');
+    } else if (tab === 'bracket') out.innerHTML = br.map(scoreBracket).map(s => panel(s)).join('');
     else if (tab === 'prize') out.innerHTML = prize.map(panel).join('');
     else if (tab === 'more') out.innerHTML = other.map(panel).join('');
     else out.innerHTML = `<div class="squads">${(t.teams || []).slice().sort((a, b) => !!b.org - !!a.org).map(c => `<div class="squad">
@@ -652,7 +809,9 @@ async function orgsPage() {
     const g = game(), q = search.value.trim().toLowerCase();
     const list = all.filter(o => (gone.checked || o.active) && (!g || o.games.includes(g)) &&
       (!q || o.name.toLowerCase().includes(q) || o.short?.toLowerCase() === q || o.teams.some(t => t.name.toLowerCase().includes(q) || (t.joint || '').toLowerCase() === q)));
-    fill('orgs-all', list.map(crest).join('') || empty('No team matches that search.'));
+    const el = $('[data-list="orgs-all"]'), key = [g, q, gone.checked].join('|');
+    if (el._key !== key) { el.dataset.at = 0; el.style.minHeight = ''; el._key = key; }
+    pagedList(el, list.map(crest), 30, 'No team matches that search.');
   };
   const game = gameChips(used(all), draw);
   search.addEventListener('input', draw);
@@ -719,13 +878,19 @@ async function orgPage() {
   const render = tab => {
     if (tab === 'overview') {
       const per = o.games.map(g => ({ g, r: record(matches, slug, g) })).filter(x => x.r.n);
-      out.innerHTML = `<div class="two-col">
-        <div class="side-col"><section class="chart"><h2>Form</h2>${formStrip(rec.form)}
-          ${per.length ? `<div class="mt16">${hbar(per.map(x => ({ label: GAMES[x.g], value: Math.round(x.r.rate * 100), note: `${x.r.w}-${x.r.l}`, color: o.color || 'var(--gold)' })), v => v + '%', 100)}</div>` : ''}</section>
-        ${standing()}</div>
-        <section><h2 class="h2">Playing now</h2><div class="events">${live.map(t => evRow(t, true, slug)).join('') || empty('Not playing right now.')}</div></section></div>
-      <section><h2 class="h2">Matches</h2><div class="fixtures">${[...mine.filter(m => !m.ffa && !over(m)).slice(0, 3), ...mine.filter(m => !m.ffa && m.done).slice(-6).reverse()].map(m => fixture(m, slug)).join('') || empty('No matches yet.')}</div></section>
+      const form = `<section class="chart"><h2>Form</h2>${formStrip(rec.form)}
+          ${per.length ? `<div class="mt16">${hbar(per.map(x => ({ label: GAMES[x.g], value: Math.round(x.r.rate * 100), note: `${x.r.w}-${x.r.l}`, color: o.color || 'var(--gold)' })), v => v + '%', 100)}</div>` : ''}</section>`;
+      const stand = standing();
+      // with live events: form and standing on the left, the events on the right; without, form and standing side by side
+      const top = live.length
+        ? `<div class="two-col"><div class="side-col">${form}${stand}</div><section class="side-col"><h2 class="h2">Playing now</h2><div class="events fill">${live.map(t => evRow(t, true, slug)).join('')}</div></section></div>`
+        : stand ? `<div class="two-col level">${form}${stand}</div>` : form;
+      out.innerHTML = `${top}
+      <section><h2 class="h2">Matches</h2><div class="board" data-o-games></div></section>
       <section><h2 class="h2">Best finishes</h2>${resultsTable(results.filter(r => r.date >= yr + '-01').sort((a, b) => (parseInt(a.place) || 99) - (parseInt(b.place) || 99)).slice(0, 8))}</section>`;
+      // next ones first, then the latest results; the list pages in place so both columns stay level
+      const games = [...mine.filter(m => !m.ffa && !over(m) && !m.done), ...mine.filter(m => !m.ffa && m.done).reverse()];
+      pagedBoard($('[data-o-games]'), games, { per: 8, byDay: true, empty: 'No matches yet.' });
     } else if (tab === 'rosters') {
       const old = o.active ? o.teams.filter(t => t.disbanded).length : 0;
       out.innerHTML = `${old ? `<label class="check"><input type="checkbox" data-old${qp('old') ? ' checked' : ''}> Show disbanded squads (${old})</label>` : ''}<div class="squads">${o.teams.map((t, i) => {
@@ -763,7 +928,7 @@ function resultsTable(rows) {
   if (!rows.length) return empty('No results yet.');
   return `<div class="table-wrap"><table class="t"><thead><tr><th>Date</th><th>Title</th><th>Place</th><th>Tournament</th><th>Tier</th><th>Result</th><th>Prize</th></tr></thead><tbody>${rows.map(r => {
     const n = parseInt(r.place);
-    return `<tr><td>${esc(isoDay(r.date))}</td><td>${gameTag(r.game)}</td><td class="rk ${n <= 3 ? 'p' + n : ''}">${esc(r.place)}</td><td>${esc(r.event)}</td><td>${esc(r.tier)}</td><td>${esc(r.result)}</td><td class="n">${esc(r.prize === '-' ? '' : r.prize)}</td></tr>`;
+    return `<tr><td>${esc(isoDay(r.date))}</td><td>${gameTag(r.game)}</td><td class="rk ${n <= 3 ? 'p' + n : ''}">${esc(r.place)}</td><td>${esc(r.event)}</td><td>${esc(r.tier)}</td><td>${esc(/^[-–]?$/.test(r.result || '') ? '' : r.result)}</td><td class="n">${esc(r.prize === '-' ? '' : (r.prize || '').replace(/(\d)\.\d+$/, '$1'))}</td></tr>`;
   }).join('')}</tbody></table></div>`;
 }
 
@@ -774,8 +939,10 @@ async function playersPage() {
   const draw = () => {
     const g = game(), q = search.value.trim().toLowerCase();
     const list = all.filter(p => (!g || p.game === g) && (!q || p.id.toLowerCase().includes(q) || p.team.toLowerCase().includes(q)))
-      .sort((a, b) => (!!b.org - !!a.org) || a.id.localeCompare(b.id)).slice(0, 400);
-    fill('players', list.map(p => `<a class="pl" href="${pHref(p.game, p.id)}">${logo(p.org, p.team, 'm')}<span class="min0"><b>${esc(p.id)}</b><span>${p.team ? esc(p.team) : 'Free agent'}, ${esc(GAMES[p.game] || p.game)}</span></span></a>`).join('') || empty('No player matches that search.'));
+      .sort((a, b) => (!!b.org - !!a.org) || a.id.localeCompare(b.id));
+    const el = $('[data-list="players"]'), key = g + '|' + q;
+    if (el._key !== key) { el.dataset.at = 0; el.style.minHeight = ''; el._key = key; }
+    pagedList(el, list.map(p => `<a class="pl" href="${pHref(p.game, p.id)}">${logo(p.org, p.team, 'm')}<span class="min0"><b>${esc(p.id)}</b><span>${p.team ? esc(p.team) : 'Free agent'}, ${esc(GAMES[p.game] || p.game)}</span></span></a>`), 30, 'No player matches that search.');
   };
   const game = gameChips(used(all), draw);
   search.addEventListener('input', draw);
@@ -817,7 +984,9 @@ async function transfersPage() {
   const all = await load('transfers');
   const draw = () => {
     const g = game();
-    fill('transfers', all.filter(t => !g || t.game === g).map(moveRow).join('') || empty('No transfers here yet.'));
+    const el = $('[data-list="transfers"]');
+    if (el._key !== g) { el.dataset.at = 0; el.style.minHeight = ''; el._key = g; }
+    pagedList(el, all.filter(t => !g || t.game === g).map(moveRow), 15, 'No transfers here yet.');
   };
   const game = gameChips(used(all), draw);
   draw();
@@ -977,10 +1146,16 @@ async function comparePage() {
       <div class="table-wrap"><table class="t cmp"><thead><tr><th>Last ${span}${g ? ', ' + esc(GAMES[g]) : ''}</th>${picks.map(s => `<th>${esc(nameOf(s))}</th>`).join('')}</tr></thead><tbody>
       ${rows.map(([k, vals, more, u]) => { const best = Math.max(...vals); return `<tr><td>${k}</td>${vals.map(v => `<td class="${more && v === best && vals.filter(x => x === best).length === 1 ? 'best' : ''}">${fmt(v, u)}</td>`).join('')}</tr>`; }).join('')}
       <tr><td>Form</td>${recs.map(r => `<td>${formStrip(r.form)}</td>`).join('')}</tr></tbody></table></div>
-      <div class="two-col mt16">
-        <section class="chart"><h2>Win rate by title</h2>${shared.length ? hbar(shared.flatMap(x => picks.map((s, i) => { const r = record(matches, s, x, since); return { label: i ? '' : GAMES[x], value: Math.round(r.rate * 100), note: `${nameOf(s)} ${r.w}-${r.l}`, color: colorOf(s, i) }; })), v => v + '%', 100) : empty('No shared title.')}</section>
-        <section class="chart"><h2>Prize money by title</h2><p class="note">USD</p>${prizeRows.length ? hbar(prizeRows, money) : empty('No prize money.')}</section>
-      </div>
+      ${(() => {
+        // one card with a tab each, so a short list never leaves half a card empty beside a long one
+        const panes = [
+          shared.length && ['Win rate', hbar(shared.flatMap(x => picks.map((s, i) => { const r = record(matches, s, x, since); return { label: i ? '' : GAMES[x], value: Math.round(r.rate * 100), note: `${nameOf(s)} ${r.w}-${r.l}`, color: colorOf(s, i) }; })), v => v + '%', 100)],
+          prizeRows.length && ['Prize money', hbar(prizeRows, money)],
+        ].filter(Boolean);
+        return panes.length ? `<section class="chart tabbed fit mt16"><h2>By title</h2>
+          <div class="gtabs" role="tablist">${panes.map(([n], i) => `<button type="button" role="tab" data-tab="${i}" class="${i ? '' : 'on'}">${n}</button>`).join('')}</div>
+          <div class="gpanes">${panes.map(([, html], i) => `<div class="gpane${i ? ' hide' : ''}">${html}</div>`).join('')}</div></section>` : '';
+      })()}
       <section class="mt16"><h2 class="h2">When they met</h2>${meet.length ? `<div class="fixtures">${meet.slice().reverse().map(fixture).join('')}</div>` : empty('No meetings.')}</section>`;
     paint($('[data-compare]'));
   };
@@ -1024,9 +1199,10 @@ async function intlPage() {
     const stars = (data.players?.valorant || []).filter(p => !g || g === 'valorant');
     // players get credit for every finish abroad their team had while they were on it
     const carriers = (data.carriers || []).filter(c => !g || c.game === g);
-    const carry = carriers.length ? `<section class="chart wide"><h2>Players who carried India</h2><div class="table-wrap"><table class="t ps"><thead><tr><th></th><th>Player</th>${g ? '' : '<th>Title</th>'}<th>Team</th><th data-tip="Whole career at B-tier and bigger events abroad, world events count double">Points</th><th>Events</th><th>Won</th><th>Podiums</th><th>Best</th><th>Prize share</th>${!g || g === 'valorant' ? '<th>Rating</th>' : ''}</tr></thead><tbody>
-      ${carriers.map((c, i) => `<tr class="${i >= 15 ? 'extra' : ''}"><td class="rk">${i + 1}</td><td><a href="${pHref(c.game, c.id)}"><b>${esc(c.id)}</b></a></td>${g ? '' : `<td>${gameTag(c.game)}</td>`}<td>${ORGS[c.org] ? `<a class="tm" href="${orgHref(c.org)}">${logo(c.org, '')}<span>${esc(nameOf(c.org))}</span></a>` : `<span class="dim">${esc(c.team || 'No team')}</span>`}</td>
-        <td class="n hi"${c.teams > 1 ? ` data-tip="${c.teams} different teams abroad"` : ''}>${c.abroad}</td><td class="n">${c.events}</td><td class="n">${c.wins || ''}</td><td class="n">${c.pods || ''}</td><td class="n"${c.big ? ` data-tip="${esc(c.big)}"` : ''}>${c.best ? ord(c.best) : ''}</td><td class="n">${c.usd ? money(c.usd) : ''}</td>${!g || g === 'valorant' ? `<td class="n">${c.rating ? c.rating.toFixed(2) : ''}</td>` : ''}</tr>`).join('')}</tbody></table></div>
+    const rated = carriers.some(c => c.rating);
+    const carry = carriers.length ? `<section class="chart wide"><h2>Players who carried India</h2><div class="table-wrap"><table class="t ps"><thead><tr><th></th><th>Player</th>${g ? '' : '<th>Title</th>'}<th>Team</th><th data-tip="Whole career at B-tier and bigger events abroad, world events count double">Points</th><th>Events</th><th>Won</th><th>Podiums</th><th>Best</th><th>Prize share</th>${rated ? '<th>Rating</th>' : ''}</tr></thead><tbody>
+      ${carriers.map((c, i) => `<tr class="${i >= 15 ? 'extra' : ''}"><td class="rk">${i + 1}</td><td><a href="${pHref(c.game, c.id)}"><b>${esc(c.id)}</b></a></td>${g ? '' : `<td>${gameTag(c.game)}</td>`}<td>${ORGS[c.org] ? `<a class="tm" href="${orgHref(c.org)}">${logo(c.org, '')}<span>${esc(nameOf(c.org))}</span></a>` : `<span class="dim">${esc(wikiName(c.team) || 'No team')}</span>`}</td>
+        <td class="n hi"${c.teams > 1 ? ` data-tip="${c.teams} different teams abroad"` : ''}>${c.abroad}</td><td class="n">${c.events}</td><td class="n">${c.wins || ''}</td><td class="n">${c.pods || ''}</td><td class="n"${c.big ? ` data-tip="${esc(c.big)}"` : ''}>${c.best ? ord(c.best) : ''}</td><td class="n">${c.usd ? money(c.usd) : ''}</td>${rated ? `<td class="n">${c.rating ? c.rating.toFixed(2) : ''}</td>` : ''}</tr>`).join('')}</tbody></table></div>
       ${pager(carriers.length, 15)}</section>` : '';
     box.innerHTML = `
       <div class="itiles">${tile(tot.ev, 'Finishes abroad')}${tile(tot.wins, 'Titles')}${tile(tot.pods, 'Podiums')}<div class="itile"><b>${money(Math.round(tot.usd))}</b><span>Prize money</span></div>${W + L ? `<div class="itile" data-tip="Matches at international events against foreign teams"><b>${W}<i>-</i>${L}</b><span>vs foreign teams, ${Math.round(100 * W / (W + L))}%</span></div>` : ''}</div>
@@ -1091,6 +1267,20 @@ async function plainMatch(k, headEl, bodyEl) {
   const maps = (m.maps || []).length ? `<section class="map-sum"><div class="maps-list">${m.maps.map(mp => `<div><b>${esc(mp.map)}</b><span>${esc(mp.score.join(' - '))}</span></div>`).join('')}</div></section>` : '';
   bodyEl.innerHTML = maps + await before(m.teams, m.game, m.time, x => x === m);
   paint(bodyEl);
+}
+
+// VLR pages lag: a map that never started still lists at 0-0, the header score can sit at 0:0
+// after the maps are done, and benched players show with empty stat lines
+const mapDone = sc => Math.max(...sc) >= 13 && Math.abs(sc[0] - sc[1]) >= 2;
+const statted = p => p && (p.r || p.acs || p.k);
+function tidyVal(m) {
+  const maps = (m.maps || []).map(mp => ({ ...mp, map: String(mp.map || '').replace(/\s+(-\s|\d).*$/, '').trim(), players: (mp.players || []).filter(statted) }))
+    .filter(mp => mp.map && !/^tbd$/i.test(mp.map) && ((mp.score || []).some(x => +x) || mp.rounds?.some(r => r.win >= 0) || mp.players.length));
+  const wins = [0, 1].map(k => maps.filter(mp => mapDone(mp.score.map(Number)) && +mp.score[k] > +mp.score[1 - k]).length);
+  const bo = +(String(m.format || '').match(/bo(\d)/i) || [])[1] || 0;
+  const teams = (m.teams || []).map((t, k) => ({ ...t, score: String(Math.max(+t.score || 0, wins[k])) }));
+  const state = m.state !== 'final' && bo && Math.max(...wins) > bo / 2 ? 'final' : m.state;
+  return { ...m, maps, teams, state, players: (m.players || []).filter(statted) };
 }
 
 async function matchPage() {
@@ -1167,7 +1357,7 @@ async function matchPage() {
       <div class="ms-facts facts"><span>${esc(m.event)}</span>${m.stage ? `<span>${esc(m.stage)}</span>` : ''}${m.format ? `<span>${esc(m.format)}</span>` : ''}${m.state !== 'upcoming' ? `<span>${day(m.time)}, ${clock(m.time)} IST</span>` : ''}${m.patch ? `<span>${esc(m.patch)}</span>` : ''}</div>
       ${m.veto ? `<p class="ms-veto">${esc(m.veto)}</p>` : ''}</section>`;
     paint(headEl);
-    const maps = m.state === 'upcoming' ? [] : (m.maps || []).filter(mp => mp.map && !/^tbd$/i.test(mp.map));
+    const maps = m.state === 'upcoming' ? [] : m.maps;
     if (!maps.length) {
       const lu = lineups(m);
       const ctx = m.teams?.length === 2 ? await before(m.teams, 'valorant', m.time, x => String(x.vlr) === id) : '';
@@ -1193,8 +1383,8 @@ async function matchPage() {
   const pull = async () => {
     const m = await fetch('/api/valo/match/' + id + '?v=2').then(r => r.ok ? r.json() : null).catch(() => null);
     if (!m || m.error) { if (!last) headEl.innerHTML = `<div class="wrap page-head"><h1>Match</h1><p>VLR isn't answering right now, try again in a bit.</p></div>`; return; }
-    last = m;
-    await draw(m);
+    last = tidyVal(m);
+    await draw(last);
   };
   await pull();
   if (last?.state !== 'final') every(last?.state === 'live' ? 15000 : 60000, pull);

@@ -60,7 +60,7 @@ export function hbar(items, fmt = v => v, max) {
     return `<div class="br${i >= SHOWN ? ' extra' : ''}" data-tip="${esc(tip)}">
       <span class="bl">${name}</span>
       <span class="bt"><i data-w="${pct}" data-c="${esc(it.color || 'var(--gold)')}" data-d="${Math.min(i, 12) * 35}"></i></span>
-      <span class="bv">${esc(fmt(it.value))}${it.note && it.label ? ` <em>${esc(it.note)}</em>` : ''}</span></div>`;
+      <span class="bv">${esc(fmt(it.value))}${it.note ? ` <em>${esc(it.note)}</em>` : ''}</span></div>`;
   }).join('');
   return `<div class="bars" data-n="${Math.min(items.length, SHOWN)}">${rows}</div>${pager(items.length)}`;
 }

@@ -70,8 +70,26 @@ jobs:
           VLR_CONTACT_URL: https://igc-hq.pages.dev/bot
         run: |
           set +e
-          python app.py --once --team-history 5 --minutes 25 --india --export ../valo-out
-          echo "code=$?" >> "$GITHUB_OUTPUT"
+          python -u app.py --once --team-history 5 --minutes 25 --india --export ../valo-out
+          code=$?
+          if [ "$code" != 0 ]; then
+            echo "first pass ended with $code, trying once more"
+            python -u app.py --once --team-history 5 --minutes 8 --india --export ../valo-out
+            code=$?
+          fi
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          python - <<'PY'
+          import json
+          try:
+              d = json.load(open("../valo-out/index.json"))
+          except Exception as e:
+              print(f"::warning::no index ({e})")
+          else:
+              print("counts", d.get("counts"))
+              for kind, items in (d.get("warnings") or {}).items():
+                  for scope, msg in items.items():
+                      print(f"::warning::{kind} {scope}: {msg}")
+          PY
       - uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         if: always() && steps.done.outputs.skip != '1' && hashFiles('valo-api/valo.sqlite3') != ''
         with:
@@ -82,7 +100,20 @@ jobs:
       - name: Publish when the export is good
         if: steps.done.outputs.skip != '1'
         run: |
-          ok=$(python -c "import json;d=json.load(open('valo-out/index.json'));print('yes' if d.get('ok') and d['counts']['matches'] else 'no')" 2>/dev/null || echo no)
+          ok=$(python - <<'PY'
+          import json
+          def load(path):
+              try:
+                  return json.load(open(path))
+              except Exception:
+                  return {}
+          d = load("valo-out/index.json")
+          old = (load("site/data/vlr/index.json").get("counts") or {}).get("matches") or 0
+          n = (d.get("counts") or {}).get("matches") or 0
+          # layout warnings only block when the export also shrank
+          print("yes" if n and (d.get("ok") or n >= old * 0.95) else "no")
+          PY
+          )
           echo "exit ${{ steps.read.outputs.code }}, ok $ok"
           if [ "$ok" != "yes" ]; then
             echo "keeping the last good export"
