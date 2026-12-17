@@ -15462,50 +15462,6 @@
   "live": false,
   "maps": [
    {
-    "map": "Haven",
-    "score": [
-     10,
-     13
-    ]
-   },
-   {
-    "map": "Bind",
-    "score": [
-     12,
-     14
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "UBF",
-  "teams": [
-   {
-    "name": "Team Luna",
-    "org": "luna",
-    "score": "0",
-    "short": "LUNA",
-    "won": false
-   },
-   {
-    "name": "SIGN Stellar",
-    "org": "",
-    "score": "2",
-    "short": "SGN",
-    "won": true
-   }
-  ],
-  "time": 1777282200,
-  "vlr": 660675
- },
- {
-  "done": true,
-  "event": "VCT GC: SA S1",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
     "map": "Breeze",
     "score": [
      13,
@@ -15540,6 +15496,50 @@
   ],
   "time": 1777282200,
   "vlr": 660684
+ },
+ {
+  "done": true,
+  "event": "VCT GC: SA S1",
+  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Haven",
+    "score": [
+     10,
+     13
+    ]
+   },
+   {
+    "map": "Bind",
+    "score": [
+     12,
+     14
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "UBF",
+  "teams": [
+   {
+    "name": "Team Luna",
+    "org": "luna",
+    "score": "0",
+    "short": "LUNA",
+    "won": false
+   },
+   {
+    "name": "SIGN Stellar",
+    "org": "",
+    "score": "2",
+    "short": "SGN",
+    "won": true
+   }
+  ],
+  "time": 1777282200,
+  "vlr": 660675
  },
  {
   "done": true,
@@ -27341,53 +27341,24 @@
   "games": 3,
   "places": [
    {
-    "name": "Team Flash",
-    "org": "",
-    "short": "FL"
-   },
-   {
-    "name": "RRQ Kazu",
-    "org": "",
-    "short": "RRQ"
-   },
-   {
-    "name": "Team Apex Gaming",
-    "org": "apex",
-    "short": "TAG"
-   }
-  ],
-  "stage": "Day 2 Session 2: BxD",
-  "teams": [],
-  "time": 1794059400
- },
- {
-  "done": true,
-  "event": "FFWS Global Finals 2026: Knockout P1 W1",
-  "event_url": "https://liquipedia.net/freefire/Free_Fire_World_Series/2026/Knockout_Stage/Phase_1/Week_1",
-  "ffa": true,
-  "format": "",
-  "game": "freefire",
-  "games": 6,
-  "places": [
-   {
-    "name": "All Gamers Global",
-    "org": "",
-    "short": "AG"
-   },
-   {
-    "name": "Team Apex Gaming",
-    "org": "apex",
-    "short": "TAG"
-   },
-   {
     "name": "LOS",
     "org": "",
     "short": "LOS"
+   },
+   {
+    "name": "GunDynasty",
+    "org": "",
+    "short": "GD"
+   },
+   {
+    "name": "Team Flash",
+    "org": "",
+    "short": "FL"
    }
   ],
   "stage": "Day 3 Session 1: AxD",
   "teams": [],
-  "time": 1794122100
+  "time": 1794127800
  },
  {
   "done": true,
@@ -33228,17 +33199,33 @@
   "vlr": 801734
  },
  {
-  "done": false,
+  "done": true,
   "event": "Triple R Asian League: Survival",
   "event_url": "https://liquipedia.net/freefire/Mr_Triple_R/Asian_League:_7M_Edition/2026/Survival_Stage",
   "ffa": true,
   "format": "",
   "game": "freefire",
-  "games": 1,
-  "places": [],
+  "games": 6,
+  "places": [
+   {
+    "name": "Titan Esports Club",
+    "org": "",
+    "short": "TEC"
+   },
+   {
+    "name": "GOW",
+    "org": "",
+    "short": "GOW"
+   },
+   {
+    "name": "Total Winner Esports",
+    "org": "",
+    "short": "TW"
+   }
+  ],
   "stage": "Day 1",
   "teams": [],
-  "time": 1797527400
+  "time": 1797521400
  },
  {
   "done": false,
