@@ -2805,39 +2805,5 @@
   "to": "Crux Requiem",
   "to_org": "",
   "to_role": ""
- },
- {
-  "date": "2026-10-15",
-  "from": "",
-  "from_org": "",
-  "from_role": "",
-  "game": "fc",
-  "players": [
-   {
-    "flag": "es",
-    "name": "AndresCYTorres7"
-   }
-  ],
-  "source": "https://x.com/GodLike_in/status/2110724876717674825",
-  "to": "GodLike Esports",
-  "to_org": "godlike",
-  "to_role": "Coach"
- },
- {
-  "date": "2026-10-15",
-  "from": "",
-  "from_org": "",
-  "from_role": "",
-  "game": "fc",
-  "players": [
-   {
-    "flag": "ro",
-    "name": "RvPLegend"
-   }
-  ],
-  "source": "https://x.com/GodLike_in/status/2110724876717674825",
-  "to": "GodLike Esports",
-  "to_org": "godlike",
-  "to_role": ""
  }
 ]
