@@ -1,7 +1,7 @@
 {
  "apex": {
   "brackets": {},
-  "checked": 1797495936,
+  "checked": 1797496352,
   "read": 1797490103
  },
  "bgmi": {
@@ -22,36 +22,32 @@
     "pmgc26grfn"
    ]
   },
-  "checked": 1797495876,
+  "checked": 1797496292,
   "read": 1797493633
  },
  "brawl": {
   "brackets": {},
-  "checked": 1797495930,
+  "checked": 1797496347,
   "read": 1797489557
  },
  "codm": {
   "brackets": {},
-  "checked": 1797495923,
+  "checked": 1797496295,
   "read": 1797489376
  },
  "cs2": {
-  "brackets": {
-   "ESL/Challenger League/Season 52/North America": [
-    "rdqHpafJsQ"
-   ]
-  },
-  "checked": 1797495928,
-  "read": 1797490623
+  "brackets": {},
+  "checked": 1797496301,
+  "read": 1797496347
  },
  "fc": {
   "brackets": {},
-  "checked": 1797495938,
+  "checked": 1797496354,
   "read": 1797490162
  },
  "fgc": {
   "brackets": {},
-  "checked": 1797495940,
+  "checked": 1797496356,
   "read": 1797490223
  },
  "freefire": {
@@ -70,7 +66,7 @@
     "rrral26svs"
    ]
   },
-  "checked": 1797495923,
+  "checked": 1797496297,
   "read": 1797476449
  },
  "mlbb": {
@@ -83,17 +79,17 @@
     "MLMSPL2026"
    ]
   },
-  "checked": 1797495932,
+  "checked": 1797496348,
   "read": 1797486511
  },
  "rl": {
   "brackets": {},
-  "checked": 1797495934,
+  "checked": 1797496350,
   "read": 1797490040
  },
  "unite": {
   "brackets": {},
-  "checked": 1797495926,
+  "checked": 1797496299,
   "read": 1797489434
  },
  "valorant": {
@@ -102,7 +98,7 @@
     "KickO27LCQ"
    ]
   },
-  "checked": 1797495876,
+  "checked": 1797496293,
   "read": 1797495923
  }
 }
