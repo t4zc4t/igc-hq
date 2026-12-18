@@ -75,7 +75,7 @@
   "done": true,
   "event": "Snapdragon Pro Series S1: India Split 1 Open Finals",
   "event_url": "https://liquipedia.net/brawlstars/ESL/Snapdragon_Pro_Series/2022/Season_1/India/Split_1/Mobile_Open/Finals#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -99,7 +99,7 @@
   "done": true,
   "event": "Snapdragon Pro Series S1: India Split 1 Open Finals",
   "event_url": "https://liquipedia.net/brawlstars/ESL/Snapdragon_Pro_Series/2022/Season_1/India/Split_1/Mobile_Open/Finals#Results",
-  "format": "Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -267,7 +267,7 @@
   "done": true,
   "event": "SPS S1: India Challenge Season",
   "event_url": "https://liquipedia.net/brawlstars/ESL/Snapdragon_Pro_Series/2022/Season_1/India/Mobile_Challenge/Season#Week_1",
-  "format": "Week 1 - Bo3",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -291,7 +291,7 @@
   "done": true,
   "event": "BSC 23: S1 IND MQ",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2023/Season_1/India/Monthly_Qualifier#Results_(Top_16)",
-  "format": "Results (Top 16) - Bo3",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -315,7 +315,7 @@
   "done": true,
   "event": "SPS S1: India Challenge Season",
   "event_url": "https://liquipedia.net/brawlstars/ESL/Snapdragon_Pro_Series/2022/Season_1/India/Mobile_Challenge/Season#Week_2",
-  "format": "Week 2 - Bo3",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -435,7 +435,7 @@
   "done": true,
   "event": "SPS S1: India Challenge Season",
   "event_url": "https://liquipedia.net/brawlstars/ESL/Snapdragon_Pro_Series/2022/Season_1/India/Mobile_Challenge/Season#Week_3",
-  "format": "Week 3 - Bo3",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -459,7 +459,7 @@
   "done": true,
   "event": "SPS S1: India Challenge Finals",
   "event_url": "https://liquipedia.net/brawlstars/ESL/Snapdragon_Pro_Series/2022/Season_1/India/Mobile_Challenge/Finals#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -483,7 +483,7 @@
   "done": true,
   "event": "SPS S1: India Challenge Finals",
   "event_url": "https://liquipedia.net/brawlstars/ESL/Snapdragon_Pro_Series/2022/Season_1/India/Mobile_Challenge/Finals#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -507,7 +507,7 @@
   "done": true,
   "event": "SPS S1: India Challenge Finals",
   "event_url": "https://liquipedia.net/brawlstars/ESL/Snapdragon_Pro_Series/2022/Season_1/India/Mobile_Challenge/Finals#Results",
-  "format": "Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -531,7 +531,7 @@
   "done": true,
   "event": "BSC 23: S2 IND MF",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2023/Season_2/India/Monthly_Finals#Results",
-  "format": "Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -723,7 +723,7 @@
   "done": true,
   "event": "BSC 23: S3 IND MF",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2023/Season_3/India/Monthly_Finals#Results",
-  "format": "Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -939,7 +939,7 @@
   "done": true,
   "event": "BSC 23: S4 IND MQ T8",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2023/Season_4/India/Monthly_Qualifier_Top_8#Results",
-  "format": "Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -963,7 +963,7 @@
   "done": true,
   "event": "BSC 23: S4 IND MF",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2023/Season_4/India/Monthly_Finals#Results",
-  "format": "Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -1083,7 +1083,7 @@
   "done": true,
   "event": "BSC 23: S6 IND MQ T8",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2023/Season_6/India/Monthly_Qualifier_Top_8#Results",
-  "format": "Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -1755,7 +1755,7 @@
   "done": true,
   "event": "LPL S1 SEA MF",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2025/LPL/Season_1/Southeast_Asia/Monthly_Finals#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -1779,7 +1779,7 @@
   "done": true,
   "event": "LPL S1 SEA MF",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2025/LPL/Season_1/Southeast_Asia/Monthly_Finals#Results",
-  "format": "Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -1803,7 +1803,7 @@
   "done": true,
   "event": "LPL S1 SEA MF",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2025/LPL/Season_1/Southeast_Asia/Monthly_Finals#Results",
-  "format": "Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -2262,7 +2262,7 @@
   "done": true,
   "event": "LPL S2 SEA MF",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2025/LPL/Season_2/Southeast_Asia/Monthly_Finals#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -2286,7 +2286,7 @@
   "done": true,
   "event": "LPL S2 SEA MF",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2025/LPL/Season_2/Southeast_Asia/Monthly_Finals#Results",
-  "format": "Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -2310,7 +2310,7 @@
   "done": true,
   "event": "LPL S2 SEA MF",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2025/LPL/Season_2/Southeast_Asia/Monthly_Finals#Results",
-  "format": "Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -2334,7 +2334,7 @@
   "done": true,
   "event": "LPL Road to BC Finals",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2025/LPL/Road_to_Brawl_Cup_Finals#Results",
-  "format": "Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -2358,7 +2358,7 @@
   "done": true,
   "event": "LPL Road to BC Finals",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2025/LPL/Road_to_Brawl_Cup_Finals#Results",
-  "format": "Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -2430,7 +2430,7 @@
   "done": true,
   "event": "UPCore Champions League",
   "event_url": "https://liquipedia.net/brawlstars/UPCore_Champions_League_Finals#Matches",
-  "format": "Matches - Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -2454,7 +2454,7 @@
   "done": true,
   "event": "UPCore Champions League",
   "event_url": "https://liquipedia.net/brawlstars/UPCore_Champions_League_Finals#Matches",
-  "format": "Matches - Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -2478,7 +2478,7 @@
   "done": true,
   "event": "UPCore Champions League",
   "event_url": "https://liquipedia.net/brawlstars/UPCore_Champions_League_Finals#Matches",
-  "format": "Matches - Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -2502,7 +2502,7 @@
   "done": true,
   "event": "UPCore Champions League",
   "event_url": "https://liquipedia.net/brawlstars/UPCore_Champions_League_Finals#Matches",
-  "format": "Matches - Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -2526,7 +2526,7 @@
   "done": true,
   "event": "UPCore Champions League",
   "event_url": "https://liquipedia.net/brawlstars/UPCore_Champions_League_Finals#Matches",
-  "format": "Matches - Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -2645,7 +2645,7 @@
   "done": true,
   "event": "BSC 25: Brawl Cup",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2025/Brawl_Cup#Group_A",
-  "format": "Group A - Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -2669,7 +2669,7 @@
   "done": true,
   "event": "BSC 25: Brawl Cup",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2025/Brawl_Cup#Group_A",
-  "format": "Group A - Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -2741,7 +2741,7 @@
   "done": true,
   "event": "UPCore Champions League",
   "event_url": "https://liquipedia.net/brawlstars/UPCore_Champions_League_Finals#Playoffs",
-  "format": "Playoffs - Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -2765,7 +2765,7 @@
   "done": true,
   "event": "UPCore Champions League",
   "event_url": "https://liquipedia.net/brawlstars/UPCore_Champions_League_Finals#Playoffs",
-  "format": "Playoffs - Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -2789,7 +2789,7 @@
   "done": true,
   "event": "UPCore Champions League",
   "event_url": "https://liquipedia.net/brawlstars/UPCore_Champions_League_Finals#Playoffs",
-  "format": "Playoffs - Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -2813,7 +2813,7 @@
   "done": true,
   "event": "UPCore Champions League",
   "event_url": "https://liquipedia.net/brawlstars/UPCore_Champions_League_Finals#Playoffs",
-  "format": "Playoffs - Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -2888,7 +2888,7 @@
   "done": true,
   "event": "LPL S3 SEA MF",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2025/LPL/Season_3/Southeast_Asia/Monthly_Finals#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -2912,7 +2912,7 @@
   "done": true,
   "event": "LPL S3 SEA MF",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2025/LPL/Season_3/Southeast_Asia/Monthly_Finals#Results",
-  "format": "Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -2936,7 +2936,7 @@
   "done": true,
   "event": "LPL S3 SEA MF",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2025/LPL/Season_3/Southeast_Asia/Monthly_Finals#Results",
-  "format": "Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -3055,7 +3055,7 @@
   "done": true,
   "event": "LPL S4 SEA MF",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2025/LPL/Season_4/Southeast_Asia/Monthly_Finals#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -3079,7 +3079,7 @@
   "done": true,
   "event": "LPL S4 SEA MF",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2025/LPL/Season_4/Southeast_Asia/Monthly_Finals#Results",
-  "format": "Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -3103,7 +3103,7 @@
   "done": true,
   "event": "LPL S4 SEA MF",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2025/LPL/Season_4/Southeast_Asia/Monthly_Finals#Results",
-  "format": "Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -3612,7 +3612,7 @@
   "done": true,
   "event": "LPL S5 SEA MF",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2025/LPL/Season_5/Southeast_Asia/Monthly_Finals#Results",
-  "format": "Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -3636,7 +3636,7 @@
   "done": true,
   "event": "LPL S5 SEA MF",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2025/LPL/Season_5/Southeast_Asia/Monthly_Finals#Results",
-  "format": "Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -4164,7 +4164,7 @@
   "done": true,
   "event": "BSC 2025: LCQ",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2025/Last_Chance_Qualifier#Group_A",
-  "format": "Group A - Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -4212,7 +4212,7 @@
   "done": true,
   "event": "BSC 2025: LCQ",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2025/Last_Chance_Qualifier#Group_A",
-  "format": "Group A - Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -4260,7 +4260,7 @@
   "done": true,
   "event": "BSC 2025: LCQ",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2025/Last_Chance_Qualifier#Elimination_Matches",
-  "format": "Elimination Matches - Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -5388,7 +5388,7 @@
   "done": true,
   "event": "World Finals 2025",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_World_Finals/2025#Group_A",
-  "format": "Group A - Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -5484,7 +5484,7 @@
   "done": true,
   "event": "World Finals 2025",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_World_Finals/2025#Group_A",
-  "format": "Group A - Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -5580,7 +5580,7 @@
   "done": true,
   "event": "World Finals 2025",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_World_Finals/2025#Group_A",
-  "format": "Group A - Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -5700,7 +5700,7 @@
   "done": true,
   "event": "World Finals 2025",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_World_Finals/2025#Playoffs",
-  "format": "Playoffs - Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -5796,7 +5796,7 @@
   "done": true,
   "event": "World Finals 2025",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_World_Finals/2025#Playoffs",
-  "format": "Playoffs - Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -7788,7 +7788,7 @@
   "done": true,
   "event": "BSC 26: RTBC SEA",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2026/Road_to_Brawl_Cup_SESA/Regional_League/Southeast_Asia#Day_1",
-  "format": "Day 1 - Bo3",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -7812,7 +7812,7 @@
   "done": true,
   "event": "BSC 26: RTBC SEA",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2026/Road_to_Brawl_Cup_SESA/Regional_League/Southeast_Asia#Day_1",
-  "format": "Day 1 - Bo3",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -7836,7 +7836,7 @@
   "done": true,
   "event": "BSC 26: RTBC SEA",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2026/Road_to_Brawl_Cup_SESA/Regional_League/Southeast_Asia#Day_1",
-  "format": "Day 1 - Bo3",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -7908,7 +7908,7 @@
   "done": true,
   "event": "BSC 26: RTBC SEA",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2026/Road_to_Brawl_Cup_SESA/Regional_League/Southeast_Asia#Regional_Finals",
-  "format": "Regional Finals - Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -7932,7 +7932,7 @@
   "done": true,
   "event": "BSC 26: RTBC SEA",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2026/Road_to_Brawl_Cup_SESA/Regional_League/Southeast_Asia#Regional_Finals",
-  "format": "Regional Finals - Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -8346,7 +8346,7 @@
   "done": true,
   "event": "BSC 26: RTBC Dec.",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2026/Road_to_Brawl_Cup_SESA/Decider_Playoffs#Day_1",
-  "format": "Day 1 - Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -8370,7 +8370,7 @@
   "done": true,
   "event": "BSC 26: RTBC Dec.",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2026/Road_to_Brawl_Cup_SESA/Decider_Playoffs#Day_1",
-  "format": "Day 1 - Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -8987,7 +8987,7 @@
   "done": true,
   "event": "BSC 26: RTBC Dec.",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2026/Road_to_Brawl_Cup_SESA/Decider_Playoffs#Day_2",
-  "format": "Day 2 - Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -9035,7 +9035,7 @@
   "done": true,
   "event": "BSC 26: RTBC Dec.",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2026/Road_to_Brawl_Cup_SESA/Decider_Playoffs#Day_2",
-  "format": "Day 2 - Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -9059,7 +9059,7 @@
   "done": true,
   "event": "BSC 26: RTBC Dec.",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2026/Road_to_Brawl_Cup_SESA/Decider_Playoffs#Day_2",
-  "format": "Day 2 - Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -10884,7 +10884,7 @@
   "teams": [
    {
     "name": "xCrew",
-    "org": "",
+    "org": "xcrew",
     "score": "0",
     "short": "XRE",
     "won": false
@@ -11211,7 +11211,7 @@
   "teams": [
    {
     "name": "xCrew",
-    "org": "",
+    "org": "xcrew",
     "score": "0",
     "short": "XRE",
     "won": false
@@ -11395,7 +11395,7 @@
   "teams": [
    {
     "name": "xCrew",
-    "org": "",
+    "org": "xcrew",
     "score": "0",
     "short": "XRE",
     "won": false
@@ -11873,7 +11873,7 @@
    },
    {
     "name": "xCrew",
-    "org": "",
+    "org": "xcrew",
     "score": "0",
     "short": "XRE",
     "won": false
@@ -11982,7 +11982,7 @@
   "teams": [
    {
     "name": "xCrew",
-    "org": "",
+    "org": "xcrew",
     "score": "2",
     "short": "XRE",
     "won": true
@@ -15597,7 +15597,7 @@
   "done": true,
   "event": "BSC 26: Brawl Cup",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2026/Brawl_Cup#Group_C",
-  "format": "Group C - Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -15679,7 +15679,7 @@
   "done": true,
   "event": "BSC 26: Brawl Cup",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2026/Brawl_Cup#Group_C",
-  "format": "Group C - Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -15935,7 +15935,7 @@
   "done": true,
   "event": "BSC 26: Brawl Cup",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2026/Brawl_Cup#Playoffs",
-  "format": "Playoffs - Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -17614,7 +17614,7 @@
   "done": true,
   "event": "BS Chal SEA S1 MF",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Challengers/Southeast_Asia/Season_1/Monthly_Finals#Results",
-  "format": "Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -17878,7 +17878,7 @@
   "done": true,
   "event": "BS Chal SEA S1 MF",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Challengers/Southeast_Asia/Season_1/Monthly_Finals#Results",
-  "format": "Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -17950,7 +17950,7 @@
   "done": true,
   "event": "BS Chal SEA S1 MF",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Challengers/Southeast_Asia/Season_1/Monthly_Finals#Results",
-  "format": "Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -18309,7 +18309,7 @@
   "done": true,
   "event": "BS Chal SEA S2 MF",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Challengers/Southeast_Asia/Season_2/Monthly_Finals#Results",
-  "format": "Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -18696,7 +18696,7 @@
   "done": true,
   "event": "BS Chal SEA S2 MF",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Challengers/Southeast_Asia/Season_2/Monthly_Finals#Results",
-  "format": "Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -18768,7 +18768,7 @@
   "done": true,
   "event": "BS Chal SEA S2 MF",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Challengers/Southeast_Asia/Season_2/Monthly_Finals#Results",
-  "format": "Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -20663,7 +20663,7 @@
   "done": true,
   "event": "BS Chal SEA S3 MF",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Challengers/Southeast_Asia/Season_3/Monthly_Finals#Results",
-  "format": "Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -20687,7 +20687,7 @@
   "done": true,
   "event": "BS Chal SEA S3 MF",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Challengers/Southeast_Asia/Season_3/Monthly_Finals#Results",
-  "format": "Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -21025,7 +21025,7 @@
   "done": true,
   "event": "BS Chal: Southeast Asia",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Challengers/Southeast_Asia/Finals#Results",
-  "format": "Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -22875,7 +22875,7 @@
   "done": true,
   "event": "BS Chal: Finals",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Challengers/Finals#Group_B",
-  "format": "Group B - Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -22899,7 +22899,7 @@
   "done": true,
   "event": "BS Chal: Finals",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Challengers/Finals#Group_B",
-  "format": "Group B - Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -23096,7 +23096,7 @@
   "done": true,
   "event": "BS Chal: Finals",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Challengers/Finals#Playoffs",
-  "format": "Playoffs - Bo5",
+  "format": "",
   "game": "brawl",
   "teams": [
    {
@@ -31089,12 +31089,12 @@
   "vlr": 799042
  },
  {
-  "done": false,
+  "done": true,
   "event": "VCT Pacific: Kickoff LCQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/Last_Chance_Qualifier#Results",
   "format": "Bo3",
   "game": "valorant",
-  "live": true,
+  "live": false,
   "source": "vlr",
   "stage": "Main Event–Lower Round 1",
   "teams": [
@@ -31108,9 +31108,9 @@
    {
     "name": "Kryon Esports",
     "org": "kryon",
-    "score": "1",
+    "score": "2",
     "short": "Kryon Esports",
-    "won": false
+    "won": true
    }
   ],
   "time": 1797591900,
@@ -31163,6 +31163,30 @@
    }
   ],
   "time": 1797665400
+ },
+ {
+  "done": false,
+  "event": "VCT Pacific: Kickoff LCQ",
+  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/Last_Chance_Qualifier#Results",
+  "format": "Bo5",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Sharper Esports",
+    "org": "",
+    "score": "",
+    "short": "SP",
+    "won": false
+   },
+   {
+    "name": "Kryon Esports",
+    "org": "kryon",
+    "score": "",
+    "short": "KRN",
+    "won": false
+   }
+  ],
+  "time": 1797667200
  },
  {
   "done": false,
