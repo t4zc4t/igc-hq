@@ -12180,50 +12180,6 @@
   "live": false,
   "maps": [
    {
-    "map": "Breeze",
-    "score": [
-     13,
-     9
-    ]
-   },
-   {
-    "map": "Haven",
-    "score": [
-     13,
-     3
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "LBF",
-  "teams": [
-   {
-    "name": "Team Luna",
-    "org": "luna",
-    "score": "2",
-    "short": "LUNA",
-    "won": true
-   },
-   {
-    "name": "ZEXAR ROSE",
-    "org": "zexar-rose",
-    "score": "0",
-    "short": "ZEXAR ROSE",
-    "won": false
-   }
-  ],
-  "time": 1777282200,
-  "vlr": 660684
- },
- {
-  "done": true,
-  "event": "GC 26: SA Split 1",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
     "map": "Haven",
     "score": [
      10,
@@ -12258,6 +12214,50 @@
   ],
   "time": 1777282200,
   "vlr": 660675
+ },
+ {
+  "done": true,
+  "event": "GC 26: SA Split 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Breeze",
+    "score": [
+     13,
+     9
+    ]
+   },
+   {
+    "map": "Haven",
+    "score": [
+     13,
+     3
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "LBF",
+  "teams": [
+   {
+    "name": "Team Luna",
+    "org": "luna",
+    "score": "2",
+    "short": "LUNA",
+    "won": true
+   },
+   {
+    "name": "ZEXAR ROSE",
+    "org": "zexar-rose",
+    "score": "0",
+    "short": "ZEXAR ROSE",
+    "won": false
+   }
+  ],
+  "time": 1777282200,
+  "vlr": 660684
  },
  {
   "done": true,
@@ -20961,7 +20961,7 @@
   "event": "BMSD 2026",
   "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Qualifiers",
   "ffa": true,
-  "format": "Week 1 Group C",
+  "format": "",
   "game": "bgmi",
   "games": 3,
   "places": [
@@ -20990,7 +20990,7 @@
   "event": "BMSD 2026",
   "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Qualifiers",
   "ffa": true,
-  "format": "Week 1 Group C",
+  "format": "",
   "game": "bgmi",
   "games": 3,
   "places": [
@@ -21048,7 +21048,7 @@
   "event": "BMSD 2026",
   "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Qualifiers",
   "ffa": true,
-  "format": "Week 2 Group C",
+  "format": "",
   "game": "bgmi",
   "games": 6,
   "places": [
@@ -21125,7 +21125,7 @@
   "event": "BMSD 2026",
   "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Qualifiers",
   "ffa": true,
-  "format": "Week 2 Group B",
+  "format": "",
   "game": "bgmi",
   "games": 6,
   "places": [
@@ -21207,7 +21207,7 @@
   "event": "BMSD 2026",
   "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Qualifiers",
   "ffa": true,
-  "format": "Week 2 Group A",
+  "format": "",
   "game": "bgmi",
   "games": 6,
   "places": [
@@ -21236,7 +21236,7 @@
   "event": "BMSD 2026",
   "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Qualifiers",
   "ffa": true,
-  "format": "Week 3 Group C",
+  "format": "",
   "game": "bgmi",
   "games": 6,
   "places": [
@@ -21265,7 +21265,7 @@
   "event": "BMSD 2026",
   "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Qualifiers",
   "ffa": true,
-  "format": "Week 3 Group B",
+  "format": "",
   "game": "bgmi",
   "games": 6,
   "places": [
@@ -21294,7 +21294,7 @@
   "event": "BMSD 2026",
   "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Qualifiers",
   "ffa": true,
-  "format": "Week 3 Group A",
+  "format": "",
   "game": "bgmi",
   "games": 6,
   "places": [
@@ -21323,7 +21323,7 @@
   "event": "BMSD 2026",
   "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Upper_Bracket",
   "ffa": true,
-  "format": "Upper Bracket",
+  "format": "",
   "game": "bgmi",
   "games": 6,
   "places": [
@@ -21352,7 +21352,7 @@
   "event": "BMSD 2026",
   "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Upper_Bracket",
   "ffa": true,
-  "format": "Upper Bracket",
+  "format": "",
   "game": "bgmi",
   "games": 6,
   "places": [
@@ -21525,7 +21525,7 @@
   "event": "BMSD 2026",
   "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Upper_Bracket",
   "ffa": true,
-  "format": "Upper Bracket",
+  "format": "",
   "game": "bgmi",
   "games": 6,
   "places": [
@@ -21583,7 +21583,7 @@
   "event": "BMSD 2026",
   "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Lower_Bracket",
   "ffa": true,
-  "format": "Lower Bracket",
+  "format": "",
   "game": "bgmi",
   "games": 6,
   "places": [
@@ -21641,7 +21641,7 @@
   "event": "BMSD 2026",
   "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Lower_Bracket",
   "ffa": true,
-  "format": "Lower Bracket",
+  "format": "",
   "game": "bgmi",
   "games": 6,
   "places": [
@@ -21670,7 +21670,7 @@
   "event": "BMSD 2026",
   "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Lower_Bracket",
   "ffa": true,
-  "format": "Lower Bracket",
+  "format": "",
   "game": "bgmi",
   "games": 6,
   "places": [
@@ -21699,7 +21699,7 @@
   "event": "BMSD 2026",
   "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Semi_Finals",
   "ffa": true,
-  "format": "Semi Finals",
+  "format": "",
   "game": "bgmi",
   "games": 6,
   "places": [
@@ -21728,7 +21728,7 @@
   "event": "BMSD 2026",
   "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Semi_Finals",
   "ffa": true,
-  "format": "Semi Finals",
+  "format": "",
   "game": "bgmi",
   "games": 6,
   "places": [
@@ -21757,7 +21757,7 @@
   "event": "BMSD 2026",
   "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Semi_Finals",
   "ffa": true,
-  "format": "Semi Finals",
+  "format": "",
   "game": "bgmi",
   "games": 6,
   "places": [
@@ -21786,7 +21786,7 @@
   "event": "BMSD 2026",
   "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Semi_Finals",
   "ffa": true,
-  "format": "Semi Finals",
+  "format": "",
   "game": "bgmi",
   "games": 6,
   "places": [
@@ -21815,7 +21815,7 @@
   "event": "BMSD 2026",
   "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Last_Chance",
   "ffa": true,
-  "format": "Last Chance",
+  "format": "",
   "game": "bgmi",
   "games": 6,
   "places": [
@@ -21844,7 +21844,7 @@
   "event": "BMSD 2026",
   "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Last_Chance",
   "ffa": true,
-  "format": "Last Chance",
+  "format": "",
   "game": "bgmi",
   "games": 6,
   "places": [
@@ -21897,7 +21897,7 @@
   "event": "BMSD 2026",
   "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Grand_Finals",
   "ffa": true,
-  "format": "Grand Finals",
+  "format": "",
   "game": "bgmi",
   "games": 6,
   "places": [
@@ -21974,7 +21974,7 @@
   "event": "BMSD 2026",
   "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Grand_Finals",
   "ffa": true,
-  "format": "Grand Finals",
+  "format": "",
   "game": "bgmi",
   "games": 6,
   "places": [
@@ -22003,7 +22003,7 @@
   "event": "BMSD 2026",
   "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Grand_Finals",
   "ffa": true,
-  "format": "Grand Finals",
+  "format": "",
   "game": "bgmi",
   "games": 6,
   "places": [
@@ -26843,7 +26843,7 @@
   "event": "PMGC 2026",
   "event_url": "https://liquipedia.net/pubgmobile/PUBG_Mobile_Global_Championship/2026/The_Gauntlet",
   "ffa": true,
-  "format": "The Gauntlet",
+  "format": "",
   "game": "bgmi",
   "games": 6,
   "places": [
@@ -26993,7 +26993,7 @@
   "event": "PMGC 2026",
   "event_url": "https://liquipedia.net/pubgmobile/PUBG_Mobile_Global_Championship/2026/The_Gauntlet",
   "ffa": true,
-  "format": "The Gauntlet",
+  "format": "",
   "game": "bgmi",
   "games": 6,
   "places": [
@@ -28033,7 +28033,7 @@
   "event": "CEGC 2026",
   "event_url": "https://liquipedia.net/pubgmobile/Chennai_Esports_Global_Championship/2026",
   "ffa": true,
-  "format": "Grand Finals 2",
+  "format": "",
   "game": "bgmi",
   "games": 6,
   "places": [
@@ -28062,7 +28062,7 @@
   "event": "PMGC 2026",
   "event_url": "https://liquipedia.net/pubgmobile/PUBG_Mobile_Global_Championship/2026/Grand_Finals",
   "ffa": true,
-  "format": "Grand Finals",
+  "format": "",
   "game": "bgmi",
   "games": 6,
   "places": [
@@ -28120,7 +28120,7 @@
   "event": "CEGC 2026",
   "event_url": "https://liquipedia.net/pubgmobile/Chennai_Esports_Global_Championship/2026",
   "ffa": true,
-  "format": "Grand Finals 2",
+  "format": "",
   "game": "bgmi",
   "games": 6,
   "places": [
@@ -28149,7 +28149,7 @@
   "event": "PMGC 2026",
   "event_url": "https://liquipedia.net/pubgmobile/PUBG_Mobile_Global_Championship/2026/Grand_Finals",
   "ffa": true,
-  "format": "Grand Finals",
+  "format": "",
   "game": "bgmi",
   "games": 6,
   "places": [
@@ -28178,7 +28178,7 @@
   "event": "PMGC 2026",
   "event_url": "https://liquipedia.net/pubgmobile/PUBG_Mobile_Global_Championship/2026",
   "ffa": true,
-  "format": "Showmatch",
+  "format": "",
   "game": "bgmi",
   "games": 1,
   "places": [
@@ -28198,7 +28198,7 @@
     "short": "EA"
    }
   ],
-  "stage": "Showmatch",
+  "stage": "",
   "teams": [],
   "time": 1797141000
  },
@@ -28207,7 +28207,7 @@
   "event": "CEGC 2026",
   "event_url": "https://liquipedia.net/pubgmobile/Chennai_Esports_Global_Championship/2026",
   "ffa": true,
-  "format": "Grand Finals 2",
+  "format": "",
   "game": "bgmi",
   "games": 6,
   "places": [
@@ -28236,7 +28236,7 @@
   "event": "PMGC 2026",
   "event_url": "https://liquipedia.net/pubgmobile/PUBG_Mobile_Global_Championship/2026/Grand_Finals",
   "ffa": true,
-  "format": "Grand Finals",
+  "format": "",
   "game": "bgmi",
   "games": 7,
   "places": [
