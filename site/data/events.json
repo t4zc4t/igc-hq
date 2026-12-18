@@ -136,70 +136,6 @@
   "url": "https://liquipedia.net/pubgmobile/Chennai_Esports_Global_Championship/2026"
  },
  {
-  "country": "Bangladesh",
-  "end": "2026-12-08",
-  "game": "bgmi",
-  "india": false,
-  "name": "Cirkle Gaming Arena",
-  "orgs": [],
-  "prize": "",
-  "start": "2026-12-01",
-  "state": "completed",
-  "tier": "3",
-  "url": "https://liquipedia.net/pubgmobile/Cirkle_Gaming_Arena"
- },
- {
-  "country": "India",
-  "end": "2026-12-08",
-  "game": "bgmi",
-  "india": true,
-  "name": "JioBLAST Gully Wars Showdown",
-  "orgs": [
-   "epigrotive",
-   "genesis",
-   "gladiators",
-   "godlike",
-   "orangutan",
-   "outrage",
-   "revenant-xspark",
-   "tamilas",
-   "vasista",
-   "welt",
-   "wyld-fangs"
-  ],
-  "prize": "",
-  "start": "2026-12-07",
-  "state": "completed",
-  "tier": "3",
-  "url": "https://liquipedia.net/pubgmobile/JioBLAST_Gully_Wars_Showdown/2026"
- },
- {
-  "country": "Europe",
-  "end": "2026-12-20",
-  "game": "valorant",
-  "india": false,
-  "name": "Project Blender: Phase 3",
-  "orgs": [],
-  "prize": "",
-  "start": "2026-12-18",
-  "state": "upcoming",
-  "tier": "A-Tier",
-  "url": "https://liquipedia.net/valorant/Project_Blender/2026/Phase_3"
- },
- {
-  "country": "United States",
-  "end": "2026-12-20",
-  "game": "valorant",
-  "india": false,
-  "name": "SEN City Classic 2026",
-  "orgs": [],
-  "prize": "",
-  "start": "2026-12-18",
-  "state": "upcoming",
-  "tier": "B-Tier",
-  "url": "https://liquipedia.net/valorant/SEN_City_Classic/2026"
- },
- {
   "country": "Brazil",
   "end": "2026-12-18",
   "game": "valorant",
@@ -211,6 +147,19 @@
   "state": "ongoing",
   "tier": "A-Tier",
   "url": "https://liquipedia.net/valorant/VCT/2027/Americas/Kickoff/Last_Chance_Qualifier"
+ },
+ {
+  "country": "Europe",
+  "end": "2026-12-20",
+  "game": "valorant",
+  "india": false,
+  "name": "Project Blender: Phase 3",
+  "orgs": [],
+  "prize": "",
+  "start": "2026-12-18",
+  "state": "ongoing",
+  "tier": "A-Tier",
+  "url": "https://liquipedia.net/valorant/Project_Blender/2026/Phase_3"
  },
  {
   "country": "China",
@@ -240,6 +189,19 @@
   "state": "ongoing",
   "tier": "A-Tier",
   "url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/Last_Chance_Qualifier"
+ },
+ {
+  "country": "United States",
+  "end": "2026-12-20",
+  "game": "valorant",
+  "india": false,
+  "name": "SEN City Classic 2026",
+  "orgs": [],
+  "prize": "",
+  "start": "2026-12-18",
+  "state": "ongoing",
+  "tier": "B-Tier",
+  "url": "https://liquipedia.net/valorant/SEN_City_Classic/2026"
  },
  {
   "country": "Brazil",
@@ -376,7 +338,7 @@
   "end": "2027-01-10",
   "game": "codm",
   "india": false,
-  "name": "CDL '27 Minor 2",
+  "name": "CDL '27 Stage 1 Minor 2",
   "orgs": [],
   "prize": "20000",
   "start": "2027-01-08",
@@ -722,7 +684,7 @@
   "orgs": [],
   "prize": "",
   "start": "2026-12-08",
-  "state": "ongoing",
+  "state": "completed",
   "tier": "2",
   "url": "https://liquipedia.net/freefire/Free_Fire_Clash_Masters/Brazil/2026/Split_2"
  },
@@ -735,7 +697,7 @@
   "orgs": [],
   "prize": "",
   "start": "2026-12-17",
-  "state": "ongoing",
+  "state": "completed",
   "tier": "3",
   "url": "https://liquipedia.net/freefire/Detty_Royale_Showdown/2026"
  },
@@ -936,6 +898,19 @@
   "url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Aeos_Crown/2027/Oceania"
  },
  {
+  "country": "Serbia",
+  "end": "2027-02-28",
+  "game": "cs2",
+  "india": false,
+  "name": "Stake Ranked Episode 7",
+  "orgs": [],
+  "prize": "150000",
+  "start": "2027-02-23",
+  "state": "upcoming",
+  "tier": "A-Tier",
+  "url": "https://liquipedia.net/counterstrike/Stake_Ranked/Episode_7"
+ },
+ {
   "country": "Romania",
   "end": "2027-02-21",
   "game": "cs2",
@@ -981,7 +956,7 @@
   "india": false,
   "name": "BLAST Bounty Season 1 2027",
   "orgs": [],
-  "prize": "500000",
+  "prize": "1250000",
   "start": "2027-01-14",
   "state": "upcoming",
   "tier": "A-Tier",
@@ -1105,19 +1080,6 @@
   "url": "https://liquipedia.net/counterstrike/ESL/Pro_League/Season_24"
  },
  {
-  "country": "Spain",
-  "end": "2026-10-04",
-  "game": "cs2",
-  "india": false,
-  "name": "Stake Ranked Episode 4",
-  "orgs": [],
-  "prize": "100000",
-  "start": "2026-10-01",
-  "state": "completed",
-  "tier": "A-Tier",
-  "url": "https://liquipedia.net/counterstrike/Stake_Ranked/Episode_4"
- },
- {
   "country": "",
   "end": "",
   "game": "brawl",
@@ -1184,6 +1146,19 @@
  },
  {
   "country": "Europe",
+  "end": "",
+  "game": "dota2",
+  "india": false,
+  "name": "Aurora Gaming 1x1 Solo Mid Cup",
+  "orgs": [],
+  "prize": "500",
+  "start": "2026-12-20",
+  "state": "upcoming",
+  "tier": "3",
+  "url": "https://liquipedia.net/dota2/Aurora_Gaming/Aurora_1x1_Solo_Mid_Cup"
+ },
+ {
+  "country": "Europe",
   "end": "2027-01-01",
   "game": "dota2",
   "india": false,
@@ -1246,19 +1221,6 @@
   "state": "upcoming",
   "tier": "1",
   "url": "https://liquipedia.net/dota2/PGL/Wallachia/10"
- },
- {
-  "country": "China",
-  "end": "2027-03-28",
-  "game": "dota2",
-  "india": false,
-  "name": "Clavision Masters 2027",
-  "orgs": [],
-  "prize": "",
-  "start": "2027-03-20",
-  "state": "upcoming",
-  "tier": "1",
-  "url": "https://liquipedia.net/dota2/Clavision/Masters/2027"
  },
  {
   "country": "Southeast Asia",
