@@ -14005,50 +14005,6 @@
   "live": false,
   "maps": [
    {
-    "map": "Breeze",
-    "score": [
-     13,
-     9
-    ]
-   },
-   {
-    "map": "Haven",
-    "score": [
-     13,
-     3
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "LBF",
-  "teams": [
-   {
-    "name": "Team Luna",
-    "org": "luna",
-    "score": "2",
-    "short": "LUNA",
-    "won": true
-   },
-   {
-    "name": "ZEXAR ROSE",
-    "org": "zexar-rose",
-    "score": "0",
-    "short": "ZEXAR ROSE",
-    "won": false
-   }
-  ],
-  "time": 1777285800,
-  "vlr": 660684
- },
- {
-  "done": true,
-  "event": "VCT GC: SA S1",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
     "map": "Haven",
     "score": [
      10,
@@ -14083,6 +14039,50 @@
   ],
   "time": 1777285800,
   "vlr": 660675
+ },
+ {
+  "done": true,
+  "event": "VCT GC: SA S1",
+  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Breeze",
+    "score": [
+     13,
+     9
+    ]
+   },
+   {
+    "map": "Haven",
+    "score": [
+     13,
+     3
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "LBF",
+  "teams": [
+   {
+    "name": "Team Luna",
+    "org": "luna",
+    "score": "2",
+    "short": "LUNA",
+    "won": true
+   },
+   {
+    "name": "ZEXAR ROSE",
+    "org": "zexar-rose",
+    "score": "0",
+    "short": "ZEXAR ROSE",
+    "won": false
+   }
+  ],
+  "time": 1777285800,
+  "vlr": 660684
  },
  {
   "done": true,
@@ -26395,6 +26395,43 @@
  },
  {
   "done": true,
+  "event": "VCT 2027: Pacific Kickoff - South Asia Qualifier",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Lotus",
+    "score": [
+     13,
+     9
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Open Qualifier: Round 1",
+  "teams": [
+   {
+    "name": "TEAM ACHIEVERS",
+    "org": "",
+    "score": "1",
+    "short": "ACHI",
+    "won": true
+   },
+   {
+    "name": "Backlog Warriors",
+    "org": "",
+    "score": "0",
+    "short": "BACK",
+    "won": false
+   }
+  ],
+  "time": 1794994200,
+  "vlr": 791880
+ },
+ {
+  "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(1-0)",
   "format": "",
@@ -26873,6 +26910,43 @@
   ],
   "time": 1795003200,
   "vlr": 791927
+ },
+ {
+  "done": true,
+  "event": "VCT 2027: Pacific Kickoff - South Asia Qualifier",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Haven",
+    "score": [
+     8,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Open Qualifier: Round 2 (0-1)",
+  "teams": [
+   {
+    "name": "Novena",
+    "org": "",
+    "score": "0",
+    "short": "NOVE",
+    "won": false
+   },
+   {
+    "name": "Backlog Warriors",
+    "org": "",
+    "score": "1",
+    "short": "BACK",
+    "won": true
+   }
+  ],
+  "time": 1795003200,
+  "vlr": 791939
  },
  {
   "done": true,
@@ -27491,6 +27565,43 @@
   ],
   "time": 1795012200,
   "vlr": 791956
+ },
+ {
+  "done": true,
+  "event": "VCT 2027: Pacific Kickoff - South Asia Qualifier",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Lotus",
+    "score": [
+     14,
+     12
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Open Qualifier: Round 3 (1-1)",
+  "teams": [
+   {
+    "name": "Backlog Warriors",
+    "org": "",
+    "score": "1",
+    "short": "BACK",
+    "won": true
+   },
+   {
+    "name": "THE IGNYTORS",
+    "org": "",
+    "score": "0",
+    "short": "THE",
+    "won": false
+   }
+  ],
+  "time": 1795012200,
+  "vlr": 791954
  },
  {
   "done": true,
@@ -31060,13 +31171,35 @@
   "vlr": 799041
  },
  {
-  "done": false,
+  "done": true,
   "event": "VCT 2027: America Kickoff - Last Chance Qualifier",
   "event_url": "",
   "format": "",
   "game": "valorant",
-  "live": true,
-  "maps": [],
+  "live": false,
+  "maps": [
+   {
+    "map": "Haven",
+    "score": [
+     13,
+     7
+    ]
+   },
+   {
+    "map": "Lotus",
+    "score": [
+     10,
+     13
+    ]
+   },
+   {
+    "map": "Abyss",
+    "score": [
+     4,
+     13
+    ]
+   }
+  ],
   "source": "vlr",
   "stage": "Main Event–Round Robin",
   "teams": [
@@ -31080,9 +31213,9 @@
    {
     "name": "YFP",
     "org": "",
-    "score": "1",
+    "score": "2",
     "short": "YFP",
-    "won": false
+    "won": true
    }
   ],
   "time": 1797542400,
@@ -31131,6 +31264,35 @@
   ],
   "time": 1797591900,
   "vlr": 801737
+ },
+ {
+  "done": false,
+  "event": "VCT 2027: America Kickoff - Last Chance Qualifier",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": true,
+  "maps": [],
+  "source": "vlr",
+  "stage": "Main Event–Grand Final",
+  "teams": [
+   {
+    "name": "YFP",
+    "org": "",
+    "score": "3",
+    "short": "YFP",
+    "won": false
+   },
+   {
+    "name": "LEONES",
+    "org": "",
+    "score": "1",
+    "short": "LEON",
+    "won": false
+   }
+  ],
+  "time": 1797624000,
+  "vlr": 799044
  },
  {
   "done": false,
