@@ -10884,7 +10884,7 @@
   "teams": [
    {
     "name": "xCrew",
-    "org": "xcrew",
+    "org": "",
     "score": "0",
     "short": "XRE",
     "won": false
@@ -10948,7 +10948,7 @@
   "done": true,
   "event": "RLCS 2026 - SSA Open 4",
   "event_url": "https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/2026/Paris_Major/Sub-Saharan_Africa/Open_4#Group_B",
-  "format": "Group B",
+  "format": "",
   "game": "rl",
   "teams": [
    {
@@ -10972,7 +10972,7 @@
   "done": true,
   "event": "RLCS 2026 - SSA Open 4",
   "event_url": "https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/2026/Paris_Major/Sub-Saharan_Africa/Open_4#Group_B",
-  "format": "Group B",
+  "format": "",
   "game": "rl",
   "teams": [
    {
@@ -10996,7 +10996,7 @@
   "done": true,
   "event": "RLCS 2026 - SSA Open 4",
   "event_url": "https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/2026/Paris_Major/Sub-Saharan_Africa/Open_4#Group_B",
-  "format": "Group B",
+  "format": "",
   "game": "rl",
   "teams": [
    {
@@ -11211,7 +11211,7 @@
   "teams": [
    {
     "name": "xCrew",
-    "org": "xcrew",
+    "org": "",
     "score": "0",
     "short": "XRE",
     "won": false
@@ -11395,7 +11395,7 @@
   "teams": [
    {
     "name": "xCrew",
-    "org": "xcrew",
+    "org": "",
     "score": "0",
     "short": "XRE",
     "won": false
@@ -11698,7 +11698,7 @@
   "done": true,
   "event": "RLCS 2026 - Paris Major: SSA Open 5 - Swiss Group A",
   "event_url": "https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/2026/Paris_Major/Sub-Saharan_Africa/Open_5/Swiss_Group_A#Round_1",
-  "format": "Round 1",
+  "format": "",
   "game": "rl",
   "teams": [
    {
@@ -11722,7 +11722,7 @@
   "done": true,
   "event": "RLCS 2026 - Paris Major: SSA Open 5 - Swiss Group A",
   "event_url": "https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/2026/Paris_Major/Sub-Saharan_Africa/Open_5/Swiss_Group_A#Round_2",
-  "format": "Round 2",
+  "format": "",
   "game": "rl",
   "teams": [
    {
@@ -11746,7 +11746,7 @@
   "done": true,
   "event": "RLCS 2026 - Paris Major: SSA Open 5 - Swiss Group A",
   "event_url": "https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/2026/Paris_Major/Sub-Saharan_Africa/Open_5/Swiss_Group_A#Round_3",
-  "format": "Round 3",
+  "format": "",
   "game": "rl",
   "teams": [
    {
@@ -11770,7 +11770,7 @@
   "done": true,
   "event": "RLCS 2026 - Paris Major: SSA Open 5 - Swiss Group A",
   "event_url": "https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/2026/Paris_Major/Sub-Saharan_Africa/Open_5/Swiss_Group_A#Round_4",
-  "format": "Round 4",
+  "format": "",
   "game": "rl",
   "teams": [
    {
@@ -11794,7 +11794,7 @@
   "done": true,
   "event": "RLCS 2026 - Paris Major: SSA Open 5 - Swiss Group A",
   "event_url": "https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/2026/Paris_Major/Sub-Saharan_Africa/Open_5/Swiss_Group_A#Round_5",
-  "format": "Round 5",
+  "format": "",
   "game": "rl",
   "teams": [
    {
@@ -11873,7 +11873,7 @@
    },
    {
     "name": "xCrew",
-    "org": "xcrew",
+    "org": "",
     "score": "0",
     "short": "XRE",
     "won": false
@@ -11982,7 +11982,7 @@
   "teams": [
    {
     "name": "xCrew",
-    "org": "xcrew",
+    "org": "",
     "score": "2",
     "short": "XRE",
     "won": true
@@ -12838,7 +12838,7 @@
   "done": true,
   "event": "RLCS 2026 - Paris Major: SSA Open 6 - Swiss Group A",
   "event_url": "https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/2026/Paris_Major/Sub-Saharan_Africa/Open_6/Swiss_Group_A#Round_1",
-  "format": "Round 1",
+  "format": "",
   "game": "rl",
   "teams": [
    {
@@ -12862,7 +12862,7 @@
   "done": true,
   "event": "RLCS 2026 - Paris Major: SSA Open 6 - Swiss Group A",
   "event_url": "https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/2026/Paris_Major/Sub-Saharan_Africa/Open_6/Swiss_Group_A#Round_2",
-  "format": "Round 2",
+  "format": "",
   "game": "rl",
   "teams": [
    {
@@ -12886,7 +12886,7 @@
   "done": true,
   "event": "RLCS 2026 - Paris Major: SSA Open 6 - Swiss Group A",
   "event_url": "https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/2026/Paris_Major/Sub-Saharan_Africa/Open_6/Swiss_Group_A#Round_3",
-  "format": "Round 3",
+  "format": "",
   "game": "rl",
   "teams": [
    {
@@ -12910,7 +12910,7 @@
   "done": true,
   "event": "RLCS 2026 - Paris Major: SSA Open 6 - Swiss Group A",
   "event_url": "https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/2026/Paris_Major/Sub-Saharan_Africa/Open_6/Swiss_Group_A#Round_4",
-  "format": "Round 4",
+  "format": "",
   "game": "rl",
   "teams": [
    {
