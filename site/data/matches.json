@@ -3,7 +3,7 @@
   "done": true,
   "event": "TWC 2015: Asian Qualifier",
   "event_url": "https://liquipedia.net/counterstrike/E-Frag/The_World_Championships/2015/Asian_Qualifier#Group_C",
-  "format": "Group C - Bo1",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -27,7 +27,7 @@
   "done": true,
   "event": "TWC 2015: Asian Qualifier",
   "event_url": "https://liquipedia.net/counterstrike/E-Frag/The_World_Championships/2015/Asian_Qualifier#Group_C",
-  "format": "Group C - Bo1",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -51,7 +51,7 @@
   "done": true,
   "event": "TWC 2016 Asian Qualifier",
   "event_url": "https://liquipedia.net/counterstrike/E-Frag/The_World_Championships/2016/Asian_Qualifier#Round_2",
-  "format": "Round 2 - Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -747,7 +747,7 @@
   "done": true,
   "event": "IESF Asian Champ. '23: SA",
   "event_url": "https://liquipedia.net/counterstrike/IESF/Asian_Championship/2023/South_Asia#Group_Stage",
-  "format": "Group Stage - Bo1",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -771,7 +771,7 @@
   "done": true,
   "event": "IESF Asian Champ. '23: SA",
   "event_url": "https://liquipedia.net/counterstrike/IESF/Asian_Championship/2023/South_Asia#Group_Stage",
-  "format": "Group Stage - Bo1",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -795,7 +795,7 @@
   "done": true,
   "event": "IESF Asian Champ. '23: SA",
   "event_url": "https://liquipedia.net/counterstrike/IESF/Asian_Championship/2023/South_Asia#Group_Stage",
-  "format": "Group Stage - Bo1",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -819,7 +819,7 @@
   "done": true,
   "event": "IESF Asian Champ. '23: SA",
   "event_url": "https://liquipedia.net/counterstrike/IESF/Asian_Championship/2023/South_Asia#Group_Stage",
-  "format": "Group Stage - Bo1",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -843,7 +843,7 @@
   "done": true,
   "event": "IESF Asian Champ. '23: SA",
   "event_url": "https://liquipedia.net/counterstrike/IESF/Asian_Championship/2023/South_Asia#Grand_Final",
-  "format": "Grand Final - Bo1",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -987,7 +987,7 @@
   "done": true,
   "event": "IESF Asian Champ. '23",
   "event_url": "https://liquipedia.net/counterstrike/IESF/Asian_Championship/2023#Group_A",
-  "format": "Group A - Bo1",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -1011,7 +1011,7 @@
   "done": true,
   "event": "IESF Asian Champ. '23",
   "event_url": "https://liquipedia.net/counterstrike/IESF/Asian_Championship/2023#Group_A",
-  "format": "Group A - Bo1",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -1035,7 +1035,7 @@
   "done": true,
   "event": "IESF Asian Champ. '23",
   "event_url": "https://liquipedia.net/counterstrike/IESF/Asian_Championship/2023#Group_A",
-  "format": "Group A - Bo1",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -1059,7 +1059,7 @@
   "done": true,
   "event": "IESF Asian Champ. '23",
   "event_url": "https://liquipedia.net/counterstrike/IESF/Asian_Championship/2023#Group_A",
-  "format": "Group A - Bo1",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -1107,7 +1107,7 @@
   "done": true,
   "event": "BLAST World Final Showm.",
   "event_url": "https://liquipedia.net/counterstrike/BLAST/Premier/2023/World_Final#Results",
-  "format": "Bo1",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -1131,7 +1131,7 @@
   "done": true,
   "event": "Dust2.in Masters #19",
   "event_url": "https://liquipedia.net/counterstrike/Dust2.in/Masters/19#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -1155,7 +1155,7 @@
   "done": true,
   "event": "Dust2.in Masters #19",
   "event_url": "https://liquipedia.net/counterstrike/Dust2.in/Masters/19#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -1443,7 +1443,7 @@
   "done": true,
   "event": "Skyesports National Champ.",
   "event_url": "https://liquipedia.net/counterstrike/Skyesports/Souvenir/2025/National_Championship#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -1467,7 +1467,7 @@
   "done": true,
   "event": "Skyesports National Champ.",
   "event_url": "https://liquipedia.net/counterstrike/Skyesports/Souvenir/2025/National_Championship#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -1491,7 +1491,7 @@
   "done": true,
   "event": "Skyesports National Champ.",
   "event_url": "https://liquipedia.net/counterstrike/Skyesports/Souvenir/2025/National_Championship#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -1902,7 +1902,7 @@
   "done": true,
   "event": "Dust2.in Masters #20",
   "event_url": "https://liquipedia.net/counterstrike/Dust2.in/Masters/20#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -1926,7 +1926,7 @@
   "done": true,
   "event": "Skyesports Pro League 2025",
   "event_url": "https://liquipedia.net/counterstrike/Skyesports/Pro_League/2025#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -1950,7 +1950,7 @@
   "done": true,
   "event": "Skyesports Pro League 2025",
   "event_url": "https://liquipedia.net/counterstrike/Skyesports/Pro_League/2025#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -1974,7 +1974,7 @@
   "done": true,
   "event": "PGL Astana 2025: RoA Qual",
   "event_url": "https://liquipedia.net/counterstrike/PGL/2025/Astana/Asia/Rest_of_Asia#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -1998,7 +1998,7 @@
   "done": true,
   "event": "PGL Astana 2025: RoA Qual",
   "event_url": "https://liquipedia.net/counterstrike/PGL/2025/Astana/Asia/Rest_of_Asia#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -2142,7 +2142,7 @@
   "done": true,
   "event": "Dust2.in Masters #21",
   "event_url": "https://liquipedia.net/counterstrike/Dust2.in/Masters/21#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -2166,7 +2166,7 @@
   "done": true,
   "event": "Dust2.in Masters #21",
   "event_url": "https://liquipedia.net/counterstrike/Dust2.in/Masters/21#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -2453,7 +2453,7 @@
   "done": true,
   "event": "Dust2.in Masters #22",
   "event_url": "https://liquipedia.net/counterstrike/Dust2.in/Masters/22#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -2477,7 +2477,7 @@
   "done": true,
   "event": "Dust2.in Masters #22",
   "event_url": "https://liquipedia.net/counterstrike/Dust2.in/Masters/22#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -3612,7 +3612,7 @@
   "done": true,
   "event": "Eagle Masters Series #4",
   "event_url": "https://liquipedia.net/counterstrike/Dust2.us/Eagle_Masters_Series/4#Round_3",
-  "format": "Round 3 - Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -3636,7 +3636,7 @@
   "done": true,
   "event": "ESEA S55 - NA Elite #1",
   "event_url": "https://liquipedia.net/counterstrike/ESEA/Season_55/Elite/North_America/1#Group_A",
-  "format": "Group A - Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -3660,7 +3660,7 @@
   "done": true,
   "event": "ECL Season 50: NA Cup #4",
   "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_50/North_America/Cup_4#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -3684,7 +3684,7 @@
   "done": true,
   "event": "NA Revival Series #10",
   "event_url": "https://liquipedia.net/counterstrike/NA_Revival_Series/10#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -3708,7 +3708,7 @@
   "done": true,
   "event": "NA Revival Series #10",
   "event_url": "https://liquipedia.net/counterstrike/NA_Revival_Series/10#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -3732,7 +3732,7 @@
   "done": true,
   "event": "ECL Season 50: NA Cup #4",
   "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_50/North_America/Cup_4#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -3756,7 +3756,7 @@
   "done": true,
   "event": "Eagle Masters Series #4",
   "event_url": "https://liquipedia.net/counterstrike/Dust2.us/Eagle_Masters_Series/4#Playoffs",
-  "format": "Playoffs - Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -3828,7 +3828,7 @@
   "done": true,
   "event": "ESEA S55 - NA Elite #1",
   "event_url": "https://liquipedia.net/counterstrike/ESEA/Season_55/Elite/North_America/1#Playoffs",
-  "format": "Playoffs - Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -3876,7 +3876,7 @@
   "done": true,
   "event": "Eagle Masters Series #4",
   "event_url": "https://liquipedia.net/counterstrike/Dust2.us/Eagle_Masters_Series/4#Playoffs",
-  "format": "Playoffs - Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -3924,7 +3924,7 @@
   "done": true,
   "event": "Eagle Masters Series #4",
   "event_url": "https://liquipedia.net/counterstrike/Dust2.us/Eagle_Masters_Series/4#Playoffs",
-  "format": "Playoffs - Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -3996,7 +3996,7 @@
   "done": true,
   "event": "ESEA S55 - NA Elite #1",
   "event_url": "https://liquipedia.net/counterstrike/ESEA/Season_55/Elite/North_America/1#Playoffs",
-  "format": "Playoffs - Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -4044,7 +4044,7 @@
   "done": true,
   "event": "ESEA S55 - NA Elite #1",
   "event_url": "https://liquipedia.net/counterstrike/ESEA/Season_55/Elite/North_America/1#Playoffs",
-  "format": "Playoffs - Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -4068,7 +4068,7 @@
   "done": true,
   "event": "ECL Season 50: NA Cup #4",
   "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_50/North_America/Cup_4#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -4236,7 +4236,7 @@
   "done": true,
   "event": "ECL Season 50: NA Cup #4",
   "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_50/North_America/Cup_4#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -4260,7 +4260,7 @@
   "done": true,
   "event": "ECL Season 50: NA Cup #4",
   "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_50/North_America/Cup_4#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -4308,7 +4308,7 @@
   "done": true,
   "event": "NA Revival Series #11",
   "event_url": "https://liquipedia.net/counterstrike/NA_Revival_Series/11#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -4332,7 +4332,7 @@
   "done": true,
   "event": "NA Revival Series #11",
   "event_url": "https://liquipedia.net/counterstrike/NA_Revival_Series/11#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -4356,7 +4356,7 @@
   "done": true,
   "event": "NA Revival Series #11",
   "event_url": "https://liquipedia.net/counterstrike/NA_Revival_Series/11#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -5076,7 +5076,7 @@
   "done": true,
   "event": "Eagle Masters Series #5",
   "event_url": "https://liquipedia.net/counterstrike/Dust2.us/Eagle_Masters_Series/5#Round_1",
-  "format": "Round 1 - Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -5340,7 +5340,7 @@
   "done": true,
   "event": "Eagle Masters Series #5",
   "event_url": "https://liquipedia.net/counterstrike/Dust2.us/Eagle_Masters_Series/5#Round_2",
-  "format": "Round 2 - Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -5412,7 +5412,7 @@
   "done": true,
   "event": "Eagle Masters Series #5",
   "event_url": "https://liquipedia.net/counterstrike/Dust2.us/Eagle_Masters_Series/5#Round_3",
-  "format": "Round 3 - Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -5473,7 +5473,7 @@
   "done": true,
   "event": "Eagle Masters Series #5",
   "event_url": "https://liquipedia.net/counterstrike/Dust2.us/Eagle_Masters_Series/5#Playoffs",
-  "format": "Playoffs - Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -5617,7 +5617,7 @@
   "done": true,
   "event": "Eagle Masters Series #5",
   "event_url": "https://liquipedia.net/counterstrike/Dust2.us/Eagle_Masters_Series/5#Playoffs",
-  "format": "Playoffs - Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -5689,7 +5689,7 @@
   "done": true,
   "event": "Eagle Masters Series #5",
   "event_url": "https://liquipedia.net/counterstrike/Dust2.us/Eagle_Masters_Series/5#Playoffs",
-  "format": "Playoffs - Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -5852,7 +5852,7 @@
   "done": true,
   "event": "FRAG Miami 2 2026",
   "event_url": "https://liquipedia.net/counterstrike/FRAG/2026/Miami#Group_B",
-  "format": "Group B - Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -5876,7 +5876,7 @@
   "done": true,
   "event": "FRAG Miami 2 2026",
   "event_url": "https://liquipedia.net/counterstrike/FRAG/2026/Miami#Group_B",
-  "format": "Group B - Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -5900,7 +5900,7 @@
   "done": true,
   "event": "FRAG Miami 2 2026",
   "event_url": "https://liquipedia.net/counterstrike/FRAG/2026/Miami#Group_B",
-  "format": "Group B - Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -5924,7 +5924,7 @@
   "done": true,
   "event": "FRAG Miami 2 2026",
   "event_url": "https://liquipedia.net/counterstrike/FRAG/2026/Miami#Playoffs",
-  "format": "Playoffs - Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -5948,7 +5948,7 @@
   "done": true,
   "event": "fl0m's Mythical LAN",
   "event_url": "https://liquipedia.net/counterstrike/Fl0m%27s_Mythical_LAN#Group_A",
-  "format": "Group A - Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -5972,7 +5972,7 @@
   "done": true,
   "event": "fl0m's Mythical LAN",
   "event_url": "https://liquipedia.net/counterstrike/Fl0m%27s_Mythical_LAN#Group_A",
-  "format": "Group A - Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -5996,7 +5996,7 @@
   "done": true,
   "event": "fl0m's Mythical LAN",
   "event_url": "https://liquipedia.net/counterstrike/Fl0m%27s_Mythical_LAN#Group_A",
-  "format": "Group A - Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -6044,7 +6044,7 @@
   "done": true,
   "event": "fl0m's Mythical LAN",
   "event_url": "https://liquipedia.net/counterstrike/Fl0m%27s_Mythical_LAN#Playoffs",
-  "format": "Playoffs - Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -6140,7 +6140,7 @@
   "done": true,
   "event": "Dust2.in Masters #30",
   "event_url": "https://liquipedia.net/counterstrike/Dust2.in/Masters/30#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -6164,7 +6164,7 @@
   "done": true,
   "event": "Ace NA Masters Open Qual",
   "event_url": "https://liquipedia.net/counterstrike/Liga_Ace_Esports/North_American_Masters/2026/Spring/Qualifier#Results",
-  "format": "Bo1",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -6188,7 +6188,7 @@
   "done": true,
   "event": "Ace NA Masters Open Qual",
   "event_url": "https://liquipedia.net/counterstrike/Liga_Ace_Esports/North_American_Masters/2026/Spring/Qualifier#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -6212,7 +6212,7 @@
   "done": true,
   "event": "Ace North American Masters",
   "event_url": "https://liquipedia.net/counterstrike/Liga_Ace_Esports/North_American_Masters/2026/Spring#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -6236,7 +6236,7 @@
   "done": true,
   "event": "Ace North American Masters",
   "event_url": "https://liquipedia.net/counterstrike/Liga_Ace_Esports/North_American_Masters/2026/Spring#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -6332,7 +6332,7 @@
   "done": true,
   "event": "IEM Atlanta 2026: AME Qual",
   "event_url": "https://liquipedia.net/counterstrike/Intel_Extreme_Masters/2026/Atlanta/Qualifier/Americas#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -6356,7 +6356,7 @@
   "done": true,
   "event": "IEM Atlanta 2026: AME Qual",
   "event_url": "https://liquipedia.net/counterstrike/Intel_Extreme_Masters/2026/Atlanta/Qualifier/Americas#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -6404,7 +6404,7 @@
   "done": true,
   "event": "IEM Atlanta 2026: AME Qual",
   "event_url": "https://liquipedia.net/counterstrike/Intel_Extreme_Masters/2026/Atlanta/Qualifier/Americas#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -6428,7 +6428,7 @@
   "done": true,
   "event": "IEM Atlanta 2026: AME Qual",
   "event_url": "https://liquipedia.net/counterstrike/Intel_Extreme_Masters/2026/Atlanta/Qualifier/Americas#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -6452,7 +6452,7 @@
   "done": true,
   "event": "IEM Atlanta 2026: AME Qual",
   "event_url": "https://liquipedia.net/counterstrike/Intel_Extreme_Masters/2026/Atlanta/Qualifier/Americas#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -6660,7 +6660,7 @@
   "done": true,
   "event": "ECL Season 51: NA Cup #1",
   "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_51/North_America/Cup_1#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -6708,7 +6708,7 @@
   "done": true,
   "event": "ECL Season 51: NA Cup #1",
   "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_51/North_America/Cup_1#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -6732,7 +6732,7 @@
   "done": true,
   "event": "ECL Season 51: NA Cup #1",
   "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_51/North_America/Cup_1#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -6756,7 +6756,7 @@
   "done": true,
   "event": "ECL Season 51: NA Cup #1",
   "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_51/North_America/Cup_1#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -6780,7 +6780,7 @@
   "done": true,
   "event": "ECL Season 51: NA Cup #1",
   "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_51/North_America/Cup_1#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -6804,7 +6804,7 @@
   "done": true,
   "event": "ECL Season 51: NA Cup #1",
   "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_51/North_America/Cup_1#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -6828,7 +6828,7 @@
   "done": true,
   "event": "PGL Bucharest 2026: NA Qual",
   "event_url": "https://liquipedia.net/counterstrike/PGL/2026/Bucharest/North_America#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -6924,7 +6924,7 @@
   "done": true,
   "event": "PGL Bucharest 2026: NA Qual",
   "event_url": "https://liquipedia.net/counterstrike/PGL/2026/Bucharest/North_America#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -6948,7 +6948,7 @@
   "done": true,
   "event": "PGL Bucharest 2026: NA Qual",
   "event_url": "https://liquipedia.net/counterstrike/PGL/2026/Bucharest/North_America#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -7020,7 +7020,7 @@
   "done": true,
   "event": "PGL Bucharest 2026: NA Qual",
   "event_url": "https://liquipedia.net/counterstrike/PGL/2026/Bucharest/North_America#Results",
-  "format": "Bo5",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -8075,7 +8075,7 @@
   "done": true,
   "event": "Parken Championship #2",
   "event_url": "https://liquipedia.net/counterstrike/Parken_Challenger_Championship/2#Group_B",
-  "format": "Group B - Bo1",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -8147,7 +8147,7 @@
   "done": true,
   "event": "Parken Championship #2",
   "event_url": "https://liquipedia.net/counterstrike/Parken_Challenger_Championship/2#Group_B",
-  "format": "Group B - Bo1",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -8171,7 +8171,7 @@
   "done": true,
   "event": "Parken Championship #2",
   "event_url": "https://liquipedia.net/counterstrike/Parken_Challenger_Championship/2#Group_B",
-  "format": "Group B - Bo1",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -8195,7 +8195,7 @@
   "done": true,
   "event": "Parken Championship #2",
   "event_url": "https://liquipedia.net/counterstrike/Parken_Challenger_Championship/2#Group_B",
-  "format": "Group B - Bo1",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -8219,7 +8219,7 @@
   "done": true,
   "event": "Parken Championship #2",
   "event_url": "https://liquipedia.net/counterstrike/Parken_Challenger_Championship/2#Group_B",
-  "format": "Group B - Bo1",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -8521,7 +8521,7 @@
   "done": true,
   "event": "Parken Championship #2",
   "event_url": "https://liquipedia.net/counterstrike/Parken_Challenger_Championship/2#Playoffs",
-  "format": "Playoffs - Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -8823,7 +8823,7 @@
   "done": true,
   "event": "Parken Championship #2",
   "event_url": "https://liquipedia.net/counterstrike/Parken_Challenger_Championship/2#Playoffs",
-  "format": "Playoffs - Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -9030,7 +9030,7 @@
   "done": true,
   "event": "Parken Championship #2",
   "event_url": "https://liquipedia.net/counterstrike/Parken_Challenger_Championship/2#Playoffs",
-  "format": "Playoffs - Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -9054,7 +9054,7 @@
   "done": true,
   "event": "Parken Championship #2",
   "event_url": "https://liquipedia.net/counterstrike/Parken_Challenger_Championship/2#Playoffs",
-  "format": "Playoffs - Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -9342,7 +9342,7 @@
   "done": true,
   "event": "Roman Imperium Cup VI",
   "event_url": "https://liquipedia.net/counterstrike/Roman_Imperium_Cup/6#Group_B",
-  "format": "Group B - Bo1",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -9366,7 +9366,7 @@
   "done": true,
   "event": "Roman Imperium Cup VI",
   "event_url": "https://liquipedia.net/counterstrike/Roman_Imperium_Cup/6#Group_B",
-  "format": "Group B - Bo1",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -9390,7 +9390,7 @@
   "done": true,
   "event": "Roman Imperium Cup VI",
   "event_url": "https://liquipedia.net/counterstrike/Roman_Imperium_Cup/6#Group_B",
-  "format": "Group B - Bo1",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -9414,7 +9414,7 @@
   "done": true,
   "event": "Roman Imperium Cup VI",
   "event_url": "https://liquipedia.net/counterstrike/Roman_Imperium_Cup/6#Group_B",
-  "format": "Group B - Bo1",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -9828,7 +9828,7 @@
   "teams": [
    {
     "name": "xCrew",
-    "org": "xcrew",
+    "org": "",
     "score": "0",
     "short": "XRE",
     "won": false
@@ -10032,7 +10032,7 @@
   "done": true,
   "event": "NSTLGA Washington Open",
   "event_url": "https://liquipedia.net/counterstrike/Generation_NSTLGA/Washington_Open#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -10131,7 +10131,7 @@
   "teams": [
    {
     "name": "xCrew",
-    "org": "xcrew",
+    "org": "",
     "score": "0",
     "short": "XRE",
     "won": false
@@ -10151,7 +10151,7 @@
   "done": true,
   "event": "NSTLGA Washington Open",
   "event_url": "https://liquipedia.net/counterstrike/Generation_NSTLGA/Washington_Open#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -10267,7 +10267,7 @@
   "teams": [
    {
     "name": "xCrew",
-    "org": "xcrew",
+    "org": "",
     "score": "0",
     "short": "XRE",
     "won": false
@@ -10406,7 +10406,7 @@
   "done": true,
   "event": "FRAG York 2026",
   "event_url": "https://liquipedia.net/counterstrike/FRAG/2026/Syracuse/1#Group_A",
-  "format": "Group A - Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -10430,7 +10430,7 @@
   "done": true,
   "event": "FRAG York 2026",
   "event_url": "https://liquipedia.net/counterstrike/FRAG/2026/Syracuse/1#Group_A",
-  "format": "Group A - Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -10454,7 +10454,7 @@
   "done": true,
   "event": "FRAG York 2026",
   "event_url": "https://liquipedia.net/counterstrike/FRAG/2026/Syracuse/1#Playoffs",
-  "format": "Playoffs - Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -10546,7 +10546,7 @@
   "done": true,
   "event": "FRAG York 2026",
   "event_url": "https://liquipedia.net/counterstrike/FRAG/2026/Syracuse/1#Playoffs",
-  "format": "Playoffs - Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -10690,7 +10690,7 @@
   "done": true,
   "event": "FRAG York 2026",
   "event_url": "https://liquipedia.net/counterstrike/FRAG/2026/Syracuse/1#Playoffs",
-  "format": "Playoffs - Bo5",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -10745,7 +10745,7 @@
    },
    {
     "name": "xCrew",
-    "org": "xcrew",
+    "org": "",
     "score": "0",
     "short": "XRE",
     "won": false
@@ -10854,7 +10854,7 @@
   "teams": [
    {
     "name": "xCrew",
-    "org": "xcrew",
+    "org": "",
     "score": "2",
     "short": "XRE",
     "won": true
@@ -11039,7 +11039,7 @@
   "done": true,
   "event": "PGL Bucharest 2026",
   "event_url": "https://liquipedia.net/counterstrike/PGL/2026/Bucharest#Round_1",
-  "format": "Round 1 - Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -11092,7 +11092,7 @@
   "done": true,
   "event": "PGL Bucharest 2026",
   "event_url": "https://liquipedia.net/counterstrike/PGL/2026/Bucharest#Round_2",
-  "format": "Round 2 - Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -11212,7 +11212,7 @@
   "done": true,
   "event": "PGL Bucharest 2026",
   "event_url": "https://liquipedia.net/counterstrike/PGL/2026/Bucharest#Round_3",
-  "format": "Round 3 - Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -11710,7 +11710,7 @@
   "done": true,
   "event": "CCT NA Series #4",
   "event_url": "https://liquipedia.net/counterstrike/CCT/Season_3/North_America/Series_4#Playoffs",
-  "format": "Playoffs - Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -11734,7 +11734,7 @@
   "done": true,
   "event": "CCT NA Series #4",
   "event_url": "https://liquipedia.net/counterstrike/CCT/Season_3/North_America/Series_4#Playoffs",
-  "format": "Playoffs - Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -11758,7 +11758,7 @@
   "done": true,
   "event": "CCT NA Series #4",
   "event_url": "https://liquipedia.net/counterstrike/CCT/Season_3/North_America/Series_4#Playoffs",
-  "format": "Playoffs - Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -12536,7 +12536,7 @@
   "done": true,
   "event": "FRAG 20",
   "event_url": "https://liquipedia.net/counterstrike/FRAG/20#Group_D",
-  "format": "Group D - Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -12560,7 +12560,7 @@
   "done": true,
   "event": "FRAG 20",
   "event_url": "https://liquipedia.net/counterstrike/FRAG/20#Group_D",
-  "format": "Group D - Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -12584,7 +12584,7 @@
   "done": true,
   "event": "FRAG 20",
   "event_url": "https://liquipedia.net/counterstrike/FRAG/20#Group_D",
-  "format": "Group D - Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -12704,7 +12704,7 @@
   "done": true,
   "event": "ECL Season 51: NA Cup #4",
   "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_51/North_America/Cup_4#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -12816,7 +12816,7 @@
   "done": true,
   "event": "ECL Season 51: NA Cup #4",
   "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_51/North_America/Cup_4#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -12915,7 +12915,7 @@
   "done": true,
   "event": "ECL Season 51: NA Cup #4",
   "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_51/North_America/Cup_4#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -12939,7 +12939,7 @@
   "done": true,
   "event": "ECL Season 51: NA Cup #4",
   "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_51/North_America/Cup_4#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -12963,7 +12963,7 @@
   "done": true,
   "event": "ECL Season 51: NA Cup #4",
   "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_51/North_America/Cup_4#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -12987,7 +12987,7 @@
   "done": true,
   "event": "ECL Season 51: NA Cup #4",
   "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_51/North_America/Cup_4#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -15370,7 +15370,7 @@
   "done": true,
   "event": "ECL Season 51: North America",
   "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_51/North_America#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -15394,7 +15394,7 @@
   "done": true,
   "event": "ECL Season 51: North America",
   "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_51/North_America#Results",
-  "format": "Bo5",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -18858,7 +18858,7 @@
   "done": true,
   "event": "BLAST Open Prto '26 NA Qual",
   "event_url": "https://liquipedia.net/counterstrike/BLAST/Open/2026/Porto/North_America#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -19242,7 +19242,7 @@
   "done": true,
   "event": "BLAST Open Prto '26 NA Qual",
   "event_url": "https://liquipedia.net/counterstrike/BLAST/Open/2026/Porto/North_America#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -19559,7 +19559,7 @@
   "done": true,
   "event": "BLAST Open Prto '26 NA Qual",
   "event_url": "https://liquipedia.net/counterstrike/BLAST/Open/2026/Porto/North_America#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -19873,7 +19873,7 @@
   "done": true,
   "event": "ENC 2026: United States",
   "event_url": "https://liquipedia.net/counterstrike/Esports_Nations_Cup/2026/North_America/United_States#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -19897,7 +19897,7 @@
   "done": true,
   "event": "ENC 2026: United States",
   "event_url": "https://liquipedia.net/counterstrike/Esports_Nations_Cup/2026/North_America/United_States#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -19921,7 +19921,7 @@
   "done": true,
   "event": "ENC 2026: SAS-EAS Qual",
   "event_url": "https://liquipedia.net/counterstrike/Esports_Nations_Cup/2026/South_%26_East_Asia#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -19945,7 +19945,7 @@
   "done": true,
   "event": "ENC 2026: SAS-EAS Qual",
   "event_url": "https://liquipedia.net/counterstrike/Esports_Nations_Cup/2026/South_%26_East_Asia#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -19993,7 +19993,7 @@
   "done": true,
   "event": "ENC 2026: SAS-EAS Qual",
   "event_url": "https://liquipedia.net/counterstrike/Esports_Nations_Cup/2026/South_%26_East_Asia#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -20761,7 +20761,7 @@
   "done": true,
   "event": "StarSeries Fall '26 NA Qual",
   "event_url": "https://liquipedia.net/counterstrike/StarLadder/StarSeries/2026/Fall/North_America#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -20838,7 +20838,7 @@
   "done": true,
   "event": "StarSeries Fall '26 NA Qual",
   "event_url": "https://liquipedia.net/counterstrike/StarLadder/StarSeries/2026/Fall/North_America#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -20944,7 +20944,7 @@
   "done": true,
   "event": "StarSeries Fall '26 NA Qual",
   "event_url": "https://liquipedia.net/counterstrike/StarLadder/StarSeries/2026/Fall/North_America#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -20992,7 +20992,7 @@
   "done": true,
   "event": "StarSeries Fall '26 NA Qual",
   "event_url": "https://liquipedia.net/counterstrike/StarLadder/StarSeries/2026/Fall/North_America#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -22159,7 +22159,7 @@
   "done": true,
   "event": "ECL Season 52: NA Cup #1",
   "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_52/North_America/Cup_1#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -22183,7 +22183,7 @@
   "done": true,
   "event": "ECL Season 52: NA Cup #1",
   "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_52/North_America/Cup_1#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -22260,7 +22260,7 @@
   "done": true,
   "event": "ECL Season 52: NA Cup #1",
   "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_52/North_America/Cup_1#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -22313,7 +22313,7 @@
   "done": true,
   "event": "ECL Season 52: NA Cup #1",
   "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_52/North_America/Cup_1#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -22337,7 +22337,7 @@
   "done": true,
   "event": "ECL Season 52: NA Cup #1",
   "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_52/North_America/Cup_1#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -23029,7 +23029,7 @@
   "done": true,
   "event": "PGL Masters 2026: NA Qual",
   "event_url": "https://liquipedia.net/counterstrike/PGL/2026/Masters/North_America#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -23053,7 +23053,7 @@
   "done": true,
   "event": "PGL Masters 2026: NA Qual",
   "event_url": "https://liquipedia.net/counterstrike/PGL/2026/Masters/North_America#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -23106,7 +23106,7 @@
   "done": true,
   "event": "PGL Masters 2026: NA Qual",
   "event_url": "https://liquipedia.net/counterstrike/PGL/2026/Masters/North_America#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -23130,7 +23130,7 @@
   "done": true,
   "event": "PGL Masters 2026: NA Qual",
   "event_url": "https://liquipedia.net/counterstrike/PGL/2026/Masters/North_America#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -23183,7 +23183,7 @@
   "done": true,
   "event": "PGL Masters 2026: NA Qual",
   "event_url": "https://liquipedia.net/counterstrike/PGL/2026/Masters/North_America#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -23411,7 +23411,7 @@
   "done": true,
   "event": "iBUYPOWER Masters FML 2026",
   "event_url": "https://liquipedia.net/counterstrike/IBUYPOWER/Masters/2026/Fl0m%27s_Mythical_LAN#Group_B",
-  "format": "Group B - Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -23435,7 +23435,7 @@
   "done": true,
   "event": "iBUYPOWER Masters FML 2026",
   "event_url": "https://liquipedia.net/counterstrike/IBUYPOWER/Masters/2026/Fl0m%27s_Mythical_LAN#Group_B",
-  "format": "Group B - Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -23517,7 +23517,7 @@
   "done": true,
   "event": "iBUYPOWER Masters FML 2026",
   "event_url": "https://liquipedia.net/counterstrike/IBUYPOWER/Masters/2026/Fl0m%27s_Mythical_LAN#Group_B",
-  "format": "Group B - Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -23715,7 +23715,7 @@
   "done": true,
   "event": "Journey Autumn 2026",
   "event_url": "https://liquipedia.net/counterstrike/Journey/2026/Autumn#Group_D",
-  "format": "Group D - Bo1",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -23739,7 +23739,7 @@
   "done": true,
   "event": "Journey Autumn 2026",
   "event_url": "https://liquipedia.net/counterstrike/Journey/2026/Autumn#Group_D",
-  "format": "Group D - Bo1",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -23763,7 +23763,7 @@
   "done": true,
   "event": "Journey Autumn 2026",
   "event_url": "https://liquipedia.net/counterstrike/Journey/2026/Autumn#Group_D",
-  "format": "Group D - Bo1",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -23787,7 +23787,7 @@
   "done": true,
   "event": "Journey Autumn 2026",
   "event_url": "https://liquipedia.net/counterstrike/Journey/2026/Autumn#Group_D",
-  "format": "Group D - Bo1",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -23811,7 +23811,7 @@
   "done": true,
   "event": "Journey Autumn 2026",
   "event_url": "https://liquipedia.net/counterstrike/Journey/2026/Autumn#Group_D",
-  "format": "Group D - Bo1",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -23835,7 +23835,7 @@
   "done": true,
   "event": "Journey Autumn 2026",
   "event_url": "https://liquipedia.net/counterstrike/Journey/2026/Autumn#Playoffs",
-  "format": "Playoffs - Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -24207,7 +24207,7 @@
   "done": true,
   "event": "Elisa BreakOut Series #2",
   "event_url": "https://liquipedia.net/counterstrike/Elisa/BreakOut_Series/2#Group_B",
-  "format": "Group B - Bo1",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -24260,7 +24260,7 @@
   "done": true,
   "event": "Elisa BreakOut Series #2",
   "event_url": "https://liquipedia.net/counterstrike/Elisa/BreakOut_Series/2#Group_B",
-  "format": "Group B - Bo1",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -24284,7 +24284,7 @@
   "done": true,
   "event": "Elisa BreakOut Series #2",
   "event_url": "https://liquipedia.net/counterstrike/Elisa/BreakOut_Series/2#Group_B",
-  "format": "Group B - Bo1",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -24366,7 +24366,7 @@
   "done": true,
   "event": "CCT NA 2026 Cup #1",
   "event_url": "https://liquipedia.net/counterstrike/CCT/2026/North_America/Cup_1#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -24390,7 +24390,7 @@
   "done": true,
   "event": "CCT NA 2026 Cup #1",
   "event_url": "https://liquipedia.net/counterstrike/CCT/2026/North_America/Cup_1#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -24414,7 +24414,7 @@
   "done": true,
   "event": "CCT NA 2026 Cup #1",
   "event_url": "https://liquipedia.net/counterstrike/CCT/2026/North_America/Cup_1#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -25405,7 +25405,7 @@
   "done": true,
   "event": "Austin LAN 2026",
   "event_url": "https://liquipedia.net/counterstrike/Austin_LAN/2026#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -25487,7 +25487,7 @@
   "done": true,
   "event": "Austin LAN 2026",
   "event_url": "https://liquipedia.net/counterstrike/Austin_LAN/2026#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -25511,7 +25511,7 @@
   "done": true,
   "event": "Austin LAN 2026",
   "event_url": "https://liquipedia.net/counterstrike/Austin_LAN/2026#Results",
-  "format": "Bo5",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -29930,7 +29930,7 @@
   "done": true,
   "event": "ECL Season 52: NA Cup #4",
   "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_52/North_America/Cup_4#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -30060,7 +30060,7 @@
   "done": true,
   "event": "ECL Season 52: NA Cup #4",
   "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_52/North_America/Cup_4#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -30198,7 +30198,7 @@
   "done": true,
   "event": "ECL Season 52: NA Cup #4",
   "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_52/North_America/Cup_4#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -30309,7 +30309,7 @@
   "done": true,
   "event": "ECL Season 52: NA Cup #4",
   "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_52/North_America/Cup_4#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -30362,7 +30362,7 @@
   "done": true,
   "event": "ECL Season 52: NA Cup #4",
   "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_52/North_America/Cup_4#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -30492,7 +30492,7 @@
   "done": true,
   "event": "ECL Season 52: NA Cup #4",
   "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_52/North_America/Cup_4#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -30864,7 +30864,7 @@
   "done": true,
   "event": "ECL Season 52: North America",
   "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_52/North_America#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -31120,7 +31120,7 @@
   "done": false,
   "event": "ECL Season 52: North America",
   "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_52/North_America#Results",
-  "format": "Bo5",
+  "format": "",
   "game": "cs2",
   "teams": [
    {
@@ -31131,10 +31131,10 @@
     "won": false
    },
    {
-    "name": "TBD",
+    "name": "Life's A Game",
     "org": "",
     "score": "",
-    "short": "TBD",
+    "short": "LAG",
     "won": false
    }
   ],
