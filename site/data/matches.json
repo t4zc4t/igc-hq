@@ -9156,7 +9156,7 @@
   "teams": [
    {
     "name": "xCrew",
-    "org": "",
+    "org": "xcrew",
     "score": "0",
     "short": "XRE",
     "won": false
@@ -9292,7 +9292,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_5_&_6",
-  "format": "Day 5 & 6 - Bo3",
+  "format": "",
   "game": "valorant",
   "teams": [
    {
@@ -9459,7 +9459,7 @@
   "teams": [
    {
     "name": "xCrew",
-    "org": "",
+    "org": "xcrew",
     "score": "0",
     "short": "XRE",
     "won": false
@@ -9547,7 +9547,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_7_&_8",
-  "format": "Day 7 & 8 - Bo3",
+  "format": "",
   "game": "valorant",
   "teams": [
    {
@@ -9595,7 +9595,7 @@
   "teams": [
    {
     "name": "xCrew",
-    "org": "",
+    "org": "xcrew",
     "score": "0",
     "short": "XRE",
     "won": false
@@ -9666,7 +9666,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_9_&_10",
-  "format": "Day 9 & 10 - Bo3",
+  "format": "",
   "game": "valorant",
   "teams": [
    {
@@ -9806,7 +9806,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_11_&_12",
-  "format": "Day 11 & 12 - Bo3",
+  "format": "",
   "game": "valorant",
   "teams": [
    {
@@ -10073,7 +10073,7 @@
    },
    {
     "name": "xCrew",
-    "org": "",
+    "org": "xcrew",
     "score": "0",
     "short": "XRE",
     "won": false
@@ -10086,7 +10086,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_11_&_12",
-  "format": "Day 11 & 12 - Bo3",
+  "format": "",
   "game": "valorant",
   "teams": [
    {
@@ -10206,7 +10206,7 @@
   "teams": [
    {
     "name": "xCrew",
-    "org": "",
+    "org": "xcrew",
     "score": "2",
     "short": "XRE",
     "won": true
@@ -10270,7 +10270,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_13_&_14",
-  "format": "Day 13 & 14 - Bo3",
+  "format": "",
   "game": "valorant",
   "teams": [
    {
@@ -10593,7 +10593,7 @@
   "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Playoffs",
-  "format": "Playoffs - Bo3",
+  "format": "",
   "game": "valorant",
   "teams": [
    {
@@ -11086,7 +11086,7 @@
   "done": true,
   "event": "VCT GC: SA S1",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
-  "format": "Knockouts - Bo3",
+  "format": "",
   "game": "valorant",
   "teams": [
    {
@@ -11212,7 +11212,7 @@
   "done": true,
   "event": "VCT GC: SA S1",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
-  "format": "Knockouts",
+  "format": "",
   "game": "valorant",
   "teams": [
    {
@@ -12589,7 +12589,7 @@
   "done": true,
   "event": "VCL SA: Split 1 Rele.",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Relegation#Phase_1",
-  "format": "Phase 1 - Bo3",
+  "format": "",
   "game": "valorant",
   "teams": [
    {
@@ -13987,7 +13987,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_1_&_2",
-  "format": "Day 1 & 2 - Bo3",
+  "format": "",
   "game": "valorant",
   "teams": [
    {
@@ -14412,7 +14412,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_5_&_6",
-  "format": "Day 5 & 6 - Bo3",
+  "format": "",
   "game": "valorant",
   "teams": [
    {
@@ -14718,7 +14718,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_7_&_8",
-  "format": "Day 7 & 8 - Bo3",
+  "format": "",
   "game": "valorant",
   "teams": [
    {
@@ -14815,7 +14815,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_9_&_10",
-  "format": "Day 9 & 10 - Bo3",
+  "format": "",
   "game": "valorant",
   "teams": [
    {
@@ -14927,7 +14927,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_11_&_12",
-  "format": "Day 11 & 12 - Bo3",
+  "format": "",
   "game": "valorant",
   "teams": [
    {
@@ -15185,7 +15185,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_13_&_14",
-  "format": "Day 13 & 14 - Bo3",
+  "format": "",
   "game": "valorant",
   "teams": [
    {
@@ -15882,7 +15882,7 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Playoffs",
-  "format": "Playoffs - Bo3",
+  "format": "",
   "game": "valorant",
   "teams": [
    {
@@ -24142,7 +24142,7 @@
   "done": true,
   "event": "Predator League India",
   "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India/Open_Qualifier#Open_Qualifier",
-  "format": "Open Qualifier - Bo1",
+  "format": "",
   "game": "valorant",
   "teams": [
    {
@@ -24166,7 +24166,7 @@
   "done": true,
   "event": "Predator League India",
   "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India/Open_Qualifier#Open_Qualifier",
-  "format": "Open Qualifier - Bo1",
+  "format": "",
   "game": "valorant",
   "teams": [
    {
@@ -24190,7 +24190,7 @@
   "done": true,
   "event": "Predator League India",
   "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India/Open_Qualifier#Open_Qualifier",
-  "format": "Open Qualifier - Bo1",
+  "format": "",
   "game": "valorant",
   "teams": [
    {
@@ -24214,7 +24214,7 @@
   "done": true,
   "event": "Predator League India",
   "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India/Open_Qualifier#Open_Qualifier",
-  "format": "Open Qualifier - Bo1",
+  "format": "",
   "game": "valorant",
   "teams": [
    {
@@ -24238,7 +24238,7 @@
   "done": true,
   "event": "Predator League India",
   "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India/Open_Qualifier#Open_Qualifier",
-  "format": "Open Qualifier - Bo1",
+  "format": "",
   "game": "valorant",
   "teams": [
    {
@@ -24262,7 +24262,7 @@
   "done": true,
   "event": "Predator League India",
   "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India/Open_Qualifier#Open_Qualifier",
-  "format": "Open Qualifier - Bo1",
+  "format": "",
   "game": "valorant",
   "teams": [
    {
@@ -24286,7 +24286,7 @@
   "done": true,
   "event": "Predator League India",
   "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India/Open_Qualifier#Open_Qualifier",
-  "format": "Open Qualifier - Bo1",
+  "format": "",
   "game": "valorant",
   "teams": [
    {
@@ -24310,7 +24310,7 @@
   "done": true,
   "event": "Predator League India",
   "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India/Open_Qualifier#Open_Qualifier",
-  "format": "Open Qualifier - Bo1",
+  "format": "",
   "game": "valorant",
   "teams": [
    {
@@ -24334,7 +24334,7 @@
   "done": true,
   "event": "Predator League India",
   "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India/Open_Qualifier#Open_Qualifier",
-  "format": "Open Qualifier - Bo1",
+  "format": "",
   "game": "valorant",
   "teams": [
    {
@@ -24358,7 +24358,7 @@
   "done": true,
   "event": "Predator League India",
   "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India/Open_Qualifier#Open_Qualifier",
-  "format": "Open Qualifier - Bo1",
+  "format": "",
   "game": "valorant",
   "teams": [
    {
@@ -24382,7 +24382,7 @@
   "done": true,
   "event": "Predator League India",
   "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India/Open_Qualifier#Open_Qualifier",
-  "format": "Open Qualifier - Bo1",
+  "format": "",
   "game": "valorant",
   "teams": [
    {
@@ -24406,7 +24406,7 @@
   "done": true,
   "event": "Predator League India",
   "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India/Open_Qualifier#Open_Qualifier",
-  "format": "Open Qualifier - Bo1",
+  "format": "",
   "game": "valorant",
   "teams": [
    {
@@ -24430,7 +24430,7 @@
   "done": true,
   "event": "Predator League India",
   "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India/Open_Qualifier#Open_Qualifier",
-  "format": "Open Qualifier - Bo1",
+  "format": "",
   "game": "valorant",
   "teams": [
    {
@@ -24454,7 +24454,7 @@
   "done": true,
   "event": "Predator League India",
   "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India/Open_Qualifier#Open_Qualifier",
-  "format": "Open Qualifier - Bo1",
+  "format": "",
   "game": "valorant",
   "teams": [
    {
@@ -24478,7 +24478,7 @@
   "done": true,
   "event": "Predator League India",
   "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India/Open_Qualifier#Open_Qualifier",
-  "format": "Open Qualifier - Bo1",
+  "format": "",
   "game": "valorant",
   "teams": [
    {
@@ -24502,7 +24502,7 @@
   "done": true,
   "event": "Predator League India",
   "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India/Open_Qualifier#Open_Qualifier",
-  "format": "Open Qualifier - Bo1",
+  "format": "",
   "game": "valorant",
   "teams": [
    {
@@ -24526,7 +24526,7 @@
   "done": true,
   "event": "Predator League India",
   "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India/Open_Qualifier#Open_Qualifier",
-  "format": "Open Qualifier - Bo1",
+  "format": "",
   "game": "valorant",
   "teams": [
    {
@@ -24550,7 +24550,7 @@
   "done": true,
   "event": "Predator League India",
   "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India/Open_Qualifier#Open_Qualifier",
-  "format": "Open Qualifier - Bo1",
+  "format": "",
   "game": "valorant",
   "teams": [
    {
@@ -24574,7 +24574,7 @@
   "done": true,
   "event": "Predator League India",
   "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India/Open_Qualifier#Open_Qualifier",
-  "format": "Open Qualifier - Bo1",
+  "format": "",
   "game": "valorant",
   "teams": [
    {
@@ -24598,7 +24598,7 @@
   "done": true,
   "event": "Predator League India",
   "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India/Open_Qualifier#Open_Qualifier",
-  "format": "Open Qualifier - Bo1",
+  "format": "",
   "game": "valorant",
   "teams": [
    {
@@ -24622,7 +24622,7 @@
   "done": true,
   "event": "Predator League India",
   "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India/Open_Qualifier#Open_Qualifier",
-  "format": "Open Qualifier - Bo1",
+  "format": "",
   "game": "valorant",
   "teams": [
    {
@@ -24646,7 +24646,7 @@
   "done": true,
   "event": "Predator League India",
   "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India/Open_Qualifier#Open_Qualifier",
-  "format": "Open Qualifier - Bo1",
+  "format": "",
   "game": "valorant",
   "teams": [
    {
@@ -24670,7 +24670,7 @@
   "done": true,
   "event": "Predator League India",
   "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India/Open_Qualifier#Open_Qualifier",
-  "format": "Open Qualifier - Bo1",
+  "format": "",
   "game": "valorant",
   "teams": [
    {
@@ -24694,7 +24694,7 @@
   "done": true,
   "event": "Predator League India",
   "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India/Open_Qualifier#Open_Qualifier",
-  "format": "Open Qualifier - Bo1",
+  "format": "",
   "game": "valorant",
   "teams": [
    {
@@ -24718,7 +24718,7 @@
   "done": true,
   "event": "Predator League India",
   "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India/Open_Qualifier#Open_Qualifier",
-  "format": "Open Qualifier - Bo1",
+  "format": "",
   "game": "valorant",
   "teams": [
    {
@@ -24742,7 +24742,7 @@
   "done": true,
   "event": "Predator League India",
   "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India/Open_Qualifier#Open_Qualifier",
-  "format": "Open Qualifier - Bo1",
+  "format": "",
   "game": "valorant",
   "teams": [
    {
@@ -24766,7 +24766,7 @@
   "done": true,
   "event": "Predator League India",
   "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India/Open_Qualifier#Open_Qualifier",
-  "format": "Open Qualifier - Bo1",
+  "format": "",
   "game": "valorant",
   "teams": [
    {
@@ -25051,7 +25051,7 @@
   "done": true,
   "event": "Predator League India",
   "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India#Playoffs",
-  "format": "Playoffs - Bo3",
+  "format": "",
   "game": "valorant",
   "teams": [
    {
