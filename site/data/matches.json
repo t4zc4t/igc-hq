@@ -14005,50 +14005,6 @@
   "live": false,
   "maps": [
    {
-    "map": "Haven",
-    "score": [
-     10,
-     13
-    ]
-   },
-   {
-    "map": "Bind",
-    "score": [
-     12,
-     14
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "UBF",
-  "teams": [
-   {
-    "name": "Team Luna",
-    "org": "luna",
-    "score": "0",
-    "short": "LUNA",
-    "won": false
-   },
-   {
-    "name": "SIGN Stellar",
-    "org": "",
-    "score": "2",
-    "short": "SGN",
-    "won": true
-   }
-  ],
-  "time": 1777282200,
-  "vlr": 660675
- },
- {
-  "done": true,
-  "event": "VCT GC: SA S1",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
     "map": "Breeze",
     "score": [
      13,
@@ -14083,6 +14039,50 @@
   ],
   "time": 1777282200,
   "vlr": 660684
+ },
+ {
+  "done": true,
+  "event": "VCT GC: SA S1",
+  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Haven",
+    "score": [
+     10,
+     13
+    ]
+   },
+   {
+    "map": "Bind",
+    "score": [
+     12,
+     14
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "UBF",
+  "teams": [
+   {
+    "name": "Team Luna",
+    "org": "luna",
+    "score": "0",
+    "short": "LUNA",
+    "won": false
+   },
+   {
+    "name": "SIGN Stellar",
+    "org": "",
+    "score": "2",
+    "short": "SGN",
+    "won": true
+   }
+  ],
+  "time": 1777282200,
+  "vlr": 660675
  },
  {
   "done": true,
@@ -24651,111 +24651,24 @@
   "games": 3,
   "places": [
    {
-    "name": "All Gamers Global",
+    "name": "LOS",
     "org": "",
-    "short": "AG"
+    "short": "LOS"
+   },
+   {
+    "name": "GunDynasty",
+    "org": "",
+    "short": "GD"
    },
    {
     "name": "Team Flash",
     "org": "",
     "short": "FL"
-   },
-   {
-    "name": "LYON",
-    "org": "",
-    "short": "LYON"
-   }
-  ],
-  "stage": "Day 1 Session 2: CxD",
-  "teams": [],
-  "time": 1793973000
- },
- {
-  "done": true,
-  "event": "FFWS Global Finals 2026: Knockout P1 W1",
-  "event_url": "https://liquipedia.net/freefire/Free_Fire_World_Series/2026/Knockout_Stage/Phase_1/Week_1",
-  "ffa": true,
-  "format": "",
-  "game": "freefire",
-  "games": 6,
-  "places": [
-   {
-    "name": "Buriram United Esports",
-    "org": "",
-    "short": "BRU"
-   },
-   {
-    "name": "Resurrection Esports",
-    "org": "resurrection",
-    "short": "RES"
-   },
-   {
-    "name": "Total Winner Esports",
-    "org": "",
-    "short": "TW"
-   }
-  ],
-  "stage": "Day 2 Session 1: AxC",
-  "teams": [],
-  "time": 1794035700
- },
- {
-  "done": true,
-  "event": "FFWS Global Finals 2026: Knockout P1 W1",
-  "event_url": "https://liquipedia.net/freefire/Free_Fire_World_Series/2026/Knockout_Stage/Phase_1/Week_1",
-  "ffa": true,
-  "format": "",
-  "game": "freefire",
-  "games": 6,
-  "places": [
-   {
-    "name": "Team Apex Gaming",
-    "org": "apex",
-    "short": "TAG"
-   },
-   {
-    "name": "LOS",
-    "org": "",
-    "short": "LOS"
-   },
-   {
-    "name": "Team Infinity",
-    "org": "",
-    "short": "INF"
-   }
-  ],
-  "stage": "Day 2 Session 2: BxD",
-  "teams": [],
-  "time": 1794053700
- },
- {
-  "done": true,
-  "event": "FFWS Global Finals 2026: Knockout P1 W1",
-  "event_url": "https://liquipedia.net/freefire/Free_Fire_World_Series/2026/Knockout_Stage/Phase_1/Week_1",
-  "ffa": true,
-  "format": "",
-  "game": "freefire",
-  "games": 6,
-  "places": [
-   {
-    "name": "All Gamers Global",
-    "org": "",
-    "short": "AG"
-   },
-   {
-    "name": "Team Apex Gaming",
-    "org": "apex",
-    "short": "TAG"
-   },
-   {
-    "name": "LOS",
-    "org": "",
-    "short": "LOS"
    }
   ],
   "stage": "Day 3 Session 1: AxD",
   "teams": [],
-  "time": 1794122100
+  "time": 1794127800
  },
  {
   "done": true,
@@ -25595,7 +25508,7 @@
    },
    {
     "name": "TSG Pros",
-    "org": "tsg-pros",
+    "org": "tsg-army",
     "short": "TSG"
    }
   ],
@@ -29482,7 +29395,7 @@
   "event": "FFWS Global Finals 2026",
   "event_url": "https://liquipedia.net/freefire/Free_Fire_World_Series/2026",
   "ffa": true,
-  "format": "Last Chance",
+  "format": "",
   "game": "freefire",
   "games": 10,
   "places": [
@@ -29714,7 +29627,7 @@
   "event": "FFWS Global Finals 2026",
   "event_url": "https://liquipedia.net/freefire/Free_Fire_World_Series/2026",
   "ffa": true,
-  "format": "Grand Finals",
+  "format": "",
   "game": "freefire",
   "games": 10,
   "places": [
@@ -30022,7 +29935,7 @@
   "event": "GPA 2026",
   "event_url": "https://liquipedia.net/freefire/Google_Play_Arena/2026",
   "ffa": true,
-  "format": "Closed Qualifiers",
+  "format": "",
   "game": "freefire",
   "games": 6,
   "places": [
@@ -30104,7 +30017,7 @@
   "event": "GPA 2026",
   "event_url": "https://liquipedia.net/freefire/Google_Play_Arena/2026",
   "ffa": true,
-  "format": "Closed Qualifiers",
+  "format": "",
   "game": "freefire",
   "games": 6,
   "places": [
@@ -30154,10 +30067,39 @@
  },
  {
   "done": true,
+  "event": "LAFF 2026 S2: Group Stage",
+  "event_url": "https://liquipedia.net/freefire/Liga_Ascensao_de_Free_Fire/2026/Split_2/Group_Stage",
+  "ffa": true,
+  "format": "",
+  "game": "freefire",
+  "games": 6,
+  "places": [
+   {
+    "name": "Antisocial Team",
+    "org": "",
+    "short": "ANTI"
+   },
+   {
+    "name": "MAZE",
+    "org": "",
+    "short": "MAZE"
+   },
+   {
+    "name": "Vasco eSports",
+    "org": "",
+    "short": "CRVG"
+   }
+  ],
+  "stage": "Day 2: C vs D",
+  "teams": [],
+  "time": 1796487000
+ },
+ {
+  "done": true,
   "event": "Aqua Series S3",
   "event_url": "https://liquipedia.net/freefire/Liquid_Esports_Official/Aqua_Series/Season_3",
   "ffa": true,
-  "format": "Champion Rush",
+  "format": "",
   "game": "freefire",
   "games": 7,
   "places": [
@@ -30193,6 +30135,35 @@
   "stage": "Day 1: A vs B",
   "teams": [],
   "time": 1796571000
+ },
+ {
+  "done": true,
+  "event": "LAFF 2026 S2: Group Stage",
+  "event_url": "https://liquipedia.net/freefire/Liga_Ascensao_de_Free_Fire/2026/Split_2/Group_Stage",
+  "ffa": true,
+  "format": "",
+  "game": "freefire",
+  "games": 6,
+  "places": [
+   {
+    "name": "Loops Esports",
+    "org": "",
+    "short": "LOOPS"
+   },
+   {
+    "name": "Outplay Esports",
+    "org": "",
+    "short": "OUT"
+   },
+   {
+    "name": "Sana Esports",
+    "org": "",
+    "short": "SANA"
+   }
+  ],
+  "stage": "Day 3: A vs C",
+  "teams": [],
+  "time": 1796573400
  },
  {
   "done": true,
@@ -30775,6 +30746,35 @@
  },
  {
   "done": true,
+  "event": "LAFF 2026 S2: Group Stage",
+  "event_url": "https://liquipedia.net/freefire/Liga_Ascensao_de_Free_Fire/2026/Split_2/Group_Stage",
+  "ffa": true,
+  "format": "",
+  "game": "freefire",
+  "games": 6,
+  "places": [
+   {
+    "name": "Vasco eSports",
+    "org": "",
+    "short": "CRVG"
+   },
+   {
+    "name": "Phoenix Hawk",
+    "org": "",
+    "short": "PHAWK"
+   },
+   {
+    "name": "TL Rise",
+    "org": "",
+    "short": "TL"
+   }
+  ],
+  "stage": "Day 6: B vs C",
+  "teams": [],
+  "time": 1797178200
+ },
+ {
+  "done": true,
   "event": "Triple R Asian League: Knockout",
   "event_url": "https://liquipedia.net/freefire/Mr_Triple_R/Asian_League:_7M_Edition/2026/Knockout_Stage",
   "ffa": true,
@@ -31193,7 +31193,7 @@
   "event": "GPA 2026",
   "event_url": "https://liquipedia.net/freefire/Google_Play_Arena/2026",
   "ffa": true,
-  "format": "Grand Finals",
+  "format": "",
   "game": "freefire",
   "games": 6,
   "places": [],
