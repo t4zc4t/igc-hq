@@ -8841,7 +8841,7 @@
     "won": false
    }
   ],
-  "time": 1772958600,
+  "time": 1772955000,
   "vlr": 636601
  },
  {
@@ -8885,32 +8885,8 @@
     "won": false
    }
   ],
-  "time": 1772958600,
+  "time": 1772955000,
   "vlr": 636603
- },
- {
-  "done": true,
-  "event": "BSC 26: RTBC Dec.",
-  "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2026/Road_to_Brawl_Cup_SESA/Decider_Playoffs#Day_2",
-  "format": "",
-  "game": "brawl",
-  "teams": [
-   {
-    "name": "Revenant XSpark",
-    "org": "revenant-xspark",
-    "score": "3",
-    "short": "RNTX",
-    "won": true
-   },
-   {
-    "name": "Overthrow",
-    "org": "overthrow",
-    "score": "0",
-    "short": "OTHW",
-    "won": false
-   }
-  ],
-  "time": 1772967600
  },
  {
   "done": true,
@@ -8960,7 +8936,7 @@
     "won": true
    }
   ],
-  "time": 1772969400,
+  "time": 1772965800,
   "vlr": 636604
  },
  {
@@ -9004,8 +8980,32 @@
     "won": false
    }
   ],
-  "time": 1772969400,
+  "time": 1772965800,
   "vlr": 636606
+ },
+ {
+  "done": true,
+  "event": "BSC 26: RTBC Dec.",
+  "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2026/Road_to_Brawl_Cup_SESA/Decider_Playoffs#Day_2",
+  "format": "",
+  "game": "brawl",
+  "teams": [
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "3",
+    "short": "RNTX",
+    "won": true
+   },
+   {
+    "name": "Overthrow",
+    "org": "overthrow",
+    "score": "0",
+    "short": "OTHW",
+    "won": false
+   }
+  ],
+  "time": 1772967600
  },
  {
   "done": true,
@@ -9216,7 +9216,7 @@
     "won": true
    }
   ],
-  "time": 1773045000,
+  "time": 1773041400,
   "vlr": 636660
  },
  {
@@ -9267,7 +9267,7 @@
     "won": false
    }
   ],
-  "time": 1773045000,
+  "time": 1773041400,
   "vlr": 636661
  },
  {
@@ -9318,7 +9318,7 @@
     "won": true
    }
   ],
-  "time": 1773045000,
+  "time": 1773041400,
   "vlr": 636657
  },
  {
@@ -9362,7 +9362,7 @@
     "won": false
    }
   ],
-  "time": 1773045000,
+  "time": 1773041400,
   "vlr": 636662
  },
  {
@@ -9406,7 +9406,7 @@
     "won": false
    }
   ],
-  "time": 1773045000,
+  "time": 1773041400,
   "vlr": 636658
  },
  {
@@ -9450,7 +9450,7 @@
     "won": false
    }
   ],
-  "time": 1773045000,
+  "time": 1773041400,
   "vlr": 636659
  },
  {
@@ -9518,7 +9518,7 @@
     "won": false
    }
   ],
-  "time": 1773055800,
+  "time": 1773052200,
   "vlr": 636671
  },
  {
@@ -9562,7 +9562,7 @@
     "won": true
    }
   ],
-  "time": 1773055800,
+  "time": 1773052200,
   "vlr": 636666
  },
  {
@@ -9606,7 +9606,7 @@
     "won": false
    }
   ],
-  "time": 1773055800,
+  "time": 1773052200,
   "vlr": 636670
  },
  {
@@ -9657,7 +9657,7 @@
     "won": false
    }
   ],
-  "time": 1773055800,
+  "time": 1773052200,
   "vlr": 636664
  },
  {
@@ -9708,7 +9708,7 @@
     "won": false
    }
   ],
-  "time": 1773055800,
+  "time": 1773052200,
   "vlr": 636672
  },
  {
@@ -9752,7 +9752,7 @@
     "won": true
    }
   ],
-  "time": 1773055800,
+  "time": 1773052200,
   "vlr": 636665
  },
  {
@@ -9827,7 +9827,7 @@
     "won": true
    }
   ],
-  "time": 1773066600,
+  "time": 1773063000,
   "vlr": 636674
  },
  {
@@ -9871,7 +9871,7 @@
     "won": true
    }
   ],
-  "time": 1773066600,
+  "time": 1773063000,
   "vlr": 636675
  },
  {
@@ -9915,7 +9915,7 @@
     "won": false
    }
   ],
-  "time": 1773066600,
+  "time": 1773063000,
   "vlr": 636673
  },
  {
@@ -9959,7 +9959,7 @@
     "won": false
    }
   ],
-  "time": 1773066600,
+  "time": 1773063000,
   "vlr": 636676
  },
  {
@@ -10051,7 +10051,7 @@
     "won": true
    }
   ],
-  "time": 1773131400,
+  "time": 1773127800,
   "vlr": 636678
  },
  {
@@ -10095,7 +10095,7 @@
     "won": false
    }
   ],
-  "time": 1773131400,
+  "time": 1773127800,
   "vlr": 636668
  },
  {
@@ -10139,7 +10139,7 @@
     "won": true
    }
   ],
-  "time": 1773131400,
+  "time": 1773127800,
   "vlr": 636667
  },
  {
@@ -10183,7 +10183,7 @@
     "won": true
    }
   ],
-  "time": 1773131400,
+  "time": 1773127800,
   "vlr": 636677
  },
  {
@@ -10227,7 +10227,7 @@
     "won": true
    }
   ],
-  "time": 1773142200,
+  "time": 1773138600,
   "vlr": 636680
  },
  {
@@ -10271,7 +10271,7 @@
     "won": true
    }
   ],
-  "time": 1773153000,
+  "time": 1773149400,
   "vlr": 637628
  },
  {
@@ -10507,7 +10507,7 @@
     "won": true
    }
   ],
-  "time": 1773657000,
+  "time": 1773653400,
   "vlr": 642875
  },
  {
@@ -10551,7 +10551,7 @@
     "won": true
    }
   ],
-  "time": 1773663600,
+  "time": 1773660000,
   "vlr": 642876
  },
  {
@@ -10602,7 +10602,7 @@
     "won": true
    }
   ],
-  "time": 1773743400,
+  "time": 1773739800,
   "vlr": 642877
  },
  {
@@ -10653,7 +10653,7 @@
     "won": false
    }
   ],
-  "time": 1773754200,
+  "time": 1773750600,
   "vlr": 642878
  },
  {
@@ -10697,7 +10697,7 @@
     "won": true
    }
   ],
-  "time": 1773829800,
+  "time": 1773826200,
   "vlr": 642879
  },
  {
@@ -10741,7 +10741,7 @@
     "won": true
    }
   ],
-  "time": 1773840600,
+  "time": 1773837000,
   "vlr": 642880
  },
  {
@@ -10785,7 +10785,7 @@
     "won": true
    }
   ],
-  "time": 1773916200,
+  "time": 1773912600,
   "vlr": 642881
  },
  {
@@ -10829,7 +10829,7 @@
     "won": true
    }
   ],
-  "time": 1773923100,
+  "time": 1773919500,
   "vlr": 642882
  },
  {
@@ -10897,7 +10897,7 @@
     "won": true
    }
   ],
-  "time": 1774002600,
+  "time": 1773999000,
   "vlr": 642883
  },
  {
@@ -10941,7 +10941,7 @@
     "won": false
    }
   ],
-  "time": 1774009800,
+  "time": 1774006200,
   "vlr": 642884
  },
  {
@@ -11081,7 +11081,7 @@
     "won": true
    }
   ],
-  "time": 1774096800,
+  "time": 1774093200,
   "vlr": 642886
  },
  {
@@ -11180,7 +11180,7 @@
     "won": true
    }
   ],
-  "time": 1774175400,
+  "time": 1774171800,
   "vlr": 642887
  },
  {
@@ -11224,7 +11224,7 @@
     "won": true
    }
   ],
-  "time": 1774186200,
+  "time": 1774182600,
   "vlr": 642888
  },
  {
@@ -11316,7 +11316,7 @@
     "won": false
    }
   ],
-  "time": 1774521000,
+  "time": 1774517400,
   "vlr": 642891
  },
  {
@@ -11408,7 +11408,7 @@
     "won": true
    }
   ],
-  "time": 1774607400,
+  "time": 1774603800,
   "vlr": 642893
  },
  {
@@ -11459,7 +11459,7 @@
     "won": false
    }
   ],
-  "time": 1774616400,
+  "time": 1774612800,
   "vlr": 642894
  },
  {
@@ -11527,7 +11527,7 @@
     "won": true
    }
   ],
-  "time": 1774700400,
+  "time": 1774696800,
   "vlr": 642896
  },
  {
@@ -11667,7 +11667,7 @@
     "won": false
    }
   ],
-  "time": 1774791000,
+  "time": 1774787400,
   "vlr": 642898
  },
  {
@@ -11879,7 +11879,7 @@
     "won": false
    }
   ],
-  "time": 1774866600,
+  "time": 1774863000,
   "vlr": 642899
  },
  {
@@ -11995,7 +11995,7 @@
     "won": false
    }
   ],
-  "time": 1774953000,
+  "time": 1774949400,
   "vlr": 642901
  },
  {
@@ -12039,7 +12039,7 @@
     "won": false
    }
   ],
-  "time": 1774960800,
+  "time": 1774957200,
   "vlr": 642902
  },
  {
@@ -12107,7 +12107,7 @@
     "won": true
    }
   ],
-  "time": 1775047200,
+  "time": 1775043600,
   "vlr": 642904
  },
  {
@@ -12526,7 +12526,7 @@
     "won": false
    }
   ],
-  "time": 1775652600,
+  "time": 1775649000,
   "vlr": 651752
  },
  {
@@ -12591,7 +12591,7 @@
     "won": true
    }
   ],
-  "time": 1775730600,
+  "time": 1775727000,
   "vlr": 651753
  },
  {
@@ -13028,30 +13028,6 @@
  },
  {
   "done": true,
-  "event": "VCT GC: SA S1",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
-  "format": "",
-  "game": "valorant",
-  "teams": [
-   {
-    "name": "Team Celestials",
-    "org": "",
-    "score": "FF",
-    "short": "TC",
-    "won": false
-   },
-   {
-    "name": "ZEXAR ROSE",
-    "org": "zexar-rose",
-    "score": "W",
-    "short": "ZXR",
-    "won": true
-   }
-  ],
-  "time": 1776256200
- },
- {
-  "done": true,
   "event": "GC 26: SA Split 1",
   "event_url": "",
   "format": "",
@@ -13098,7 +13074,7 @@
     "won": false
    }
   ],
-  "time": 1776259800,
+  "time": 1776256200,
   "vlr": 660672
  },
  {
@@ -13149,8 +13125,32 @@
     "won": false
    }
   ],
-  "time": 1776259800,
+  "time": 1776256200,
   "vlr": 660669
+ },
+ {
+  "done": true,
+  "event": "VCT GC: SA S1",
+  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
+  "format": "",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Team Celestials",
+    "org": "",
+    "score": "FF",
+    "short": "TC",
+    "won": false
+   },
+   {
+    "name": "ZEXAR ROSE",
+    "org": "zexar-rose",
+    "score": "W",
+    "short": "ZXR",
+    "won": true
+   }
+  ],
+  "time": 1776256200
  },
  {
   "done": true,
@@ -13193,7 +13193,7 @@
     "won": false
    }
   ],
-  "time": 1776335400,
+  "time": 1776331800,
   "vlr": 660674
  },
  {
@@ -13244,7 +13244,7 @@
     "won": true
    }
   ],
-  "time": 1776335400,
+  "time": 1776331800,
   "vlr": 660673
  },
  {
@@ -13336,7 +13336,7 @@
     "won": false
    }
   ],
-  "time": 1776422700,
+  "time": 1776419100,
   "vlr": 660682
  },
  {
@@ -13380,7 +13380,7 @@
     "won": false
    }
   ],
-  "time": 1776422700,
+  "time": 1776419100,
   "vlr": 660681
  },
  {
@@ -13431,7 +13431,7 @@
     "won": true
    }
   ],
-  "time": 1776432600,
+  "time": 1776429000,
   "vlr": 660683
  },
  {
@@ -14037,7 +14037,7 @@
     "won": true
    }
   ],
-  "time": 1777285800,
+  "time": 1777282200,
   "vlr": 660675
  },
  {
@@ -14081,7 +14081,7 @@
     "won": false
    }
   ],
-  "time": 1777285800,
+  "time": 1777282200,
   "vlr": 660684
  },
  {
@@ -14156,7 +14156,7 @@
     "won": true
    }
   ],
-  "time": 1777372200,
+  "time": 1777368600,
   "vlr": 660676
  },
  {
@@ -14281,30 +14281,6 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 1 Rele.",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Relegation#Phase_1",
-  "format": "",
-  "game": "valorant",
-  "teams": [
-   {
-    "name": "Zexar Esports",
-    "org": "zexar",
-    "score": "2",
-    "short": "ZXR",
-    "won": true
-   },
-   {
-    "name": "TeamSS",
-    "org": "",
-    "score": "0",
-    "short": "TSS",
-    "won": false
-   }
-  ],
-  "time": 1777974300
- },
- {
-  "done": true,
   "event": "VCL 26: SA Split 2",
   "event_url": "",
   "format": "",
@@ -14344,7 +14320,7 @@
     "won": false
    }
   ],
-  "time": 1777977000,
+  "time": 1777973400,
   "vlr": 669240
  },
  {
@@ -14388,7 +14364,7 @@
     "won": true
    }
   ],
-  "time": 1777977000,
+  "time": 1777973400,
   "vlr": 669241
  },
  {
@@ -14439,7 +14415,7 @@
     "won": false
    }
   ],
-  "time": 1777977000,
+  "time": 1777973400,
   "vlr": 669247
  },
  {
@@ -14483,7 +14459,7 @@
     "won": false
    }
   ],
-  "time": 1777977000,
+  "time": 1777973400,
   "vlr": 669246
  },
  {
@@ -14534,7 +14510,7 @@
     "won": true
    }
   ],
-  "time": 1777977000,
+  "time": 1777973400,
   "vlr": 669244
  },
  {
@@ -14578,7 +14554,7 @@
     "won": true
    }
   ],
-  "time": 1777977000,
+  "time": 1777973400,
   "vlr": 669242
  },
  {
@@ -14622,8 +14598,32 @@
     "won": false
    }
   ],
-  "time": 1777977000,
+  "time": 1777973400,
   "vlr": 669245
+ },
+ {
+  "done": true,
+  "event": "VCL SA: Split 1 Rele.",
+  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Relegation#Phase_1",
+  "format": "",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Zexar Esports",
+    "org": "zexar",
+    "score": "2",
+    "short": "ZXR",
+    "won": true
+   },
+   {
+    "name": "TeamSS",
+    "org": "",
+    "score": "0",
+    "short": "TSS",
+    "won": false
+   }
+  ],
+  "time": 1777974300
  },
  {
   "done": true,
@@ -14666,7 +14666,7 @@
     "won": false
    }
   ],
-  "time": 1777987800,
+  "time": 1777984200,
   "vlr": 669248
  },
  {
@@ -14710,7 +14710,7 @@
     "won": false
    }
   ],
-  "time": 1777987800,
+  "time": 1777984200,
   "vlr": 669251
  },
  {
@@ -14761,7 +14761,7 @@
     "won": true
    }
   ],
-  "time": 1777987800,
+  "time": 1777984200,
   "vlr": 669250
  },
  {
@@ -14805,7 +14805,7 @@
     "won": false
    }
   ],
-  "time": 1777987800,
+  "time": 1777984200,
   "vlr": 669249
  },
  {
@@ -14856,7 +14856,7 @@
     "won": false
    }
   ],
-  "time": 1778063400,
+  "time": 1778059800,
   "vlr": 669253
  },
  {
@@ -15020,7 +15020,7 @@
     "won": false
    }
   ],
-  "time": 1778671800,
+  "time": 1778668200,
   "vlr": 669252
  },
  {
@@ -15071,7 +15071,7 @@
     "won": false
    }
   ],
-  "time": 1778682600,
+  "time": 1778679000,
   "vlr": 669254
  },
  {
@@ -15115,7 +15115,7 @@
     "won": false
    }
   ],
-  "time": 1778682600,
+  "time": 1778679000,
   "vlr": 669255
  },
  {
@@ -15159,7 +15159,7 @@
     "won": true
    }
   ],
-  "time": 1778754600,
+  "time": 1778751000,
   "vlr": 675768
  },
  {
@@ -15203,7 +15203,7 @@
     "won": false
    }
   ],
-  "time": 1778754600,
+  "time": 1778751000,
   "vlr": 675767
  },
  {
@@ -15247,7 +15247,7 @@
     "won": false
    }
   ],
-  "time": 1778762400,
+  "time": 1778758800,
   "vlr": 675771
  },
  {
@@ -15298,7 +15298,7 @@
     "won": false
    }
   ],
-  "time": 1778762400,
+  "time": 1778758800,
   "vlr": 675769
  },
  {
@@ -15335,7 +15335,7 @@
     "won": false
    }
   ],
-  "time": 1778769000,
+  "time": 1778765400,
   "vlr": 687994
  },
  {
@@ -15372,7 +15372,7 @@
     "won": true
    }
   ],
-  "time": 1778776200,
+  "time": 1778772600,
   "vlr": 687993
  },
  {
@@ -15423,7 +15423,7 @@
     "won": true
    }
   ],
-  "time": 1778841000,
+  "time": 1778837400,
   "vlr": 675772
  },
  {
@@ -15474,7 +15474,7 @@
     "won": false
    }
   ],
-  "time": 1778866200,
+  "time": 1778862600,
   "vlr": 687996
  },
  {
@@ -15730,6 +15730,64 @@
  },
  {
   "done": true,
+  "event": "Momentum: Detonation",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Lotus",
+    "score": [
+     13,
+     8
+    ]
+   },
+   {
+    "map": "Split",
+    "score": [
+     4,
+     13
+    ]
+   },
+   {
+    "map": "Breeze",
+    "score": [
+     13,
+     3
+    ]
+   },
+   {
+    "map": "Ascent",
+    "score": [
+     14,
+     12
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Chapter 3 ⋅ GF",
+  "teams": [
+   {
+    "name": "Armaros",
+    "org": "armaros",
+    "score": "3",
+    "short": "Armaros",
+    "won": true
+   },
+   {
+    "name": "RedViperZ",
+    "org": "",
+    "score": "1",
+    "short": "RedViperZ",
+    "won": false
+   }
+  ],
+  "time": 1778938200,
+  "vlr": 687997
+ },
+ {
+  "done": true,
   "event": "Leadjoy Battle of APAC",
   "event_url": "https://liquipedia.net/apexlegends/Leadjoy_Invitational/Battle_of_APAC",
   "ffa": true,
@@ -15814,64 +15872,6 @@
   "stage": "Game #10 on E-District",
   "teams": [],
   "time": 1778941500
- },
- {
-  "done": true,
-  "event": "Momentum: Detonation",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Lotus",
-    "score": [
-     13,
-     8
-    ]
-   },
-   {
-    "map": "Split",
-    "score": [
-     4,
-     13
-    ]
-   },
-   {
-    "map": "Breeze",
-    "score": [
-     13,
-     3
-    ]
-   },
-   {
-    "map": "Ascent",
-    "score": [
-     14,
-     12
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Chapter 3 ⋅ GF",
-  "teams": [
-   {
-    "name": "Armaros",
-    "org": "armaros",
-    "score": "3",
-    "short": "Armaros",
-    "won": true
-   },
-   {
-    "name": "RedViperZ",
-    "org": "",
-    "score": "1",
-    "short": "RedViperZ",
-    "won": false
-   }
-  ],
-  "time": 1778941800,
-  "vlr": 687997
  },
  {
   "done": true,
@@ -15996,7 +15996,7 @@
     "won": true
    }
   ],
-  "time": 1779273000,
+  "time": 1779269400,
   "vlr": 681293
  },
  {
@@ -16071,7 +16071,7 @@
     "won": true
    }
   ],
-  "time": 1779359400,
+  "time": 1779355800,
   "vlr": 681295
  },
  {
@@ -16122,7 +16122,7 @@
     "won": false
    }
   ],
-  "time": 1779369600,
+  "time": 1779366000,
   "vlr": 681296
  },
  {
@@ -16166,7 +16166,7 @@
     "won": true
    }
   ],
-  "time": 1779445800,
+  "time": 1779442200,
   "vlr": 681297
  },
  {
@@ -16217,7 +16217,7 @@
     "won": true
    }
   ],
-  "time": 1779452100,
+  "time": 1779448500,
   "vlr": 681298
  },
  {
@@ -16290,7 +16290,7 @@
     "won": true
    }
   ],
-  "time": 1779532200,
+  "time": 1779528600,
   "vlr": 681300
  },
  {
@@ -16341,7 +16341,7 @@
     "won": false
    }
   ],
-  "time": 1779540300,
+  "time": 1779536700,
   "vlr": 681301
  },
  {
@@ -16421,7 +16421,7 @@
     "won": true
    }
   ],
-  "time": 1779705000,
+  "time": 1779701400,
   "vlr": 681302
  },
  {
@@ -16489,7 +16489,7 @@
     "won": true
    }
   ],
-  "time": 1779791400,
+  "time": 1779787800,
   "vlr": 681304
  },
  {
@@ -16540,7 +16540,7 @@
     "won": false
    }
   ],
-  "time": 1779798600,
+  "time": 1779795000,
   "vlr": 681305
  },
  {
@@ -16591,7 +16591,7 @@
     "won": false
    }
   ],
-  "time": 1779877800,
+  "time": 1779874200,
   "vlr": 681306
  },
  {
@@ -16635,7 +16635,7 @@
     "won": false
    }
   ],
-  "time": 1779888600,
+  "time": 1779885000,
   "vlr": 681307
  },
  {
@@ -16727,7 +16727,7 @@
     "won": false
    }
   ],
-  "time": 1780137000,
+  "time": 1780133400,
   "vlr": 681308
  },
  {
@@ -17073,6 +17073,50 @@
  },
  {
   "done": true,
+  "event": "VCL SA: Split 2",
+  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_9_&_10",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Lotus",
+    "score": [
+     13,
+     3
+    ]
+   },
+   {
+    "map": "Ascent",
+    "score": [
+     13,
+     11
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Group Stage ⋅ W2",
+  "teams": [
+   {
+    "name": "SIGN Esports",
+    "org": "sign",
+    "score": "2",
+    "short": "SGN",
+    "won": true
+   },
+   {
+    "name": "Leosun Esports",
+    "org": "leosun",
+    "score": "0",
+    "short": "LSE",
+    "won": false
+   }
+  ],
+  "time": 1780219800,
+  "vlr": 681310
+ },
+ {
+  "done": true,
   "event": "Summer Open Qual. 1 '26 IN",
   "event_url": "https://liquipedia.net/callofduty/CODM_Summer_Qualifier/2026/1/India#Results",
   "format": "",
@@ -17118,50 +17162,6 @@
    }
   ],
   "time": 1780221000
- },
- {
-  "done": true,
-  "event": "VCL SA: Split 2",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_9_&_10",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Lotus",
-    "score": [
-     13,
-     3
-    ]
-   },
-   {
-    "map": "Ascent",
-    "score": [
-     13,
-     11
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Group Stage ⋅ W2",
-  "teams": [
-   {
-    "name": "SIGN Esports",
-    "org": "sign",
-    "score": "2",
-    "short": "SGN",
-    "won": true
-   },
-   {
-    "name": "Leosun Esports",
-    "org": "leosun",
-    "score": "0",
-    "short": "LSE",
-    "won": false
-   }
-  ],
-  "time": 1780223400,
-  "vlr": 681310
  },
  {
   "done": true,
@@ -17252,7 +17252,7 @@
     "won": false
    }
   ],
-  "time": 1780309800,
+  "time": 1780306200,
   "vlr": 681312
  },
  {
@@ -17296,7 +17296,7 @@
     "won": true
    }
   ],
-  "time": 1780316700,
+  "time": 1780313100,
   "vlr": 681313
  },
  {
@@ -17371,7 +17371,7 @@
     "won": true
    }
   ],
-  "time": 1780401600,
+  "time": 1780398000,
   "vlr": 681315
  },
  {
@@ -17415,7 +17415,7 @@
     "won": false
    }
   ],
-  "time": 1780482600,
+  "time": 1780479000,
   "vlr": 681316
  },
  {
@@ -17466,7 +17466,7 @@
     "won": false
    }
   ],
-  "time": 1780569000,
+  "time": 1780565400,
   "vlr": 681318
  },
  {
@@ -17510,7 +17510,7 @@
     "won": true
    }
   ],
-  "time": 1780583400,
+  "time": 1780579800,
   "vlr": 681319
  },
  {
@@ -17554,7 +17554,7 @@
     "won": false
    }
   ],
-  "time": 1780655400,
+  "time": 1780651800,
   "vlr": 681320
  },
  {
@@ -18131,7 +18131,7 @@
     "won": false
    }
   ],
-  "time": 1782469800,
+  "time": 1782466200,
   "vlr": 700692
  },
  {
@@ -18302,7 +18302,7 @@
     "won": true
    }
   ],
-  "time": 1782545400,
+  "time": 1782541800,
   "vlr": 700693
  },
  {
@@ -18328,30 +18328,6 @@
    }
   ],
   "time": 1782550800
- },
- {
-  "done": true,
-  "event": "CDM Summer 2026 Stage 1",
-  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Summer/Stage_1#Day_3",
-  "format": "",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "Imperion 7",
-    "org": "imperion-7",
-    "score": "0",
-    "short": "i7",
-    "won": false
-   },
-   {
-    "name": "Rival Esports",
-    "org": "",
-    "score": "3",
-    "short": "RVL",
-    "won": true
-   }
-  ],
-  "time": 1782555600
  },
  {
   "done": true,
@@ -18401,8 +18377,32 @@
     "won": true
    }
   ],
-  "time": 1782558900,
+  "time": 1782555300,
   "vlr": 700696
+ },
+ {
+  "done": true,
+  "event": "CDM Summer 2026 Stage 1",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Summer/Stage_1#Day_3",
+  "format": "",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Imperion 7",
+    "org": "imperion-7",
+    "score": "0",
+    "short": "i7",
+    "won": false
+   },
+   {
+    "name": "Rival Esports",
+    "org": "",
+    "score": "3",
+    "short": "RVL",
+    "won": true
+   }
+  ],
+  "time": 1782555600
  },
  {
   "done": true,
@@ -18949,7 +18949,7 @@
     "won": false
    }
   ],
-  "time": 1782909000,
+  "time": 1782905400,
   "vlr": 708121
  },
  {
@@ -19000,7 +19000,7 @@
     "won": false
    }
   ],
-  "time": 1782909000,
+  "time": 1782905400,
   "vlr": 708122
  },
  {
@@ -19044,7 +19044,7 @@
     "won": false
    }
   ],
-  "time": 1782909000,
+  "time": 1782905400,
   "vlr": 708123
  },
  {
@@ -19328,7 +19328,7 @@
     "won": false
    }
   ],
-  "time": 1783254600,
+  "time": 1783251000,
   "vlr": 710985
  },
  {
@@ -19372,7 +19372,7 @@
     "won": false
    }
   ],
-  "time": 1783254600,
+  "time": 1783251000,
   "vlr": 710987
  },
  {
@@ -19416,7 +19416,7 @@
     "won": false
    }
   ],
-  "time": 1783254600,
+  "time": 1783251000,
   "vlr": 710988
  },
  {
@@ -19460,7 +19460,7 @@
     "won": false
    }
   ],
-  "time": 1783254600,
+  "time": 1783251000,
   "vlr": 710986
  },
  {
@@ -19486,30 +19486,6 @@
    }
   ],
   "time": 1783260000
- },
- {
-  "done": true,
-  "event": "Mythic Showdown Season 3",
-  "event_url": "https://liquipedia.net/mobilelegends/Mythic_Showdown/Season_3/Regular_Season#Regular_Season",
-  "format": "",
-  "game": "mlbb",
-  "teams": [
-   {
-    "name": "IGN Esports",
-    "org": "",
-    "score": "2",
-    "short": "IGN",
-    "won": true
-   },
-   {
-    "name": "Noctura Esports",
-    "org": "noctura",
-    "score": "0",
-    "short": "NOC",
-    "won": false
-   }
-  ],
-  "time": 1783339200
  },
  {
   "done": true,
@@ -19552,7 +19528,7 @@
     "won": false
    }
   ],
-  "time": 1783341000,
+  "time": 1783337400,
   "vlr": 710989
  },
  {
@@ -19596,7 +19572,7 @@
     "won": false
    }
   ],
-  "time": 1783341000,
+  "time": 1783337400,
   "vlr": 710990
  },
  {
@@ -19640,8 +19616,32 @@
     "won": false
    }
   ],
-  "time": 1783341000,
+  "time": 1783337400,
   "vlr": 710993
+ },
+ {
+  "done": true,
+  "event": "Mythic Showdown Season 3",
+  "event_url": "https://liquipedia.net/mobilelegends/Mythic_Showdown/Season_3/Regular_Season#Regular_Season",
+  "format": "",
+  "game": "mlbb",
+  "teams": [
+   {
+    "name": "IGN Esports",
+    "org": "",
+    "score": "2",
+    "short": "IGN",
+    "won": true
+   },
+   {
+    "name": "Noctura Esports",
+    "org": "noctura",
+    "score": "0",
+    "short": "NOC",
+    "won": false
+   }
+  ],
+  "time": 1783339200
  },
  {
   "done": true,
@@ -19732,7 +19732,7 @@
     "won": false
    }
   ],
-  "time": 1783423800,
+  "time": 1783420200,
   "vlr": 710995
  },
  {
@@ -19776,7 +19776,7 @@
     "won": false
    }
   ],
-  "time": 1783423800,
+  "time": 1783420200,
   "vlr": 710996
  },
  {
@@ -19844,7 +19844,7 @@
     "won": false
    }
   ],
-  "time": 1783431000,
+  "time": 1783427400,
   "vlr": 710997
  },
  {
@@ -20772,7 +20772,7 @@
     "won": false
    }
   ],
-  "time": 1784025000,
+  "time": 1784021400,
   "vlr": 710991
  },
  {
@@ -20816,7 +20816,7 @@
     "won": false
    }
   ],
-  "time": 1784034000,
+  "time": 1784030400,
   "vlr": 710998
  },
  {
@@ -20874,7 +20874,7 @@
     "won": false
    }
   ],
-  "time": 1784111400,
+  "time": 1784107800,
   "vlr": 710992
  },
  {
@@ -23364,7 +23364,7 @@
     "won": true
    }
   ],
-  "time": 1789372800,
+  "time": 1789369200,
   "vlr": 743596
  },
  {
@@ -23408,7 +23408,7 @@
     "won": true
    }
   ],
-  "time": 1789546800,
+  "time": 1789543200,
   "vlr": 743604
  },
  {
