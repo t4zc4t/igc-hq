@@ -12013,50 +12013,6 @@
   "live": false,
   "maps": [
    {
-    "map": "Haven",
-    "score": [
-     10,
-     13
-    ]
-   },
-   {
-    "map": "Bind",
-    "score": [
-     12,
-     14
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "UBF",
-  "teams": [
-   {
-    "name": "Team Luna",
-    "org": "luna",
-    "score": "0",
-    "short": "LUNA",
-    "won": false
-   },
-   {
-    "name": "SIGN Stellar",
-    "org": "",
-    "score": "2",
-    "short": "SGN",
-    "won": true
-   }
-  ],
-  "time": 1777282200,
-  "vlr": 660675
- },
- {
-  "done": true,
-  "event": "VCT GC: SA S1",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
     "map": "Breeze",
     "score": [
      13,
@@ -12091,6 +12047,50 @@
   ],
   "time": 1777282200,
   "vlr": 660684
+ },
+ {
+  "done": true,
+  "event": "VCT GC: SA S1",
+  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Haven",
+    "score": [
+     10,
+     13
+    ]
+   },
+   {
+    "map": "Bind",
+    "score": [
+     12,
+     14
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "UBF",
+  "teams": [
+   {
+    "name": "Team Luna",
+    "org": "luna",
+    "score": "0",
+    "short": "LUNA",
+    "won": false
+   },
+   {
+    "name": "SIGN Stellar",
+    "org": "",
+    "score": "2",
+    "short": "SGN",
+    "won": true
+   }
+  ],
+  "time": 1777282200,
+  "vlr": 660675
  },
  {
   "done": true,
@@ -30566,26 +30566,26 @@
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/Last_Chance_Qualifier#Results",
   "format": "Bo3",
   "game": "valorant",
-  "live": false,
+  "live": true,
   "source": "vlr",
   "stage": "Main Event–Lower Round 1",
   "teams": [
    {
     "name": "Revenant XSpark",
     "org": "revenant-xspark",
-    "score": "",
+    "score": "0",
     "short": "Revenant XSpark",
     "won": false
    },
    {
     "name": "Kryon Esports",
     "org": "kryon",
-    "score": "",
+    "score": "0",
     "short": "Kryon Esports",
     "won": false
    }
   ],
-  "time": 1797592200,
+  "time": 1797591900,
   "vlr": 801737
  },
  {
