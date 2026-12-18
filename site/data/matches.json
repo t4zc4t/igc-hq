@@ -3730,7 +3730,7 @@
  },
  {
   "done": true,
-  "event": "Ascend Breakpoint 2025",
+  "event": "Ascend Breakpoint Series 2025",
   "event_url": "",
   "format": "",
   "game": "valorant",
@@ -3745,7 +3745,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "Qualifier #2 ⋅ Ro16",
+  "stage": "Qualifier #2: Round of 16",
   "teams": [
    {
     "name": "SIGN Esports",
@@ -3758,167 +3758,12 @@
     "name": "Last Hope",
     "org": "",
     "score": "1",
-    "short": "Last Hope",
+    "short": "LAST",
     "won": true
    }
   ],
   "time": 1763461800,
   "vlr": 588513
- },
- {
-  "done": true,
-  "event": "Ascend Breakpoint 2025",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Haven",
-    "score": [
-     13,
-     4
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Qualifier #2 ⋅ Ro16",
-  "teams": [
-   {
-    "name": "Clutch Core Esports",
-    "org": "clutch-core",
-    "score": "1",
-    "short": "Clutch Core Esports",
-    "won": true
-   },
-   {
-    "name": "HeadshotHotties",
-    "org": "",
-    "score": "0",
-    "short": "HeadshotHotties",
-    "won": false
-   }
-  ],
-  "time": 1763552100,
-  "vlr": 588511
- },
- {
-  "done": true,
-  "event": "Ascend Breakpoint 2025",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Split",
-    "score": [
-     10,
-     13
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Qualifier #2 ⋅ Ro16",
-  "teams": [
-   {
-    "name": "RedPixel",
-    "org": "redpixel",
-    "score": "0",
-    "short": "RedPixel",
-    "won": false
-   },
-   {
-    "name": "NWA",
-    "org": "",
-    "score": "1",
-    "short": "NWA",
-    "won": true
-   }
-  ],
-  "time": 1763553600,
-  "vlr": 588512
- },
- {
-  "done": true,
-  "event": "Ascend Breakpoint 2025",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Sunset",
-    "score": [
-     13,
-     1
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Qualifier #2 ⋅ QF",
-  "teams": [
-   {
-    "name": "Clutch Core Esports",
-    "org": "clutch-core",
-    "score": "1",
-    "short": "Clutch Core Esports",
-    "won": true
-   },
-   {
-    "name": "NWA",
-    "org": "",
-    "score": "0",
-    "short": "NWA",
-    "won": false
-   }
-  ],
-  "time": 1763638500,
-  "vlr": 588517
- },
- {
-  "done": true,
-  "event": "Ascend Breakpoint 2025",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Split",
-    "score": [
-     8,
-     13
-    ]
-   },
-   {
-    "map": "Sunset",
-    "score": [
-     9,
-     13
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Qualifier #2 ⋅ SF",
-  "teams": [
-   {
-    "name": "Clutch Core Esports",
-    "org": "clutch-core",
-    "score": "0",
-    "short": "Clutch Core Esports",
-    "won": false
-   },
-   {
-    "name": "GGEZ",
-    "org": "",
-    "score": "2",
-    "short": "GGEZ",
-    "won": true
-   }
-  ],
-  "time": 1763815800,
-  "vlr": 588520
  },
  {
   "done": true,
@@ -4762,43 +4607,6 @@
  },
  {
   "done": true,
-  "event": "Ascend Breakpoint 2025",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Sunset",
-    "score": [
-     11,
-     13
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Last Stand ⋅ QF",
-  "teams": [
-   {
-    "name": "RedPixel",
-    "org": "redpixel",
-    "score": "0",
-    "short": "RedPixel",
-    "won": false
-   },
-   {
-    "name": "MISF1TS",
-    "org": "",
-    "score": "1",
-    "short": "MISF1TS",
-    "won": true
-   }
-  ],
-  "time": 1765453500,
-  "vlr": 595610
- },
- {
-  "done": true,
   "event": "Eagle Masters Series #5",
   "event_url": "https://liquipedia.net/counterstrike/Dust2.us/Eagle_Masters_Series/5#Playoffs",
   "format": "Playoffs - Bo3",
@@ -5036,145 +4844,6 @@
    }
   ],
   "time": 1766194200
- },
- {
-  "done": true,
-  "event": "Momentum: Detonation",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Haven",
-    "score": [
-     7,
-     13
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Chapter 2 ⋅ QF",
-  "teams": [
-   {
-    "name": "Clutch Core Esports",
-    "org": "clutch-core",
-    "score": "0",
-    "short": "Clutch Core Esports",
-    "won": false
-   },
-   {
-    "name": "XØ IND",
-    "org": "x-ind",
-    "score": "1",
-    "short": "XOGG",
-    "won": true
-   }
-  ],
-  "time": 1766842200,
-  "vlr": 598598
- },
- {
-  "done": true,
-  "event": "Momentum: Detonation",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Haven",
-    "score": [
-     13,
-     11
-    ]
-   },
-   {
-    "map": "Pearl",
-    "score": [
-     13,
-     6
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Chapter 2 ⋅ SF",
-  "teams": [
-   {
-    "name": "XØ IND",
-    "org": "x-ind",
-    "score": "2",
-    "short": "XOGG",
-    "won": true
-   },
-   {
-    "name": "Dark Kings",
-    "org": "",
-    "score": "0",
-    "short": "Dark Kings",
-    "won": false
-   }
-  ],
-  "time": 1767015000,
-  "vlr": 598602
- },
- {
-  "done": true,
-  "event": "Momentum: Detonation",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Abyss",
-    "score": [
-     13,
-     5
-    ]
-   },
-   {
-    "map": "Haven",
-    "score": [
-     13,
-     8
-    ]
-   },
-   {
-    "map": "Pearl",
-    "score": [
-     12,
-     14
-    ]
-   },
-   {
-    "map": "Corrode",
-    "score": [
-     13,
-     7
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Chapter 2 ⋅ GF",
-  "teams": [
-   {
-    "name": "XØ IND",
-    "org": "x-ind",
-    "score": "3",
-    "short": "XOGG",
-    "won": true
-   },
-   {
-    "name": "Unrivaled",
-    "org": "",
-    "score": "1",
-    "short": "Unrivaled",
-    "won": false
-   }
-  ],
-  "time": 1767101400,
-  "vlr": 598604
  },
  {
   "done": true,
@@ -5826,7 +5495,7 @@
  },
  {
   "done": true,
-  "event": "OXO",
+  "event": "OXO Series",
   "event_url": "",
   "format": "",
   "game": "valorant",
@@ -5848,7 +5517,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "Playoffs ⋅ SF",
+  "stage": "Playoffs: Semifinals",
   "teams": [
    {
     "name": "SIGN Esports",
@@ -5867,50 +5536,6 @@
   ],
   "time": 1770980400,
   "vlr": 623047
- },
- {
-  "done": true,
-  "event": "OXO",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Haven",
-    "score": [
-     3,
-     13
-    ]
-   },
-   {
-    "map": "Abyss",
-    "score": [
-     3,
-     13
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Playoffs ⋅ SF",
-  "teams": [
-   {
-    "name": "XØ IND",
-    "org": "x-ind",
-    "score": "0",
-    "short": "XOGG",
-    "won": false
-   },
-   {
-    "name": "The Rad Syndicate",
-    "org": "the-rad-syndicate",
-    "score": "2",
-    "short": "RAD",
-    "won": true
-   }
-  ],
-  "time": 1770980400,
-  "vlr": 623048
  },
  {
   "done": true,
@@ -6370,7 +5995,7 @@
  },
  {
   "done": true,
-  "event": "VCL 26: SA Split 1",
+  "event": "Challengers 2026: South Asia Split 1",
   "event_url": "",
   "format": "",
   "game": "valorant",
@@ -6379,78 +6004,34 @@
    {
     "map": "Haven",
     "score": [
-     13,
-     0
-    ]
-   },
-   {
-    "map": "Pearl",
-    "score": [
-     13,
-     2
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Open Qualifier ⋅ Ro64",
-  "teams": [
-   {
-    "name": "Kryon Esports",
-    "org": "kryon",
-    "score": "2",
-    "short": "KRN",
-    "won": true
-   },
-   {
-    "name": "GODOF ESPORTS",
-    "org": "",
-    "score": "0",
-    "short": "GODOF ESPORTS",
-    "won": false
-   }
-  ],
-  "time": 1772868600,
-  "vlr": 636143
- },
- {
-  "done": true,
-  "event": "VCL 26: SA Split 1",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Haven",
-    "score": [
-     13,
-     1
+     1,
+     13
     ]
    },
    {
     "map": "Split",
     "score": [
-     13,
-     5
+     5,
+     13
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Open Qualifier ⋅ Ro64",
+  "stage": "Open Qualifier: Round of 64",
   "teams": [
+   {
+    "name": "7SENSITIVE SKY",
+    "org": "",
+    "score": "0",
+    "short": "7SEN",
+    "won": false
+   },
    {
     "name": "SIGN Esports",
     "org": "sign",
     "score": "2",
     "short": "SGN",
     "won": true
-   },
-   {
-    "name": "7SENSITIVE SKY",
-    "org": "",
-    "score": "0",
-    "short": "7SENSITIVE SKY",
-    "won": false
    }
   ],
   "time": 1772868600,
@@ -6458,51 +6039,51 @@
  },
  {
   "done": true,
-  "event": "VCL 26: SA Split 1",
+  "event": "Challengers 2026: South Asia Split 1",
   "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
    {
-    "map": "Corrode",
+    "map": "Bind",
     "score": [
-     9,
-     13
+     13,
+     2
     ]
    },
    {
     "map": "Haven",
     "score": [
-     6,
-     13
+     13,
+     4
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Open Qualifier ⋅ Ro64",
+  "stage": "Open Qualifier: Round of 64",
   "teams": [
    {
-    "name": "ZEXAR ESPORTS",
-    "org": "zexar",
-    "score": "0",
-    "short": "ZXR",
-    "won": false
-   },
-   {
-    "name": "Vison Esports",
+    "name": "xCrew",
     "org": "",
     "score": "2",
-    "short": "Vison Esports",
+    "short": "XRE",
     "won": true
+   },
+   {
+    "name": "Ryujin eSports",
+    "org": "",
+    "score": "0",
+    "short": "RYUJ",
+    "won": false
    }
   ],
   "time": 1772868600,
-  "vlr": 636139
+  "vlr": 636149
  },
  {
   "done": true,
-  "event": "VCL 26: SA Split 1",
+  "event": "Challengers 2026: South Asia Split 1",
   "event_url": "",
   "format": "",
   "game": "valorant",
@@ -6531,20 +6112,20 @@
    }
   ],
   "source": "vlr",
-  "stage": "Open Qualifier ⋅ Ro64",
+  "stage": "Open Qualifier: Round of 64",
   "teams": [
    {
     "name": "SupleXure",
     "org": "suplexure",
     "score": "2",
-    "short": "SupleXure",
+    "short": "SUPL",
     "won": true
    },
    {
     "name": "Team Null",
     "org": "",
     "score": "1",
-    "short": "Team Null",
+    "short": "NULL",
     "won": false
    }
   ],
@@ -6553,7 +6134,7 @@
  },
  {
   "done": true,
-  "event": "VCL 26: SA Split 1",
+  "event": "Challengers 2026: South Asia Split 1",
   "event_url": "",
   "format": "",
   "game": "valorant",
@@ -6562,177 +6143,82 @@
    {
     "map": "Haven",
     "score": [
-     13,
-     5
-    ]
-   },
-   {
-    "map": "Split",
-    "score": [
-     13,
-     8
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Open Qualifier ⋅ Ro64",
-  "teams": [
-   {
-    "name": "zBlue",
-    "org": "zblue",
-    "score": "2",
-    "short": "zBlue",
-    "won": true
-   },
-   {
-    "name": "fat guy from mario",
-    "org": "",
-    "score": "0",
-    "short": "fat guy from mario",
-    "won": false
-   }
-  ],
-  "time": 1772868600,
-  "vlr": 636142
- },
- {
-  "done": true,
-  "event": "VCL 26: SA Split 1",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Bind",
-    "score": [
-     13,
-     2
-    ]
-   },
-   {
-    "map": "Haven",
-    "score": [
-     13,
-     4
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Open Qualifier ⋅ Ro64",
-  "teams": [
-   {
-    "name": "xCrew",
-    "org": "",
-    "score": "2",
-    "short": "XRE",
-    "won": true
-   },
-   {
-    "name": "Ryujin eSports",
-    "org": "",
-    "score": "0",
-    "short": "Ryujin eSports",
-    "won": false
-   }
-  ],
-  "time": 1772868600,
-  "vlr": 636149
- },
- {
-  "done": true,
-  "event": "VCL 26: SA Split 1",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Abyss",
-    "score": [
-     13,
-     8
-    ]
-   },
-   {
-    "map": "Bind",
-    "score": [
-     10,
+     0,
      13
-    ]
-   },
-   {
-    "map": "Haven",
-    "score": [
-     11,
-     13
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Open Qualifier ⋅ Ro64",
-  "teams": [
-   {
-    "name": "RedPixel",
-    "org": "redpixel",
-    "score": "1",
-    "short": "RedPixel",
-    "won": false
-   },
-   {
-    "name": "FullFocusFastLose",
-    "org": "",
-    "score": "2",
-    "short": "FullFocusFastLose",
-    "won": true
-   }
-  ],
-  "time": 1772868600,
-  "vlr": 636150
- },
- {
-  "done": true,
-  "event": "VCL 26: SA Split 1",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Split",
-    "score": [
-     13,
-     1
     ]
    },
    {
     "map": "Pearl",
     "score": [
-     13,
-     3
+     2,
+     13
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Open Qualifier ⋅ Ro64",
+  "stage": "Open Qualifier: Round of 64",
   "teams": [
    {
-    "name": "XØ IND",
-    "org": "x-ind",
+    "name": "GODOF ESPORTS",
+    "org": "",
+    "score": "0",
+    "short": "GODO",
+    "won": false
+   },
+   {
+    "name": "Kryon Esports",
+    "org": "kryon",
     "score": "2",
-    "short": "XOGG",
+    "short": "KRN",
+    "won": true
+   }
+  ],
+  "time": 1772868600,
+  "vlr": 636143
+ },
+ {
+  "done": true,
+  "event": "Challengers 2026: South Asia Split 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Corrode",
+    "score": [
+     13,
+     9
+    ]
+   },
+   {
+    "map": "Haven",
+    "score": [
+     13,
+     6
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Open Qualifier: Round of 64",
+  "teams": [
+   {
+    "name": "Vison Esports",
+    "org": "",
+    "score": "2",
+    "short": "VISO",
     "won": true
    },
    {
-    "name": "THEGODs",
-    "org": "",
+    "name": "ZEXAR ESPORTS",
+    "org": "zexar",
     "score": "0",
-    "short": "THEGODs",
+    "short": "ZXR",
     "won": false
    }
   ],
   "time": 1772868600,
-  "vlr": 636140
+  "vlr": 636139
  },
  {
   "done": true,
@@ -6784,51 +6270,7 @@
  },
  {
   "done": true,
-  "event": "VCL 26: SA Split 1",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "",
-    "score": [
-     7,
-     13
-    ]
-   },
-   {
-    "map": "Split",
-    "score": [
-     9,
-     13
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Open Qualifier ⋅ Ro32",
-  "teams": [
-   {
-    "name": "Kryon Esports",
-    "org": "kryon",
-    "score": "0",
-    "short": "KRN",
-    "won": false
-   },
-   {
-    "name": "zBlue",
-    "org": "zblue",
-    "score": "2",
-    "short": "zBlue",
-    "won": true
-   }
-  ],
-  "time": 1772879400,
-  "vlr": 636168
- },
- {
-  "done": true,
-  "event": "VCL 26: SA Split 1",
+  "event": "Challengers 2026: South Asia Split 1",
   "event_url": "",
   "format": "",
   "game": "valorant",
@@ -6837,41 +6279,41 @@
    {
     "map": "Haven",
     "score": [
-     13,
-     8
+     8,
+     13
     ]
    },
    {
     "map": "Corrode",
     "score": [
-     10,
-     13
+     13,
+     10
     ]
    },
    {
     "map": "Split",
     "score": [
-     16,
-     14
+     14,
+     16
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Open Qualifier ⋅ Ro32",
+  "stage": "Open Qualifier: Round of 32",
   "teams": [
+   {
+    "name": "pTown",
+    "org": "",
+    "score": "1",
+    "short": "PTOW",
+    "won": false
+   },
    {
     "name": "SIGN Esports",
     "org": "sign",
     "score": "2",
     "short": "SGN",
     "won": true
-   },
-   {
-    "name": "pTown",
-    "org": "",
-    "score": "1",
-    "short": "pTown",
-    "won": false
    }
   ],
   "time": 1772879400,
@@ -6879,7 +6321,7 @@
  },
  {
   "done": true,
-  "event": "VCL 26: SA Split 1",
+  "event": "Challengers 2026: South Asia Split 1",
   "event_url": "",
   "format": "",
   "game": "valorant",
@@ -6888,85 +6330,34 @@
    {
     "map": "Haven",
     "score": [
-     13,
-     6
-    ]
-   },
-   {
-    "map": "Split",
-    "score": [
-     9,
+     6,
      13
-    ]
-   },
-   {
-    "map": "Corrode",
-    "score": [
-     13,
-     4
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Open Qualifier ⋅ Ro32",
-  "teams": [
-   {
-    "name": "SupleXure",
-    "org": "suplexure",
-    "score": "2",
-    "short": "SupleXure",
-    "won": true
-   },
-   {
-    "name": "RUSTED CURSE",
-    "org": "",
-    "score": "1",
-    "short": "RUSTED CURSE",
-    "won": false
-   }
-  ],
-  "time": 1772879400,
-  "vlr": 636177
- },
- {
-  "done": true,
-  "event": "VCL 26: SA Split 1",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Haven",
-    "score": [
-     13,
-     6
     ]
    },
    {
     "map": "Bind",
     "score": [
-     13,
-     2
+     2,
+     13
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Open Qualifier ⋅ Ro32",
+  "stage": "Open Qualifier: Round of 32",
   "teams": [
-   {
-    "name": "xCrew",
-    "org": "",
-    "score": "2",
-    "short": "XRE",
-    "won": true
-   },
    {
     "name": "RTN",
     "org": "",
     "score": "0",
     "short": "RTN",
     "won": false
+   },
+   {
+    "name": "xCrew",
+    "org": "",
+    "score": "2",
+    "short": "XRE",
+    "won": true
    }
   ],
   "time": 1772879400,
@@ -6974,17 +6365,68 @@
  },
  {
   "done": true,
-  "event": "VCL 26: SA Split 1",
+  "event": "Challengers 2026: South Asia Split 1",
   "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
    {
-    "map": "",
+    "map": "Haven",
     "score": [
-     0,
-     0
+     6,
+     13
+    ]
+   },
+   {
+    "map": "Split",
+    "score": [
+     13,
+     9
+    ]
+   },
+   {
+    "map": "Corrode",
+    "score": [
+     4,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Open Qualifier: Round of 32",
+  "teams": [
+   {
+    "name": "RUSTED CURSE",
+    "org": "",
+    "score": "1",
+    "short": "RUST",
+    "won": false
+   },
+   {
+    "name": "SupleXure",
+    "org": "suplexure",
+    "score": "2",
+    "short": "SUPL",
+    "won": true
+   }
+  ],
+  "time": 1772879400,
+  "vlr": 636177
+ },
+ {
+  "done": true,
+  "event": "Challengers 2026: South Asia Split 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "TBD",
+    "score": [
+     13,
+     7
     ]
    },
    {
@@ -6996,29 +6438,29 @@
    }
   ],
   "source": "vlr",
-  "stage": "Open Qualifier ⋅ Ro32",
+  "stage": "Open Qualifier: Round of 32",
   "teams": [
    {
-    "name": "XØ IND",
-    "org": "x-ind",
+    "name": "zBlue",
+    "org": "zblue",
     "score": "2",
-    "short": "XOGG",
+    "short": "ZBLU",
     "won": true
    },
    {
-    "name": "AR Esports",
-    "org": "",
+    "name": "Kryon Esports",
+    "org": "kryon",
     "score": "0",
-    "short": "AR Esports",
+    "short": "KRN",
     "won": false
    }
   ],
   "time": 1772879400,
-  "vlr": 636167
+  "vlr": 636168
  },
  {
   "done": true,
-  "event": "VCL 26: SA Split 1",
+  "event": "Challengers 2026: South Asia Split 1",
   "event_url": "",
   "format": "",
   "game": "valorant",
@@ -7027,34 +6469,34 @@
    {
     "map": "Haven",
     "score": [
-     13,
-     4
+     4,
+     13
     ]
    },
    {
     "map": "Abyss",
     "score": [
-     13,
-     1
+     1,
+     13
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Open Qualifier ⋅ Ro16",
+  "stage": "Open Qualifier: Round of 16",
   "teams": [
-   {
-    "name": "SIGN Esports",
-    "org": "sign",
-    "score": "2",
-    "short": "SGN",
-    "won": true
-   },
    {
     "name": "Blind Esports",
     "org": "blind",
     "score": "0",
     "short": "BLIND",
     "won": false
+   },
+   {
+    "name": "SIGN Esports",
+    "org": "sign",
+    "score": "2",
+    "short": "SGN",
+    "won": true
    }
   ],
   "time": 1772890200,
@@ -7062,7 +6504,7 @@
  },
  {
   "done": true,
-  "event": "VCL 26: SA Split 1",
+  "event": "Challengers 2026: South Asia Split 1",
   "event_url": "",
   "format": "",
   "game": "valorant",
@@ -7071,56 +6513,12 @@
    {
     "map": "Bind",
     "score": [
-     13,
-     4
-    ]
-   },
-   {
-    "map": "Haven",
-    "score": [
-     13,
-     9
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Open Qualifier ⋅ Ro16",
-  "teams": [
-   {
-    "name": "xCrew",
-    "org": "",
-    "score": "2",
-    "short": "XRE",
-    "won": true
-   },
-   {
-    "name": "AGR ESPORTS",
-    "org": "",
-    "score": "0",
-    "short": "AGR ESPORTS",
-    "won": false
-   }
-  ],
-  "time": 1772890200,
-  "vlr": 636252
- },
- {
-  "done": true,
-  "event": "VCL 26: SA Split 1",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Haven",
-    "score": [
-     10,
+     4,
      13
     ]
    },
    {
-    "map": "Bind",
+    "map": "Haven",
     "score": [
      9,
      13
@@ -7128,29 +6526,29 @@
    }
   ],
   "source": "vlr",
-  "stage": "Open Qualifier ⋅ Ro16",
+  "stage": "Open Qualifier: Round of 16",
   "teams": [
    {
-    "name": "XØ IND",
-    "org": "x-ind",
+    "name": "AGR ESPORTS",
+    "org": "",
     "score": "0",
-    "short": "XOGG",
+    "short": "AGR",
     "won": false
    },
    {
-    "name": "Vison Esports",
+    "name": "xCrew",
     "org": "",
     "score": "2",
-    "short": "Vison Esports",
+    "short": "XRE",
     "won": true
    }
   ],
   "time": 1772890200,
-  "vlr": 636250
+  "vlr": 636252
  },
  {
   "done": true,
-  "event": "VCL 26: SA Split 1",
+  "event": "Challengers 2026: South Asia Split 1",
   "event_url": "",
   "format": "",
   "game": "valorant",
@@ -7159,12 +6557,12 @@
    {
     "map": "Haven",
     "score": [
-     13,
-     3
+     3,
+     13
     ]
    },
    {
-    "map": "",
+    "map": "TBD",
     "score": [
      0,
      0
@@ -7172,113 +6570,25 @@
    }
   ],
   "source": "vlr",
-  "stage": "Open Qualifier ⋅ Ro16",
+  "stage": "Open Qualifier: Round of 16",
   "teams": [
+   {
+    "name": "zBlue",
+    "org": "zblue",
+    "score": "0",
+    "short": "ZBLU",
+    "won": false
+   },
    {
     "name": "SupleXure",
     "org": "suplexure",
     "score": "2",
-    "short": "SupleXure",
+    "short": "SUPL",
     "won": true
-   },
-   {
-    "name": "zBlue",
-    "org": "zblue",
-    "score": "0",
-    "short": "zBlue",
-    "won": false
    }
   ],
   "time": 1772892000,
   "vlr": 636251
- },
- {
-  "done": true,
-  "event": "VCL 26: SA Split 1",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Haven",
-    "score": [
-     13,
-     9
-    ]
-   },
-   {
-    "map": "Split",
-    "score": [
-     13,
-     4
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Open Qualifier - Last Chance ⋅ QF",
-  "teams": [
-   {
-    "name": "zBlue",
-    "org": "zblue",
-    "score": "2",
-    "short": "zBlue",
-    "won": true
-   },
-   {
-    "name": "AGR ESPORTS",
-    "org": "",
-    "score": "0",
-    "short": "AGR ESPORTS",
-    "won": false
-   }
-  ],
-  "time": 1772955000,
-  "vlr": 636601
- },
- {
-  "done": true,
-  "event": "VCL 26: SA Split 1",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Bind",
-    "score": [
-     13,
-     11
-    ]
-   },
-   {
-    "map": "Breeze",
-    "score": [
-     13,
-     4
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Open Qualifier - Last Chance ⋅ QF",
-  "teams": [
-   {
-    "name": "XØ IND",
-    "org": "x-ind",
-    "score": "2",
-    "short": "XOGG",
-    "won": true
-   },
-   {
-    "name": "you mirin brah",
-    "org": "",
-    "score": "0",
-    "short": "you mirin brah",
-    "won": false
-   }
-  ],
-  "time": 1772955000,
-  "vlr": 636603
  },
  {
   "done": true,
@@ -7303,101 +6613,6 @@
    }
   ],
   "time": 1772967600
- },
- {
-  "done": true,
-  "event": "VCL 26: SA Split 1",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Breeze",
-    "score": [
-     13,
-     4
-    ]
-   },
-   {
-    "map": "Split",
-    "score": [
-     11,
-     13
-    ]
-   },
-   {
-    "map": "Corrode",
-    "score": [
-     6,
-     13
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Open Qualifier - Last Chance ⋅ SF",
-  "teams": [
-   {
-    "name": "zBlue",
-    "org": "zblue",
-    "score": "1",
-    "short": "zBlue",
-    "won": false
-   },
-   {
-    "name": "RR Paglus",
-    "org": "",
-    "score": "2",
-    "short": "RR Paglus",
-    "won": true
-   }
-  ],
-  "time": 1772969400,
-  "vlr": 636604
- },
- {
-  "done": true,
-  "event": "VCL 26: SA Split 1",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Corrode",
-    "score": [
-     13,
-     9
-    ]
-   },
-   {
-    "map": "Pearl",
-    "score": [
-     13,
-     10
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Open Qualifier - Last Chance ⋅ SF",
-  "teams": [
-   {
-    "name": "XØ IND",
-    "org": "x-ind",
-    "score": "2",
-    "short": "XOGG",
-    "won": true
-   },
-   {
-    "name": "Ryusei Tridents",
-    "org": "",
-    "score": "0",
-    "short": "Ryusei Tridents",
-    "won": false
-   }
-  ],
-  "time": 1772969400,
-  "vlr": 636606
  },
  {
   "done": true,
@@ -7569,51 +6784,51 @@
  },
  {
   "done": true,
-  "event": "VCL 26: SA Split 1",
+  "event": "Challengers 2026: South Asia Split 1",
   "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
    {
-    "map": "Breeze",
+    "map": "Bind",
     "score": [
-     9,
+     6,
      13
     ]
    },
    {
-    "map": "Haven",
+    "map": "Pearl",
     "score": [
-     9,
+     8,
      13
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Qualifier Playoffs ⋅ URo16",
+  "stage": "Qualifier Playoffs: Upper Round of 16",
   "teams": [
    {
-    "name": "SIGN Esports",
-    "org": "sign",
+    "name": "XØ IND",
+    "org": "x-ind",
     "score": "0",
-    "short": "SGN",
+    "short": "XOGG",
     "won": false
    },
    {
-    "name": "The Rad Syndicate",
-    "org": "the-rad-syndicate",
+    "name": "xCrew",
+    "org": "",
     "score": "2",
-    "short": "RAD",
+    "short": "XRE",
     "won": true
    }
   ],
-  "time": 1773045000,
-  "vlr": 636660
+  "time": 1773041400,
+  "vlr": 636662
  },
  {
   "done": true,
-  "event": "VCL 26: SA Split 1",
+  "event": "Challengers 2026: South Asia Split 1",
   "event_url": "",
   "format": "",
   "game": "valorant",
@@ -7642,50 +6857,43 @@
    }
   ],
   "source": "vlr",
-  "stage": "Qualifier Playoffs ⋅ URo16",
+  "stage": "Qualifier Playoffs: Upper Round of 16",
   "teams": [
    {
     "name": "SupleXure",
     "org": "suplexure",
     "score": "2",
-    "short": "SupleXure",
+    "short": "SUPL",
     "won": true
    },
    {
     "name": "RR Paglus",
     "org": "",
     "score": "1",
-    "short": "RR Paglus",
+    "short": "RR P",
     "won": false
    }
   ],
-  "time": 1773045000,
+  "time": 1773041400,
   "vlr": 636661
  },
  {
   "done": true,
-  "event": "VCL 26: SA Split 1",
+  "event": "Challengers 2026: South Asia Split 1",
   "event_url": "",
   "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
    {
-    "map": "Haven",
-    "score": [
-     13,
-     11
-    ]
-   },
-   {
-    "map": "Split",
+    "map": "Breeze",
     "score": [
      9,
      13
     ]
    },
    {
-    "map": "Abyss",
+    "map": "Haven",
     "score": [
      9,
      13
@@ -7693,157 +6901,25 @@
    }
   ],
   "source": "vlr",
-  "stage": "Qualifier Playoffs ⋅ URo16",
+  "stage": "Qualifier Playoffs: Upper Round of 16",
   "teams": [
    {
-    "name": "Clutch Core Esports",
-    "org": "clutch-core",
-    "score": "1",
-    "short": "Clutch Core Esports",
-    "won": false
-   },
-   {
-    "name": "NWA",
-    "org": "",
-    "score": "2",
-    "short": "NWA",
-    "won": true
-   }
-  ],
-  "time": 1773045000,
-  "vlr": 636657
- },
- {
-  "done": true,
-  "event": "VCL 26: SA Split 1",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Bind",
-    "score": [
-     13,
-     6
-    ]
-   },
-   {
-    "map": "Pearl",
-    "score": [
-     13,
-     8
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Qualifier Playoffs ⋅ URo16",
-  "teams": [
-   {
-    "name": "xCrew",
-    "org": "",
-    "score": "2",
-    "short": "XRE",
-    "won": true
-   },
-   {
-    "name": "XØ IND",
-    "org": "x-ind",
+    "name": "SIGN Esports",
+    "org": "sign",
     "score": "0",
-    "short": "XOGG",
+    "short": "SGN",
     "won": false
-   }
-  ],
-  "time": 1773045000,
-  "vlr": 636662
- },
- {
-  "done": true,
-  "event": "VCL 26: SA Split 1",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Pearl",
-    "score": [
-     13,
-     10
-    ]
    },
    {
-    "map": "Haven",
-    "score": [
-     13,
-     10
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Qualifier Playoffs ⋅ URo16",
-  "teams": [
-   {
-    "name": "Full on Tp",
-    "org": "full-on-tp",
+    "name": "The Rad Syndicate",
+    "org": "the-rad-syndicate",
     "score": "2",
-    "short": "Full on Tp",
+    "short": "RAD",
     "won": true
-   },
-   {
-    "name": "Unrivaled",
-    "org": "",
-    "score": "0",
-    "short": "Unrivaled",
-    "won": false
    }
   ],
-  "time": 1773045000,
-  "vlr": 636658
- },
- {
-  "done": true,
-  "event": "VCL 26: SA Split 1",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Pearl",
-    "score": [
-     13,
-     6
-    ]
-   },
-   {
-    "map": "Haven",
-    "score": [
-     13,
-     7
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Qualifier Playoffs ⋅ URo16",
-  "teams": [
-   {
-    "name": "Leosun Esports",
-    "org": "leosun",
-    "score": "2",
-    "short": "LSE",
-    "won": true
-   },
-   {
-    "name": "Vison Esports",
-    "org": "",
-    "score": "0",
-    "short": "Vison Esports",
-    "won": false
-   }
-  ],
-  "time": 1773045000,
-  "vlr": 636659
+  "time": 1773041400,
+  "vlr": 636660
  },
  {
   "done": true,
@@ -7871,7 +6947,7 @@
  },
  {
   "done": true,
-  "event": "VCL 26: SA Split 1",
+  "event": "Challengers 2026: South Asia Split 1",
   "event_url": "",
   "format": "",
   "game": "valorant",
@@ -7880,42 +6956,42 @@
    {
     "map": "Abyss",
     "score": [
-     13,
-     3
+     3,
+     13
     ]
    },
    {
     "map": "Pearl",
     "score": [
-     13,
-     11
+     11,
+     13
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Qualifier Playoffs ⋅ LR1",
+  "stage": "Qualifier Playoffs: Lower Round 1",
   "teams": [
+   {
+    "name": "Vison Esports",
+    "org": "",
+    "score": "0",
+    "short": "VISO",
+    "won": false
+   },
    {
     "name": "SIGN Esports",
     "org": "sign",
     "score": "2",
     "short": "SGN",
     "won": true
-   },
-   {
-    "name": "Vison Esports",
-    "org": "",
-    "score": "0",
-    "short": "Vison Esports",
-    "won": false
    }
   ],
-  "time": 1773055800,
+  "time": 1773052200,
   "vlr": 636671
  },
  {
   "done": true,
-  "event": "VCL 26: SA Split 1",
+  "event": "Challengers 2026: South Asia Split 1",
   "event_url": "",
   "format": "",
   "game": "valorant",
@@ -7937,13 +7013,13 @@
    }
   ],
   "source": "vlr",
-  "stage": "Qualifier Playoffs ⋅ UBQF",
+  "stage": "Qualifier Playoffs: Upper Quarterfinals",
   "teams": [
    {
     "name": "SupleXure",
     "org": "suplexure",
     "score": "0",
-    "short": "SupleXure",
+    "short": "SUPL",
     "won": false
    },
    {
@@ -7954,198 +7030,8 @@
     "won": true
    }
   ],
-  "time": 1773055800,
+  "time": 1773052200,
   "vlr": 636666
- },
- {
-  "done": true,
-  "event": "VCL 26: SA Split 1",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Pearl",
-    "score": [
-     13,
-     6
-    ]
-   },
-   {
-    "map": "Haven",
-    "score": [
-     13,
-     4
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Qualifier Playoffs ⋅ LR1",
-  "teams": [
-   {
-    "name": "Clutch Core Esports",
-    "org": "clutch-core",
-    "score": "2",
-    "short": "Clutch Core Esports",
-    "won": true
-   },
-   {
-    "name": "Unrivaled",
-    "org": "",
-    "score": "0",
-    "short": "Unrivaled",
-    "won": false
-   }
-  ],
-  "time": 1773055800,
-  "vlr": 636670
- },
- {
-  "done": true,
-  "event": "VCL 26: SA Split 1",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Haven",
-    "score": [
-     13,
-     8
-    ]
-   },
-   {
-    "map": "Split",
-    "score": [
-     8,
-     13
-    ]
-   },
-   {
-    "map": "Bind",
-    "score": [
-     13,
-     4
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Qualifier Playoffs ⋅ UBQF",
-  "teams": [
-   {
-    "name": "Full on Tp",
-    "org": "full-on-tp",
-    "score": "2",
-    "short": "Full on Tp",
-    "won": true
-   },
-   {
-    "name": "NWA",
-    "org": "",
-    "score": "1",
-    "short": "NWA",
-    "won": false
-   }
-  ],
-  "time": 1773055800,
-  "vlr": 636664
- },
- {
-  "done": true,
-  "event": "VCL 26: SA Split 1",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Breeze",
-    "score": [
-     12,
-     14
-    ]
-   },
-   {
-    "map": "Split",
-    "score": [
-     13,
-     11
-    ]
-   },
-   {
-    "map": "Pearl",
-    "score": [
-     13,
-     7
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Qualifier Playoffs ⋅ LR1",
-  "teams": [
-   {
-    "name": "XØ IND",
-    "org": "x-ind",
-    "score": "2",
-    "short": "XOGG",
-    "won": true
-   },
-   {
-    "name": "RR Paglus",
-    "org": "",
-    "score": "1",
-    "short": "RR Paglus",
-    "won": false
-   }
-  ],
-  "time": 1773055800,
-  "vlr": 636672
- },
- {
-  "done": true,
-  "event": "VCL 26: SA Split 1",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Corrode",
-    "score": [
-     12,
-     14
-    ]
-   },
-   {
-    "map": "Breeze",
-    "score": [
-     11,
-     13
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Qualifier Playoffs ⋅ UBQF",
-  "teams": [
-   {
-    "name": "Leosun Esports",
-    "org": "leosun",
-    "score": "0",
-    "short": "LSE",
-    "won": false
-   },
-   {
-    "name": "The Rad Syndicate",
-    "org": "the-rad-syndicate",
-    "score": "2",
-    "short": "RAD",
-    "won": true
-   }
-  ],
-  "time": 1773055800,
-  "vlr": 636665
  },
  {
   "done": true,
@@ -8173,58 +7059,7 @@
  },
  {
   "done": true,
-  "event": "VCL 26: SA Split 1",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Pearl",
-    "score": [
-     9,
-     13
-    ]
-   },
-   {
-    "map": "Abyss",
-    "score": [
-     13,
-     6
-    ]
-   },
-   {
-    "map": "Split",
-    "score": [
-     9,
-     13
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Qualifier Playoffs ⋅ LR2",
-  "teams": [
-   {
-    "name": "SIGN Esports",
-    "org": "sign",
-    "score": "1",
-    "short": "SGN",
-    "won": false
-   },
-   {
-    "name": "Asterisk",
-    "org": "asterisk",
-    "score": "2",
-    "short": "AST",
-    "won": true
-   }
-  ],
-  "time": 1773066600,
-  "vlr": 636674
- },
- {
-  "done": true,
-  "event": "VCL 26: SA Split 1",
+  "event": "Challengers 2026: South Asia Split 1",
   "event_url": "",
   "format": "",
   "game": "valorant",
@@ -8246,73 +7081,29 @@
    }
   ],
   "source": "vlr",
-  "stage": "Qualifier Playoffs ⋅ LR2",
+  "stage": "Qualifier Playoffs: Lower Round 2",
   "teams": [
    {
     "name": "SupleXure",
     "org": "suplexure",
     "score": "0",
-    "short": "SupleXure",
+    "short": "SUPL",
     "won": false
    },
    {
     "name": "Clutch Core Esports",
     "org": "clutch-core",
     "score": "2",
-    "short": "Clutch Core Esports",
+    "short": "CLUT",
     "won": true
    }
   ],
-  "time": 1773066600,
+  "time": 1773063000,
   "vlr": 636675
  },
  {
   "done": true,
-  "event": "VCL 26: SA Split 1",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Split",
-    "score": [
-     13,
-     1
-    ]
-   },
-   {
-    "map": "",
-    "score": [
-     0,
-     0
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Qualifier Playoffs ⋅ LR2",
-  "teams": [
-   {
-    "name": "XØ IND",
-    "org": "x-ind",
-    "score": "2",
-    "short": "XOGG",
-    "won": true
-   },
-   {
-    "name": "NWA",
-    "org": "",
-    "score": "0",
-    "short": "NWA",
-    "won": false
-   }
-  ],
-  "time": 1773066600,
-  "vlr": 636673
- },
- {
-  "done": true,
-  "event": "VCL 26: SA Split 1",
+  "event": "Challengers 2026: South Asia Split 1",
   "event_url": "",
   "format": "",
   "game": "valorant",
@@ -8322,37 +7113,44 @@
     "map": "Pearl",
     "score": [
      13,
-     4
+     9
     ]
    },
    {
-    "map": "Haven",
+    "map": "Abyss",
+    "score": [
+     6,
+     13
+    ]
+   },
+   {
+    "map": "Split",
     "score": [
      13,
-     8
+     9
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Qualifier Playoffs ⋅ LR2",
+  "stage": "Qualifier Playoffs: Lower Round 2",
   "teams": [
    {
-    "name": "Leosun Esports",
-    "org": "leosun",
+    "name": "Asterisk",
+    "org": "asterisk",
     "score": "2",
-    "short": "LSE",
+    "short": "AST",
     "won": true
    },
    {
-    "name": "RedViperZ",
-    "org": "",
-    "score": "0",
-    "short": "RedViperZ",
+    "name": "SIGN Esports",
+    "org": "sign",
+    "score": "1",
+    "short": "SGN",
     "won": false
    }
   ],
-  "time": 1773066600,
-  "vlr": 636676
+  "time": 1773063000,
+  "vlr": 636674
  },
  {
   "done": true,
@@ -8404,51 +7202,7 @@
  },
  {
   "done": true,
-  "event": "VCL 26: SA Split 1",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Pearl",
-    "score": [
-     8,
-     13
-    ]
-   },
-   {
-    "map": "Bind",
-    "score": [
-     3,
-     13
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Qualifier Playoffs ⋅ LR3",
-  "teams": [
-   {
-    "name": "Clutch Core Esports",
-    "org": "clutch-core",
-    "score": "0",
-    "short": "Clutch Core Esports",
-    "won": false
-   },
-   {
-    "name": "Leosun Esports",
-    "org": "leosun",
-    "score": "2",
-    "short": "LSE",
-    "won": true
-   }
-  ],
-  "time": 1773131400,
-  "vlr": 636678
- },
- {
-  "done": true,
-  "event": "VCL 26: SA Split 1",
+  "event": "Challengers 2026: South Asia Split 1",
   "event_url": "",
   "format": "",
   "game": "valorant",
@@ -8457,214 +7211,38 @@
    {
     "map": "Bind",
     "score": [
-     13,
-     11
+     11,
+     13
     ]
    },
    {
     "map": "Haven",
     "score": [
-     13,
-     10
+     10,
+     13
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Qualifier Playoffs ⋅ UBSF",
+  "stage": "Qualifier Playoffs: Upper Semifinals",
   "teams": [
+   {
+    "name": "The Rad Syndicate",
+    "org": "the-rad-syndicate",
+    "score": "0",
+    "short": "RAD",
+    "won": false
+   },
    {
     "name": "xCrew",
     "org": "",
     "score": "2",
     "short": "XRE",
     "won": true
-   },
-   {
-    "name": "The Rad Syndicate",
-    "org": "the-rad-syndicate",
-    "score": "0",
-    "short": "RAD",
-    "won": false
    }
   ],
-  "time": 1773131400,
+  "time": 1773127800,
   "vlr": 636668
- },
- {
-  "done": true,
-  "event": "VCL 26: SA Split 1",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Haven",
-    "score": [
-     3,
-     13
-    ]
-   },
-   {
-    "map": "Pearl",
-    "score": [
-     3,
-     13
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Qualifier Playoffs ⋅ UBSF",
-  "teams": [
-   {
-    "name": "Full on Tp",
-    "org": "full-on-tp",
-    "score": "0",
-    "short": "Full on Tp",
-    "won": false
-   },
-   {
-    "name": "Gods Reign",
-    "org": "gods-reign",
-    "score": "2",
-    "short": "GDR",
-    "won": true
-   }
-  ],
-  "time": 1773131400,
-  "vlr": 636667
- },
- {
-  "done": true,
-  "event": "VCL 26: SA Split 1",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Pearl",
-    "score": [
-     2,
-     13
-    ]
-   },
-   {
-    "map": "Abyss",
-    "score": [
-     7,
-     13
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Qualifier Playoffs ⋅ LR3",
-  "teams": [
-   {
-    "name": "XØ IND",
-    "org": "x-ind",
-    "score": "0",
-    "short": "XOGG",
-    "won": false
-   },
-   {
-    "name": "Asterisk",
-    "org": "asterisk",
-    "score": "2",
-    "short": "AST",
-    "won": true
-   }
-  ],
-  "time": 1773131400,
-  "vlr": 636677
- },
- {
-  "done": true,
-  "event": "VCL 26: SA Split 1",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Haven",
-    "score": [
-     4,
-     13
-    ]
-   },
-   {
-    "map": "Pearl",
-    "score": [
-     6,
-     13
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Qualifier Playoffs ⋅ LR4",
-  "teams": [
-   {
-    "name": "Full on Tp",
-    "org": "full-on-tp",
-    "score": "0",
-    "short": "Full on Tp",
-    "won": false
-   },
-   {
-    "name": "Leosun Esports",
-    "org": "leosun",
-    "score": "2",
-    "short": "LSE",
-    "won": true
-   }
-  ],
-  "time": 1773142200,
-  "vlr": 636680
- },
- {
-  "done": true,
-  "event": "VCL 26: SA Split 1",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Bind",
-    "score": [
-     2,
-     13
-    ]
-   },
-   {
-    "map": "Haven",
-    "score": [
-     6,
-     13
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Qualifier Playoffs ⋅ 5th Place",
-  "teams": [
-   {
-    "name": "Full on Tp",
-    "org": "full-on-tp",
-    "score": "0",
-    "short": "Full on Tp",
-    "won": false
-   },
-   {
-    "name": "The Rad Syndicate",
-    "org": "the-rad-syndicate",
-    "score": "2",
-    "short": "RAD",
-    "won": true
-   }
-  ],
-  "time": 1773153000,
-  "vlr": 637628
  },
  {
   "done": true,
@@ -8764,95 +7342,7 @@
  },
  {
   "done": true,
-  "event": "VCL 26: SA Split 1",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Pearl",
-    "score": [
-     6,
-     13
-    ]
-   },
-   {
-    "map": "Bind",
-    "score": [
-     5,
-     13
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Group Stage ⋅ W1",
-  "teams": [
-   {
-    "name": "Leosun Esports",
-    "org": "leosun",
-    "score": "0",
-    "short": "LSE",
-    "won": false
-   },
-   {
-    "name": "Asterisk",
-    "org": "asterisk",
-    "score": "2",
-    "short": "AST",
-    "won": true
-   }
-  ],
-  "time": 1773657000,
-  "vlr": 642875
- },
- {
-  "done": true,
-  "event": "VCL 26: SA Split 1",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Corrode",
-    "score": [
-     13,
-     15
-    ]
-   },
-   {
-    "map": "Haven",
-    "score": [
-     3,
-     13
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Group Stage ⋅ W1",
-  "teams": [
-   {
-    "name": "DOT EXE",
-    "org": "dot-exe",
-    "score": "0",
-    "short": "DXE",
-    "won": false
-   },
-   {
-    "name": "The Rad Syndicate",
-    "org": "the-rad-syndicate",
-    "score": "2",
-    "short": "RAD",
-    "won": true
-   }
-  ],
-  "time": 1773663600,
-  "vlr": 642876
- },
- {
-  "done": true,
-  "event": "VCL 26: SA Split 1",
+  "event": "Challengers 2026: South Asia Split 1",
   "event_url": "",
   "format": "",
   "game": "valorant",
@@ -8860,45 +7350,45 @@
   "maps": [
    {
     "map": "Haven",
-    "score": [
-     10,
-     13
-    ]
-   },
-   {
-    "map": "Pearl",
     "score": [
      13,
      10
     ]
    },
    {
+    "map": "Pearl",
+    "score": [
+     10,
+     13
+    ]
+   },
+   {
     "map": "Corrode",
     "score": [
-     7,
-     13
+     13,
+     7
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Group Stage ⋅ W1",
+  "stage": "Group Stage: Week 1",
   "teams": [
-   {
-    "name": "xCrew",
-    "org": "",
-    "score": "1",
-    "short": "XRE",
-    "won": false
-   },
    {
     "name": "Gods Reign",
     "org": "gods-reign",
     "score": "2",
     "short": "GDR",
     "won": true
+   },
+   {
+    "name": "xCrew",
+    "org": "",
+    "score": "1",
+    "short": "XRE",
+    "won": false
    }
   ],
-  "time": 1773743400,
+  "time": 1773739800,
   "vlr": 642877
  },
  {
@@ -8932,7 +7422,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "Group Stage ⋅ W1",
+  "stage": "Group Stage: Week 1",
   "teams": [
    {
     "name": "Revenant XSpark",
@@ -8949,56 +7439,12 @@
     "won": false
    }
   ],
-  "time": 1773754200,
+  "time": 1773750600,
   "vlr": 642878
  },
  {
   "done": true,
-  "event": "VCL SA: Split 1",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_3_&_4",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Haven",
-    "score": [
-     12,
-     14
-    ]
-   },
-   {
-    "map": "Corrode",
-    "score": [
-     4,
-     13
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Group Stage ⋅ W1",
-  "teams": [
-   {
-    "name": "DOT EXE",
-    "org": "dot-exe",
-    "score": "0",
-    "short": "DXE",
-    "won": false
-   },
-   {
-    "name": "Gods Reign",
-    "org": "gods-reign",
-    "score": "2",
-    "short": "GDR",
-    "won": true
-   }
-  ],
-  "time": 1773829800,
-  "vlr": 642879
- },
- {
-  "done": true,
-  "event": "VCL 26: SA Split 1",
+  "event": "Challengers 2026: South Asia Split 1",
   "event_url": "",
   "format": "",
   "game": "valorant",
@@ -9007,82 +7453,38 @@
    {
     "map": "Bind",
     "score": [
-     5,
-     13
+     13,
+     5
     ]
    },
    {
     "map": "Breeze",
     "score": [
-     9,
-     13
+     13,
+     9
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Group Stage ⋅ W1",
+  "stage": "Group Stage: Week 1",
   "teams": [
-   {
-    "name": "xCrew",
-    "org": "",
-    "score": "0",
-    "short": "XRE",
-    "won": false
-   },
    {
     "name": "S8UL Esports",
     "org": "s8ul",
     "score": "2",
     "short": "S8UL",
     "won": true
-   }
-  ],
-  "time": 1773840600,
-  "vlr": 642880
- },
- {
-  "done": true,
-  "event": "VCL SA: Split 1",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_3_&_4",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Haven",
-    "score": [
-     10,
-     13
-    ]
    },
    {
-    "map": "Bind",
-    "score": [
-     11,
-     13
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Group Stage ⋅ W1",
-  "teams": [
-   {
-    "name": "Leosun Esports",
-    "org": "leosun",
+    "name": "xCrew",
+    "org": "",
     "score": "0",
-    "short": "LSE",
+    "short": "XRE",
     "won": false
-   },
-   {
-    "name": "The Rad Syndicate",
-    "org": "the-rad-syndicate",
-    "score": "2",
-    "short": "RAD",
-    "won": true
    }
   ],
-  "time": 1773916200,
-  "vlr": 642881
+  "time": 1773837000,
+  "vlr": 642880
  },
  {
   "done": true,
@@ -9108,7 +7510,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "Group Stage ⋅ W1",
+  "stage": "Group Stage: Week 1",
   "teams": [
    {
     "name": "Revenant XSpark",
@@ -9125,7 +7527,7 @@
     "won": true
    }
   ],
-  "time": 1773923100,
+  "time": 1773919500,
   "vlr": 642882
  },
  {
@@ -9152,7 +7554,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "Group Stage ⋅ W1",
+  "stage": "Group Stage: Week 1",
   "teams": [
    {
     "name": "xCrew",
@@ -9169,7 +7571,7 @@
     "won": true
    }
   ],
-  "time": 1774002600,
+  "time": 1773999000,
   "vlr": 642883
  },
  {
@@ -9183,37 +7585,37 @@
    {
     "map": "Pearl",
     "score": [
-     13,
-     6
+     6,
+     13
     ]
    },
    {
     "map": "Breeze",
     "score": [
-     13,
-     4
+     4,
+     13
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Group Stage ⋅ W1",
+  "stage": "Group Stage: Week 1",
   "teams": [
-   {
-    "name": "Revenant XSpark",
-    "org": "revenant-xspark",
-    "score": "2",
-    "short": "RNTX",
-    "won": true
-   },
    {
     "name": "Leosun Esports",
     "org": "leosun",
     "score": "0",
     "short": "LSE",
     "won": false
+   },
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "2",
+    "short": "RNTX",
+    "won": true
    }
   ],
-  "time": 1774009800,
+  "time": 1774006200,
   "vlr": 642884
  },
  {
@@ -9314,50 +7716,6 @@
  },
  {
   "done": true,
-  "event": "VCL SA: Split 1",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_5_&_6",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Abyss",
-    "score": [
-     12,
-     14
-    ]
-   },
-   {
-    "map": "Haven",
-    "score": [
-     1,
-     13
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Group Stage ⋅ W1",
-  "teams": [
-   {
-    "name": "DOT EXE",
-    "org": "dot-exe",
-    "score": "0",
-    "short": "DXE",
-    "won": false
-   },
-   {
-    "name": "Asterisk",
-    "org": "asterisk",
-    "score": "2",
-    "short": "AST",
-    "won": true
-   }
-  ],
-  "time": 1774096800,
-  "vlr": 642886
- },
- {
-  "done": true,
   "event": "NSTLGA Washington Open",
   "event_url": "https://liquipedia.net/counterstrike/Generation_NSTLGA/Washington_Open#Results",
   "format": "Bo3",
@@ -9389,57 +7747,6 @@
   "live": false,
   "maps": [
    {
-    "map": "Pearl",
-    "score": [
-     13,
-     5
-    ]
-   },
-   {
-    "map": "Haven",
-    "score": [
-     4,
-     13
-    ]
-   },
-   {
-    "map": "Bind",
-    "score": [
-     6,
-     13
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Group Stage ⋅ W1",
-  "teams": [
-   {
-    "name": "Leosun Esports",
-    "org": "leosun",
-    "score": "1",
-    "short": "LSE",
-    "won": false
-   },
-   {
-    "name": "S8UL Esports",
-    "org": "s8ul",
-    "score": "2",
-    "short": "S8UL",
-    "won": true
-   }
-  ],
-  "time": 1774175400,
-  "vlr": 642887
- },
- {
-  "done": true,
-  "event": "VCL SA: Split 1",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_7_&_8",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
     "map": "Bind",
     "score": [
      5,
@@ -9455,7 +7762,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "Group Stage ⋅ W1",
+  "stage": "Group Stage: Week 1",
   "teams": [
    {
     "name": "xCrew",
@@ -9472,7 +7779,7 @@
     "won": true
    }
   ],
-  "time": 1774186200,
+  "time": 1774182600,
   "vlr": 642888
  },
  {
@@ -9523,7 +7830,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "Group Stage ⋅ W2",
+  "stage": "Group Stage: Week 2",
   "teams": [
    {
     "name": "Revenant XSpark",
@@ -9540,7 +7847,7 @@
     "won": false
    }
   ],
-  "time": 1774521000,
+  "time": 1774517400,
   "vlr": 642891
  },
  {
@@ -9578,37 +7885,37 @@
    {
     "map": "Bind",
     "score": [
-     15,
-     17
+     17,
+     15
     ]
    },
    {
     "map": "Pearl",
     "score": [
-     8,
-     13
+     13,
+     8
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Group Stage ⋅ W2",
+  "stage": "Group Stage: Week 2",
   "teams": [
-   {
-    "name": "xCrew",
-    "org": "",
-    "score": "0",
-    "short": "XRE",
-    "won": false
-   },
    {
     "name": "Leosun Esports",
     "org": "leosun",
     "score": "2",
     "short": "LSE",
     "won": true
+   },
+   {
+    "name": "xCrew",
+    "org": "",
+    "score": "0",
+    "short": "XRE",
+    "won": false
    }
   ],
-  "time": 1774607400,
+  "time": 1774603800,
   "vlr": 642893
  },
  {
@@ -9622,44 +7929,44 @@
    {
     "map": "Split",
     "score": [
-     0,
-     13
+     13,
+     0
     ]
    },
    {
     "map": "Corrode",
     "score": [
-     14,
-     12
+     12,
+     14
     ]
    },
    {
     "map": "Breeze",
     "score": [
-     13,
-     9
+     9,
+     13
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Group Stage ⋅ W2",
+  "stage": "Group Stage: Week 2",
   "teams": [
-   {
-    "name": "Revenant XSpark",
-    "org": "revenant-xspark",
-    "score": "2",
-    "short": "RNTX",
-    "won": true
-   },
    {
     "name": "Gods Reign",
     "org": "gods-reign",
     "score": "1",
     "short": "GDR",
     "won": false
+   },
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "2",
+    "short": "RNTX",
+    "won": true
    }
   ],
-  "time": 1774616400,
+  "time": 1774612800,
   "vlr": 642894
  },
  {
@@ -9685,50 +7992,6 @@
    }
   ],
   "time": 1774690800
- },
- {
-  "done": true,
-  "event": "VCL SA: Split 1",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_9_&_10",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Pearl",
-    "score": [
-     4,
-     13
-    ]
-   },
-   {
-    "map": "Corrode",
-    "score": [
-     5,
-     13
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Group Stage ⋅ W2",
-  "teams": [
-   {
-    "name": "DOT EXE",
-    "org": "dot-exe",
-    "score": "0",
-    "short": "DXE",
-    "won": false
-   },
-   {
-    "name": "S8UL Esports",
-    "org": "s8ul",
-    "score": "2",
-    "short": "S8UL",
-    "won": true
-   }
-  ],
-  "time": 1774700400,
-  "vlr": 642896
  },
  {
   "done": true,
@@ -9825,50 +8088,6 @@
    }
   ],
   "time": 1774776600
- },
- {
-  "done": true,
-  "event": "VCL SA: Split 1",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_11_&_12",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Bind",
-    "score": [
-     13,
-     8
-    ]
-   },
-   {
-    "map": "Breeze",
-    "score": [
-     13,
-     8
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Group Stage ⋅ W2",
-  "teams": [
-   {
-    "name": "Leosun Esports",
-    "org": "leosun",
-    "score": "2",
-    "short": "LSE",
-    "won": true
-   },
-   {
-    "name": "DOT EXE",
-    "org": "dot-exe",
-    "score": "0",
-    "short": "DXE",
-    "won": false
-   }
-  ],
-  "time": 1774791000,
-  "vlr": 642898
  },
  {
   "done": true,
@@ -10062,7 +8281,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "Group Stage ⋅ W2",
+  "stage": "Group Stage: Week 2",
   "teams": [
    {
     "name": "Revenant XSpark",
@@ -10079,7 +8298,7 @@
     "won": false
    }
   ],
-  "time": 1774866600,
+  "time": 1774863000,
   "vlr": 642899
  },
  {
@@ -10202,7 +8421,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "Group Stage ⋅ W2",
+  "stage": "Group Stage: Week 2",
   "teams": [
    {
     "name": "xCrew",
@@ -10219,7 +8438,7 @@
     "won": false
    }
   ],
-  "time": 1774953000,
+  "time": 1774949400,
   "vlr": 642901
  },
  {
@@ -10233,37 +8452,37 @@
    {
     "map": "Haven",
     "score": [
-     13,
-     5
+     5,
+     13
     ]
    },
    {
     "map": "Breeze",
     "score": [
-     13,
-     3
+     3,
+     13
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Group Stage ⋅ W2",
+  "stage": "Group Stage: Week 2",
   "teams": [
-   {
-    "name": "Revenant XSpark",
-    "org": "revenant-xspark",
-    "score": "2",
-    "short": "RNTX",
-    "won": true
-   },
    {
     "name": "The Rad Syndicate",
     "org": "the-rad-syndicate",
     "score": "0",
     "short": "RAD",
     "won": false
+   },
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "2",
+    "short": "RNTX",
+    "won": true
    }
   ],
-  "time": 1774960800,
+  "time": 1774957200,
   "vlr": 642902
  },
  {
@@ -10289,50 +8508,6 @@
    }
   ],
   "time": 1775035800
- },
- {
-  "done": true,
-  "event": "VCL SA: Split 1",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_13_&_14",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Corrode",
-    "score": [
-     4,
-     13
-    ]
-   },
-   {
-    "map": "Pearl",
-    "score": [
-     10,
-     13
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Group Stage ⋅ W2",
-  "teams": [
-   {
-    "name": "Leosun Esports",
-    "org": "leosun",
-    "score": "0",
-    "short": "LSE",
-    "won": false
-   },
-   {
-    "name": "Gods Reign",
-    "org": "gods-reign",
-    "score": "2",
-    "short": "GDR",
-    "won": true
-   }
-  ],
-  "time": 1775047200,
-  "vlr": 642904
  },
  {
   "done": true,
@@ -10637,7 +8812,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "Final Stage ⋅ SF",
+  "stage": "Final Stage: Semifinals",
   "teams": [
    {
     "name": "Revenant XSpark",
@@ -10654,7 +8829,7 @@
     "won": false
    }
   ],
-  "time": 1775652600,
+  "time": 1775649000,
   "vlr": 651752
  },
  {
@@ -10668,58 +8843,58 @@
    {
     "map": "Split",
     "score": [
-     7,
-     13
-    ]
-   },
-   {
-    "map": "Breeze",
-    "score": [
-     13,
-     4
-    ]
-   },
-   {
-    "map": "Haven",
-    "score": [
      13,
      7
     ]
    },
    {
+    "map": "Breeze",
+    "score": [
+     4,
+     13
+    ]
+   },
+   {
+    "map": "Haven",
+    "score": [
+     7,
+     13
+    ]
+   },
+   {
     "map": "Pearl",
     "score": [
-     8,
-     13
+     13,
+     8
     ]
    },
    {
     "map": "Abyss",
     "score": [
-     4,
-     13
+     13,
+     4
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Final Stage ⋅ GF",
+  "stage": "Final Stage: Grand Final",
   "teams": [
-   {
-    "name": "Revenant XSpark",
-    "org": "revenant-xspark",
-    "score": "2",
-    "short": "RNTX",
-    "won": false
-   },
    {
     "name": "S8UL Esports",
     "org": "s8ul",
     "score": "3",
     "short": "S8UL",
     "won": true
+   },
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "2",
+    "short": "RNTX",
+    "won": false
    }
   ],
-  "time": 1775730600,
+  "time": 1775727000,
   "vlr": 651753
  },
  {
@@ -11110,30 +9285,6 @@
   "done": true,
   "event": "VCT GC: SA S1",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
-  "format": "Knockouts",
-  "game": "valorant",
-  "teams": [
-   {
-    "name": "Team Celestials",
-    "org": "",
-    "score": "FF",
-    "short": "TC",
-    "won": false
-   },
-   {
-    "name": "ZEXAR ROSE",
-    "org": "zexar-rose",
-    "score": "W",
-    "short": "ZXR",
-    "won": true
-   }
-  ],
-  "time": 1776256200
- },
- {
-  "done": true,
-  "event": "VCT GC: SA S1",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -11178,7 +9329,7 @@
     "won": false
    }
   ],
-  "time": 1776259800,
+  "time": 1776256200,
   "vlr": 660672
  },
  {
@@ -11229,8 +9380,32 @@
     "won": false
    }
   ],
-  "time": 1776259800,
+  "time": 1776256200,
   "vlr": 660669
+ },
+ {
+  "done": true,
+  "event": "VCT GC: SA S1",
+  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
+  "format": "Knockouts",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Team Celestials",
+    "org": "",
+    "score": "FF",
+    "short": "TC",
+    "won": false
+   },
+   {
+    "name": "ZEXAR ROSE",
+    "org": "zexar-rose",
+    "score": "W",
+    "short": "ZXR",
+    "won": true
+   }
+  ],
+  "time": 1776256200
  },
  {
   "done": true,
@@ -11273,7 +9448,7 @@
     "won": false
    }
   ],
-  "time": 1776335400,
+  "time": 1776331800,
   "vlr": 660674
  },
  {
@@ -11324,7 +9499,7 @@
     "won": true
    }
   ],
-  "time": 1776335400,
+  "time": 1776331800,
   "vlr": 660673
  },
  {
@@ -11368,7 +9543,7 @@
     "won": false
    }
   ],
-  "time": 1776422700,
+  "time": 1776419100,
   "vlr": 660682
  },
  {
@@ -11412,7 +9587,7 @@
     "won": false
    }
   ],
-  "time": 1776422700,
+  "time": 1776419100,
   "vlr": 660681
  },
  {
@@ -11463,7 +9638,7 @@
     "won": true
    }
   ],
-  "time": 1776432600,
+  "time": 1776429000,
   "vlr": 660683
  },
  {
@@ -12045,7 +10220,7 @@
     "won": false
    }
   ],
-  "time": 1777285800,
+  "time": 1777282200,
   "vlr": 660684
  },
  {
@@ -12089,7 +10264,7 @@
     "won": true
    }
   ],
-  "time": 1777285800,
+  "time": 1777282200,
   "vlr": 660675
  },
  {
@@ -12164,7 +10339,7 @@
     "won": true
    }
   ],
-  "time": 1777372200,
+  "time": 1777368600,
   "vlr": 660676
  },
  {
@@ -12267,118 +10442,6 @@
   "done": true,
   "event": "VCL SA: Split 1 Rele.",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Relegation#Phase_1",
-  "format": "Phase 1 - Bo3",
-  "game": "valorant",
-  "teams": [
-   {
-    "name": "Zexar Esports",
-    "org": "zexar",
-    "score": "2",
-    "short": "ZXR",
-    "won": true
-   },
-   {
-    "name": "TeamSS",
-    "org": "",
-    "score": "0",
-    "short": "TSS",
-    "won": false
-   }
-  ],
-  "time": 1777974300
- },
- {
-  "done": true,
-  "event": "VCL 26: SA Split 2",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Haven",
-    "score": [
-     13,
-     7
-    ]
-   },
-   {
-    "map": "Lotus",
-    "score": [
-     13,
-     11
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Promotion/Relegation - Qualifier ⋅ Ro16",
-  "teams": [
-   {
-    "name": "Kryon Esports",
-    "org": "kryon",
-    "score": "2",
-    "short": "KRN",
-    "won": true
-   },
-   {
-    "name": "RR Paglus",
-    "org": "",
-    "score": "0",
-    "short": "RR Paglus",
-    "won": false
-   }
-  ],
-  "time": 1777977000,
-  "vlr": 669240
- },
- {
-  "done": true,
-  "event": "VCL 26: SA Split 2",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Lotus",
-    "score": [
-     10,
-     13
-    ]
-   },
-   {
-    "map": "Split",
-    "score": [
-     3,
-     13
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Promotion/Relegation - Qualifier ⋅ Ro16",
-  "teams": [
-   {
-    "name": "GOC Esports",
-    "org": "goc",
-    "score": "0",
-    "short": "GOC",
-    "won": false
-   },
-   {
-    "name": "ARISE ESPORTS",
-    "org": "",
-    "score": "2",
-    "short": "ARISE ESPORTS",
-    "won": true
-   }
-  ],
-  "time": 1777977000,
-  "vlr": 669241
- },
- {
-  "done": true,
-  "event": "VCL SA: Split 1 Rele.",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Relegation#Phase_1",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -12406,7 +10469,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "Promotion/Relegation - Qualifier ⋅ Ro16",
+  "stage": "Promotion/Relegation - Qualifier: Round of 16",
   "teams": [
    {
     "name": "SIGN Esports",
@@ -12419,16 +10482,16 @@
     "name": "Mumbai Demons",
     "org": "",
     "score": "1",
-    "short": "Mumbai Demons",
+    "short": "MUMB",
     "won": false
    }
   ],
-  "time": 1777977000,
+  "time": 1777973400,
   "vlr": 669247
  },
  {
   "done": true,
-  "event": "VCL 26: SA Split 2",
+  "event": "Challengers 2026: South Asia Split 2",
   "event_url": "",
   "format": "",
   "game": "valorant",
@@ -12450,7 +10513,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "Promotion/Relegation - Qualifier ⋅ Ro16",
+  "stage": "Promotion/Relegation - Qualifier: Round of 16",
   "teams": [
    {
     "name": "ZEXAR ESPORTS",
@@ -12463,107 +10526,12 @@
     "name": "TeamSS (REDv2)",
     "org": "",
     "score": "0",
-    "short": "TeamSS (REDv2)",
+    "short": "TEAM",
     "won": false
    }
   ],
-  "time": 1777977000,
+  "time": 1777973400,
   "vlr": 669246
- },
- {
-  "done": true,
-  "event": "VCL 26: SA Split 2",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Ascent",
-    "score": [
-     13,
-     5
-    ]
-   },
-   {
-    "map": "Lotus",
-    "score": [
-     10,
-     13
-    ]
-   },
-   {
-    "map": "Haven",
-    "score": [
-     4,
-     13
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Promotion/Relegation - Qualifier ⋅ Ro16",
-  "teams": [
-   {
-    "name": "Clutch Core Esports",
-    "org": "clutch-core",
-    "score": "1",
-    "short": "Clutch Core Esports",
-    "won": false
-   },
-   {
-    "name": "Dark Kings",
-    "org": "",
-    "score": "2",
-    "short": "Dark Kings",
-    "won": true
-   }
-  ],
-  "time": 1777977000,
-  "vlr": 669244
- },
- {
-  "done": true,
-  "event": "VCL SA: Split 1 Rele.",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Relegation#Phase_1",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Haven",
-    "score": [
-     9,
-     13
-    ]
-   },
-   {
-    "map": "Ascent",
-    "score": [
-     2,
-     13
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Promotion/Relegation - Qualifier ⋅ Ro16",
-  "teams": [
-   {
-    "name": "RedPixel",
-    "org": "redpixel",
-    "score": "0",
-    "short": "RedPixel",
-    "won": false
-   },
-   {
-    "name": "XØ IND",
-    "org": "x-ind",
-    "score": "2",
-    "short": "XOGG",
-    "won": true
-   }
-  ],
-  "time": 1777977000,
-  "vlr": 669242
  },
  {
   "done": true,
@@ -12589,7 +10557,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "Promotion/Relegation - Qualifier ⋅ Ro16",
+  "stage": "Promotion/Relegation - Qualifier: Round of 16",
   "teams": [
    {
     "name": "Team 69",
@@ -12602,16 +10570,223 @@
     "name": "All Gamers",
     "org": "",
     "score": "0",
-    "short": "All Gamers",
+    "short": "ALL",
     "won": false
    }
   ],
-  "time": 1777977000,
+  "time": 1777973400,
   "vlr": 669245
  },
  {
   "done": true,
-  "event": "VCL 26: SA Split 2",
+  "event": "Challengers 2026: South Asia Split 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Lotus",
+    "score": [
+     13,
+     10
+    ]
+   },
+   {
+    "map": "Split",
+    "score": [
+     13,
+     3
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Promotion/Relegation - Qualifier: Round of 16",
+  "teams": [
+   {
+    "name": "ARISE ESPORTS",
+    "org": "",
+    "score": "2",
+    "short": "ARIS",
+    "won": true
+   },
+   {
+    "name": "GOC Esports",
+    "org": "goc",
+    "score": "0",
+    "short": "GOC",
+    "won": false
+   }
+  ],
+  "time": 1777973400,
+  "vlr": 669241
+ },
+ {
+  "done": true,
+  "event": "Challengers 2026: South Asia Split 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Haven",
+    "score": [
+     13,
+     7
+    ]
+   },
+   {
+    "map": "Lotus",
+    "score": [
+     13,
+     11
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Promotion/Relegation - Qualifier: Round of 16",
+  "teams": [
+   {
+    "name": "Kryon Esports",
+    "org": "kryon",
+    "score": "2",
+    "short": "KRN",
+    "won": true
+   },
+   {
+    "name": "RR Paglus",
+    "org": "",
+    "score": "0",
+    "short": "RR P",
+    "won": false
+   }
+  ],
+  "time": 1777973400,
+  "vlr": 669240
+ },
+ {
+  "done": true,
+  "event": "VCL SA: Split 1 Rele.",
+  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Relegation#Phase_1",
+  "format": "Phase 1 - Bo3",
+  "game": "valorant",
+  "teams": [
+   {
+    "name": "Zexar Esports",
+    "org": "zexar",
+    "score": "2",
+    "short": "ZXR",
+    "won": true
+   },
+   {
+    "name": "TeamSS",
+    "org": "",
+    "score": "0",
+    "short": "TSS",
+    "won": false
+   }
+  ],
+  "time": 1777974300
+ },
+ {
+  "done": true,
+  "event": "VCL SA: Split 1 Rele.",
+  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Relegation#Phase_1",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Lotus",
+    "score": [
+     3,
+     13
+    ]
+   },
+   {
+    "map": "Pearl",
+    "score": [
+     7,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Promotion/Relegation - Qualifier: Quarterfinals",
+  "teams": [
+   {
+    "name": "ZEXAR ESPORTS",
+    "org": "zexar",
+    "score": "0",
+    "short": "ZXR",
+    "won": false
+   },
+   {
+    "name": "SIGN Esports",
+    "org": "sign",
+    "score": "2",
+    "short": "SGN",
+    "won": true
+   }
+  ],
+  "time": 1777984200,
+  "vlr": 669251
+ },
+ {
+  "done": true,
+  "event": "VCL SA: Split 1 Rele.",
+  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Relegation#Phase_1",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Ascent",
+    "score": [
+     13,
+     8
+    ]
+   },
+   {
+    "map": "Lotus",
+    "score": [
+     4,
+     13
+    ]
+   },
+   {
+    "map": "Split",
+    "score": [
+     13,
+     9
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Promotion/Relegation - Qualifier: Quarterfinals",
+  "teams": [
+   {
+    "name": "Dark Kings",
+    "org": "",
+    "score": "2",
+    "short": "DARK",
+    "won": true
+   },
+   {
+    "name": "Team 69",
+    "org": "69",
+    "score": "1",
+    "short": "T69",
+    "won": false
+   }
+  ],
+  "time": 1777984200,
+  "vlr": 669250
+ },
+ {
+  "done": true,
+  "event": "Challengers 2026: South Asia Split 2",
   "event_url": "",
   "format": "",
   "game": "valorant",
@@ -12633,7 +10808,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "Promotion/Relegation - Qualifier ⋅ QF",
+  "stage": "Promotion/Relegation - Qualifier: Quarterfinals",
   "teams": [
    {
     "name": "Kryon Esports",
@@ -12646,11 +10821,11 @@
     "name": "ARISE ESPORTS",
     "org": "",
     "score": "0",
-    "short": "ARISE ESPORTS",
+    "short": "ARIS",
     "won": false
    }
   ],
-  "time": 1777987800,
+  "time": 1777984200,
   "vlr": 669248
  },
  {
@@ -12662,185 +10837,46 @@
   "live": false,
   "maps": [
    {
-    "map": "Lotus",
-    "score": [
-     13,
-     3
-    ]
-   },
-   {
-    "map": "Pearl",
-    "score": [
-     13,
-     7
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Promotion/Relegation - Qualifier ⋅ QF",
-  "teams": [
-   {
-    "name": "SIGN Esports",
-    "org": "sign",
-    "score": "2",
-    "short": "SGN",
-    "won": true
-   },
-   {
-    "name": "ZEXAR ESPORTS",
-    "org": "zexar",
-    "score": "0",
-    "short": "ZXR",
-    "won": false
-   }
-  ],
-  "time": 1777987800,
-  "vlr": 669251
- },
- {
-  "done": true,
-  "event": "VCL SA: Split 1 Rele.",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Relegation#Phase_1",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
     "map": "Ascent",
     "score": [
-     8,
+     3,
      13
-    ]
-   },
-   {
-    "map": "Lotus",
-    "score": [
-     13,
-     4
-    ]
-   },
-   {
-    "map": "Split",
-    "score": [
-     9,
-     13
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Promotion/Relegation - Qualifier ⋅ QF",
-  "teams": [
-   {
-    "name": "Team 69",
-    "org": "69",
-    "score": "1",
-    "short": "T69",
-    "won": false
-   },
-   {
-    "name": "Dark Kings",
-    "org": "",
-    "score": "2",
-    "short": "Dark Kings",
-    "won": true
-   }
-  ],
-  "time": 1777987800,
-  "vlr": 669250
- },
- {
-  "done": true,
-  "event": "VCL 26: SA Split 2",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Lotus",
-    "score": [
-     13,
-     8
-    ]
-   },
-   {
-    "map": "Ascent",
-    "score": [
-     13,
-     6
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Promotion/Relegation - Qualifier ⋅ QF",
-  "teams": [
-   {
-    "name": "XØ IND",
-    "org": "x-ind",
-    "score": "2",
-    "short": "XOGG",
-    "won": true
-   },
-   {
-    "name": "Frag Republic",
-    "org": "",
-    "score": "0",
-    "short": "Frag Republic",
-    "won": false
-   }
-  ],
-  "time": 1777987800,
-  "vlr": 669249
- },
- {
-  "done": true,
-  "event": "VCL SA: Split 1 Rele.",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Relegation#Phase_1",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Ascent",
-    "score": [
-     13,
-     3
     ]
    },
    {
     "map": "Haven",
     "score": [
-     6,
-     13
+     13,
+     6
     ]
    },
    {
     "map": "Lotus",
     "score": [
-     13,
-     5
+     5,
+     13
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Promotion/Relegation - Qualifier ⋅ SF",
+  "stage": "Promotion/Relegation - Qualifier: Semifinals",
   "teams": [
+   {
+    "name": "Dark Kings",
+    "org": "",
+    "score": "1",
+    "short": "DARK",
+    "won": false
+   },
    {
     "name": "SIGN Esports",
     "org": "sign",
     "score": "2",
     "short": "SGN",
     "won": true
-   },
-   {
-    "name": "Dark Kings",
-    "org": "",
-    "score": "1",
-    "short": "Dark Kings",
-    "won": false
    }
   ],
-  "time": 1778063400,
+  "time": 1778059800,
   "vlr": 669253
  },
  {
@@ -12965,7 +11001,7 @@
  },
  {
   "done": true,
-  "event": "VCL 26: SA Split 2",
+  "event": "Challengers 2026: South Asia Split 2",
   "event_url": "",
   "format": "",
   "game": "valorant",
@@ -12987,7 +11023,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "Promotion/Relegation - Qualifier ⋅ SF",
+  "stage": "Promotion/Relegation - Qualifier: Semifinals",
   "teams": [
    {
     "name": "Kryon Esports",
@@ -13004,7 +11040,7 @@
     "won": false
    }
   ],
-  "time": 1778671800,
+  "time": 1778668200,
   "vlr": 669252
  },
  {
@@ -13038,7 +11074,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "Promotion/Relegation - Qualifier ⋅ GF",
+  "stage": "Promotion/Relegation - Qualifier: Grand Final",
   "teams": [
    {
     "name": "Kryon Esports",
@@ -13055,52 +11091,8 @@
     "won": false
    }
   ],
-  "time": 1778682600,
+  "time": 1778679000,
   "vlr": 669254
- },
- {
-  "done": true,
-  "event": "VCL 26: SA Split 2",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Lotus",
-    "score": [
-     13,
-     6
-    ]
-   },
-   {
-    "map": "Fracture",
-    "score": [
-     13,
-     9
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Promotion/Relegation - Qualifier ⋅ CF",
-  "teams": [
-   {
-    "name": "XØ IND",
-    "org": "x-ind",
-    "score": "2",
-    "short": "XOGG",
-    "won": true
-   },
-   {
-    "name": "Dark Kings",
-    "org": "",
-    "score": "0",
-    "short": "Dark Kings",
-    "won": false
-   }
-  ],
-  "time": 1778682600,
-  "vlr": 669255
  },
  {
   "done": true,
@@ -13113,82 +11105,38 @@
    {
     "map": "Lotus",
     "score": [
-     3,
-     13
+     13,
+     3
     ]
    },
    {
     "map": "Pearl",
     "score": [
-     7,
-     13
+     13,
+     7
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Promotion/Relegation ⋅ UBSF",
+  "stage": "Promotion/Relegation: Upper Semifinals",
   "teams": [
-   {
-    "name": "Kryon Esports",
-    "org": "kryon",
-    "score": "0",
-    "short": "KRN",
-    "won": false
-   },
    {
     "name": "SIGN Esports",
     "org": "sign",
     "score": "2",
     "short": "SGN",
     "won": true
-   }
-  ],
-  "time": 1778754600,
-  "vlr": 675768
- },
- {
-  "done": true,
-  "event": "VCL SA: Split 1 Rele.",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Relegation#Phase_2",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Lotus",
-    "score": [
-     13,
-     11
-    ]
    },
    {
-    "map": "Pearl",
-    "score": [
-     13,
-     10
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Promotion/Relegation ⋅ UBSF",
-  "teams": [
-   {
-    "name": "XØ IND",
-    "org": "x-ind",
-    "score": "2",
-    "short": "XOGG",
-    "won": true
-   },
-   {
-    "name": "DOT EXE",
-    "org": "dot-exe",
+    "name": "Kryon Esports",
+    "org": "kryon",
     "score": "0",
-    "short": "DXE",
+    "short": "KRN",
     "won": false
    }
   ],
-  "time": 1778754600,
-  "vlr": 675767
+  "time": 1778751000,
+  "vlr": 675768
  },
  {
   "done": true,
@@ -13201,37 +11149,37 @@
    {
     "map": "Haven",
     "score": [
-     13,
-     10
+     10,
+     13
     ]
    },
    {
     "map": "Split",
     "score": [
-     13,
-     7
+     7,
+     13
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Promotion/Relegation ⋅ LR1",
+  "stage": "Promotion/Relegation: Lower Round 1",
   "teams": [
-   {
-    "name": "Kryon Esports",
-    "org": "kryon",
-    "score": "2",
-    "short": "KRN",
-    "won": true
-   },
    {
     "name": "DOT EXE",
     "org": "dot-exe",
     "score": "0",
     "short": "DXE",
     "won": false
+   },
+   {
+    "name": "Kryon Esports",
+    "org": "kryon",
+    "score": "2",
+    "short": "KRN",
+    "won": true
    }
   ],
-  "time": 1778762400,
+  "time": 1778758800,
   "vlr": 675771
  },
  {
@@ -13245,86 +11193,49 @@
    {
     "map": "Split",
     "score": [
-     13,
-     8
+     8,
+     13
     ]
    },
    {
     "map": "Ascent",
     "score": [
-     9,
-     13
+     13,
+     9
     ]
    },
    {
     "map": "Haven",
     "score": [
-     13,
-     4
+     4,
+     13
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Promotion/Relegation ⋅ UBF",
+  "stage": "Promotion/Relegation: Upper Final",
   "teams": [
-   {
-    "name": "SIGN Esports",
-    "org": "sign",
-    "score": "2",
-    "short": "SGN",
-    "won": true
-   },
    {
     "name": "XØ IND",
     "org": "x-ind",
     "score": "1",
     "short": "XOGG",
     "won": false
+   },
+   {
+    "name": "SIGN Esports",
+    "org": "sign",
+    "score": "2",
+    "short": "SGN",
+    "won": true
    }
   ],
-  "time": 1778762400,
+  "time": 1778758800,
   "vlr": 675769
  },
  {
   "done": true,
-  "event": "Momentum: Detonation",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Lotus",
-    "score": [
-     13,
-     6
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Chapter 3 ⋅ QF",
-  "teams": [
-   {
-    "name": "Clutch Core Esports",
-    "org": "clutch-core",
-    "score": "1",
-    "short": "Clutch Core Esports",
-    "won": true
-   },
-   {
-    "name": "Frag Republic",
-    "org": "",
-    "score": "0",
-    "short": "Frag Republic",
-    "won": false
-   }
-  ],
-  "time": 1778769000,
-  "vlr": 687994
- },
- {
-  "done": true,
-  "event": "Momentum: Detonation",
+  "event": "Momentum Gaming: Detonation Series",
   "event_url": "",
   "format": "",
   "game": "valorant",
@@ -13339,7 +11250,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "Chapter 3 ⋅ QF",
+  "stage": "Chapter 3: Quarterfinals",
   "teams": [
    {
     "name": "GOC Esports",
@@ -13352,16 +11263,16 @@
     "name": "Armaros",
     "org": "armaros",
     "score": "1",
-    "short": "Armaros",
+    "short": "ARMA",
     "won": true
    }
   ],
-  "time": 1778776200,
+  "time": 1778772600,
   "vlr": 687993
  },
  {
   "done": true,
-  "event": "VCL 26: SA Split 2",
+  "event": "Challengers 2026: South Asia Split 2",
   "event_url": "",
   "format": "",
   "game": "valorant",
@@ -13370,49 +11281,49 @@
    {
     "map": "Haven",
     "score": [
-     13,
-     9
+     9,
+     13
     ]
    },
    {
     "map": "Pearl",
     "score": [
-     3,
-     13
+     13,
+     3
     ]
    },
    {
     "map": "Ascent",
     "score": [
-     10,
-     13
+     13,
+     10
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Promotion/Relegation ⋅ LBF",
+  "stage": "Promotion/Relegation: Lower Final",
   "teams": [
-   {
-    "name": "Kryon Esports",
-    "org": "kryon",
-    "score": "1",
-    "short": "KRN",
-    "won": false
-   },
    {
     "name": "XØ IND",
     "org": "x-ind",
     "score": "2",
     "short": "XOGG",
     "won": true
+   },
+   {
+    "name": "Kryon Esports",
+    "org": "kryon",
+    "score": "1",
+    "short": "KRN",
+    "won": false
    }
   ],
-  "time": 1778841000,
+  "time": 1778837400,
   "vlr": 675772
  },
  {
   "done": true,
-  "event": "Momentum: Detonation",
+  "event": "Momentum Gaming: Detonation Series",
   "event_url": "",
   "format": "",
   "game": "valorant",
@@ -13441,24 +11352,24 @@
    }
   ],
   "source": "vlr",
-  "stage": "Chapter 3 ⋅ SF",
+  "stage": "Chapter 3: Semifinals",
   "teams": [
    {
     "name": "Armaros",
     "org": "armaros",
     "score": "2",
-    "short": "Armaros",
+    "short": "ARMA",
     "won": true
    },
    {
     "name": "Clutch Core Esports",
     "org": "clutch-core",
     "score": "1",
-    "short": "Clutch Core Esports",
+    "short": "CLUT",
     "won": false
    }
   ],
-  "time": 1778866200,
+  "time": 1778862600,
   "vlr": 687996
  },
  {
@@ -13714,6 +11625,64 @@
  },
  {
   "done": true,
+  "event": "Momentum Gaming: Detonation Series",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Lotus",
+    "score": [
+     8,
+     13
+    ]
+   },
+   {
+    "map": "Split",
+    "score": [
+     13,
+     4
+    ]
+   },
+   {
+    "map": "Breeze",
+    "score": [
+     3,
+     13
+    ]
+   },
+   {
+    "map": "Ascent",
+    "score": [
+     12,
+     14
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Chapter 3: Grand Final",
+  "teams": [
+   {
+    "name": "RedViperZ",
+    "org": "",
+    "score": "1",
+    "short": "REDV",
+    "won": false
+   },
+   {
+    "name": "Armaros",
+    "org": "armaros",
+    "score": "3",
+    "short": "ARMA",
+    "won": true
+   }
+  ],
+  "time": 1778938200,
+  "vlr": 687997
+ },
+ {
+  "done": true,
   "event": "Leadjoy Battle of APAC",
   "event_url": "https://liquipedia.net/apexlegends/Leadjoy_Invitational/Battle_of_APAC",
   "ffa": true,
@@ -13801,64 +11770,6 @@
  },
  {
   "done": true,
-  "event": "Momentum: Detonation",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Lotus",
-    "score": [
-     13,
-     8
-    ]
-   },
-   {
-    "map": "Split",
-    "score": [
-     4,
-     13
-    ]
-   },
-   {
-    "map": "Breeze",
-    "score": [
-     13,
-     3
-    ]
-   },
-   {
-    "map": "Ascent",
-    "score": [
-     14,
-     12
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Chapter 3 ⋅ GF",
-  "teams": [
-   {
-    "name": "Armaros",
-    "org": "armaros",
-    "score": "3",
-    "short": "Armaros",
-    "won": true
-   },
-   {
-    "name": "RedViperZ",
-    "org": "",
-    "score": "1",
-    "short": "RedViperZ",
-    "won": false
-   }
-  ],
-  "time": 1778941800,
-  "vlr": 687997
- },
- {
-  "done": true,
   "event": "Leadjoy Battle of APAC",
   "event_url": "https://liquipedia.net/apexlegends/Leadjoy_Invitational/Battle_of_APAC",
   "ffa": true,
@@ -13943,50 +11854,6 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_1_&_2",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Haven",
-    "score": [
-     9,
-     13
-    ]
-   },
-   {
-    "map": "Fracture",
-    "score": [
-     2,
-     13
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Group Stage ⋅ W1",
-  "teams": [
-   {
-    "name": "Leosun Esports",
-    "org": "leosun",
-    "score": "0",
-    "short": "LSE",
-    "won": false
-   },
-   {
-    "name": "Asterisk",
-    "org": "asterisk",
-    "score": "2",
-    "short": "AST",
-    "won": true
-   }
-  ],
-  "time": 1779273000,
-  "vlr": 681293
- },
- {
-  "done": true,
-  "event": "VCL SA: Split 2",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_1_&_2",
   "format": "Day 1 & 2 - Bo3",
   "game": "valorant",
   "teams": [
@@ -14038,7 +11905,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "Group Stage ⋅ W1",
+  "stage": "Group Stage: Week 1",
   "teams": [
    {
     "name": "SIGN Esports",
@@ -14055,7 +11922,7 @@
     "won": true
    }
   ],
-  "time": 1779359400,
+  "time": 1779355800,
   "vlr": 681295
  },
  {
@@ -14069,89 +11936,45 @@
    {
     "map": "Haven",
     "score": [
-     13,
-     8
+     8,
+     13
     ]
    },
    {
     "map": "Lotus",
     "score": [
-     12,
-     14
+     14,
+     12
     ]
    },
    {
     "map": "Split",
     "score": [
-     13,
-     10
+     10,
+     13
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Group Stage ⋅ W1",
+  "stage": "Group Stage: Week 1",
   "teams": [
-   {
-    "name": "Revenant XSpark",
-    "org": "revenant-xspark",
-    "score": "2",
-    "short": "RNTX",
-    "won": true
-   },
    {
     "name": "The Rad Syndicate",
     "org": "the-rad-syndicate",
     "score": "1",
     "short": "RAD",
     "won": false
-   }
-  ],
-  "time": 1779369600,
-  "vlr": 681296
- },
- {
-  "done": true,
-  "event": "VCL 26: SA Split 2",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Lotus",
-    "score": [
-     4,
-     13
-    ]
    },
    {
-    "map": "Split",
-    "score": [
-     4,
-     13
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Group Stage ⋅ W1",
-  "teams": [
-   {
-    "name": "XØ IND",
-    "org": "x-ind",
-    "score": "0",
-    "short": "XOGG",
-    "won": false
-   },
-   {
-    "name": "No Salary Peek",
-    "org": "",
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
     "score": "2",
-    "short": "NSP",
+    "short": "RNTX",
     "won": true
    }
   ],
-  "time": 1779445800,
-  "vlr": 681297
+  "time": 1779366000,
+  "vlr": 681296
  },
  {
   "done": true,
@@ -14184,7 +12007,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "Group Stage ⋅ W1",
+  "stage": "Group Stage: Week 1",
   "teams": [
    {
     "name": "SIGN Esports",
@@ -14201,7 +12024,7 @@
     "won": true
    }
   ],
-  "time": 1779452100,
+  "time": 1779448500,
   "vlr": 681298
  },
  {
@@ -14242,90 +12065,46 @@
   "live": false,
   "maps": [
    {
-    "map": "Pearl",
-    "score": [
-     5,
-     13
-    ]
-   },
-   {
     "map": "Lotus",
     "score": [
-     7,
-     13
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Group Stage ⋅ W1",
-  "teams": [
-   {
-    "name": "Leosun Esports",
-    "org": "leosun",
-    "score": "0",
-    "short": "LSE",
-    "won": false
-   },
-   {
-    "name": "The Rad Syndicate",
-    "org": "the-rad-syndicate",
-    "score": "2",
-    "short": "RAD",
-    "won": true
-   }
-  ],
-  "time": 1779532200,
-  "vlr": 681300
- },
- {
-  "done": true,
-  "event": "VCL SA: Split 2",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_3_&_4",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Lotus",
-    "score": [
-     14,
-     12
+     12,
+     14
     ]
    },
    {
     "map": "Fracture",
     "score": [
-     9,
-     13
+     13,
+     9
     ]
    },
    {
     "map": "Pearl",
     "score": [
-     13,
-     11
+     11,
+     13
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Group Stage ⋅ W1",
+  "stage": "Group Stage: Week 1",
   "teams": [
-   {
-    "name": "Revenant XSpark",
-    "org": "revenant-xspark",
-    "score": "2",
-    "short": "RNTX",
-    "won": true
-   },
    {
     "name": "Asterisk",
     "org": "asterisk",
     "score": "1",
     "short": "AST",
     "won": false
+   },
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "2",
+    "short": "RNTX",
+    "won": true
    }
   ],
-  "time": 1779540300,
+  "time": 1779536700,
   "vlr": 681301
  },
  {
@@ -14361,57 +12140,6 @@
   "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_5_&_6",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Ascent",
-    "score": [
-     13,
-     3
-    ]
-   },
-   {
-    "map": "Breeze",
-    "score": [
-     5,
-     13
-    ]
-   },
-   {
-    "map": "Haven",
-    "score": [
-     6,
-     13
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Group Stage ⋅ W2",
-  "teams": [
-   {
-    "name": "XØ IND",
-    "org": "x-ind",
-    "score": "1",
-    "short": "XOGG",
-    "won": false
-   },
-   {
-    "name": "The Rad Syndicate",
-    "org": "the-rad-syndicate",
-    "score": "2",
-    "short": "RAD",
-    "won": true
-   }
-  ],
-  "time": 1779705000,
-  "vlr": 681302
- },
- {
-  "done": true,
-  "event": "VCL SA: Split 2",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_5_&_6",
   "format": "Day 5 & 6 - Bo3",
   "game": "valorant",
   "teams": [
@@ -14431,50 +12159,6 @@
    }
   ],
   "time": 1779711000
- },
- {
-  "done": true,
-  "event": "VCL SA: Split 2",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_5_&_6",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Pearl",
-    "score": [
-     0,
-     13
-    ]
-   },
-   {
-    "map": "Haven",
-    "score": [
-     3,
-     13
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Group Stage ⋅ W2",
-  "teams": [
-   {
-    "name": "Leosun Esports",
-    "org": "leosun",
-    "score": "0",
-    "short": "LSE",
-    "won": false
-   },
-   {
-    "name": "S8UL Esports",
-    "org": "s8ul",
-    "score": "2",
-    "short": "S8UL",
-    "won": true
-   }
-  ],
-  "time": 1779791400,
-  "vlr": 681304
  },
  {
   "done": true,
@@ -14507,7 +12191,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "Group Stage ⋅ W2",
+  "stage": "Group Stage: Week 2",
   "teams": [
    {
     "name": "SIGN Esports",
@@ -14524,7 +12208,7 @@
     "won": false
    }
   ],
-  "time": 1779798600,
+  "time": 1779795000,
   "vlr": 681305
  },
  {
@@ -14558,7 +12242,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "Group Stage ⋅ W2",
+  "stage": "Group Stage: Week 2",
   "teams": [
    {
     "name": "SIGN Esports",
@@ -14575,7 +12259,7 @@
     "won": false
    }
   ],
-  "time": 1779877800,
+  "time": 1779874200,
   "vlr": 681306
  },
  {
@@ -14589,37 +12273,37 @@
    {
     "map": "Haven",
     "score": [
-     13,
-     5
+     5,
+     13
     ]
    },
    {
     "map": "Lotus",
     "score": [
-     13,
-     8
+     8,
+     13
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Group Stage ⋅ W2",
+  "stage": "Group Stage: Week 2",
   "teams": [
-   {
-    "name": "Revenant XSpark",
-    "org": "revenant-xspark",
-    "score": "2",
-    "short": "RNTX",
-    "won": true
-   },
    {
     "name": "Leosun Esports",
     "org": "leosun",
     "score": "0",
     "short": "LSE",
     "won": false
+   },
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "2",
+    "short": "RNTX",
+    "won": true
    }
   ],
-  "time": 1779888600,
+  "time": 1779885000,
   "vlr": 681307
  },
  {
@@ -14681,37 +12365,37 @@
    {
     "map": "Ascent",
     "score": [
-     13,
-     10
+     10,
+     13
     ]
    },
    {
     "map": "Pearl",
     "score": [
-     13,
-     4
+     4,
+     13
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Group Stage ⋅ W2",
+  "stage": "Group Stage: Week 2",
   "teams": [
-   {
-    "name": "Revenant XSpark",
-    "org": "revenant-xspark",
-    "score": "2",
-    "short": "RNTX",
-    "won": true
-   },
    {
     "name": "XØ IND",
     "org": "x-ind",
     "score": "0",
     "short": "XOGG",
     "won": false
+   },
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "2",
+    "short": "RNTX",
+    "won": true
    }
   ],
-  "time": 1780137000,
+  "time": 1780133400,
   "vlr": 681308
  },
  {
@@ -14791,7 +12475,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "Group Stage ⋅ W2",
+  "stage": "Group Stage: Week 2",
   "teams": [
    {
     "name": "SIGN Esports",
@@ -14808,7 +12492,7 @@
     "won": false
    }
   ],
-  "time": 1780223400,
+  "time": 1780219800,
   "vlr": 681310
  },
  {
@@ -14846,82 +12530,38 @@
    {
     "map": "Breeze",
     "score": [
-     13,
-     3
+     3,
+     13
     ]
    },
    {
     "map": "Haven",
     "score": [
-     13,
-     11
+     11,
+     13
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Group Stage ⋅ W3",
+  "stage": "Group Stage: Week 3",
   "teams": [
-   {
-    "name": "Revenant XSpark",
-    "org": "revenant-xspark",
-    "score": "2",
-    "short": "RNTX",
-    "won": true
-   },
    {
     "name": "No Salary Peek",
     "org": "",
     "score": "0",
     "short": "NSP",
     "won": false
-   }
-  ],
-  "time": 1780309800,
-  "vlr": 681312
- },
- {
-  "done": true,
-  "event": "VCL 26: SA Split 2",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Split",
-    "score": [
-     5,
-     13
-    ]
    },
    {
-    "map": "Ascent",
-    "score": [
-     7,
-     13
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Group Stage ⋅ W3",
-  "teams": [
-   {
-    "name": "XØ IND",
-    "org": "x-ind",
-    "score": "0",
-    "short": "XOGG",
-    "won": false
-   },
-   {
-    "name": "S8UL Esports",
-    "org": "s8ul",
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
     "score": "2",
-    "short": "S8UL",
+    "short": "RNTX",
     "won": true
    }
   ],
-  "time": 1780316700,
-  "vlr": 681313
+  "time": 1780306200,
+  "vlr": 681312
  },
  {
   "done": true,
@@ -14958,88 +12598,37 @@
    {
     "map": "Ascent",
     "score": [
-     14,
-     12
-    ]
-   },
-   {
-    "map": "Pearl",
-    "score": [
-     10,
-     13
-    ]
-   },
-   {
-    "map": "Lotus",
-    "score": [
      9,
      13
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Group Stage ⋅ W3",
-  "teams": [
-   {
-    "name": "XØ IND",
-    "org": "x-ind",
-    "score": "1",
-    "short": "XOGG",
-    "won": false
-   },
-   {
-    "name": "Asterisk",
-    "org": "asterisk",
-    "score": "2",
-    "short": "AST",
-    "won": true
-   }
-  ],
-  "time": 1780401600,
-  "vlr": 681315
- },
- {
-  "done": true,
-  "event": "VCL SA: Split 2",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_11_&_12",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Ascent",
-    "score": [
-     13,
-     9
     ]
    },
    {
     "map": "Haven",
     "score": [
-     13,
-     3
+     3,
+     13
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Group Stage ⋅ W3",
+  "stage": "Group Stage: Week 3",
   "teams": [
-   {
-    "name": "Revenant XSpark",
-    "org": "revenant-xspark",
-    "score": "2",
-    "short": "RNTX",
-    "won": true
-   },
    {
     "name": "SIGN Esports",
     "org": "sign",
     "score": "0",
     "short": "SGN",
     "won": false
+   },
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "2",
+    "short": "RNTX",
+    "won": true
    }
   ],
-  "time": 1780482600,
+  "time": 1780479000,
   "vlr": 681316
  },
  {
@@ -15053,44 +12642,44 @@
    {
     "map": "Ascent",
     "score": [
-     13,
-     3
+     3,
+     13
     ]
    },
    {
     "map": "Breeze",
     "score": [
-     13,
-     10
+     10,
+     13
     ]
    },
    {
     "map": "Pearl",
     "score": [
-     5,
-     13
+     13,
+     5
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Group Stage ⋅ W3",
+  "stage": "Group Stage: Week 3",
   "teams": [
-   {
-    "name": "SIGN Esports",
-    "org": "sign",
-    "score": "2",
-    "short": "SGN",
-    "won": true
-   },
    {
     "name": "XØ IND",
     "org": "x-ind",
     "score": "1",
     "short": "XOGG",
     "won": false
+   },
+   {
+    "name": "SIGN Esports",
+    "org": "sign",
+    "score": "2",
+    "short": "SGN",
+    "won": true
    }
   ],
-  "time": 1780569000,
+  "time": 1780565400,
   "vlr": 681318
  },
  {
@@ -15117,7 +12706,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "Group Stage ⋅ W3",
+  "stage": "Group Stage: Week 3",
   "teams": [
    {
     "name": "Revenant XSpark",
@@ -15134,52 +12723,8 @@
     "won": true
    }
   ],
-  "time": 1780583400,
+  "time": 1780579800,
   "vlr": 681319
- },
- {
-  "done": true,
-  "event": "VCL SA: Split 2",
-  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_13_&_14",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Ascent",
-    "score": [
-     13,
-     8
-    ]
-   },
-   {
-    "map": "Haven",
-    "score": [
-     13,
-     4
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Group Stage ⋅ W3",
-  "teams": [
-   {
-    "name": "XØ IND",
-    "org": "x-ind",
-    "score": "2",
-    "short": "XOGG",
-    "won": true
-   },
-   {
-    "name": "Leosun Esports",
-    "org": "leosun",
-    "score": "0",
-    "short": "LSE",
-    "won": false
-   }
-  ],
-  "time": 1780655400,
-  "vlr": 681320
  },
  {
   "done": true,
@@ -15858,7 +13403,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "Playoffs ⋅ UBSF",
+  "stage": "Playoffs: Upper Semifinals",
   "teams": [
    {
     "name": "Revenant XSpark",
@@ -15875,7 +13420,7 @@
     "won": false
    }
   ],
-  "time": 1782469800,
+  "time": 1782466200,
   "vlr": 700692
  },
  {
@@ -16009,44 +13554,44 @@
    {
     "map": "Pearl",
     "score": [
-     15,
-     17
+     17,
+     15
     ]
    },
    {
     "map": "Lotus",
     "score": [
-     13,
-     8
+     8,
+     13
     ]
    },
    {
     "map": "Haven",
     "score": [
-     10,
-     13
+     13,
+     10
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Playoffs ⋅ UBF",
+  "stage": "Playoffs: Upper Final",
   "teams": [
-   {
-    "name": "Revenant XSpark",
-    "org": "revenant-xspark",
-    "score": "1",
-    "short": "RNTX",
-    "won": false
-   },
    {
     "name": "S8UL Esports",
     "org": "s8ul",
     "score": "2",
     "short": "S8UL",
     "won": true
+   },
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "1",
+    "short": "RNTX",
+    "won": false
    }
   ],
-  "time": 1782545400,
+  "time": 1782541800,
   "vlr": 700693
  },
  {
@@ -16072,30 +13617,6 @@
    }
   ],
   "time": 1782550800
- },
- {
-  "done": true,
-  "event": "CDM Summer 2026 Stage 1",
-  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Summer/Stage_1#Day_3",
-  "format": "Day 3 - Bo3",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "Imperion 7",
-    "org": "imperion-7",
-    "score": "0",
-    "short": "i7",
-    "won": false
-   },
-   {
-    "name": "Rival Esports",
-    "org": "",
-    "score": "3",
-    "short": "RVL",
-    "won": true
-   }
-  ],
-  "time": 1782555600
  },
  {
   "done": true,
@@ -16128,7 +13649,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "Playoffs ⋅ LBF",
+  "stage": "Playoffs: Lower Final",
   "teams": [
    {
     "name": "Revenant XSpark",
@@ -16145,8 +13666,32 @@
     "won": true
    }
   ],
-  "time": 1782558900,
+  "time": 1782555300,
   "vlr": 700696
+ },
+ {
+  "done": true,
+  "event": "CDM Summer 2026 Stage 1",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Summer/Stage_1#Day_3",
+  "format": "Day 3 - Bo3",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Imperion 7",
+    "org": "imperion-7",
+    "score": "0",
+    "short": "i7",
+    "won": false
+   },
+   {
+    "name": "Rival Esports",
+    "org": "",
+    "score": "3",
+    "short": "RVL",
+    "won": true
+   }
+  ],
+  "time": 1782555600
  },
  {
   "done": true,
@@ -16885,7 +14430,7 @@
     "won": false
    }
   ],
-  "time": 1782909000,
+  "time": 1782905400,
   "vlr": 708121
  },
  {
@@ -16936,7 +14481,7 @@
     "won": false
    }
   ],
-  "time": 1782909000,
+  "time": 1782905400,
   "vlr": 708122
  },
  {
@@ -16980,7 +14525,7 @@
     "won": false
    }
   ],
-  "time": 1782909000,
+  "time": 1782905400,
   "vlr": 708123
  },
  {
@@ -17345,30 +14890,6 @@
  },
  {
   "done": true,
-  "event": "CDM Summer 2026 Stage 1",
-  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Summer/Stage_1#Day_8",
-  "format": "Day 8 - Bo3",
-  "game": "codm",
-  "teams": [
-   {
-    "name": "Al-Ula Club",
-    "org": "",
-    "score": "1",
-    "short": "Al-Ula",
-    "won": false
-   },
-   {
-    "name": "GodLike",
-    "org": "godlike",
-    "score": "2",
-    "short": "GodL",
-    "won": true
-   }
-  ],
-  "time": 1783253100
- },
- {
-  "done": true,
   "event": "VCT GC: SA S2",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_2#Results",
   "format": "",
@@ -17408,7 +14929,7 @@
     "won": false
    }
   ],
-  "time": 1783254600,
+  "time": 1783251000,
   "vlr": 710985
  },
  {
@@ -17452,7 +14973,7 @@
     "won": false
    }
   ],
-  "time": 1783254600,
+  "time": 1783251000,
   "vlr": 710987
  },
  {
@@ -17496,7 +15017,7 @@
     "won": false
    }
   ],
-  "time": 1783254600,
+  "time": 1783251000,
   "vlr": 710988
  },
  {
@@ -17540,8 +15061,32 @@
     "won": false
    }
   ],
-  "time": 1783254600,
+  "time": 1783251000,
   "vlr": 710986
+ },
+ {
+  "done": true,
+  "event": "CDM Summer 2026 Stage 1",
+  "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Summer/Stage_1#Day_8",
+  "format": "Day 8 - Bo3",
+  "game": "codm",
+  "teams": [
+   {
+    "name": "Al-Ula Club",
+    "org": "",
+    "score": "1",
+    "short": "Al-Ula",
+    "won": false
+   },
+   {
+    "name": "GodLike",
+    "org": "godlike",
+    "score": "2",
+    "short": "GodL",
+    "won": true
+   }
+  ],
+  "time": 1783253100
  },
  {
   "done": true,
@@ -17566,30 +15111,6 @@
    }
   ],
   "time": 1783260000
- },
- {
-  "done": true,
-  "event": "Mythic Showdown Season 3",
-  "event_url": "https://liquipedia.net/mobilelegends/Mythic_Showdown/Season_3/Regular_Season#Regular_Season",
-  "format": "Regular Season - Bo3",
-  "game": "mlbb",
-  "teams": [
-   {
-    "name": "IGN Esports",
-    "org": "",
-    "score": "2",
-    "short": "IGN",
-    "won": true
-   },
-   {
-    "name": "Noctura Esports",
-    "org": "noctura",
-    "score": "0",
-    "short": "NOC",
-    "won": false
-   }
-  ],
-  "time": 1783339200
  },
  {
   "done": true,
@@ -17632,7 +15153,7 @@
     "won": false
    }
   ],
-  "time": 1783341000,
+  "time": 1783337400,
   "vlr": 710989
  },
  {
@@ -17676,7 +15197,7 @@
     "won": false
    }
   ],
-  "time": 1783341000,
+  "time": 1783337400,
   "vlr": 710990
  },
  {
@@ -17720,8 +15241,32 @@
     "won": false
    }
   ],
-  "time": 1783341000,
+  "time": 1783337400,
   "vlr": 710993
+ },
+ {
+  "done": true,
+  "event": "Mythic Showdown Season 3",
+  "event_url": "https://liquipedia.net/mobilelegends/Mythic_Showdown/Season_3/Regular_Season#Regular_Season",
+  "format": "Regular Season - Bo3",
+  "game": "mlbb",
+  "teams": [
+   {
+    "name": "IGN Esports",
+    "org": "",
+    "score": "2",
+    "short": "IGN",
+    "won": true
+   },
+   {
+    "name": "Noctura Esports",
+    "org": "noctura",
+    "score": "0",
+    "short": "NOC",
+    "won": false
+   }
+  ],
+  "time": 1783339200
  },
  {
   "done": true,
@@ -17812,7 +15357,7 @@
     "won": false
    }
   ],
-  "time": 1783423800,
+  "time": 1783420200,
   "vlr": 710995
  },
  {
@@ -17856,7 +15401,7 @@
     "won": false
    }
   ],
-  "time": 1783423800,
+  "time": 1783420200,
   "vlr": 710996
  },
  {
@@ -17924,7 +15469,7 @@
     "won": false
    }
   ],
-  "time": 1783431000,
+  "time": 1783427400,
   "vlr": 710997
  },
  {
@@ -19140,7 +16685,7 @@
     "won": false
    }
   ],
-  "time": 1784025000,
+  "time": 1784021400,
   "vlr": 710991
  },
  {
@@ -19184,7 +16729,7 @@
     "won": false
    }
   ],
-  "time": 1784034000,
+  "time": 1784030400,
   "vlr": 710998
  },
  {
@@ -19242,7 +16787,7 @@
     "won": false
    }
   ],
-  "time": 1784111400,
+  "time": 1784107800,
   "vlr": 710992
  },
  {
@@ -22716,7 +20261,7 @@
     "won": true
    }
   ],
-  "time": 1789372800,
+  "time": 1789369200,
   "vlr": 743596
  },
  {
@@ -22760,7 +20305,7 @@
     "won": true
    }
   ],
-  "time": 1789546800,
+  "time": 1789543200,
   "vlr": 743604
  },
  {
@@ -24918,7 +22463,7 @@
  },
  {
   "done": true,
-  "event": "PL 2027: India",
+  "event": "Predator League 2027: India",
   "event_url": "",
   "format": "",
   "game": "valorant",
@@ -24940,7 +22485,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "QF",
+  "stage": "Main Event: Quarterfinals",
   "teams": [
    {
     "name": "Revenant XSpark",
@@ -24995,34 +22540,34 @@
    {
     "map": "Haven",
     "score": [
-     13,
-     6
+     6,
+     13
     ]
    },
    {
     "map": "Lotus",
     "score": [
-     13,
-     10
+     10,
+     13
     ]
    }
   ],
   "source": "vlr",
-  "stage": "QF",
+  "stage": "Main Event: Quarterfinals",
   "teams": [
-   {
-    "name": "GOC Esports",
-    "org": "goc",
-    "score": "2",
-    "short": "GOC",
-    "won": true
-   },
    {
     "name": "Team 69",
     "org": "69",
     "score": "0",
     "short": "T69",
     "won": false
+   },
+   {
+    "name": "GOC Esports",
+    "org": "goc",
+    "score": "2",
+    "short": "GOC",
+    "won": true
    }
   ],
   "time": 1794839400,
@@ -25052,7 +22597,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "QF",
+  "stage": "Main Event: Quarterfinals",
   "teams": [
    {
     "name": "Kryon Esports",
@@ -25065,7 +22610,7 @@
     "name": "TEAM Hope",
     "org": "",
     "score": "0",
-    "short": "TEAM Hope",
+    "short": "HOPE",
     "won": false
    }
   ],
@@ -25096,7 +22641,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "QF",
+  "stage": "Main Event: Quarterfinals",
   "teams": [
    {
     "name": "GodLike Esports",
@@ -25125,117 +22670,6 @@
   "live": false,
   "maps": [
    {
-    "map": "Lotus",
-    "score": [
-     13,
-     0
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Open Qualifier ⋅ R1",
-  "teams": [
-   {
-    "name": "Revenant XSpark",
-    "org": "revenant-xspark",
-    "score": "1",
-    "short": "RNTX",
-    "won": true
-   },
-   {
-    "name": "Valx Esports",
-    "org": "",
-    "score": "0",
-    "short": "Valx Esports",
-    "won": false
-   }
-  ],
-  "time": 1794994200,
-  "vlr": 791878
- },
- {
-  "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Lotus",
-    "score": [
-     13,
-     8
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Open Qualifier ⋅ R1",
-  "teams": [
-   {
-    "name": "Kryon Esports",
-    "org": "kryon",
-    "score": "1",
-    "short": "KRN",
-    "won": true
-   },
-   {
-    "name": "Team 69",
-    "org": "69",
-    "score": "0",
-    "short": "T69",
-    "won": false
-   }
-  ],
-  "time": 1794994200,
-  "vlr": 791884
- },
- {
-  "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Sunset",
-    "score": [
-     13,
-     0
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Open Qualifier ⋅ R1",
-  "teams": [
-   {
-    "name": "GodLike Esports",
-    "org": "godlike",
-    "score": "1",
-    "short": "GODL",
-    "won": true
-   },
-   {
-    "name": "上自",
-    "org": "",
-    "score": "0",
-    "short": "上自",
-    "won": false
-   }
-  ],
-  "time": 1794994200,
-  "vlr": 791901
- },
- {
-  "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
     "map": "Haven",
     "score": [
      13,
@@ -25244,214 +22678,29 @@
    }
   ],
   "source": "vlr",
-  "stage": "Open Qualifier ⋅ R1",
+  "stage": "Open Qualifier: Round 1",
   "teams": [
    {
-    "name": "GOC Esports",
-    "org": "goc",
+    "name": "Armaros",
+    "org": "armaros",
     "score": "1",
-    "short": "GOC",
+    "short": "ARMA",
     "won": true
    },
    {
-    "name": "Team XII",
+    "name": "MGX eSPORTS",
     "org": "",
     "score": "0",
-    "short": "Team XII",
+    "short": "MGX",
     "won": false
    }
   ],
   "time": 1794994200,
-  "vlr": 791883
+  "vlr": 791908
  },
  {
   "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Lotus",
-    "score": [
-     15,
-     13
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Open Qualifier ⋅ R1",
-  "teams": [
-   {
-    "name": "SIGN Esports",
-    "org": "sign",
-    "score": "1",
-    "short": "SGN",
-    "won": true
-   },
-   {
-    "name": "xCrew",
-    "org": "",
-    "score": "0",
-    "short": "XRE",
-    "won": false
-   }
-  ],
-  "time": 1794994200,
-  "vlr": 791887
- },
- {
-  "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Lotus",
-    "score": [
-     13,
-     5
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Open Qualifier ⋅ R1",
-  "teams": [
-   {
-    "name": "Trigger Point Esports",
-    "org": "trigger-point",
-    "score": "1",
-    "short": "TPE",
-    "won": true
-   },
-   {
-    "name": "RedViperZ",
-    "org": "",
-    "score": "0",
-    "short": "RedViperZ",
-    "won": false
-   }
-  ],
-  "time": 1794994200,
-  "vlr": 791902
- },
- {
-  "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Lotus",
-    "score": [
-     13,
-     1
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Open Qualifier ⋅ R1",
-  "teams": [
-   {
-    "name": "Bleed Blue Gaming",
-    "org": "bleed-blue",
-    "score": "1",
-    "short": "Bleed Blue Gaming",
-    "won": true
-   },
-   {
-    "name": "Team Instinct",
-    "org": "",
-    "score": "0",
-    "short": "Team Instinct",
-    "won": false
-   }
-  ],
-  "time": 1794994200,
-  "vlr": 791890
- },
- {
-  "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Sunset",
-    "score": [
-     13,
-     9
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Open Qualifier ⋅ R1",
-  "teams": [
-   {
-    "name": "ZEXAR ESPORTS",
-    "org": "zexar",
-    "score": "1",
-    "short": "ZXR",
-    "won": true
-   },
-   {
-    "name": "Mangalore Mayhem",
-    "org": "",
-    "score": "0",
-    "short": "Mangalore Mayhem",
-    "won": false
-   }
-  ],
-  "time": 1794994200,
-  "vlr": 791888
- },
- {
-  "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Corrode",
-    "score": [
-     8,
-     13
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Open Qualifier ⋅ R1",
-  "teams": [
-   {
-    "name": "SupleXure",
-    "org": "suplexure",
-    "score": "0",
-    "short": "SupleXure",
-    "won": false
-   },
-   {
-    "name": "TIMEKEEPERS ACADEMY",
-    "org": "",
-    "score": "1",
-    "short": "TIMEKEEPERS ACADEMY",
-    "won": true
-   }
-  ],
-  "time": 1794994200,
-  "vlr": 791892
- },
- {
-  "done": true,
-  "event": "Kickoff - South Asia OQ",
+  "event": "VCT 2027: Pacific Kickoff - South Asia Qualifier",
   "event_url": "",
   "format": "",
   "game": "valorant",
@@ -25460,27 +22709,27 @@
    {
     "map": "Bind",
     "score": [
-     13,
-     10
+     10,
+     13
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Open Qualifier ⋅ R1",
+  "stage": "Open Qualifier: Round 1",
   "teams": [
+   {
+    "name": "FNSes Kittens",
+    "org": "",
+    "score": "0",
+    "short": "FNSE",
+    "won": false
+   },
    {
     "name": "RANKERS",
     "org": "rankers",
     "score": "1",
     "short": "RANK",
     "won": true
-   },
-   {
-    "name": "FNSes Kittens",
-    "org": "",
-    "score": "0",
-    "short": "FNSes Kittens",
-    "won": false
    }
   ],
   "time": 1794994200,
@@ -25495,33 +22744,33 @@
   "live": false,
   "maps": [
    {
-    "map": "Haven",
+    "map": "Lotus",
     "score": [
-     13,
-     5
+     5,
+     13
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Open Qualifier ⋅ R1",
+  "stage": "Open Qualifier: Round 1",
   "teams": [
    {
-    "name": "Zeroplus Esports",
-    "org": "zeroplus",
-    "score": "1",
-    "short": "ZRP",
-    "won": true
-   },
-   {
-    "name": "Ganggg",
+    "name": "RedViperZ",
     "org": "",
     "score": "0",
-    "short": "Ganggg",
+    "short": "REDV",
     "won": false
+   },
+   {
+    "name": "Trigger Point Esports",
+    "org": "trigger-point",
+    "score": "1",
+    "short": "TPE",
+    "won": true
    }
   ],
   "time": 1794994200,
-  "vlr": 791879
+  "vlr": 791902
  },
  {
   "done": true,
@@ -25532,33 +22781,33 @@
   "live": false,
   "maps": [
    {
-    "map": "Haven",
+    "map": "Sunset",
     "score": [
-     13,
-     4
+     0,
+     13
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Open Qualifier ⋅ R1",
+  "stage": "Open Qualifier: Round 1",
   "teams": [
    {
-    "name": "Armaros",
-    "org": "armaros",
-    "score": "1",
-    "short": "Armaros",
-    "won": true
-   },
-   {
-    "name": "MGX eSPORTS",
+    "name": "上自",
     "org": "",
     "score": "0",
-    "short": "MGX eSPORTS",
+    "short": "上自",
     "won": false
+   },
+   {
+    "name": "GodLike Esports",
+    "org": "godlike",
+    "score": "1",
+    "short": "GODL",
+    "won": true
    }
   ],
   "time": 1794994200,
-  "vlr": 791908
+  "vlr": 791901
  },
  {
   "done": true,
@@ -25673,6 +22922,80 @@
  },
  {
   "done": true,
+  "event": "VCT Pacific: Kickoff SA OQ",
+  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Corrode",
+    "score": [
+     13,
+     8
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Open Qualifier: Round 1",
+  "teams": [
+   {
+    "name": "TIMEKEEPERS ACADEMY",
+    "org": "",
+    "score": "1",
+    "short": "TIME",
+    "won": true
+   },
+   {
+    "name": "SupleXure",
+    "org": "suplexure",
+    "score": "0",
+    "short": "SUPL",
+    "won": false
+   }
+  ],
+  "time": 1794994200,
+  "vlr": 791892
+ },
+ {
+  "done": true,
+  "event": "VCT Pacific: Kickoff SA OQ",
+  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Lotus",
+    "score": [
+     13,
+     1
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Open Qualifier: Round 1",
+  "teams": [
+   {
+    "name": "Bleed Blue Gaming",
+    "org": "bleed-blue",
+    "score": "1",
+    "short": "BLEE",
+    "won": true
+   },
+   {
+    "name": "Team Instinct",
+    "org": "",
+    "score": "0",
+    "short": "INST",
+    "won": false
+   }
+  ],
+  "time": 1794994200,
+  "vlr": 791890
+ },
+ {
+  "done": true,
   "event": "VCT 2027: Pacific Kickoff - South Asia Qualifier",
   "event_url": "",
   "format": "",
@@ -25707,6 +23030,80 @@
   ],
   "time": 1794994200,
   "vlr": 791889
+ },
+ {
+  "done": true,
+  "event": "VCT Pacific: Kickoff SA OQ",
+  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Sunset",
+    "score": [
+     13,
+     9
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Open Qualifier: Round 1",
+  "teams": [
+   {
+    "name": "ZEXAR ESPORTS",
+    "org": "zexar",
+    "score": "1",
+    "short": "ZXR",
+    "won": true
+   },
+   {
+    "name": "Mangalore Mayhem",
+    "org": "",
+    "score": "0",
+    "short": "MANG",
+    "won": false
+   }
+  ],
+  "time": 1794994200,
+  "vlr": 791888
+ },
+ {
+  "done": true,
+  "event": "VCT Pacific: Kickoff SA OQ",
+  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Lotus",
+    "score": [
+     15,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Open Qualifier: Round 1",
+  "teams": [
+   {
+    "name": "SIGN Esports",
+    "org": "sign",
+    "score": "1",
+    "short": "SGN",
+    "won": true
+   },
+   {
+    "name": "xCrew",
+    "org": "",
+    "score": "0",
+    "short": "XRE",
+    "won": false
+   }
+  ],
+  "time": 1794994200,
+  "vlr": 791887
  },
  {
   "done": true,
@@ -25748,7 +23145,7 @@
  {
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(1-0)",
+  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -25757,49 +23154,12 @@
     "map": "Lotus",
     "score": [
      13,
-     4
+     8
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Open Qualifier ⋅ R2 (1-0)",
-  "teams": [
-   {
-    "name": "Revenant XSpark",
-    "org": "revenant-xspark",
-    "score": "1",
-    "short": "RNTX",
-    "won": true
-   },
-   {
-    "name": "Bengal Mafia",
-    "org": "",
-    "score": "0",
-    "short": "Bengal Mafia",
-    "won": false
-   }
-  ],
-  "time": 1795003200,
-  "vlr": 791911
- },
- {
-  "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(1-0)",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Lotus",
-    "score": [
-     13,
-     1
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Open Qualifier ⋅ R2 (1-0)",
+  "stage": "Open Qualifier: Round 1",
   "teams": [
    {
     "name": "Kryon Esports",
@@ -25809,390 +23169,94 @@
     "won": true
    },
    {
-    "name": "Bleed Blue Gaming",
-    "org": "bleed-blue",
+    "name": "Team 69",
+    "org": "69",
     "score": "0",
-    "short": "Bleed Blue Gaming",
+    "short": "T69",
     "won": false
    }
   ],
-  "time": 1795003200,
-  "vlr": 791912
+  "time": 1794994200,
+  "vlr": 791884
  },
  {
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(1-0)",
+  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
   "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
    {
-    "map": "Sunset",
+    "map": "Haven",
     "score": [
      13,
-     5
+     4
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Open Qualifier ⋅ R2 (1-0)",
+  "stage": "Open Qualifier: Round 1",
   "teams": [
    {
-    "name": "GodLike Esports",
-    "org": "godlike",
+    "name": "GOC Esports",
+    "org": "goc",
     "score": "1",
-    "short": "GODL",
+    "short": "GOC",
     "won": true
    },
    {
-    "name": "Fambruh",
+    "name": "Team XII",
     "org": "",
     "score": "0",
-    "short": "Fambruh",
+    "short": "XII",
     "won": false
    }
   ],
-  "time": 1795003200,
-  "vlr": 791910
+  "time": 1794994200,
+  "vlr": 791883
  },
  {
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(1-0)",
+  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
   "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
    {
-    "map": "Lotus",
+    "map": "Haven",
     "score": [
-     9,
+     5,
      13
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Open Qualifier ⋅ R2 (1-0)",
+  "stage": "Open Qualifier: Round 1",
   "teams": [
    {
-    "name": "GOC Esports",
-    "org": "goc",
-    "score": "0",
-    "short": "GOC",
-    "won": false
-   },
-   {
-    "name": "Reborn Leaf",
-    "org": "",
-    "score": "1",
-    "short": "Reborn Leaf",
-    "won": true
-   }
-  ],
-  "time": 1795003200,
-  "vlr": 791916
- },
- {
-  "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(1-0)",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Lotus",
-    "score": [
-     13,
-     9
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Open Qualifier ⋅ R2 (1-0)",
-  "teams": [
-   {
-    "name": "SIGN Esports",
-    "org": "sign",
-    "score": "1",
-    "short": "SGN",
-    "won": true
-   },
-   {
-    "name": "Team Hope",
+    "name": "Ganggg",
     "org": "",
     "score": "0",
-    "short": "Team Hope",
+    "short": "GANG",
     "won": false
-   }
-  ],
-  "time": 1795003200,
-  "vlr": 791918
- },
- {
-  "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(1-0)",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Haven",
-    "score": [
-     13,
-     9
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Open Qualifier ⋅ R2 (1-0)",
-  "teams": [
-   {
-    "name": "Trigger Point Esports",
-    "org": "trigger-point",
-    "score": "1",
-    "short": "TPE",
-    "won": true
    },
-   {
-    "name": "NEWGEN ESPORTS",
-    "org": "newgen",
-    "score": "0",
-    "short": "NEWGEN ESPORTS",
-    "won": false
-   }
-  ],
-  "time": 1795003200,
-  "vlr": 791921
- },
- {
-  "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(1-0)",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Haven",
-    "score": [
-     13,
-     4
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Open Qualifier ⋅ R2 (1-0)",
-  "teams": [
-   {
-    "name": "ZEXAR ESPORTS",
-    "org": "zexar",
-    "score": "1",
-    "short": "ZXR",
-    "won": true
-   },
-   {
-    "name": "AvocadosAtLaw",
-    "org": "",
-    "score": "0",
-    "short": "AvocadosAtLaw",
-    "won": false
-   }
-  ],
-  "time": 1795003200,
-  "vlr": 791919
- },
- {
-  "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(0-1)",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Lotus",
-    "score": [
-     13,
-     2
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Open Qualifier ⋅ R2 (0-1)",
-  "teams": [
-   {
-    "name": "SupleXure",
-    "org": "suplexure",
-    "score": "1",
-    "short": "SupleXure",
-    "won": true
-   },
-   {
-    "name": "MGX eSPORTS",
-    "org": "",
-    "score": "0",
-    "short": "MGX eSPORTS",
-    "won": false
-   }
-  ],
-  "time": 1795003200,
-  "vlr": 791930
- },
- {
-  "done": true,
-  "event": "Kickoff - South Asia OQ",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Haven",
-    "score": [
-     13,
-     10
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Open Qualifier ⋅ R2 (1-0)",
-  "teams": [
-   {
-    "name": "RANKERS",
-    "org": "rankers",
-    "score": "1",
-    "short": "RANK",
-    "won": true
-   },
-   {
-    "name": "Vison Esports",
-    "org": "",
-    "score": "0",
-    "short": "Vison Esports",
-    "won": false
-   }
-  ],
-  "time": 1795003200,
-  "vlr": 791914
- },
- {
-  "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(1-0)",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Haven",
-    "score": [
-     13,
-     4
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Open Qualifier ⋅ R2 (1-0)",
-  "teams": [
    {
     "name": "Zeroplus Esports",
     "org": "zeroplus",
     "score": "1",
     "short": "ZRP",
     "won": true
-   },
-   {
-    "name": "Lore Accurate",
-    "org": "",
-    "score": "0",
-    "short": "Lore Accurate",
-    "won": false
    }
   ],
-  "time": 1795003200,
-  "vlr": 791915
+  "time": 1794994200,
+  "vlr": 791879
  },
  {
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(1-0)",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Haven",
-    "score": [
-     13,
-     5
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Open Qualifier ⋅ R2 (1-0)",
-  "teams": [
-   {
-    "name": "Armaros",
-    "org": "armaros",
-    "score": "1",
-    "short": "Armaros",
-    "won": true
-   },
-   {
-    "name": "TEAM ACHIEVERS",
-    "org": "",
-    "score": "0",
-    "short": "TEAM ACHIEVERS",
-    "won": false
-   }
-  ],
-  "time": 1795003200,
-  "vlr": 791913
- },
- {
-  "done": true,
-  "event": "Kickoff - South Asia OQ",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Lotus",
-    "score": [
-     11,
-     13
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Open Qualifier ⋅ R2 (0-1)",
-  "teams": [
-   {
-    "name": "xCrew",
-    "org": "",
-    "score": "0",
-    "short": "XRE",
-    "won": false
-   },
-   {
-    "name": "Humble Gods",
-    "org": "",
-    "score": "1",
-    "short": "Humble Gods",
-    "won": true
-   }
-  ],
-  "time": 1795003200,
-  "vlr": 791932
- },
- {
-  "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(0-1)",
+  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_1",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -26201,30 +23265,30 @@
     "map": "Lotus",
     "score": [
      13,
-     10
+     0
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Open Qualifier ⋅ R2 (0-1)",
+  "stage": "Open Qualifier: Round 1",
   "teams": [
    {
-    "name": "Team 69",
-    "org": "69",
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
     "score": "1",
-    "short": "T69",
+    "short": "RNTX",
     "won": true
    },
    {
-    "name": "RedViperZ",
+    "name": "Valx Esports",
     "org": "",
     "score": "0",
-    "short": "RedViperZ",
+    "short": "VALX",
     "won": false
    }
   ],
-  "time": 1795003200,
-  "vlr": 791927
+  "time": 1794994200,
+  "vlr": 791878
  },
  {
   "done": true,
@@ -26272,6 +23336,117 @@
   "live": false,
   "maps": [
    {
+    "map": "Lotus",
+    "score": [
+     13,
+     11
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Open Qualifier: Round 2 (0-1)",
+  "teams": [
+   {
+    "name": "Humble Gods",
+    "org": "",
+    "score": "1",
+    "short": "HUMB",
+    "won": true
+   },
+   {
+    "name": "xCrew",
+    "org": "",
+    "score": "0",
+    "short": "XRE",
+    "won": false
+   }
+  ],
+  "time": 1795003200,
+  "vlr": 791932
+ },
+ {
+  "done": true,
+  "event": "VCT Pacific: Kickoff SA OQ",
+  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(0-1)",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Lotus",
+    "score": [
+     2,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Open Qualifier: Round 2 (0-1)",
+  "teams": [
+   {
+    "name": "MGX eSPORTS",
+    "org": "",
+    "score": "0",
+    "short": "MGX",
+    "won": false
+   },
+   {
+    "name": "SupleXure",
+    "org": "suplexure",
+    "score": "1",
+    "short": "SUPL",
+    "won": true
+   }
+  ],
+  "time": 1795003200,
+  "vlr": 791930
+ },
+ {
+  "done": true,
+  "event": "VCT Pacific: Kickoff SA OQ",
+  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(0-1)",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Lotus",
+    "score": [
+     13,
+     10
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Open Qualifier: Round 2 (0-1)",
+  "teams": [
+   {
+    "name": "Team 69",
+    "org": "69",
+    "score": "1",
+    "short": "T69",
+    "won": true
+   },
+   {
+    "name": "RedViperZ",
+    "org": "",
+    "score": "0",
+    "short": "REDV",
+    "won": false
+   }
+  ],
+  "time": 1795003200,
+  "vlr": 791927
+ },
+ {
+  "done": true,
+  "event": "VCT 2027: Pacific Kickoff - South Asia Qualifier",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
     "map": "Summit",
     "score": [
      17,
@@ -26299,6 +23474,117 @@
   ],
   "time": 1795003200,
   "vlr": 791926
+ },
+ {
+  "done": true,
+  "event": "VCT Pacific: Kickoff SA OQ",
+  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(1-0)",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Haven",
+    "score": [
+     9,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Open Qualifier: Round 2 (1-0)",
+  "teams": [
+   {
+    "name": "NEWGEN ESPORTS",
+    "org": "newgen",
+    "score": "0",
+    "short": "NEWG",
+    "won": false
+   },
+   {
+    "name": "Trigger Point Esports",
+    "org": "trigger-point",
+    "score": "1",
+    "short": "TPE",
+    "won": true
+   }
+  ],
+  "time": 1795003200,
+  "vlr": 791921
+ },
+ {
+  "done": true,
+  "event": "VCT Pacific: Kickoff SA OQ",
+  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(1-0)",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Haven",
+    "score": [
+     4,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Open Qualifier: Round 2 (1-0)",
+  "teams": [
+   {
+    "name": "AvocadosAtLaw",
+    "org": "",
+    "score": "0",
+    "short": "AVOC",
+    "won": false
+   },
+   {
+    "name": "ZEXAR ESPORTS",
+    "org": "zexar",
+    "score": "1",
+    "short": "ZXR",
+    "won": true
+   }
+  ],
+  "time": 1795003200,
+  "vlr": 791919
+ },
+ {
+  "done": true,
+  "event": "VCT Pacific: Kickoff SA OQ",
+  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(1-0)",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Lotus",
+    "score": [
+     13,
+     9
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Open Qualifier: Round 2 (1-0)",
+  "teams": [
+   {
+    "name": "SIGN Esports",
+    "org": "sign",
+    "score": "1",
+    "short": "SGN",
+    "won": true
+   },
+   {
+    "name": "Team Hope",
+    "org": "",
+    "score": "0",
+    "short": "HOPE",
+    "won": false
+   }
+  ],
+  "time": 1795003200,
+  "vlr": 791918
  },
  {
   "done": true,
@@ -26340,7 +23626,7 @@
  {
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(2-0)",
+  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(1-0)",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -26348,43 +23634,36 @@
    {
     "map": "Lotus",
     "score": [
-     13,
-     10
-    ]
-   },
-   {
-    "map": "Corrode",
-    "score": [
-     16,
-     14
+     9,
+     13
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Open Qualifier ⋅ R3 (2-0)",
+  "stage": "Open Qualifier: Round 2 (1-0)",
   "teams": [
    {
-    "name": "Revenant XSpark",
-    "org": "revenant-xspark",
-    "score": "2",
-    "short": "RNTX",
-    "won": true
+    "name": "GOC Esports",
+    "org": "goc",
+    "score": "0",
+    "short": "GOC",
+    "won": false
    },
    {
-    "name": "SIGN Esports",
-    "org": "sign",
-    "score": "0",
-    "short": "SGN",
-    "won": false
+    "name": "Reborn Leaf",
+    "org": "",
+    "score": "1",
+    "short": "REBO",
+    "won": true
    }
   ],
-  "time": 1795012200,
-  "vlr": 791962
+  "time": 1795003200,
+  "vlr": 791916
  },
  {
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(2-0)",
+  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(1-0)",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -26392,126 +23671,216 @@
    {
     "map": "Haven",
     "score": [
-     9,
+     13,
+     4
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Open Qualifier: Round 2 (1-0)",
+  "teams": [
+   {
+    "name": "Zeroplus Esports",
+    "org": "zeroplus",
+    "score": "1",
+    "short": "ZRP",
+    "won": true
+   },
+   {
+    "name": "Lore Accurate",
+    "org": "",
+    "score": "0",
+    "short": "LORE",
+    "won": false
+   }
+  ],
+  "time": 1795003200,
+  "vlr": 791915
+ },
+ {
+  "done": true,
+  "event": "VCT 2027: Pacific Kickoff - South Asia Qualifier",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Haven",
+    "score": [
+     10,
      13
     ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Open Qualifier: Round 2 (1-0)",
+  "teams": [
+   {
+    "name": "Vison Esports",
+    "org": "",
+    "score": "0",
+    "short": "VISO",
+    "won": false
    },
+   {
+    "name": "RANKERS",
+    "org": "rankers",
+    "score": "1",
+    "short": "RANK",
+    "won": true
+   }
+  ],
+  "time": 1795003200,
+  "vlr": 791914
+ },
+ {
+  "done": true,
+  "event": "VCT Pacific: Kickoff SA OQ",
+  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(1-0)",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Haven",
+    "score": [
+     5,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Open Qualifier: Round 2 (1-0)",
+  "teams": [
+   {
+    "name": "TEAM ACHIEVERS",
+    "org": "",
+    "score": "0",
+    "short": "ACHI",
+    "won": false
+   },
+   {
+    "name": "Armaros",
+    "org": "armaros",
+    "score": "1",
+    "short": "ARMA",
+    "won": true
+   }
+  ],
+  "time": 1795003200,
+  "vlr": 791913
+ },
+ {
+  "done": true,
+  "event": "VCT Pacific: Kickoff SA OQ",
+  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(1-0)",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Lotus",
+    "score": [
+     1,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Open Qualifier: Round 2 (1-0)",
+  "teams": [
+   {
+    "name": "Bleed Blue Gaming",
+    "org": "bleed-blue",
+    "score": "0",
+    "short": "BLEE",
+    "won": false
+   },
+   {
+    "name": "Kryon Esports",
+    "org": "kryon",
+    "score": "1",
+    "short": "KRN",
+    "won": true
+   }
+  ],
+  "time": 1795003200,
+  "vlr": 791912
+ },
+ {
+  "done": true,
+  "event": "VCT Pacific: Kickoff SA OQ",
+  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(1-0)",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Lotus",
+    "score": [
+     13,
+     4
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Open Qualifier: Round 2 (1-0)",
+  "teams": [
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "1",
+    "short": "RNTX",
+    "won": true
+   },
+   {
+    "name": "Bengal Mafia",
+    "org": "",
+    "score": "0",
+    "short": "BENG",
+    "won": false
+   }
+  ],
+  "time": 1795003200,
+  "vlr": 791911
+ },
+ {
+  "done": true,
+  "event": "VCT Pacific: Kickoff SA OQ",
+  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(1-0)",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
    {
     "map": "Sunset",
     "score": [
      13,
      5
     ]
-   },
-   {
-    "map": "Abyss",
-    "score": [
-     13,
-     3
-    ]
    }
   ],
   "source": "vlr",
-  "stage": "Open Qualifier ⋅ R3 (2-0)",
-  "teams": [
-   {
-    "name": "Kryon Esports",
-    "org": "kryon",
-    "score": "2",
-    "short": "KRN",
-    "won": true
-   },
-   {
-    "name": "Bankai",
-    "org": "",
-    "score": "1",
-    "short": "Bankai",
-    "won": false
-   }
-  ],
-  "time": 1795012200,
-  "vlr": 791958
- },
- {
-  "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(2-0)",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Bind",
-    "score": [
-     13,
-     5
-    ]
-   },
-   {
-    "map": "Lotus",
-    "score": [
-     13,
-     2
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Open Qualifier ⋅ R3 (2-0)",
+  "stage": "Open Qualifier: Round 2 (1-0)",
   "teams": [
    {
     "name": "GodLike Esports",
     "org": "godlike",
-    "score": "2",
+    "score": "1",
     "short": "GODL",
     "won": true
    },
    {
-    "name": "REVENANT",
+    "name": "Fambruh",
     "org": "",
     "score": "0",
-    "short": "RVNT",
+    "short": "FAMB",
     "won": false
    }
   ],
-  "time": 1795012200,
-  "vlr": 791959
- },
- {
-  "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(1-1)",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Summit",
-    "score": [
-     13,
-     5
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Open Qualifier ⋅ R3 (1-1)",
-  "teams": [
-   {
-    "name": "GOC Esports",
-    "org": "goc",
-    "score": "1",
-    "short": "GOC",
-    "won": true
-   },
-   {
-    "name": "SupleXure",
-    "org": "suplexure",
-    "score": "0",
-    "short": "SupleXure",
-    "won": false
-   }
-  ],
-  "time": 1795012200,
-  "vlr": 791949
+  "time": 1795003200,
+  "vlr": 791910
  },
  {
   "done": true,
@@ -26537,7 +23906,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "Open Qualifier ⋅ R3 (2-0)",
+  "stage": "Open Qualifier: Round 3 (2-0)",
   "teams": [
    {
     "name": "Trigger Point Esports",
@@ -26550,7 +23919,7 @@
     "name": "Armaros",
     "org": "armaros",
     "score": "0",
-    "short": "Armaros",
+    "short": "ARMA",
     "won": false
    }
   ],
@@ -26560,43 +23929,6 @@
  {
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(1-1)",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Sunset",
-    "score": [
-     13,
-     3
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Open Qualifier ⋅ R3 (1-1)",
-  "teams": [
-   {
-    "name": "Bleed Blue Gaming",
-    "org": "bleed-blue",
-    "score": "1",
-    "short": "Bleed Blue Gaming",
-    "won": true
-   },
-   {
-    "name": "Genesis Guild",
-    "org": "",
-    "score": "0",
-    "short": "Genesis Guild",
-    "won": false
-   }
-  ],
-  "time": 1795012200,
-  "vlr": 791942
- },
- {
-  "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(2-0)",
   "format": "",
   "game": "valorant",
@@ -26605,41 +23937,41 @@
    {
     "map": "Haven",
     "score": [
-     15,
-     17
+     17,
+     15
     ]
    },
    {
     "map": "Sunset",
     "score": [
-     13,
-     4
+     4,
+     13
     ]
    },
    {
     "map": "Lotus",
     "score": [
-     13,
-     7
+     7,
+     13
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Open Qualifier ⋅ R3 (2-0)",
+  "stage": "Open Qualifier: Round 3 (2-0)",
   "teams": [
+   {
+    "name": "The Winner Effect",
+    "org": "",
+    "score": "1",
+    "short": "THE",
+    "won": false
+   },
    {
     "name": "ZEXAR ESPORTS",
     "org": "zexar",
     "score": "2",
     "short": "ZXR",
     "won": true
-   },
-   {
-    "name": "The Winner Effect",
-    "org": "",
-    "score": "1",
-    "short": "The Winner Effect",
-    "won": false
    }
   ],
   "time": 1795012200,
@@ -26647,87 +23979,6 @@
  },
  {
   "done": true,
-  "event": "Kickoff - South Asia OQ",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Haven",
-    "score": [
-     13,
-     7
-    ]
-   },
-   {
-    "map": "Sunset",
-    "score": [
-     13,
-     10
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Open Qualifier ⋅ R3 (2-0)",
-  "teams": [
-   {
-    "name": "RANKERS",
-    "org": "rankers",
-    "score": "2",
-    "short": "RANK",
-    "won": true
-   },
-   {
-    "name": "Damal Dumil",
-    "org": "",
-    "score": "0",
-    "short": "Damal Dumil",
-    "won": false
-   }
-  ],
-  "time": 1795012200,
-  "vlr": 791961
- },
- {
-  "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(1-1)",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Haven",
-    "score": [
-     13,
-     2
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Open Qualifier ⋅ R3 (1-1)",
-  "teams": [
-   {
-    "name": "NEWGEN ESPORTS",
-    "org": "newgen",
-    "score": "1",
-    "short": "NEWGEN ESPORTS",
-    "won": true
-   },
-   {
-    "name": "Xcalibur",
-    "org": "",
-    "score": "0",
-    "short": "Xcalibur",
-    "won": false
-   }
-  ],
-  "time": 1795012200,
-  "vlr": 791945
- },
- {
-  "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(2-0)",
   "format": "",
@@ -26737,34 +23988,34 @@
    {
     "map": "Haven",
     "score": [
-     13,
-     6
+     6,
+     13
     ]
    },
    {
     "map": "Bind",
     "score": [
-     13,
-     6
+     6,
+     13
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Open Qualifier ⋅ R3 (2-0)",
+  "stage": "Open Qualifier: Round 3 (2-0)",
   "teams": [
+   {
+    "name": "PROPHETIC",
+    "org": "",
+    "score": "0",
+    "short": "PROP",
+    "won": false
+   },
    {
     "name": "Zeroplus Esports",
     "org": "zeroplus",
     "score": "2",
     "short": "ZRP",
     "won": true
-   },
-   {
-    "name": "PROPHETIC",
-    "org": "",
-    "score": "0",
-    "short": "PROPHETIC",
-    "won": false
    }
   ],
   "time": 1795012200,
@@ -26773,7 +24024,7 @@
  {
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(1-1)",
+  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(2-0)",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -26781,31 +24032,177 @@
    {
     "map": "Lotus",
     "score": [
-     13,
-     5
+     10,
+     13
+    ]
+   },
+   {
+    "map": "Corrode",
+    "score": [
+     14,
+     16
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Open Qualifier ⋅ R3 (1-1)",
+  "stage": "Open Qualifier: Round 3 (2-0)",
   "teams": [
    {
-    "name": "Team 69",
-    "org": "69",
-    "score": "1",
-    "short": "T69",
-    "won": true
+    "name": "SIGN Esports",
+    "org": "sign",
+    "score": "0",
+    "short": "SGN",
+    "won": false
    },
    {
-    "name": "BeyondMeasures",
-    "org": "",
-    "score": "0",
-    "short": "BeyondMeasures",
-    "won": false
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "2",
+    "short": "RNTX",
+    "won": true
    }
   ],
   "time": 1795012200,
-  "vlr": 791955
+  "vlr": 791962
+ },
+ {
+  "done": true,
+  "event": "VCT 2027: Pacific Kickoff - South Asia Qualifier",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Haven",
+    "score": [
+     7,
+     13
+    ]
+   },
+   {
+    "map": "Sunset",
+    "score": [
+     10,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Open Qualifier: Round 3 (2-0)",
+  "teams": [
+   {
+    "name": "Damal Dumil",
+    "org": "",
+    "score": "0",
+    "short": "DAMA",
+    "won": false
+   },
+   {
+    "name": "RANKERS",
+    "org": "rankers",
+    "score": "2",
+    "short": "RANK",
+    "won": true
+   }
+  ],
+  "time": 1795012200,
+  "vlr": 791961
+ },
+ {
+  "done": true,
+  "event": "VCT Pacific: Kickoff SA OQ",
+  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(2-0)",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Bind",
+    "score": [
+     5,
+     13
+    ]
+   },
+   {
+    "map": "Lotus",
+    "score": [
+     2,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Open Qualifier: Round 3 (2-0)",
+  "teams": [
+   {
+    "name": "REVENANT",
+    "org": "",
+    "score": "0",
+    "short": "RVNT",
+    "won": false
+   },
+   {
+    "name": "GodLike Esports",
+    "org": "godlike",
+    "score": "2",
+    "short": "GODL",
+    "won": true
+   }
+  ],
+  "time": 1795012200,
+  "vlr": 791959
+ },
+ {
+  "done": true,
+  "event": "VCT Pacific: Kickoff SA OQ",
+  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(2-0)",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Haven",
+    "score": [
+     13,
+     9
+    ]
+   },
+   {
+    "map": "Sunset",
+    "score": [
+     5,
+     13
+    ]
+   },
+   {
+    "map": "Abyss",
+    "score": [
+     3,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Open Qualifier: Round 3 (2-0)",
+  "teams": [
+   {
+    "name": "Bankai",
+    "org": "",
+    "score": "1",
+    "short": "BANK",
+    "won": false
+   },
+   {
+    "name": "Kryon Esports",
+    "org": "kryon",
+    "score": "2",
+    "short": "KRN",
+    "won": true
+   }
+  ],
+  "time": 1795012200,
+  "vlr": 791958
  },
  {
   "done": true,
@@ -26846,6 +24243,43 @@
  },
  {
   "done": true,
+  "event": "VCT Pacific: Kickoff SA OQ",
+  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(1-1)",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Lotus",
+    "score": [
+     13,
+     5
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Open Qualifier: Round 3 (1-1)",
+  "teams": [
+   {
+    "name": "Team 69",
+    "org": "69",
+    "score": "1",
+    "short": "T69",
+    "won": true
+   },
+   {
+    "name": "BeyondMeasures",
+    "org": "",
+    "score": "0",
+    "short": "BEYO",
+    "won": false
+   }
+  ],
+  "time": 1795012200,
+  "vlr": 791955
+ },
+ {
+  "done": true,
   "event": "VCT 2027: Pacific Kickoff - South Asia Qualifier",
   "event_url": "",
   "format": "",
@@ -26880,6 +24314,43 @@
   ],
   "time": 1795012200,
   "vlr": 791951
+ },
+ {
+  "done": true,
+  "event": "VCT Pacific: Kickoff SA OQ",
+  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(1-1)",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Summit",
+    "score": [
+     5,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Open Qualifier: Round 3 (1-1)",
+  "teams": [
+   {
+    "name": "SupleXure",
+    "org": "suplexure",
+    "score": "0",
+    "short": "SUPL",
+    "won": false
+   },
+   {
+    "name": "GOC Esports",
+    "org": "goc",
+    "score": "1",
+    "short": "GOC",
+    "won": true
+   }
+  ],
+  "time": 1795012200,
+  "vlr": 791949
  },
  {
   "done": true,
@@ -26921,46 +24392,76 @@
  {
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(2-1)",
+  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(1-1)",
   "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
    {
-    "map": "Lotus",
+    "map": "Haven",
     "score": [
-     13,
-     2
-    ]
-   },
-   {
-    "map": "",
-    "score": [
-     13,
-     0
+     2,
+     13
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Open Qualifier ⋅ R4 (2-1)",
+  "stage": "Open Qualifier: Round 3 (1-1)",
   "teams": [
    {
-    "name": "GOC Esports",
-    "org": "goc",
-    "score": "2",
-    "short": "GOC",
-    "won": true
-   },
-   {
-    "name": "EvilRage Esports",
+    "name": "Xcalibur",
     "org": "",
     "score": "0",
-    "short": "EvilRage Esports",
+    "short": "XCAL",
     "won": false
+   },
+   {
+    "name": "NEWGEN ESPORTS",
+    "org": "newgen",
+    "score": "1",
+    "short": "NEWG",
+    "won": true
    }
   ],
-  "time": 1795080600,
-  "vlr": 792215
+  "time": 1795012200,
+  "vlr": 791945
+ },
+ {
+  "done": true,
+  "event": "VCT Pacific: Kickoff SA OQ",
+  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(1-1)",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Sunset",
+    "score": [
+     3,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Open Qualifier: Round 3 (1-1)",
+  "teams": [
+   {
+    "name": "Genesis Guild",
+    "org": "",
+    "score": "0",
+    "short": "GENE",
+    "won": false
+   },
+   {
+    "name": "Bleed Blue Gaming",
+    "org": "bleed-blue",
+    "score": "1",
+    "short": "BLEE",
+    "won": true
+   }
+  ],
+  "time": 1795012200,
+  "vlr": 791942
  },
  {
   "done": true,
@@ -26974,37 +24475,81 @@
     "map": "Lotus",
     "score": [
      13,
-     2
+     4
     ]
    },
    {
     "map": "Haven",
     "score": [
-     16,
-     14
+     13,
+     7
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Open Qualifier ⋅ R4 (2-1)",
+  "stage": "Open Qualifier: Round 4 (2-1)",
   "teams": [
    {
-    "name": "Bleed Blue Gaming",
-    "org": "bleed-blue",
+    "name": "Armaros",
+    "org": "armaros",
     "score": "2",
-    "short": "Bleed Blue Gaming",
+    "short": "ARMA",
     "won": true
    },
    {
-    "name": "Loadshedding",
+    "name": "Backlog Warriors",
     "org": "",
     "score": "0",
-    "short": "Loadshedding",
+    "short": "BACK",
     "won": false
    }
   ],
   "time": 1795080600,
-  "vlr": 792206
+  "vlr": 792217
+ },
+ {
+  "done": true,
+  "event": "VCT Pacific: Kickoff SA OQ",
+  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(2-1)",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Lotus",
+    "score": [
+     2,
+     13
+    ]
+   },
+   {
+    "map": "TBD",
+    "score": [
+     0,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Open Qualifier: Round 4 (2-1)",
+  "teams": [
+   {
+    "name": "EvilRage Esports",
+    "org": "",
+    "score": "0",
+    "short": "EVIL",
+    "won": false
+   },
+   {
+    "name": "GOC Esports",
+    "org": "goc",
+    "score": "2",
+    "short": "GOC",
+    "won": true
+   }
+  ],
+  "time": 1795080600,
+  "vlr": 792215
  },
  {
   "done": true,
@@ -27030,20 +24575,20 @@
    }
   ],
   "source": "vlr",
-  "stage": "Open Qualifier ⋅ R4 (2-1)",
+  "stage": "Open Qualifier: Round 4 (2-1)",
   "teams": [
    {
     "name": "NEWGEN ESPORTS",
     "org": "newgen",
     "score": "2",
-    "short": "NEWGEN ESPORTS",
+    "short": "NEWG",
     "won": true
    },
    {
     "name": "Arrancar",
     "org": "",
     "score": "0",
-    "short": "Arrancar",
+    "short": "ARRA",
     "won": false
    }
   ],
@@ -27059,80 +24604,36 @@
   "live": false,
   "maps": [
    {
-    "map": "Lotus",
+    "map": "Haven",
     "score": [
-     13,
-     4
+     0,
+     13
     ]
    },
    {
-    "map": "Haven",
+    "map": "Lotus",
     "score": [
-     13,
-     7
+     7,
+     13
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Open Qualifier ⋅ R4 (2-1)",
+  "stage": "Open Qualifier: Round 4 (2-1)",
   "teams": [
    {
-    "name": "Armaros",
-    "org": "armaros",
-    "score": "2",
-    "short": "Armaros",
-    "won": true
-   },
-   {
-    "name": "Backlog Warriors",
+    "name": "AvocadosAtLaw",
     "org": "",
     "score": "0",
-    "short": "Backlog Warriors",
+    "short": "AVOC",
     "won": false
-   }
-  ],
-  "time": 1795080600,
-  "vlr": 792217
- },
- {
-  "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(2-1)",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Haven",
-    "score": [
-     13,
-     0
-    ]
    },
-   {
-    "map": "Lotus",
-    "score": [
-     13,
-     7
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Open Qualifier ⋅ R4 (2-1)",
-  "teams": [
    {
     "name": "Team 69",
     "org": "69",
     "score": "2",
     "short": "T69",
     "won": true
-   },
-   {
-    "name": "AvocadosAtLaw",
-    "org": "",
-    "score": "0",
-    "short": "AvocadosAtLaw",
-    "won": false
    }
   ],
   "time": 1795080600,
@@ -27273,6 +24774,50 @@
  {
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
+  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Low_(2-1)",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Lotus",
+    "score": [
+     2,
+     13
+    ]
+   },
+   {
+    "map": "Haven",
+    "score": [
+     14,
+     16
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Open Qualifier: Round 4 (2-1)",
+  "teams": [
+   {
+    "name": "Loadshedding",
+    "org": "",
+    "score": "0",
+    "short": "LOAD",
+    "won": false
+   },
+   {
+    "name": "Bleed Blue Gaming",
+    "org": "bleed-blue",
+    "score": "2",
+    "short": "BLEE",
+    "won": true
+   }
+  ],
+  "time": 1795080600,
+  "vlr": 792206
+ },
+ {
+  "done": true,
+  "event": "VCT Pacific: Kickoff SA OQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(3-0)",
   "format": "",
   "game": "valorant",
@@ -27281,34 +24826,34 @@
    {
     "map": "Haven",
     "score": [
-     13,
-     6
+     6,
+     13
     ]
    },
    {
     "map": "Lotus",
     "score": [
-     13,
-     10
+     10,
+     13
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Open Qualifier ⋅ R4 (3-0)",
+  "stage": "Open Qualifier: Round 4 (3-0)",
   "teams": [
-   {
-    "name": "Revenant XSpark",
-    "org": "revenant-xspark",
-    "score": "2",
-    "short": "RNTX",
-    "won": true
-   },
    {
     "name": "Zeroplus Esports",
     "org": "zeroplus",
     "score": "0",
     "short": "ZRP",
     "won": false
+   },
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "2",
+    "short": "RNTX",
+    "won": true
    }
   ],
   "time": 1795095000,
@@ -27325,34 +24870,78 @@
    {
     "map": "Haven",
     "score": [
-     13,
-     4
+     10,
+     13
+    ]
+   },
+   {
+    "map": "Lotus",
+    "score": [
+     11,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Open Qualifier: Round 4 (3-0)",
+  "teams": [
+   {
+    "name": "Reborn Leaf",
+    "org": "",
+    "score": "0",
+    "short": "REBO",
+    "won": false
+   },
+   {
+    "name": "ZEXAR ESPORTS",
+    "org": "zexar",
+    "score": "2",
+    "short": "ZXR",
+    "won": true
+   }
+  ],
+  "time": 1795095000,
+  "vlr": 792204
+ },
+ {
+  "done": true,
+  "event": "VCT Pacific: Kickoff SA OQ",
+  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(3-0)",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Haven",
+    "score": [
+     4,
+     13
     ]
    },
    {
     "map": "Corrode",
     "score": [
-     13,
-     3
+     3,
+     13
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Open Qualifier ⋅ R4 (3-0)",
+  "stage": "Open Qualifier: Round 4 (3-0)",
   "teams": [
-   {
-    "name": "Kryon Esports",
-    "org": "kryon",
-    "score": "2",
-    "short": "KRN",
-    "won": true
-   },
    {
     "name": "Trigger Point Esports",
     "org": "trigger-point",
     "score": "0",
     "short": "TPE",
     "won": false
+   },
+   {
+    "name": "Kryon Esports",
+    "org": "kryon",
+    "score": "2",
+    "short": "KRN",
+    "won": true
    }
   ],
   "time": 1795095000,
@@ -27382,7 +24971,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "Open Qualifier ⋅ R4 (3-0)",
+  "stage": "Open Qualifier: Round 4 (3-0)",
   "teams": [
    {
     "name": "GodLike Esports",
@@ -27405,46 +24994,46 @@
  {
   "done": true,
   "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#High_(3-0)",
+  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_5",
   "format": "",
   "game": "valorant",
   "live": false,
   "maps": [
-   {
-    "map": "Haven",
-    "score": [
-     13,
-     10
-    ]
-   },
    {
     "map": "Lotus",
     "score": [
      13,
      11
     ]
+   },
+   {
+    "map": "Corrode",
+    "score": [
+     13,
+     7
+    ]
    }
   ],
   "source": "vlr",
-  "stage": "Open Qualifier ⋅ R4 (3-0)",
+  "stage": "Open Qualifier: Round 5",
   "teams": [
    {
-    "name": "ZEXAR ESPORTS",
-    "org": "zexar",
+    "name": "Trigger Point Esports",
+    "org": "trigger-point",
     "score": "2",
-    "short": "ZXR",
+    "short": "TPE",
     "won": true
    },
    {
     "name": "Reborn Leaf",
     "org": "",
     "score": "0",
-    "short": "Reborn Leaf",
+    "short": "REBO",
     "won": false
    }
   ],
-  "time": 1795095000,
-  "vlr": 792204
+  "time": 1795167000,
+  "vlr": 792402
  },
  {
   "done": true,
@@ -27457,34 +25046,34 @@
    {
     "map": "Lotus",
     "score": [
-     13,
-     3
+     3,
+     13
     ]
    },
    {
     "map": "Haven",
     "score": [
-     13,
-     6
+     6,
+     13
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Open Qualifier ⋅ R5",
+  "stage": "Open Qualifier: Round 5",
   "teams": [
-   {
-    "name": "GOC Esports",
-    "org": "goc",
-    "score": "2",
-    "short": "GOC",
-    "won": true
-   },
    {
     "name": "Lexious Gaming",
     "org": "",
     "score": "0",
     "short": "LG",
     "won": false
+   },
+   {
+    "name": "GOC Esports",
+    "org": "goc",
+    "score": "2",
+    "short": "GOC",
+    "won": true
    }
   ],
   "time": 1795167000,
@@ -27514,7 +25103,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "Open Qualifier ⋅ R5",
+  "stage": "Open Qualifier: Round 5",
   "teams": [
    {
     "name": "SIGN Esports",
@@ -27545,133 +25134,45 @@
    {
     "map": "Lotus",
     "score": [
-     13,
-     11
-    ]
-   },
-   {
-    "map": "Corrode",
-    "score": [
-     13,
-     7
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Open Qualifier ⋅ R5",
-  "teams": [
-   {
-    "name": "Trigger Point Esports",
-    "org": "trigger-point",
-    "score": "2",
-    "short": "TPE",
-    "won": true
-   },
-   {
-    "name": "Reborn Leaf",
-    "org": "",
-    "score": "0",
-    "short": "Reborn Leaf",
-    "won": false
-   }
-  ],
-  "time": 1795167000,
-  "vlr": 792402
- },
- {
-  "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_5",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Lotus",
-    "score": [
-     13,
-     4
+     4,
+     13
     ]
    },
    {
     "map": "Sunset",
     "score": [
-     6,
-     13
+     13,
+     6
     ]
    },
    {
     "map": "Abyss",
     "score": [
-     13,
-     10
+     10,
+     13
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Open Qualifier ⋅ R5",
+  "stage": "Open Qualifier: Round 5",
   "teams": [
-   {
-    "name": "Bleed Blue Gaming",
-    "org": "bleed-blue",
-    "score": "2",
-    "short": "Bleed Blue Gaming",
-    "won": true
-   },
    {
     "name": "Armaros",
     "org": "armaros",
     "score": "1",
-    "short": "Armaros",
+    "short": "ARMA",
     "won": false
+   },
+   {
+    "name": "Bleed Blue Gaming",
+    "org": "bleed-blue",
+    "score": "2",
+    "short": "BLEE",
+    "won": true
    }
   ],
   "time": 1795167000,
   "vlr": 792398
- },
- {
-  "done": true,
-  "event": "Kickoff - South Asia OQ",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Bind",
-    "score": [
-     13,
-     5
-    ]
-   },
-   {
-    "map": "Lotus",
-    "score": [
-     13,
-     11
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Open Qualifier ⋅ R5",
-  "teams": [
-   {
-    "name": "RANKERS",
-    "org": "rankers",
-    "score": "2",
-    "short": "RANK",
-    "won": true
-   },
-   {
-    "name": "Fambruh",
-    "org": "",
-    "score": "0",
-    "short": "Fambruh",
-    "won": false
-   }
-  ],
-  "time": 1795167000,
-  "vlr": 792395
  },
  {
   "done": true,
@@ -27697,13 +25198,13 @@
    }
   ],
   "source": "vlr",
-  "stage": "Open Qualifier ⋅ R5",
+  "stage": "Open Qualifier: Round 5",
   "teams": [
    {
     "name": "NEWGEN ESPORTS",
     "org": "newgen",
     "score": "2",
-    "short": "NEWGEN ESPORTS",
+    "short": "NEWG",
     "won": true
    },
    {
@@ -27716,6 +25217,50 @@
   ],
   "time": 1795167000,
   "vlr": 792396
+ },
+ {
+  "done": true,
+  "event": "VCT 2027: Pacific Kickoff - South Asia Qualifier",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Bind",
+    "score": [
+     13,
+     5
+    ]
+   },
+   {
+    "map": "Lotus",
+    "score": [
+     13,
+     11
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Open Qualifier: Round 5",
+  "teams": [
+   {
+    "name": "RANKERS",
+    "org": "rankers",
+    "score": "2",
+    "short": "RANK",
+    "won": true
+   },
+   {
+    "name": "Fambruh",
+    "org": "",
+    "score": "0",
+    "short": "FAMB",
+    "won": false
+   }
+  ],
+  "time": 1795167000,
+  "vlr": 792395
  },
  {
   "done": true,
@@ -27755,40 +25300,135 @@
   "live": false,
   "maps": [
    {
-    "map": "Summit",
+    "map": "Lotus",
+    "score": [
+     9,
+     13
+    ]
+   },
+   {
+    "map": "Bind",
     "score": [
      13,
-     4
+     5
+    ]
+   },
+   {
+    "map": "Sunset",
+    "score": [
+     3,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Open Qualifier: Round 6",
+  "teams": [
+   {
+    "name": "Bleed Blue Gaming",
+    "org": "bleed-blue",
+    "score": "1",
+    "short": "BLEE",
+    "won": false
+   },
+   {
+    "name": "Trigger Point Esports",
+    "org": "trigger-point",
+    "score": "2",
+    "short": "TPE",
+    "won": true
+   }
+  ],
+  "time": 1795181400,
+  "vlr": 792616
+ },
+ {
+  "done": true,
+  "event": "VCT Pacific: Kickoff SA OQ",
+  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_6",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Summit",
+    "score": [
+     4,
+     13
     ]
    },
    {
     "map": "Lotus",
     "score": [
-     13,
-     5
+     5,
+     13
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Open Qualifier ⋅ R6",
+  "stage": "Open Qualifier: Round 6",
   "teams": [
-   {
-    "name": "GOC Esports",
-    "org": "goc",
-    "score": "2",
-    "short": "GOC",
-    "won": true
-   },
    {
     "name": "REVENANT",
     "org": "",
     "score": "0",
     "short": "RVNT",
     "won": false
+   },
+   {
+    "name": "GOC Esports",
+    "org": "goc",
+    "score": "2",
+    "short": "GOC",
+    "won": true
    }
   ],
   "time": 1795181400,
   "vlr": 792615
+ },
+ {
+  "done": true,
+  "event": "VCT Pacific: Kickoff SA OQ",
+  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_6",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Sunset",
+    "score": [
+     2,
+     13
+    ]
+   },
+   {
+    "map": "Haven",
+    "score": [
+     7,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Open Qualifier: Round 6",
+  "teams": [
+   {
+    "name": "NEWGEN ESPORTS",
+    "org": "newgen",
+    "score": "0",
+    "short": "NEWG",
+    "won": false
+   },
+   {
+    "name": "RANKERS",
+    "org": "rankers",
+    "score": "2",
+    "short": "RANK",
+    "won": true
+   }
+  ],
+  "time": 1795181400,
+  "vlr": 792614
  },
  {
   "done": true,
@@ -27814,7 +25454,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "Open Qualifier ⋅ R6",
+  "stage": "Open Qualifier: Round 6",
   "teams": [
    {
     "name": "SIGN Esports",
@@ -27827,107 +25467,12 @@
     "name": "The Winner Effect",
     "org": "",
     "score": "0",
-    "short": "The Winner Effect",
+    "short": "THE",
     "won": false
    }
   ],
   "time": 1795181400,
   "vlr": 792613
- },
- {
-  "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_6",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Lotus",
-    "score": [
-     13,
-     9
-    ]
-   },
-   {
-    "map": "Bind",
-    "score": [
-     5,
-     13
-    ]
-   },
-   {
-    "map": "Sunset",
-    "score": [
-     13,
-     3
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Open Qualifier ⋅ R6",
-  "teams": [
-   {
-    "name": "Trigger Point Esports",
-    "org": "trigger-point",
-    "score": "2",
-    "short": "TPE",
-    "won": true
-   },
-   {
-    "name": "Bleed Blue Gaming",
-    "org": "bleed-blue",
-    "score": "1",
-    "short": "Bleed Blue Gaming",
-    "won": false
-   }
-  ],
-  "time": 1795181400,
-  "vlr": 792616
- },
- {
-  "done": true,
-  "event": "VCT Pacific: Kickoff SA OQ",
-  "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/South_Asia/Open_Qualifier/Swiss_Stage#Round_6",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Sunset",
-    "score": [
-     13,
-     2
-    ]
-   },
-   {
-    "map": "Haven",
-    "score": [
-     13,
-     7
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Open Qualifier ⋅ R6",
-  "teams": [
-   {
-    "name": "RANKERS",
-    "org": "rankers",
-    "score": "2",
-    "short": "RANK",
-    "won": true
-   },
-   {
-    "name": "NEWGEN ESPORTS",
-    "org": "newgen",
-    "score": "0",
-    "short": "NEWGEN ESPORTS",
-    "won": false
-   }
-  ],
-  "time": 1795181400,
-  "vlr": 792614
  },
  {
   "done": true,
@@ -27960,7 +25505,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "SF",
+  "stage": "Main Event: Semifinals",
   "teams": [
    {
     "name": "Revenant XSpark",
@@ -28004,7 +25549,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "SF",
+  "stage": "Main Event: Semifinals",
   "teams": [
    {
     "name": "Kryon Esports",
@@ -28064,34 +25609,34 @@
    {
     "map": "Sunset",
     "score": [
-     13,
-     9
+     9,
+     13
     ]
    },
    {
     "map": "Lotus",
     "score": [
-     13,
-     5
+     5,
+     13
     ]
    }
   ],
   "source": "vlr",
-  "stage": "CF",
+  "stage": "Main Event: Consolation Final",
   "teams": [
-   {
-    "name": "GodLike Esports",
-    "org": "godlike",
-    "score": "2",
-    "short": "GODL",
-    "won": true
-   },
    {
     "name": "GOC Esports",
     "org": "goc",
     "score": "0",
     "short": "GOC",
     "won": false
+   },
+   {
+    "name": "GodLike Esports",
+    "org": "godlike",
+    "score": "2",
+    "short": "GODL",
+    "won": true
    }
   ],
   "time": 1795321800,
@@ -28128,7 +25673,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "GF",
+  "stage": "Main Event: Grand Final",
   "teams": [
    {
     "name": "Revenant XSpark",
@@ -28201,7 +25746,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "Playoffs ⋅ UBQF",
+  "stage": "Playoffs: Upper Quarterfinals",
   "teams": [
    {
     "name": "GodLike Esports",
@@ -28232,34 +25777,34 @@
    {
     "map": "Sunset",
     "score": [
-     13,
-     5
+     5,
+     13
     ]
    },
    {
     "map": "Corrode",
     "score": [
-     13,
-     4
+     4,
+     13
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Playoffs ⋅ UBQF",
+  "stage": "Playoffs: Upper Quarterfinals",
   "teams": [
-   {
-    "name": "SIGN Esports",
-    "org": "sign",
-    "score": "2",
-    "short": "SGN",
-    "won": true
-   },
    {
     "name": "ZEXAR ESPORTS",
     "org": "zexar",
     "score": "0",
     "short": "ZXR",
     "won": false
+   },
+   {
+    "name": "SIGN Esports",
+    "org": "sign",
+    "score": "2",
+    "short": "SGN",
+    "won": true
    }
   ],
   "time": 1795444200,
@@ -28296,7 +25841,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "Playoffs ⋅ UBQF",
+  "stage": "Playoffs: Upper Quarterfinals",
   "teams": [
    {
     "name": "Revenant XSpark",
@@ -28347,7 +25892,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "Playoffs ⋅ UBQF",
+  "stage": "Playoffs: Upper Quarterfinals",
   "teams": [
    {
     "name": "Kryon Esports",
@@ -28398,7 +25943,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "Playoffs ⋅ LR1",
+  "stage": "Playoffs: Lower Round 1",
   "teams": [
    {
     "name": "Trigger Point Esports",
@@ -28442,7 +25987,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "Playoffs ⋅ LR1",
+  "stage": "Playoffs: Lower Round 1",
   "teams": [
    {
     "name": "GOC Esports",
@@ -28493,7 +26038,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "Playoffs ⋅ UBSF",
+  "stage": "Playoffs: Upper Semifinals",
   "teams": [
    {
     "name": "GodLike Esports",
@@ -28537,7 +26082,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "Playoffs ⋅ UBSF",
+  "stage": "Playoffs: Upper Semifinals",
   "teams": [
    {
     "name": "Revenant XSpark",
@@ -28568,34 +26113,34 @@
    {
     "map": "Corrode",
     "score": [
-     12,
-     14
+     14,
+     12
     ]
    },
    {
     "map": "Summit",
     "score": [
-     11,
-     13
+     13,
+     11
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Playoffs ⋅ LR2",
+  "stage": "Playoffs: Lower Round 2",
   "teams": [
-   {
-    "name": "GOC Esports",
-    "org": "goc",
-    "score": "0",
-    "short": "GOC",
-    "won": false
-   },
    {
     "name": "SIGN Esports",
     "org": "sign",
     "score": "2",
     "short": "SGN",
     "won": true
+   },
+   {
+    "name": "GOC Esports",
+    "org": "goc",
+    "score": "0",
+    "short": "GOC",
+    "won": false
    }
   ],
   "time": 1795685400,
@@ -28625,7 +26170,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "Playoffs ⋅ LR2",
+  "stage": "Playoffs: Lower Round 2",
   "teams": [
    {
     "name": "Kryon Esports",
@@ -28698,7 +26243,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "Playoffs ⋅ LR3",
+  "stage": "Playoffs: Lower Round 3",
   "teams": [
    {
     "name": "Kryon Esports",
@@ -28835,34 +26380,34 @@
    {
     "map": "Sunset",
     "score": [
-     13,
-     11
+     11,
+     13
     ]
    },
    {
     "map": "Haven",
     "score": [
-     13,
-     2
+     2,
+     13
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Playoffs ⋅ UBF",
+  "stage": "Playoffs: Upper Final",
   "teams": [
-   {
-    "name": "Revenant XSpark",
-    "org": "revenant-xspark",
-    "score": "2",
-    "short": "RNTX",
-    "won": true
-   },
    {
     "name": "GodLike Esports",
     "org": "godlike",
     "score": "0",
     "short": "GODL",
     "won": false
+   },
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "score": "2",
+    "short": "RNTX",
+    "won": true
    }
   ],
   "time": 1795782600,
@@ -28903,48 +26448,48 @@
    {
     "map": "Bind",
     "score": [
-     20,
-     18
+     18,
+     20
     ]
    },
    {
     "map": "Lotus",
     "score": [
-     13,
-     11
+     11,
+     13
     ]
    },
    {
     "map": "Haven",
     "score": [
-     10,
-     13
+     13,
+     10
     ]
    },
    {
     "map": "Abyss",
     "score": [
-     13,
-     4
+     4,
+     13
     ]
    }
   ],
   "source": "vlr",
-  "stage": "Playoffs ⋅ LBF",
+  "stage": "Playoffs: Lower Final",
   "teams": [
-   {
-    "name": "Kryon Esports",
-    "org": "kryon",
-    "score": "3",
-    "short": "KRN",
-    "won": true
-   },
    {
     "name": "GodLike Esports",
     "org": "godlike",
     "score": "1",
     "short": "GODL",
     "won": false
+   },
+   {
+    "name": "Kryon Esports",
+    "org": "kryon",
+    "score": "3",
+    "short": "KRN",
+    "won": true
    }
   ],
   "time": 1795858200,
@@ -29113,7 +26658,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "Playoffs ⋅ GF",
+  "stage": "Playoffs: Grand Final",
   "teams": [
    {
     "name": "Revenant XSpark",
@@ -30380,7 +27925,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "UBSF",
+  "stage": "Main Event–Upper Semifinals",
   "teams": [
    {
     "name": "Revenant XSpark",
@@ -30431,7 +27976,7 @@
    }
   ],
   "source": "vlr",
-  "stage": "UBSF",
+  "stage": "Main Event–Upper Semifinals",
   "teams": [
    {
     "name": "Kryon Esports",
@@ -30567,6 +28112,7 @@
   "format": "Bo3",
   "game": "valorant",
   "live": false,
+  "maps": [],
   "source": "vlr",
   "stage": "Main Event–Lower Round 1",
   "teams": [
@@ -30574,14 +28120,14 @@
     "name": "Revenant XSpark",
     "org": "revenant-xspark",
     "score": "",
-    "short": "Revenant XSpark",
+    "short": "RNTX",
     "won": false
    },
    {
     "name": "Kryon Esports",
     "org": "kryon",
     "score": "",
-    "short": "Kryon Esports",
+    "short": "KRN",
     "won": false
    }
   ],
