@@ -5508,7 +5508,7 @@
   "done": true,
   "event": "ACL26 IN Grp.S",
   "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_1",
-  "format": "Day 1 - Bo3",
+  "format": "",
   "game": "unite",
   "teams": [
    {
@@ -5532,7 +5532,7 @@
   "done": true,
   "event": "ACL26 IN Grp.S",
   "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_1",
-  "format": "Day 1 - Bo3",
+  "format": "",
   "game": "unite",
   "teams": [
    {
@@ -5628,7 +5628,7 @@
   "done": true,
   "event": "ACL26 IN Grp.S",
   "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_2",
-  "format": "Day 2 - Bo3",
+  "format": "",
   "game": "unite",
   "teams": [
    {
@@ -5652,12 +5652,12 @@
   "done": true,
   "event": "ACL26 IN Grp.S",
   "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_2",
-  "format": "Day 2 - Bo3",
+  "format": "",
   "game": "unite",
   "teams": [
    {
     "name": "True Rippers Esports",
-    "org": "true-rippers",
+    "org": "",
     "score": "1",
     "short": "TR",
     "won": false
@@ -5748,7 +5748,7 @@
   "done": true,
   "event": "ACL26 IN Grp.S",
   "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_2",
-  "format": "Day 2 - Bo3",
+  "format": "",
   "game": "unite",
   "teams": [
    {
@@ -6265,7 +6265,7 @@
   "done": true,
   "event": "ACL26 IN Grp.S",
   "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_3",
-  "format": "Day 3 - Bo3",
+  "format": "",
   "game": "unite",
   "teams": [
    {
@@ -6788,7 +6788,7 @@
   "done": true,
   "event": "ACL26 IN Grp.S",
   "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_4",
-  "format": "Day 4 - Bo3",
+  "format": "",
   "game": "unite",
   "teams": [
    {
@@ -6836,7 +6836,7 @@
   "done": true,
   "event": "ACL26 IN Grp.S",
   "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_1",
-  "format": "Day 1 - Bo3",
+  "format": "",
   "game": "unite",
   "teams": [
    {
@@ -6860,7 +6860,7 @@
   "done": true,
   "event": "ACL26 IN Grp.S",
   "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_5",
-  "format": "Day 5 - Bo3",
+  "format": "",
   "game": "unite",
   "teams": [
    {
@@ -6884,7 +6884,7 @@
   "done": true,
   "event": "ACL26 IN Grp.S",
   "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_5",
-  "format": "Day 5 - Bo3",
+  "format": "",
   "game": "unite",
   "teams": [
    {
@@ -7028,7 +7028,7 @@
   "done": true,
   "event": "UNITE Winter - India",
   "event_url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Winter_Tournament/2026/India#Results",
-  "format": "Bo3",
+  "format": "",
   "game": "unite",
   "teams": [
    {
@@ -14005,50 +14005,6 @@
   "live": false,
   "maps": [
    {
-    "map": "Haven",
-    "score": [
-     10,
-     13
-    ]
-   },
-   {
-    "map": "Bind",
-    "score": [
-     12,
-     14
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "UBF",
-  "teams": [
-   {
-    "name": "Team Luna",
-    "org": "luna",
-    "score": "0",
-    "short": "LUNA",
-    "won": false
-   },
-   {
-    "name": "SIGN Stellar",
-    "org": "",
-    "score": "2",
-    "short": "SGN",
-    "won": true
-   }
-  ],
-  "time": 1777282200,
-  "vlr": 660675
- },
- {
-  "done": true,
-  "event": "VCT GC: SA S1",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
     "map": "Breeze",
     "score": [
      13,
@@ -14083,6 +14039,50 @@
   ],
   "time": 1777282200,
   "vlr": 660684
+ },
+ {
+  "done": true,
+  "event": "VCT GC: SA S1",
+  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Haven",
+    "score": [
+     10,
+     13
+    ]
+   },
+   {
+    "map": "Bind",
+    "score": [
+     12,
+     14
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "UBF",
+  "teams": [
+   {
+    "name": "Team Luna",
+    "org": "luna",
+    "score": "0",
+    "short": "LUNA",
+    "won": false
+   },
+   {
+    "name": "SIGN Stellar",
+    "org": "",
+    "score": "2",
+    "short": "SGN",
+    "won": true
+   }
+  ],
+  "time": 1777282200,
+  "vlr": 660675
  },
  {
   "done": true,
