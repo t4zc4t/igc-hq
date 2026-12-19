@@ -136,17 +136,21 @@
   "url": "https://liquipedia.net/pubgmobile/Chennai_Esports_Global_Championship/2026"
  },
  {
-  "country": "Brazil",
-  "end": "2026-12-18",
+  "country": "Vietnam",
+  "end": "2027-01-10",
   "game": "valorant",
   "india": false,
-  "name": "VCT Americas: Kickoff LCQ",
-  "orgs": [],
-  "prize": "",
-  "start": "2026-12-17",
-  "state": "ongoing",
-  "tier": "A-Tier",
-  "url": "https://liquipedia.net/valorant/VCT/2027/Americas/Kickoff/Last_Chance_Qualifier"
+  "name": "APAC Predator League",
+  "orgs": [
+   "godlike",
+   "kryon",
+   "revenant-xspark"
+  ],
+  "prize": "120000",
+  "start": "2027-01-07",
+  "state": "upcoming",
+  "tier": "B-Tier",
+  "url": "https://liquipedia.net/valorant/Predator_League/2027/Asia_Pacific"
  },
  {
   "country": "Europe",
@@ -191,6 +195,19 @@
   "url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/Last_Chance_Qualifier"
  },
  {
+  "country": "South Korea",
+  "end": "2026-12-20",
+  "game": "valorant",
+  "india": false,
+  "name": "Gwangju Esports Series Asia 2026",
+  "orgs": [],
+  "prize": "",
+  "start": "2026-12-19",
+  "state": "ongoing",
+  "tier": "B-Tier",
+  "url": "https://liquipedia.net/valorant/Gwangju_Esports_Series/Asia/2026"
+ },
+ {
   "country": "United States",
   "end": "2026-12-20",
   "game": "valorant",
@@ -202,6 +219,19 @@
   "state": "ongoing",
   "tier": "B-Tier",
   "url": "https://liquipedia.net/valorant/SEN_City_Classic/2026"
+ },
+ {
+  "country": "Brazil",
+  "end": "2026-12-18",
+  "game": "valorant",
+  "india": false,
+  "name": "VCT Americas: Kickoff LCQ",
+  "orgs": [],
+  "prize": "",
+  "start": "2026-12-17",
+  "state": "completed",
+  "tier": "A-Tier",
+  "url": "https://liquipedia.net/valorant/VCT/2027/Americas/Kickoff/Last_Chance_Qualifier"
  },
  {
   "country": "Brazil",
@@ -319,19 +349,6 @@
   "state": "completed",
   "tier": "A-Tier",
   "url": "https://liquipedia.net/valorant/VCT/2027/EMEA/Kickoff/MENA"
- },
- {
-  "country": "Türkiye",
-  "end": "2026-12-06",
-  "game": "valorant",
-  "india": false,
-  "name": "VCT EMEA: Kickoff TR",
-  "orgs": [],
-  "prize": "",
-  "start": "2026-11-24",
-  "state": "completed",
-  "tier": "A-Tier",
-  "url": "https://liquipedia.net/valorant/VCT/2027/EMEA/Kickoff/Türkiye"
  },
  {
   "country": "World",
@@ -531,19 +548,6 @@
   "url": "https://liquipedia.net/callofduty/Call_of_Duty_Challengers/2027/Cup/3/Asia_Pacific"
  },
  {
-  "country": "Malaysia",
-  "end": "2026-12-20",
-  "game": "freefire",
-  "india": false,
-  "name": "FFCM MY 2027 Spring",
-  "orgs": [],
-  "prize": "10000",
-  "start": "2026-12-19",
-  "state": "upcoming",
-  "tier": "3",
-  "url": "https://liquipedia.net/freefire/Free_Fire_Clash_Masters/Malaysia/2027/Spring"
- },
- {
   "country": "Algeria",
   "end": "2027-01-16",
   "game": "freefire",
@@ -607,6 +611,19 @@
   "state": "upcoming",
   "tier": "2",
   "url": "https://liquipedia.net/freefire/Free_Fire_World_Series/USA/2027/Winter"
+ },
+ {
+  "country": "Malaysia",
+  "end": "2026-12-20",
+  "game": "freefire",
+  "india": false,
+  "name": "FFCM MY 2027 Spring",
+  "orgs": [],
+  "prize": "10000",
+  "start": "2026-12-19",
+  "state": "ongoing",
+  "tier": "3",
+  "url": "https://liquipedia.net/freefire/Free_Fire_Clash_Masters/Malaysia/2027/Spring"
  },
  {
   "country": "Thailand",
@@ -789,7 +806,7 @@
   "orgs": [],
   "prize": "31250",
   "start": "2026-12-19",
-  "state": "upcoming",
+  "state": "ongoing",
   "tier": "1",
   "url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Aeos_Crown/2027/Korea"
  },
@@ -802,7 +819,7 @@
   "orgs": [],
   "prize": "31250",
   "start": "2026-12-19",
-  "state": "upcoming",
+  "state": "ongoing",
   "tier": "1",
   "url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Aeos_Crown/2027/Taiwan_&_Hong_Kong"
  },
@@ -1132,19 +1149,6 @@
   "url": "https://liquipedia.net/brawlstars/Brawl_Stars_World_Finals/2026"
  },
  {
-  "country": "China",
-  "end": "2026-12-27",
-  "game": "dota2",
-  "india": false,
-  "name": "ESL Challenger CN S4",
-  "orgs": [],
-  "prize": "150000",
-  "start": "2026-12-19",
-  "state": "upcoming",
-  "tier": "2",
-  "url": "https://liquipedia.net/dota2/ESL/Challenger_China/4"
- },
- {
   "country": "Europe",
   "end": "",
   "game": "dota2",
@@ -1156,6 +1160,19 @@
   "state": "upcoming",
   "tier": "3",
   "url": "https://liquipedia.net/dota2/Aurora_Gaming/Aurora_1x1_Solo_Mid_Cup"
+ },
+ {
+  "country": "Russia",
+  "end": "2026-12-27",
+  "game": "dota2",
+  "india": false,
+  "name": "WINLINE Star Series Season 5",
+  "orgs": [],
+  "prize": "",
+  "start": "2026-12-20",
+  "state": "upcoming",
+  "tier": "3",
+  "url": "https://liquipedia.net/dota2/Winline_Star_Series/5"
  },
  {
   "country": "Europe",
@@ -1286,6 +1303,19 @@
   "state": "ongoing",
   "tier": "3",
   "url": "https://liquipedia.net/dota2/EPL/Masters/4"
+ },
+ {
+  "country": "China",
+  "end": "2026-12-27",
+  "game": "dota2",
+  "india": false,
+  "name": "ESL Challenger CN S4",
+  "orgs": [],
+  "prize": "150000",
+  "start": "2026-12-19",
+  "state": "ongoing",
+  "tier": "2",
+  "url": "https://liquipedia.net/dota2/ESL/Challenger_China/4"
  },
  {
   "country": "Peru",
@@ -1502,6 +1532,19 @@
   "state": "completed",
   "tier": "1",
   "url": "https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/Club_Championship/2027/Kick-Off"
+ },
+ {
+  "country": "Japan",
+  "end": "2026-12-20",
+  "game": "apex",
+  "india": false,
+  "name": "Peace Festival",
+  "orgs": [],
+  "prize": "",
+  "start": "2026-12-19",
+  "state": "ongoing",
+  "tier": "3",
+  "url": "https://liquipedia.net/apexlegends/UNLIMIT/Peace_Festival"
  },
  {
   "country": "",
@@ -1798,7 +1841,7 @@
   "orgs": [],
   "prize": "",
   "start": "2026-12-18",
-  "state": "upcoming",
+  "state": "ongoing",
   "tier": "",
   "url": "https://liquipedia.net/fighters/Holiday_Matsuri/2026"
  },

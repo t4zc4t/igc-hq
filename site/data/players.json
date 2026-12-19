@@ -19641,8 +19641,16 @@
  {
   "game": "freefire",
   "id": "ROSHAN",
-  "joined": "",
+  "joined": "2026-12-18",
   "moves": [
+   [
+    "2026-12-18",
+    "",
+    "",
+    "godlike esports",
+    "godlike",
+    ""
+   ],
    [
     "2026-03-11",
     "Head Hunters",
@@ -19692,9 +19700,9 @@
     ""
    ]
   ],
-  "org": "",
+  "org": "godlike",
   "role": "",
-  "team": ""
+  "team": "GodLike Esports"
  },
  {
   "game": "freefire",

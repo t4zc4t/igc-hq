@@ -172,6 +172,12 @@
      },
      {
       "flag": "in",
+      "name": "ROSHAN",
+      "role": "",
+      "since": "2026-12-18"
+     },
+     {
+      "flag": "in",
       "name": "SOMI",
       "role": "",
       "since": "2026-10-30"
@@ -535,12 +541,6 @@
       "name": "AZTEC",
       "role": "",
       "since": "2026-11-06"
-     },
-     {
-      "flag": "in",
-      "name": "ROSHAN",
-      "role": "",
-      "since": "2026-03-11"
      },
      {
       "flag": "in",
