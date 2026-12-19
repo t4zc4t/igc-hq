@@ -7506,8 +7506,8 @@
  },
  {
   "done": true,
-  "event": "VCL 26: SA Split 1",
-  "event_url": "",
+  "event": "VCL SA: Split 1",
+  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_3_&_4",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -7620,7 +7620,7 @@
   "teams": [
    {
     "name": "xCrew",
-    "org": "",
+    "org": "xcrew",
     "score": "0",
     "short": "XRE",
     "won": false
@@ -7778,8 +7778,8 @@
  },
  {
   "done": true,
-  "event": "VCL 26: SA Split 1",
-  "event_url": "",
+  "event": "VCL SA: Split 1",
+  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_5_&_6",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -7822,8 +7822,8 @@
  },
  {
   "done": true,
-  "event": "VCL 26: SA Split 1",
-  "event_url": "",
+  "event": "VCL SA: Split 1",
+  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_7_&_8",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -7899,7 +7899,7 @@
   "teams": [
    {
     "name": "xCrew",
-    "org": "",
+    "org": "xcrew",
     "score": "0",
     "short": "XRE",
     "won": false
@@ -8011,7 +8011,7 @@
   "teams": [
    {
     "name": "xCrew",
-    "org": "",
+    "org": "xcrew",
     "score": "0",
     "short": "XRE",
     "won": false
@@ -8104,8 +8104,8 @@
  },
  {
   "done": true,
-  "event": "VCL 26: SA Split 1",
-  "event_url": "",
+  "event": "VCL SA: Split 1",
+  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_9_&_10",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -8172,8 +8172,8 @@
  },
  {
   "done": true,
-  "event": "VCL 26: SA Split 1",
-  "event_url": "",
+  "event": "VCL SA: Split 1",
+  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_11_&_12",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -8369,7 +8369,7 @@
    },
    {
     "name": "xCrew",
-    "org": "",
+    "org": "xcrew",
     "score": "0",
     "short": "XRE",
     "won": false
@@ -8502,7 +8502,7 @@
   "teams": [
    {
     "name": "xCrew",
-    "org": "",
+    "org": "xcrew",
     "score": "2",
     "short": "XRE",
     "won": true
@@ -8588,8 +8588,8 @@
  },
  {
   "done": true,
-  "event": "VCL 26: SA Split 1",
-  "event_url": "",
+  "event": "VCL SA: Split 1",
+  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_13_&_14",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -10069,50 +10069,6 @@
   "live": false,
   "maps": [
    {
-    "map": "Breeze",
-    "score": [
-     13,
-     9
-    ]
-   },
-   {
-    "map": "Haven",
-    "score": [
-     13,
-     3
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "LBF",
-  "teams": [
-   {
-    "name": "Team Luna",
-    "org": "luna",
-    "score": "2",
-    "short": "LUNA",
-    "won": true
-   },
-   {
-    "name": "ZEXAR ROSE",
-    "org": "zexar-rose",
-    "score": "0",
-    "short": "ZEXAR ROSE",
-    "won": false
-   }
-  ],
-  "time": 1777282200,
-  "vlr": 660684
- },
- {
-  "done": true,
-  "event": "VCT GC: SA S1",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
     "map": "Haven",
     "score": [
      10,
@@ -10147,6 +10103,50 @@
   ],
   "time": 1777282200,
   "vlr": 660675
+ },
+ {
+  "done": true,
+  "event": "VCT GC: SA S1",
+  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Breeze",
+    "score": [
+     13,
+     9
+    ]
+   },
+   {
+    "map": "Haven",
+    "score": [
+     13,
+     3
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "LBF",
+  "teams": [
+   {
+    "name": "Team Luna",
+    "org": "luna",
+    "score": "2",
+    "short": "LUNA",
+    "won": true
+   },
+   {
+    "name": "ZEXAR ROSE",
+    "org": "zexar-rose",
+    "score": "0",
+    "short": "ZEXAR ROSE",
+    "won": false
+   }
+  ],
+  "time": 1777282200,
+  "vlr": 660684
  },
  {
   "done": true,
@@ -10435,8 +10435,8 @@
  },
  {
   "done": true,
-  "event": "VCL 26: SA Split 2",
-  "event_url": "",
+  "event": "VCL SA: Split 1 Rele.",
+  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Relegation#Phase_1",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -11084,8 +11084,8 @@
  },
  {
   "done": true,
-  "event": "VCL 26: SA Split 2",
-  "event_url": "",
+  "event": "VCL SA: Split 1 Rele.",
+  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Relegation#Phase_2",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -11877,8 +11877,8 @@
  },
  {
   "done": true,
-  "event": "VCL 26: SA Split 2",
-  "event_url": "",
+  "event": "VCL SA: Split 2",
+  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_1_&_2",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -12171,8 +12171,8 @@
  },
  {
   "done": true,
-  "event": "VCL 26: SA Split 2",
-  "event_url": "",
+  "event": "VCL SA: Split 2",
+  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_3_&_4",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -12295,8 +12295,8 @@
  },
  {
   "done": true,
-  "event": "VCL 26: SA Split 2",
-  "event_url": "",
+  "event": "VCL SA: Split 2",
+  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_5_&_6",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -12370,8 +12370,8 @@
  },
  {
   "done": true,
-  "event": "VCL 26: SA Split 2",
-  "event_url": "",
+  "event": "VCL SA: Split 2",
+  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_5_&_6",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -12837,8 +12837,8 @@
  },
  {
   "done": true,
-  "event": "VCL 26: SA Split 2",
-  "event_url": "",
+  "event": "VCL SA: Split 2",
+  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_11_&_12",
   "format": "",
   "game": "valorant",
   "live": false,
@@ -13027,8 +13027,8 @@
  },
  {
   "done": true,
-  "event": "VCL 26: SA Split 2",
-  "event_url": "",
+  "event": "VCL SA: Split 2",
+  "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_13_&_14",
   "format": "",
   "game": "valorant",
   "live": false,
