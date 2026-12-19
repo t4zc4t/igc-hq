@@ -4500,6 +4500,108 @@
  },
  {
   "done": true,
+  "event": "Momentum: Detonation",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Haven",
+    "score": [
+     13,
+     11
+    ]
+   },
+   {
+    "map": "Pearl",
+    "score": [
+     13,
+     6
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Chapter 2 ⋅ SF",
+  "teams": [
+   {
+    "name": "XØ IND",
+    "org": "x-ind",
+    "score": "2",
+    "short": "XOGG",
+    "won": true
+   },
+   {
+    "name": "Dark Kings",
+    "org": "",
+    "score": "0",
+    "short": "Dark Kings",
+    "won": false
+   }
+  ],
+  "time": 1767015000,
+  "vlr": 598602
+ },
+ {
+  "done": true,
+  "event": "Momentum: Detonation",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Abyss",
+    "score": [
+     13,
+     5
+    ]
+   },
+   {
+    "map": "Haven",
+    "score": [
+     13,
+     8
+    ]
+   },
+   {
+    "map": "Pearl",
+    "score": [
+     12,
+     14
+    ]
+   },
+   {
+    "map": "Corrode",
+    "score": [
+     13,
+     7
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Chapter 2 ⋅ GF",
+  "teams": [
+   {
+    "name": "XØ IND",
+    "org": "x-ind",
+    "score": "3",
+    "short": "XOGG",
+    "won": true
+   },
+   {
+    "name": "Unrivaled",
+    "org": "",
+    "score": "1",
+    "short": "Unrivaled",
+    "won": false
+   }
+  ],
+  "time": 1767101400,
+  "vlr": 598604
+ },
+ {
+  "done": true,
   "event": "ACL26 IN Grp.S",
   "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_4",
   "format": "",
@@ -4781,6 +4883,50 @@
   ],
   "time": 1770980400,
   "vlr": 623047
+ },
+ {
+  "done": true,
+  "event": "OXO",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Haven",
+    "score": [
+     3,
+     13
+    ]
+   },
+   {
+    "map": "Abyss",
+    "score": [
+     3,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Playoffs ⋅ SF",
+  "teams": [
+   {
+    "name": "XØ IND",
+    "org": "x-ind",
+    "score": "0",
+    "short": "XOGG",
+    "won": false
+   },
+   {
+    "name": "The Rad Syndicate",
+    "org": "the-rad-syndicate",
+    "score": "2",
+    "short": "RAD",
+    "won": true
+   }
+  ],
+  "time": 1770980400,
+  "vlr": 623048
  },
  {
   "done": true,
@@ -5322,6 +5468,50 @@
  },
  {
   "done": true,
+  "event": "VCL 26: SA Split 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Split",
+    "score": [
+     13,
+     1
+    ]
+   },
+   {
+    "map": "Pearl",
+    "score": [
+     13,
+     3
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Open Qualifier ⋅ Ro64",
+  "teams": [
+   {
+    "name": "XØ IND",
+    "org": "x-ind",
+    "score": "2",
+    "short": "XOGG",
+    "won": true
+   },
+   {
+    "name": "THEGODs",
+    "org": "",
+    "score": "0",
+    "short": "THEGODs",
+    "won": false
+   }
+  ],
+  "time": 1772868600,
+  "vlr": 636140
+ },
+ {
+  "done": true,
   "event": "BSC 26: RTBC Dec.",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2026/Road_to_Brawl_Cup_SESA/Decider_Playoffs#Day_1",
   "format": "",
@@ -5567,6 +5757,50 @@
   "live": false,
   "maps": [
    {
+    "map": "",
+    "score": [
+     0,
+     0
+    ]
+   },
+   {
+    "map": "Split",
+    "score": [
+     13,
+     9
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Open Qualifier ⋅ Ro32",
+  "teams": [
+   {
+    "name": "XØ IND",
+    "org": "x-ind",
+    "score": "2",
+    "short": "XOGG",
+    "won": true
+   },
+   {
+    "name": "AR Esports",
+    "org": "",
+    "score": "0",
+    "short": "AR Esports",
+    "won": false
+   }
+  ],
+  "time": 1772879400,
+  "vlr": 636167
+ },
+ {
+  "done": true,
+  "event": "VCL 26: SA Split 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
     "map": "Haven",
     "score": [
      13,
@@ -5645,6 +5879,50 @@
   ],
   "time": 1772890200,
   "vlr": 636252
+ },
+ {
+  "done": true,
+  "event": "VCL 26: SA Split 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Haven",
+    "score": [
+     10,
+     13
+    ]
+   },
+   {
+    "map": "Bind",
+    "score": [
+     9,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Open Qualifier ⋅ Ro16",
+  "teams": [
+   {
+    "name": "XØ IND",
+    "org": "x-ind",
+    "score": "0",
+    "short": "XOGG",
+    "won": false
+   },
+   {
+    "name": "Vison Esports",
+    "org": "",
+    "score": "2",
+    "short": "Vison Esports",
+    "won": true
+   }
+  ],
+  "time": 1772890200,
+  "vlr": 636250
  },
  {
   "done": true,
@@ -5743,6 +6021,50 @@
   "live": false,
   "maps": [
    {
+    "map": "Bind",
+    "score": [
+     13,
+     11
+    ]
+   },
+   {
+    "map": "Breeze",
+    "score": [
+     13,
+     4
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Open Qualifier - Last Chance ⋅ QF",
+  "teams": [
+   {
+    "name": "XØ IND",
+    "org": "x-ind",
+    "score": "2",
+    "short": "XOGG",
+    "won": true
+   },
+   {
+    "name": "you mirin brah",
+    "org": "",
+    "score": "0",
+    "short": "you mirin brah",
+    "won": false
+   }
+  ],
+  "time": 1772955000,
+  "vlr": 636603
+ },
+ {
+  "done": true,
+  "event": "VCL 26: SA Split 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
     "map": "Breeze",
     "score": [
      13,
@@ -5784,6 +6106,50 @@
   ],
   "time": 1772965800,
   "vlr": 636604
+ },
+ {
+  "done": true,
+  "event": "VCL 26: SA Split 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Corrode",
+    "score": [
+     13,
+     9
+    ]
+   },
+   {
+    "map": "Pearl",
+    "score": [
+     13,
+     10
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Open Qualifier - Last Chance ⋅ SF",
+  "teams": [
+   {
+    "name": "XØ IND",
+    "org": "x-ind",
+    "score": "2",
+    "short": "XOGG",
+    "won": true
+   },
+   {
+    "name": "Ryusei Tridents",
+    "org": "",
+    "score": "0",
+    "short": "Ryusei Tridents",
+    "won": false
+   }
+  ],
+  "time": 1772965800,
+  "vlr": 636606
  },
  {
   "done": true,
@@ -6100,6 +6466,50 @@
   "live": false,
   "maps": [
    {
+    "map": "Pearl",
+    "score": [
+     13,
+     6
+    ]
+   },
+   {
+    "map": "Haven",
+    "score": [
+     13,
+     7
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Qualifier Playoffs ⋅ URo16",
+  "teams": [
+   {
+    "name": "Leosun Esports",
+    "org": "leosun",
+    "score": "2",
+    "short": "LSE",
+    "won": true
+   },
+   {
+    "name": "Vison Esports",
+    "org": "",
+    "score": "0",
+    "short": "Vison Esports",
+    "won": false
+   }
+  ],
+  "time": 1773041400,
+  "vlr": 636659
+ },
+ {
+  "done": true,
+  "event": "VCL 26: SA Split 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
     "map": "Abyss",
     "score": [
      13,
@@ -6283,6 +6693,101 @@
   "live": false,
   "maps": [
    {
+    "map": "Breeze",
+    "score": [
+     12,
+     14
+    ]
+   },
+   {
+    "map": "Split",
+    "score": [
+     13,
+     11
+    ]
+   },
+   {
+    "map": "Pearl",
+    "score": [
+     13,
+     7
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Qualifier Playoffs ⋅ LR1",
+  "teams": [
+   {
+    "name": "XØ IND",
+    "org": "x-ind",
+    "score": "2",
+    "short": "XOGG",
+    "won": true
+   },
+   {
+    "name": "RR Paglus",
+    "org": "",
+    "score": "1",
+    "short": "RR Paglus",
+    "won": false
+   }
+  ],
+  "time": 1773052200,
+  "vlr": 636672
+ },
+ {
+  "done": true,
+  "event": "VCL 26: SA Split 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Corrode",
+    "score": [
+     12,
+     14
+    ]
+   },
+   {
+    "map": "Breeze",
+    "score": [
+     11,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Qualifier Playoffs ⋅ UBQF",
+  "teams": [
+   {
+    "name": "Leosun Esports",
+    "org": "leosun",
+    "score": "0",
+    "short": "LSE",
+    "won": false
+   },
+   {
+    "name": "The Rad Syndicate",
+    "org": "the-rad-syndicate",
+    "score": "2",
+    "short": "RAD",
+    "won": true
+   }
+  ],
+  "time": 1773052200,
+  "vlr": 636665
+ },
+ {
+  "done": true,
+  "event": "VCL 26: SA Split 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
     "map": "Pearl",
     "score": [
      9,
@@ -6368,6 +6873,94 @@
   ],
   "time": 1773063000,
   "vlr": 636675
+ },
+ {
+  "done": true,
+  "event": "VCL 26: SA Split 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Split",
+    "score": [
+     13,
+     1
+    ]
+   },
+   {
+    "map": "",
+    "score": [
+     0,
+     0
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Qualifier Playoffs ⋅ LR2",
+  "teams": [
+   {
+    "name": "XØ IND",
+    "org": "x-ind",
+    "score": "2",
+    "short": "XOGG",
+    "won": true
+   },
+   {
+    "name": "NWA",
+    "org": "",
+    "score": "0",
+    "short": "NWA",
+    "won": false
+   }
+  ],
+  "time": 1773063000,
+  "vlr": 636673
+ },
+ {
+  "done": true,
+  "event": "VCL 26: SA Split 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Pearl",
+    "score": [
+     13,
+     4
+    ]
+   },
+   {
+    "map": "Haven",
+    "score": [
+     13,
+     8
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Qualifier Playoffs ⋅ LR2",
+  "teams": [
+   {
+    "name": "Leosun Esports",
+    "org": "leosun",
+    "score": "2",
+    "short": "LSE",
+    "won": true
+   },
+   {
+    "name": "RedViperZ",
+    "org": "",
+    "score": "0",
+    "short": "RedViperZ",
+    "won": false
+   }
+  ],
+  "time": 1773063000,
+  "vlr": 636676
  },
  {
   "done": true,
@@ -6510,6 +7103,50 @@
   "live": false,
   "maps": [
    {
+    "map": "Pearl",
+    "score": [
+     2,
+     13
+    ]
+   },
+   {
+    "map": "Abyss",
+    "score": [
+     7,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Qualifier Playoffs ⋅ LR3",
+  "teams": [
+   {
+    "name": "XØ IND",
+    "org": "x-ind",
+    "score": "0",
+    "short": "XOGG",
+    "won": false
+   },
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "2",
+    "short": "AST",
+    "won": true
+   }
+  ],
+  "time": 1773127800,
+  "vlr": 636677
+ },
+ {
+  "done": true,
+  "event": "VCL 26: SA Split 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
     "map": "Haven",
     "score": [
      4,
@@ -6588,6 +7225,94 @@
   ],
   "time": 1773149400,
   "vlr": 637628
+ },
+ {
+  "done": true,
+  "event": "VCL 26: SA Split 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Pearl",
+    "score": [
+     6,
+     13
+    ]
+   },
+   {
+    "map": "Bind",
+    "score": [
+     5,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Group Stage ⋅ W1",
+  "teams": [
+   {
+    "name": "Leosun Esports",
+    "org": "leosun",
+    "score": "0",
+    "short": "LSE",
+    "won": false
+   },
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "2",
+    "short": "AST",
+    "won": true
+   }
+  ],
+  "time": 1773653400,
+  "vlr": 642875
+ },
+ {
+  "done": true,
+  "event": "VCL 26: SA Split 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Corrode",
+    "score": [
+     13,
+     15
+    ]
+   },
+   {
+    "map": "Haven",
+    "score": [
+     3,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Group Stage ⋅ W1",
+  "teams": [
+   {
+    "name": "DOT EXE",
+    "org": "dot-exe",
+    "score": "0",
+    "short": "DXE",
+    "won": false
+   },
+   {
+    "name": "The Rad Syndicate",
+    "org": "the-rad-syndicate",
+    "score": "2",
+    "short": "RAD",
+    "won": true
+   }
+  ],
+  "time": 1773660000,
+  "vlr": 642876
  },
  {
   "done": true,
@@ -6700,6 +7425,50 @@
   "live": false,
   "maps": [
    {
+    "map": "Haven",
+    "score": [
+     12,
+     14
+    ]
+   },
+   {
+    "map": "Corrode",
+    "score": [
+     4,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Group Stage ⋅ W1",
+  "teams": [
+   {
+    "name": "DOT EXE",
+    "org": "dot-exe",
+    "score": "0",
+    "short": "DXE",
+    "won": false
+   },
+   {
+    "name": "Gods Reign",
+    "org": "gods-reign",
+    "score": "2",
+    "short": "GDR",
+    "won": true
+   }
+  ],
+  "time": 1773826200,
+  "vlr": 642879
+ },
+ {
+  "done": true,
+  "event": "VCL 26: SA Split 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
     "map": "Bind",
     "score": [
      5,
@@ -6734,6 +7503,50 @@
   ],
   "time": 1773837000,
   "vlr": 642880
+ },
+ {
+  "done": true,
+  "event": "VCL 26: SA Split 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Haven",
+    "score": [
+     10,
+     13
+    ]
+   },
+   {
+    "map": "Bind",
+    "score": [
+     11,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Group Stage ⋅ W1",
+  "teams": [
+   {
+    "name": "Leosun Esports",
+    "org": "leosun",
+    "score": "0",
+    "short": "LSE",
+    "won": false
+   },
+   {
+    "name": "The Rad Syndicate",
+    "org": "the-rad-syndicate",
+    "score": "2",
+    "short": "RAD",
+    "won": true
+   }
+  ],
+  "time": 1773912600,
+  "vlr": 642881
  },
  {
   "done": true,
@@ -6962,6 +7775,101 @@
    }
   ],
   "time": 1774085400
+ },
+ {
+  "done": true,
+  "event": "VCL 26: SA Split 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Abyss",
+    "score": [
+     12,
+     14
+    ]
+   },
+   {
+    "map": "Haven",
+    "score": [
+     1,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Group Stage ⋅ W1",
+  "teams": [
+   {
+    "name": "DOT EXE",
+    "org": "dot-exe",
+    "score": "0",
+    "short": "DXE",
+    "won": false
+   },
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "2",
+    "short": "AST",
+    "won": true
+   }
+  ],
+  "time": 1774093200,
+  "vlr": 642886
+ },
+ {
+  "done": true,
+  "event": "VCL 26: SA Split 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Pearl",
+    "score": [
+     13,
+     5
+    ]
+   },
+   {
+    "map": "Haven",
+    "score": [
+     4,
+     13
+    ]
+   },
+   {
+    "map": "Bind",
+    "score": [
+     6,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Group Stage ⋅ W1",
+  "teams": [
+   {
+    "name": "Leosun Esports",
+    "org": "leosun",
+    "score": "1",
+    "short": "LSE",
+    "won": false
+   },
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "score": "2",
+    "short": "S8UL",
+    "won": true
+   }
+  ],
+  "time": 1774171800,
+  "vlr": 642887
  },
  {
   "done": true,
@@ -7196,6 +8104,50 @@
  },
  {
   "done": true,
+  "event": "VCL 26: SA Split 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Pearl",
+    "score": [
+     4,
+     13
+    ]
+   },
+   {
+    "map": "Corrode",
+    "score": [
+     5,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Group Stage ⋅ W2",
+  "teams": [
+   {
+    "name": "DOT EXE",
+    "org": "dot-exe",
+    "score": "0",
+    "short": "DXE",
+    "won": false
+   },
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "score": "2",
+    "short": "S8UL",
+    "won": true
+   }
+  ],
+  "time": 1774696800,
+  "vlr": 642896
+ },
+ {
+  "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_11_&_12",
   "format": "",
@@ -7217,6 +8169,50 @@
    }
   ],
   "time": 1774776600
+ },
+ {
+  "done": true,
+  "event": "VCL 26: SA Split 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Bind",
+    "score": [
+     13,
+     8
+    ]
+   },
+   {
+    "map": "Breeze",
+    "score": [
+     13,
+     8
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Group Stage ⋅ W2",
+  "teams": [
+   {
+    "name": "Leosun Esports",
+    "org": "leosun",
+    "score": "2",
+    "short": "LSE",
+    "won": true
+   },
+   {
+    "name": "DOT EXE",
+    "org": "dot-exe",
+    "score": "0",
+    "short": "DXE",
+    "won": false
+   }
+  ],
+  "time": 1774787400,
+  "vlr": 642898
  },
  {
   "done": true,
@@ -7589,6 +8585,50 @@
    }
   ],
   "time": 1775035800
+ },
+ {
+  "done": true,
+  "event": "VCL 26: SA Split 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Corrode",
+    "score": [
+     4,
+     13
+    ]
+   },
+   {
+    "map": "Pearl",
+    "score": [
+     10,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Group Stage ⋅ W2",
+  "teams": [
+   {
+    "name": "Leosun Esports",
+    "org": "leosun",
+    "score": "0",
+    "short": "LSE",
+    "won": false
+   },
+   {
+    "name": "Gods Reign",
+    "org": "gods-reign",
+    "score": "2",
+    "short": "GDR",
+    "won": true
+   }
+  ],
+  "time": 1775043600,
+  "vlr": 642904
  },
  {
   "done": true,
@@ -8220,6 +9260,108 @@
  },
  {
   "done": true,
+  "event": "GC 26: SA Split 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Pearl",
+    "score": [
+     11,
+     13
+    ]
+   },
+   {
+    "map": "Lotus",
+    "score": [
+     13,
+     4
+    ]
+   },
+   {
+    "map": "Bind",
+    "score": [
+     13,
+     1
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "UBQF",
+  "teams": [
+   {
+    "name": "Team Luna",
+    "org": "luna",
+    "score": "2",
+    "short": "LUNA",
+    "won": true
+   },
+   {
+    "name": "Zentrix Jinx",
+    "org": "",
+    "score": "1",
+    "short": "Zentrix Jinx",
+    "won": false
+   }
+  ],
+  "time": 1776256200,
+  "vlr": 660672
+ },
+ {
+  "done": true,
+  "event": "GC 26: SA Split 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Lotus",
+    "score": [
+     12,
+     14
+    ]
+   },
+   {
+    "map": "Breeze",
+    "score": [
+     13,
+     10
+    ]
+   },
+   {
+    "map": "Haven",
+    "score": [
+     13,
+     9
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "UBQF",
+  "teams": [
+   {
+    "name": "Leosun Leona",
+    "org": "leosun-leona",
+    "score": "2",
+    "short": "Leosun Leona",
+    "won": true
+   },
+   {
+    "name": "The Covenant GC",
+    "org": "",
+    "score": "1",
+    "short": "TC.GC",
+    "won": false
+   }
+  ],
+  "time": 1776256200,
+  "vlr": 660669
+ },
+ {
+  "done": true,
   "event": "VCT GC: SA S1",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
   "format": "",
@@ -8241,6 +9383,240 @@
    }
   ],
   "time": 1776256200
+ },
+ {
+  "done": true,
+  "event": "GC 26: SA Split 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Haven",
+    "score": [
+     13,
+     10
+    ]
+   },
+   {
+    "map": "Bind",
+    "score": [
+     14,
+     12
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "UBSF",
+  "teams": [
+   {
+    "name": "Team Luna",
+    "org": "luna",
+    "score": "2",
+    "short": "LUNA",
+    "won": true
+   },
+   {
+    "name": "ZEXAR ROSE",
+    "org": "zexar-rose",
+    "score": "0",
+    "short": "ZEXAR ROSE",
+    "won": false
+   }
+  ],
+  "time": 1776331800,
+  "vlr": 660674
+ },
+ {
+  "done": true,
+  "event": "GC 26: SA Split 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Breeze",
+    "score": [
+     7,
+     13
+    ]
+   },
+   {
+    "map": "Lotus",
+    "score": [
+     13,
+     11
+    ]
+   },
+   {
+    "map": "Haven",
+    "score": [
+     10,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "UBSF",
+  "teams": [
+   {
+    "name": "Leosun Leona",
+    "org": "leosun-leona",
+    "score": "1",
+    "short": "Leosun Leona",
+    "won": false
+   },
+   {
+    "name": "SIGN Stellar",
+    "org": "",
+    "score": "2",
+    "short": "SGN",
+    "won": true
+   }
+  ],
+  "time": 1776331800,
+  "vlr": 660673
+ },
+ {
+  "done": true,
+  "event": "GC 26: SA Split 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Pearl",
+    "score": [
+     16,
+     14
+    ]
+   },
+   {
+    "map": "Lotus",
+    "score": [
+     13,
+     2
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "LR3",
+  "teams": [
+   {
+    "name": "Leosun Leona",
+    "org": "leosun-leona",
+    "score": "2",
+    "short": "Leosun Leona",
+    "won": true
+   },
+   {
+    "name": "Zentrix Jinx",
+    "org": "",
+    "score": "0",
+    "short": "Zentrix Jinx",
+    "won": false
+   }
+  ],
+  "time": 1776419100,
+  "vlr": 660682
+ },
+ {
+  "done": true,
+  "event": "GC 26: SA Split 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Bind",
+    "score": [
+     13,
+     6
+    ]
+   },
+   {
+    "map": "Split",
+    "score": [
+     13,
+     11
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "LR3",
+  "teams": [
+   {
+    "name": "ZEXAR ROSE",
+    "org": "zexar-rose",
+    "score": "2",
+    "short": "ZEXAR ROSE",
+    "won": true
+   },
+   {
+    "name": "The Covenant GC",
+    "org": "",
+    "score": "0",
+    "short": "TC.GC",
+    "won": false
+   }
+  ],
+  "time": 1776419100,
+  "vlr": 660681
+ },
+ {
+  "done": true,
+  "event": "GC 26: SA Split 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Lotus",
+    "score": [
+     11,
+     13
+    ]
+   },
+   {
+    "map": "Fracture",
+    "score": [
+     13,
+     5
+    ]
+   },
+   {
+    "map": "Haven",
+    "score": [
+     9,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "LR4",
+  "teams": [
+   {
+    "name": "Leosun Leona",
+    "org": "leosun-leona",
+    "score": "1",
+    "short": "Leosun Leona",
+    "won": false
+   },
+   {
+    "name": "ZEXAR ROSE",
+    "org": "zexar-rose",
+    "score": "2",
+    "short": "ZEXAR ROSE",
+    "won": true
+   }
+  ],
+  "time": 1776429000,
+  "vlr": 660683
  },
  {
   "done": true,
@@ -8683,6 +10059,145 @@
    }
   ],
   "time": 1777208700
+ },
+ {
+  "done": true,
+  "event": "GC 26: SA Split 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Breeze",
+    "score": [
+     13,
+     9
+    ]
+   },
+   {
+    "map": "Haven",
+    "score": [
+     13,
+     3
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "LBF",
+  "teams": [
+   {
+    "name": "Team Luna",
+    "org": "luna",
+    "score": "2",
+    "short": "LUNA",
+    "won": true
+   },
+   {
+    "name": "ZEXAR ROSE",
+    "org": "zexar-rose",
+    "score": "0",
+    "short": "ZEXAR ROSE",
+    "won": false
+   }
+  ],
+  "time": 1777282200,
+  "vlr": 660684
+ },
+ {
+  "done": true,
+  "event": "GC 26: SA Split 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Haven",
+    "score": [
+     10,
+     13
+    ]
+   },
+   {
+    "map": "Bind",
+    "score": [
+     12,
+     14
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "UBF",
+  "teams": [
+   {
+    "name": "Team Luna",
+    "org": "luna",
+    "score": "0",
+    "short": "LUNA",
+    "won": false
+   },
+   {
+    "name": "SIGN Stellar",
+    "org": "",
+    "score": "2",
+    "short": "SGN",
+    "won": true
+   }
+  ],
+  "time": 1777282200,
+  "vlr": 660675
+ },
+ {
+  "done": true,
+  "event": "GC 26: SA Split 1",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Lotus",
+    "score": [
+     7,
+     13
+    ]
+   },
+   {
+    "map": "Haven",
+    "score": [
+     7,
+     13
+    ]
+   },
+   {
+    "map": "Split",
+    "score": [
+     6,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "GF",
+  "teams": [
+   {
+    "name": "Team Luna",
+    "org": "luna",
+    "score": "0",
+    "short": "LUNA",
+    "won": false
+   },
+   {
+    "name": "SIGN Stellar",
+    "org": "",
+    "score": "3",
+    "short": "SGN",
+    "won": true
+   }
+  ],
+  "time": 1777368600,
+  "vlr": 660676
  },
  {
   "done": true,
@@ -9171,6 +10686,50 @@
  },
  {
   "done": true,
+  "event": "VCL 26: SA Split 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Lotus",
+    "score": [
+     13,
+     8
+    ]
+   },
+   {
+    "map": "Ascent",
+    "score": [
+     13,
+     6
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Promotion/Relegation - Qualifier ⋅ QF",
+  "teams": [
+   {
+    "name": "XØ IND",
+    "org": "x-ind",
+    "score": "2",
+    "short": "XOGG",
+    "won": true
+   },
+   {
+    "name": "Frag Republic",
+    "org": "",
+    "score": "0",
+    "short": "Frag Republic",
+    "won": false
+   }
+  ],
+  "time": 1777984200,
+  "vlr": 669249
+ },
+ {
+  "done": true,
   "event": "VCL SA: Split 1 Rele.",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Relegation#Phase_1",
   "format": "",
@@ -9437,6 +10996,50 @@
  },
  {
   "done": true,
+  "event": "VCL 26: SA Split 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Lotus",
+    "score": [
+     13,
+     6
+    ]
+   },
+   {
+    "map": "Fracture",
+    "score": [
+     13,
+     9
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Promotion/Relegation - Qualifier ⋅ CF",
+  "teams": [
+   {
+    "name": "XØ IND",
+    "org": "x-ind",
+    "score": "2",
+    "short": "XOGG",
+    "won": true
+   },
+   {
+    "name": "Dark Kings",
+    "org": "",
+    "score": "0",
+    "short": "Dark Kings",
+    "won": false
+   }
+  ],
+  "time": 1778679000,
+  "vlr": 669255
+ },
+ {
+  "done": true,
   "event": "VCL SA: Split 1 Rele.",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1/Relegation#Phase_2",
   "format": "",
@@ -9478,6 +11081,50 @@
   ],
   "time": 1778751000,
   "vlr": 675768
+ },
+ {
+  "done": true,
+  "event": "VCL 26: SA Split 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Lotus",
+    "score": [
+     13,
+     11
+    ]
+   },
+   {
+    "map": "Pearl",
+    "score": [
+     13,
+     10
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Promotion/Relegation ⋅ UBSF",
+  "teams": [
+   {
+    "name": "XØ IND",
+    "org": "x-ind",
+    "score": "2",
+    "short": "XOGG",
+    "won": true
+   },
+   {
+    "name": "DOT EXE",
+    "org": "dot-exe",
+    "score": "0",
+    "short": "DXE",
+    "won": false
+   }
+  ],
+  "time": 1778751000,
+  "vlr": 675767
  },
  {
   "done": true,
@@ -10230,6 +11877,50 @@
  },
  {
   "done": true,
+  "event": "VCL 26: SA Split 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Haven",
+    "score": [
+     9,
+     13
+    ]
+   },
+   {
+    "map": "Fracture",
+    "score": [
+     2,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Group Stage ⋅ W1",
+  "teams": [
+   {
+    "name": "Leosun Esports",
+    "org": "leosun",
+    "score": "0",
+    "short": "LSE",
+    "won": false
+   },
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "2",
+    "short": "AST",
+    "won": true
+   }
+  ],
+  "time": 1779269400,
+  "vlr": 681293
+ },
+ {
+  "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_1_&_2",
   "format": "",
@@ -10356,6 +12047,50 @@
  },
  {
   "done": true,
+  "event": "VCL 26: SA Split 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Lotus",
+    "score": [
+     4,
+     13
+    ]
+   },
+   {
+    "map": "Split",
+    "score": [
+     4,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Group Stage ⋅ W1",
+  "teams": [
+   {
+    "name": "XØ IND",
+    "org": "x-ind",
+    "score": "0",
+    "short": "XOGG",
+    "won": false
+   },
+   {
+    "name": "No Salary Peek",
+    "org": "",
+    "score": "2",
+    "short": "NSP",
+    "won": true
+   }
+  ],
+  "time": 1779442200,
+  "vlr": 681297
+ },
+ {
+  "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_3_&_4",
   "format": "",
@@ -10433,6 +12168,50 @@
   "stage": "Round 3: A vs B",
   "teams": [],
   "time": 1779508800
+ },
+ {
+  "done": true,
+  "event": "VCL 26: SA Split 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Pearl",
+    "score": [
+     5,
+     13
+    ]
+   },
+   {
+    "map": "Lotus",
+    "score": [
+     7,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Group Stage ⋅ W1",
+  "teams": [
+   {
+    "name": "Leosun Esports",
+    "org": "leosun",
+    "score": "0",
+    "short": "LSE",
+    "won": false
+   },
+   {
+    "name": "The Rad Syndicate",
+    "org": "the-rad-syndicate",
+    "score": "2",
+    "short": "RAD",
+    "won": true
+   }
+  ],
+  "time": 1779528600,
+  "vlr": 681300
  },
  {
   "done": true,
@@ -10516,6 +12295,57 @@
  },
  {
   "done": true,
+  "event": "VCL 26: SA Split 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Ascent",
+    "score": [
+     13,
+     3
+    ]
+   },
+   {
+    "map": "Breeze",
+    "score": [
+     5,
+     13
+    ]
+   },
+   {
+    "map": "Haven",
+    "score": [
+     6,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Group Stage ⋅ W2",
+  "teams": [
+   {
+    "name": "XØ IND",
+    "org": "x-ind",
+    "score": "1",
+    "short": "XOGG",
+    "won": false
+   },
+   {
+    "name": "The Rad Syndicate",
+    "org": "the-rad-syndicate",
+    "score": "2",
+    "short": "RAD",
+    "won": true
+   }
+  ],
+  "time": 1779701400,
+  "vlr": 681302
+ },
+ {
+  "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_5_&_6",
   "format": "",
@@ -10537,6 +12367,50 @@
    }
   ],
   "time": 1779711000
+ },
+ {
+  "done": true,
+  "event": "VCL 26: SA Split 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Pearl",
+    "score": [
+     0,
+     13
+    ]
+   },
+   {
+    "map": "Haven",
+    "score": [
+     3,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Group Stage ⋅ W2",
+  "teams": [
+   {
+    "name": "Leosun Esports",
+    "org": "leosun",
+    "score": "0",
+    "short": "LSE",
+    "won": false
+   },
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "score": "2",
+    "short": "S8UL",
+    "won": true
+   }
+  ],
+  "time": 1779787800,
+  "vlr": 681304
  },
  {
   "done": true,
@@ -10895,6 +12769,50 @@
  },
  {
   "done": true,
+  "event": "VCL 26: SA Split 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Split",
+    "score": [
+     5,
+     13
+    ]
+   },
+   {
+    "map": "Ascent",
+    "score": [
+     7,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Group Stage ⋅ W3",
+  "teams": [
+   {
+    "name": "XØ IND",
+    "org": "x-ind",
+    "score": "0",
+    "short": "XOGG",
+    "won": false
+   },
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "score": "2",
+    "short": "S8UL",
+    "won": true
+   }
+  ],
+  "time": 1780313100,
+  "vlr": 681313
+ },
+ {
+  "done": true,
   "event": "VCL SA: Split 2",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_2#Day_11_&_12",
   "format": "",
@@ -10916,6 +12834,57 @@
    }
   ],
   "time": 1780392600
+ },
+ {
+  "done": true,
+  "event": "VCL 26: SA Split 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Ascent",
+    "score": [
+     14,
+     12
+    ]
+   },
+   {
+    "map": "Pearl",
+    "score": [
+     10,
+     13
+    ]
+   },
+   {
+    "map": "Lotus",
+    "score": [
+     9,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Group Stage ⋅ W3",
+  "teams": [
+   {
+    "name": "XØ IND",
+    "org": "x-ind",
+    "score": "1",
+    "short": "XOGG",
+    "won": false
+   },
+   {
+    "name": "Asterisk",
+    "org": "asterisk",
+    "score": "2",
+    "short": "AST",
+    "won": true
+   }
+  ],
+  "time": 1780398000,
+  "vlr": 681315
  },
  {
   "done": true,
@@ -11055,6 +13024,50 @@
   ],
   "time": 1780579800,
   "vlr": 681319
+ },
+ {
+  "done": true,
+  "event": "VCL 26: SA Split 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Ascent",
+    "score": [
+     13,
+     8
+    ]
+   },
+   {
+    "map": "Haven",
+    "score": [
+     13,
+     4
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Group Stage ⋅ W3",
+  "teams": [
+   {
+    "name": "XØ IND",
+    "org": "x-ind",
+    "score": "2",
+    "short": "XOGG",
+    "won": true
+   },
+   {
+    "name": "Leosun Esports",
+    "org": "leosun",
+    "score": "0",
+    "short": "LSE",
+    "won": false
+   }
+  ],
+  "time": 1780651800,
+  "vlr": 681320
  },
  {
   "done": true,
@@ -12721,6 +14734,145 @@
  },
  {
   "done": true,
+  "event": "GC 26: SA Split 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Lotus",
+    "score": [
+     13,
+     5
+    ]
+   },
+   {
+    "map": "Breeze",
+    "score": [
+     13,
+     4
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Open Qualifier ⋅ UBQF",
+  "teams": [
+   {
+    "name": "GOC Aurora",
+    "org": "goc-aurora",
+    "score": "2",
+    "short": "GOCA",
+    "won": true
+   },
+   {
+    "name": "Zentrix Jinx",
+    "org": "",
+    "score": "0",
+    "short": "Zentrix Jinx",
+    "won": false
+   }
+  ],
+  "time": 1782905400,
+  "vlr": 708121
+ },
+ {
+  "done": true,
+  "event": "GC 26: SA Split 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Split",
+    "score": [
+     13,
+     8
+    ]
+   },
+   {
+    "map": "Haven",
+    "score": [
+     3,
+     13
+    ]
+   },
+   {
+    "map": "Ascent",
+    "score": [
+     13,
+     8
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Open Qualifier ⋅ UBQF",
+  "teams": [
+   {
+    "name": "Leosun Leona",
+    "org": "leosun-leona",
+    "score": "2",
+    "short": "Leosun Leona",
+    "won": true
+   },
+   {
+    "name": "The Covenant GC",
+    "org": "",
+    "score": "1",
+    "short": "TC.GC",
+    "won": false
+   }
+  ],
+  "time": 1782905400,
+  "vlr": 708122
+ },
+ {
+  "done": true,
+  "event": "GC 26: SA Split 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Sunset",
+    "score": [
+     13,
+     8
+    ]
+   },
+   {
+    "map": "Lotus",
+    "score": [
+     13,
+     6
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "Open Qualifier ⋅ UBQF",
+  "teams": [
+   {
+    "name": "ZEXAR ROSE",
+    "org": "zexar-rose",
+    "score": "2",
+    "short": "ZEXAR ROSE",
+    "won": true
+   },
+   {
+    "name": "Beans",
+    "org": "",
+    "score": "0",
+    "short": "Beans",
+    "won": false
+   }
+  ],
+  "time": 1782905400,
+  "vlr": 708123
+ },
+ {
+  "done": true,
   "event": "Mythic Showdown Season 3",
   "event_url": "https://liquipedia.net/mobilelegends/Mythic_Showdown/Season_3/Swiss_Stage#Round_5",
   "format": "",
@@ -13081,6 +15233,182 @@
  },
  {
   "done": true,
+  "event": "GC 26: SA Split 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Split",
+    "score": [
+     13,
+     0
+    ]
+   },
+   {
+    "map": "Lotus",
+    "score": [
+     13,
+     3
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "UBQF",
+  "teams": [
+   {
+    "name": "Rising Esports GC",
+    "org": "rising",
+    "score": "2",
+    "short": "RIE",
+    "won": true
+   },
+   {
+    "name": "7SENSITIVE VALKYRIES",
+    "org": "",
+    "score": "0",
+    "short": "7SENSITIVE VALKYRIES",
+    "won": false
+   }
+  ],
+  "time": 1783251000,
+  "vlr": 710985
+ },
+ {
+  "done": true,
+  "event": "GC 26: SA Split 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Lotus",
+    "score": [
+     13,
+     4
+    ]
+   },
+   {
+    "map": "Split",
+    "score": [
+     13,
+     3
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "UBQF",
+  "teams": [
+   {
+    "name": "Team Luna",
+    "org": "luna",
+    "score": "2",
+    "short": "LUNA",
+    "won": true
+   },
+   {
+    "name": "The Covenant GC",
+    "org": "",
+    "score": "0",
+    "short": "TC.GC",
+    "won": false
+   }
+  ],
+  "time": 1783251000,
+  "vlr": 710987
+ },
+ {
+  "done": true,
+  "event": "GC 26: SA Split 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Haven",
+    "score": [
+     13,
+     7
+    ]
+   },
+   {
+    "map": "Lotus",
+    "score": [
+     13,
+     1
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "UBQF",
+  "teams": [
+   {
+    "name": "GOC Aurora",
+    "org": "goc-aurora",
+    "score": "2",
+    "short": "GOCA",
+    "won": true
+   },
+   {
+    "name": "Aurus GC",
+    "org": "",
+    "score": "0",
+    "short": "Aurus GC",
+    "won": false
+   }
+  ],
+  "time": 1783251000,
+  "vlr": 710988
+ },
+ {
+  "done": true,
+  "event": "GC 26: SA Split 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Lotus",
+    "score": [
+     13,
+     6
+    ]
+   },
+   {
+    "map": "Split",
+    "score": [
+     13,
+     9
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "UBQF",
+  "teams": [
+   {
+    "name": "Leosun Leona",
+    "org": "leosun-leona",
+    "score": "2",
+    "short": "Leosun Leona",
+    "won": true
+   },
+   {
+    "name": "ZEXAR ROSE",
+    "org": "zexar-rose",
+    "score": "0",
+    "short": "ZEXAR ROSE",
+    "won": false
+   }
+  ],
+  "time": 1783251000,
+  "vlr": 710986
+ },
+ {
+  "done": true,
   "event": "CDM Summer 2026 Stage 1",
   "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Summer/Stage_1#Day_8",
   "format": "",
@@ -13126,6 +15454,138 @@
    }
   ],
   "time": 1783260000
+ },
+ {
+  "done": true,
+  "event": "GC 26: SA Split 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Summit",
+    "score": [
+     13,
+     11
+    ]
+   },
+   {
+    "map": "Lotus",
+    "score": [
+     13,
+     5
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "UBSF",
+  "teams": [
+   {
+    "name": "Rising Esports GC",
+    "org": "rising",
+    "score": "2",
+    "short": "RIE",
+    "won": true
+   },
+   {
+    "name": "Leosun Leona",
+    "org": "leosun-leona",
+    "score": "0",
+    "short": "Leosun Leona",
+    "won": false
+   }
+  ],
+  "time": 1783337400,
+  "vlr": 710989
+ },
+ {
+  "done": true,
+  "event": "GC 26: SA Split 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Lotus",
+    "score": [
+     13,
+     3
+    ]
+   },
+   {
+    "map": "Split",
+    "score": [
+     14,
+     12
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "UBSF",
+  "teams": [
+   {
+    "name": "Team Luna",
+    "org": "luna",
+    "score": "2",
+    "short": "LUNA",
+    "won": true
+   },
+   {
+    "name": "GOC Aurora",
+    "org": "goc-aurora",
+    "score": "0",
+    "short": "GOCA",
+    "won": false
+   }
+  ],
+  "time": 1783337400,
+  "vlr": 710990
+ },
+ {
+  "done": true,
+  "event": "GC 26: SA Split 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Split",
+    "score": [
+     13,
+     11
+    ]
+   },
+   {
+    "map": "Lotus",
+    "score": [
+     13,
+     3
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "LR1",
+  "teams": [
+   {
+    "name": "ZEXAR ROSE",
+    "org": "zexar-rose",
+    "score": "2",
+    "short": "ZEXAR ROSE",
+    "won": true
+   },
+   {
+    "name": "7SENSITIVE VALKYRIES",
+    "org": "",
+    "score": "0",
+    "short": "7SENSITIVE VALKYRIES",
+    "won": false
+   }
+  ],
+  "time": 1783337400,
+  "vlr": 710993
  },
  {
   "done": true,
@@ -13201,6 +15661,94 @@
  },
  {
   "done": true,
+  "event": "GC 26: SA Split 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Split",
+    "score": [
+     13,
+     5
+    ]
+   },
+   {
+    "map": "Lotus",
+    "score": [
+     13,
+     7
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "LR2",
+  "teams": [
+   {
+    "name": "GOC Aurora",
+    "org": "goc-aurora",
+    "score": "2",
+    "short": "GOCA",
+    "won": true
+   },
+   {
+    "name": "ZEXAR ROSE",
+    "org": "zexar-rose",
+    "score": "0",
+    "short": "ZEXAR ROSE",
+    "won": false
+   }
+  ],
+  "time": 1783420200,
+  "vlr": 710995
+ },
+ {
+  "done": true,
+  "event": "GC 26: SA Split 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Summit",
+    "score": [
+     15,
+     13
+    ]
+   },
+   {
+    "map": "Lotus",
+    "score": [
+     13,
+     6
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "LR2",
+  "teams": [
+   {
+    "name": "Leosun Leona",
+    "org": "leosun-leona",
+    "score": "2",
+    "short": "Leosun Leona",
+    "won": true
+   },
+   {
+    "name": "The Covenant GC",
+    "org": "",
+    "score": "0",
+    "short": "TC.GC",
+    "won": false
+   }
+  ],
+  "time": 1783420200,
+  "vlr": 710996
+ },
+ {
+  "done": true,
   "event": "Mythic Showdown Season 3",
   "event_url": "https://liquipedia.net/mobilelegends/Mythic_Showdown/Season_3/Regular_Season#Regular_Season",
   "format": "",
@@ -13222,6 +15770,50 @@
    }
   ],
   "time": 1783425600
+ },
+ {
+  "done": true,
+  "event": "GC 26: SA Split 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Ascent",
+    "score": [
+     13,
+     6
+    ]
+   },
+   {
+    "map": "Lotus",
+    "score": [
+     14,
+     12
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "LR3",
+  "teams": [
+   {
+    "name": "GOC Aurora",
+    "org": "goc-aurora",
+    "score": "2",
+    "short": "GOCA",
+    "won": true
+   },
+   {
+    "name": "Leosun Leona",
+    "org": "leosun-leona",
+    "score": "0",
+    "short": "Leosun Leona",
+    "won": false
+   }
+  ],
+  "time": 1783427400,
+  "vlr": 710997
  },
  {
   "done": true,
@@ -14322,6 +16914,152 @@
    }
   ],
   "time": 1783857600
+ },
+ {
+  "done": true,
+  "event": "GC 26: SA Split 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Haven",
+    "score": [
+     13,
+     10
+    ]
+   },
+   {
+    "map": "Lotus",
+    "score": [
+     13,
+     11
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "UBF",
+  "teams": [
+   {
+    "name": "Rising Esports GC",
+    "org": "rising",
+    "score": "2",
+    "short": "RIE",
+    "won": true
+   },
+   {
+    "name": "Team Luna",
+    "org": "luna",
+    "score": "0",
+    "short": "LUNA",
+    "won": false
+   }
+  ],
+  "time": 1784021400,
+  "vlr": 710991
+ },
+ {
+  "done": true,
+  "event": "GC 26: SA Split 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Lotus",
+    "score": [
+     13,
+     4
+    ]
+   },
+   {
+    "map": "Split",
+    "score": [
+     13,
+     1
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "LBF",
+  "teams": [
+   {
+    "name": "Team Luna",
+    "org": "luna",
+    "score": "2",
+    "short": "LUNA",
+    "won": true
+   },
+   {
+    "name": "GOC Aurora",
+    "org": "goc-aurora",
+    "score": "0",
+    "short": "GOCA",
+    "won": false
+   }
+  ],
+  "time": 1784030400,
+  "vlr": 710998
+ },
+ {
+  "done": true,
+  "event": "GC 26: SA Split 2",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Lotus",
+    "score": [
+     11,
+     13
+    ]
+   },
+   {
+    "map": "Haven",
+    "score": [
+     13,
+     10
+    ]
+   },
+   {
+    "map": "Sunset",
+    "score": [
+     13,
+     6
+    ]
+   },
+   {
+    "map": "Split",
+    "score": [
+     13,
+     6
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "GF",
+  "teams": [
+   {
+    "name": "Rising Esports GC",
+    "org": "rising",
+    "score": "3",
+    "short": "RIE",
+    "won": true
+   },
+   {
+    "name": "Team Luna",
+    "org": "luna",
+    "score": "1",
+    "short": "LUNA",
+    "won": false
+   }
+  ],
+  "time": 1784107800,
+  "vlr": 710992
  },
  {
   "done": true,
@@ -17368,6 +20106,94 @@
   "stage": "Grand Final",
   "teams": [],
   "time": 1789185600
+ },
+ {
+  "done": true,
+  "event": "GC 26: Pacific",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Sunset",
+    "score": [
+     5,
+     13
+    ]
+   },
+   {
+    "map": "Split",
+    "score": [
+     2,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "UBQF",
+  "teams": [
+   {
+    "name": "Rising Esports GC",
+    "org": "rising",
+    "score": "0",
+    "short": "RIE",
+    "won": false
+   },
+   {
+    "name": "Gen.G GC",
+    "org": "",
+    "score": "2",
+    "short": "GEN.GC",
+    "won": true
+   }
+  ],
+  "time": 1789369200,
+  "vlr": 743596
+ },
+ {
+  "done": true,
+  "event": "GC 26: Pacific",
+  "event_url": "",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Split",
+    "score": [
+     7,
+     13
+    ]
+   },
+   {
+    "map": "Ascent",
+    "score": [
+     2,
+     13
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "LR1",
+  "teams": [
+   {
+    "name": "Rising Esports GC",
+    "org": "rising",
+    "score": "0",
+    "short": "RIE",
+    "won": false
+   },
+   {
+    "name": "wiwiwi",
+    "org": "",
+    "score": "2",
+    "short": "WIWI",
+    "won": true
+   }
+  ],
+  "time": 1789543200,
+  "vlr": 743604
  },
  {
   "done": true,
