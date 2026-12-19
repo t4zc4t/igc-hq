@@ -125,6 +125,53 @@ def tree_path(match, box):
     return ".".join(reversed(steps))
 
 
+def popup_maps(match):
+    """Per-map rows from a match's popup: map, mode, both scores, who won and how long, where the page has them."""
+    pop = match.find(class_=re.compile(r"\bbrkts-popup\b"))
+    if not pop:
+        return [], 0
+    ts = pop.find(attrs={"data-timestamp": True})
+    when = int(ts["data-timestamp"]) if ts and str(ts["data-timestamp"]).isdigit() else 0
+    out = []
+    for row in pop.find_all(class_=re.compile(r"^brkts-popup-body-(game|grid-row)$")):
+        if row.find_parent(class_=re.compile(r"^brkts-popup-body-(game|grid-row)$")):
+            continue
+        bits = [t for t in (x.strip() for x in row.stripped_strings) if t]
+        if not bits:
+            continue
+        nums = [i for i, t in enumerate(bits) if re.fullmatch(r"\d{1,3}", t)]
+        a = bits[nums[0]] if nums else ""
+        b = bits[nums[-1]] if len(nums) > 1 else ""
+        length = next((t for t in bits if re.fullmatch(r"\d{1,2}:\d\d(:\d\d)?", t)), "")
+        name = ""
+        for link in row.find_all("a"):
+            t = text(link)
+            if t and not re.fullmatch(r"[\d:]+", t) and not link.find_parent(class_=re.compile(r"team|opponent|hero|champion|character")):
+                name = t
+                break
+        if not name:
+            name = next((t for t in bits if not re.fullmatch(r"[\d:]+", t) and t.lower() not in ("vs", "-")), "")
+        icon = row.find(class_=re.compile(r"league-icon|mode"))
+        mode = ""
+        if icon:
+            tag = icon.find(attrs={"title": True})
+            mode = (tag or icon).get("title", "") if (tag or icon) else ""
+        # a check mark on one side marks the winner when there are no scores (heroes, drafts)
+        won = -1
+        if a.isdigit() and b.isdigit() and a != b:
+            won = int(int(b) > int(a))
+        else:
+            kids = row.find_all(recursive=False)
+            for i, k in enumerate(kids):
+                if k.find(class_=re.compile(r"fa-check|check|winner")) or "winner" in " ".join(k.get("class", [])):
+                    won = int(i >= len(kids) / 2)
+                    break
+        if won < 0 and not (a or b):
+            continue  # a map that was never played
+        out.append({"m": name.replace(" (page does not exist)", ""), "x": mode.replace(" (page does not exist)", ""), "a": a, "b": b, "w": won, "t": length})
+    return out, when
+
+
 def brackets(soup):
     """Bracket and match list games: two sides, scores, who won."""
     out = []
@@ -141,7 +188,7 @@ def brackets(soup):
                 forms = [f for f in forms if f]
                 if forms:
                     heads.append(forms[1] if len(forms) > 1 else forms[0])
-        games, paths = [], []
+        games, paths, maps, times = [], [], [], []
         for m in box.find_all(class_=re.compile(r"^brkts-(match|matchlist-match)$")):
             sides = m.find_all(class_=re.compile(r"brkts-opponent-entry|brkts-matchlist-opponent"), recursive=False) \
                 or m.find_all(class_=re.compile(r"brkts-opponent-entry|brkts-matchlist-opponent"))
@@ -164,10 +211,17 @@ def brackets(soup):
                     pair[int(b) > int(a)]["won"] = True
             games.append(pair)
             paths.append(tree_path(m, box))
+            rows, when = popup_maps(m)
+            maps.append(rows)
+            times.append(when)
         if games:
             part = {"kind": "bracket", "title": heading(box), "rounds": rounds, "games": games, "pos": pos(box)}
             if any(paths):
                 part["paths"], part["heads"] = paths, heads
+            if any(maps):
+                part["maps"] = maps
+            if any(times):
+                part["times"] = times
             out.append(part)
     return out
 

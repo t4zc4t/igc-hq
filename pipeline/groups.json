@@ -26,5 +26,8 @@
  "retired": {
   "revenant": "revenant-xspark",
   "xspark": "revenant-xspark"
- }
+ },
+ "not_indian": [
+  "Team Voca"
+ ]
 }

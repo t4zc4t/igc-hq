@@ -56,6 +56,10 @@ def first_date(v):
     return m.group(0) if m else ""
 
 
+with open(os.path.join(os.path.dirname(__file__), "groups.json"), encoding="utf-8") as _f:
+    NOT_INDIAN = set(json.load(_f).get("not_indian", []))
+
+
 def teams(t, aliases):
     pages = lp.category(t["wiki"], "Indian Teams")
     texts = lp.wikitext(t["wiki"], pages)
@@ -77,6 +81,8 @@ def teams(t, aliases):
         dark = re.sub(r"<!--.*?(-->|$)", "", b.get("imagedark") or b.get("imagedarkmode") or "", flags=re.S).strip()
         if slug(name, {}) == "india":
             continue  # national teams aren't orgs
+        if page in NOT_INDIAN or name in NOT_INDIAN:
+            continue  # filed under Indian Teams on Liquipedia without being Indian (groups.json not_indian)
         out.append({
             "org": slug(name, aliases),
             "name": name,

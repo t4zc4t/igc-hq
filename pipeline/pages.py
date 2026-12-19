@@ -67,7 +67,7 @@ SHELL = """<!doctype html>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <div class="top-in">
-    <a class="brand" href="/"><img src="/assets/icon.svg" alt="" width="30" height="30"><span>IGC HQ</span><span class="seal" lang="ja">本部</span></a>
+    <a class="brand" href="/"><img src="/assets/icon.svg" alt="" width="30" height="30"><span>IGC HQ</span></a>
     <nav aria-label="Main">
 {nav}
     </nav>
@@ -77,12 +77,23 @@ SHELL = """<!doctype html>
 </header>
 <main id="main" tabindex="-1">
 {body}
-<div class="loadmark" aria-hidden="true" hidden><span lang="ja">本部</span></div>
+<div class="loadmark" aria-hidden="true" hidden></div>
 </main>
 <footer>
   <div class="foot-in">
+    <div class="foot-brand">
+      <a class="brand" href="/"><img src="/assets/icon.svg" alt="" width="34" height="34"><span>IGC HQ</span></a>
+      <p>Indian esports in one place: matches, events, teams and official rankings.</p>
+    </div>
+    <nav class="foot-nav" aria-label="More">
+      <div><h4>Follow</h4><a href="/matches">Matches</a><a href="/tournaments">Tournaments</a><a href="/transfers">Transfers</a></div>
+      <div><h4>Teams</h4><a href="/orgs">Teams</a><a href="/players">Players</a><a href="/rankings">Rankings</a></div>
+      <div><h4>Numbers</h4><a href="/stats">Stats</a><a href="/compare">Compare</a></div>
+    </nav>
+  </div>
+  <div class="foot-base">
     <p>An independent fan project, not linked to any team, publisher or Liquipedia.</p>
-    <p>Data and logos from <a href="https://liquipedia.net" rel="noopener" target="_blank">Liquipedia</a>, shared under <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener" target="_blank">CC BY-SA 3.0</a>.</p>
+    <p>Liquipedia data and logos under <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener" target="_blank">CC BY-SA 3.0</a></p>
   </div>
 </footer>
 <script type="module" src="/assets/app.js?v={ver}"></script>
@@ -279,6 +290,11 @@ def vlr_events():
             json.dump(rows, f, ensure_ascii=False, separators=(",", ":"))
 
 
+def pfile(game, pid):
+    """A player's file name: title and id, lower case, safe characters only (the page builds the same)."""
+    return game + "~" + re.sub(r"[^a-z0-9]+", "-", pid.lower()).strip("-") + ".json"
+
+
 def slices():
     """Small files per page, so a page reads what it shows and not the whole data set."""
     import time
@@ -297,6 +313,18 @@ def slices():
                    "results": [r for r in placed if r.get("org") == s], "prize": prize.get(s, {})}
             with open(os.path.join(DATA, "org", s + ".json"), "w", encoding="utf-8", newline="\n") as f:
                 json.dump(doc, f, ensure_ascii=False, separators=(",", ":"))
+    # one small file per player with their own results, so a player page doesn't load every career
+    careers = load("careers.json", {})
+    if careers:
+        shutil.rmtree(os.path.join(DATA, "player"), ignore_errors=True)
+        os.makedirs(os.path.join(DATA, "player"))
+        for key, c in careers.items():
+            game, _, pid = key.partition("~")
+            rows = (c or {}).get("rows") or []
+            if not rows:
+                continue
+            with open(os.path.join(DATA, "player", pfile(game, pid)), "w", encoding="utf-8", newline="\n") as f:
+                json.dump({"rows": rows[:80]}, f, ensure_ascii=False, separators=(",", ":"))
     # the live feed covers the last three days and what's ahead; this covers the weeks before
     cut = time.time() - 35 * 86400
     recent = [m for m in load("matches.json", []) if m.get("time", 0) >= cut]

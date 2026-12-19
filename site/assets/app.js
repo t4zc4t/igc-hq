@@ -184,12 +184,15 @@ const every = (ms, fn) => setInterval(() => { if (!document.hidden) fn(); }, ms)
 // one match list for the whole site: the saved file for history, the live feed for the next three
 // weeks and last three days (pushed over a socket the moment a score moves). If the feed is down,
 // GitHub's fresh copy with VLR on top, as before. Every page reads it from here and redraws on change.
-const FEED = 'https://igc-hq-live.nyxaroth-vt.workers.dev';
+// the live feed answers on the site's own address, so no outside host shows up in the page
+const FEED = location.origin + '/live';
 const Matches = (() => {
   let base = null, win = null, list = null, sig = '', ws = null, tries = 0, poll = null, started = false;
   const subs = new Set();
   const stamp = l => l.length + ':' + l.reduce((a, m) => a + (m.done ? 1 : 0) + (+(m.teams?.[0]?.score) || 0) + (+(m.teams?.[1]?.score) || 0) + (m.live ? 7 : 0) + (m.games || 0), 0) + ':' + (l.at(-1)?.time || 0);
-  const join = () => collapse(win ? [...base.filter(m => m.time < win.from || m.time > win.to), ...win.rows] : base);
+  // a team the site no longer follows keeps its name but loses its org, so its matches drop off the boards
+  const known = l => l.map(m => m.teams?.some(t => t.org && !ORGS[t.org]) ? { ...m, teams: m.teams.map(t => t.org && !ORGS[t.org] ? { ...t, org: '' } : t) } : m);
+  const join = () => known(collapse(win ? [...base.filter(m => m.time < win.from || m.time > win.to), ...win.rows] : base));
   function set(next, tell) {
     const s2 = stamp(next);
     const changed = s2 !== sig;
@@ -712,11 +715,13 @@ function rankTeam(g, t, i) {
   const extra = g === 'bgmi' ? `${t.wwcd} WWCD` : g === 'valorant' ? `#${t.rank} APAC, ${esc(t.record)}` : `#${t.rank} Asia`;
   return `<${href ? `a href="${href}"` : 'div'} class="rrow"${tint(t.org)}><span class="rk ${i < 3 ? 'p' + (i + 1) : ''}">${i + 1}</span><span class="tm">${logo(t.org, t.name)}<span>${esc(bare(teamName(t)))}</span></span><b>${num(t.pts)}</b><em>${extra}</em></${href ? 'a' : 'div'}>`;
 }
+// a ranked player's page: Krafton's name carries sponsor tags, so BGMI links go by the roster id matched to it
+const plink = (g, p) => { const pid = g === 'bgmi' ? p.id : p.name; return pid ? ` href="${pHref(g, pid)}"` : ''; };
 function rankPlayer(g, p) {
   const team = p.org && ORGS[p.org] ? ORGS[p.org].short || ORGS[p.org].name : p.team;
   const val = g === 'valorant' ? p.r.toFixed(2) : num(p.pts);
   const extra = g === 'valorant' ? `${p.acs} ACS, ${p.maps} maps` : `${p.finishes} finishes`;
-  return `<a class="rrow" href="${pHref(g, p.name)}"${tint(p.org)}><span class="rk ${p.rank <= 3 ? 'p' + p.rank : ''}">${p.rank}</span><span class="tm">${logo(p.org, team)}<span>${esc(p.name)}<i>${esc(bare(team || 'No team'))}</i></span></span><b>${val}</b><em>${extra}</em></a>`;
+  return `<a class="rrow" ${plink(g, p)}${tint(p.org)}><span class="rk ${p.rank <= 3 ? 'p' + p.rank : ''}">${p.rank}</span><span class="tm">${logo(p.org, team)}<span>${esc(p.name)}<i>${esc(bare(team || 'No team'))}</i></span></span><b>${val}</b><em>${extra}</em></a>`;
 }
 const rankIndia = (rk, g) => (rk?.[g]?.teams || []).slice().sort((a, b) => a.rank - b.rank);
 
@@ -752,10 +757,11 @@ async function home() {
     return { matches, rows: [...recent, ...next, ...running, ...soon].sort((a, b) => a.time - b.time) };
   };
   // the running event with a table to show, else the biggest one with its teams
-  const docs = await Promise.all(live.slice(0, 5).map(t => get('/data/t/' + t.id + '.json')));
-  let pick = live.findIndex((t, i) => { const st = docs[i] && featureStanding(docs[i]); return st && scored(st); });
-  if (pick < 0) pick = 0;
-  const top = live[pick];
+  // every running event with a scored table gets a tab in one card; with none, the biggest event shows its teams
+  const docs = await Promise.all(live.slice(0, 8).map(t => get('/data/t/' + t.id + '.json')));
+  const tables = live.slice(0, 8).map((t, i) => ({ t, st: docs[i] && featureStanding(docs[i]) })).filter(x => x.st && scored(x.st));
+  const featured = tables.length ? tables.map(x => x.t) : live.slice(0, 1);
+  const top = featured[0];
   const nextUp = topLevel(ts).filter(t => t.state === 'upcoming' && mine(t)).sort((a, b) => (a.start || '').localeCompare(b.start || ''));
   let spotEv = null;
   // the spotlight: a live match first, else the next one with its countdown
@@ -763,7 +769,7 @@ async function home() {
     const pair = matches.filter(m => !m.ffa && m.teams?.length === 2);
     const m = pair.find(isLive) || pair.filter(x => !over(x)).sort((a, b) => a.time - b.time)[0];
     // the featured event has its own card, so the spotlight takes another one, live or next
-    const ev = live.find(t => t !== top && t.orgs?.length) || nextUp.find(t => t.orgs?.length);
+    const ev = live.find(t => !featured.includes(t) && t.orgs?.length) || nextUp.find(t => t.orgs?.length);
     spotEv = !m && ev;
     if (!m && !ev) return `<div class="spot-in"><p class="spot-k">IGC HQ</p><h1 class="spot-h">Indian esports in one place</h1></div>`;
     if (!m) return `<a class="spot-in" href="${tHref(ev.id)}"><p class="spot-k">${ev.state === 'ongoing' ? '<span class="live-tag">Live</span>' : `Starts ${esc(isoDay(ev.start))}`} ${esc(GAMES[ev.game])}</p><h1 class="spot-h">${esc(ev.name || ev.full)}</h1><div class="crowd">${(ev.orgs || []).slice(0, 12).map(s => logo(s, '', 'm')).join('')}</div></a>`;
@@ -797,7 +803,7 @@ async function home() {
   const rankEl = $('[data-hrank]');
   const lists = RANKED.filter(x => (!g || x === g) && rankIndia(rk, x).some(t => t.org));
   if (lists.length) {
-    rankEl.innerHTML = `<h2>Rankings</h2><div class="gtabs" role="tablist">${lists.map((x, i) => `<button type="button" role="tab" data-tab="${i}" class="${i ? '' : 'on'}" title="${esc(SRC[x])}">${esc(SHORT[x] || GAMES[x])}</button>`).join('')}</div>
+    rankEl.innerHTML = `<h2>Rankings</h2><div class="gtabs" role="tablist">${lists.map((x, i) => `<button type="button" role="tab" data-tab="${i}" class="${i ? '' : 'on'}" >${esc(SHORT[x] || GAMES[x])}</button>`).join('')}</div>
       <div class="gpanes">${lists.map((x, i) => `<div class="gpane${i ? ' hide' : ''}"><div class="rlist fill">${rankIndia(rk, x).slice(0, 14).map((t, j) => rankTeam(x, t, j)).join('')}</div><a class="more" href="/rankings?g=${x}">Full ranking</a></div>`).join('')}</div>`;
   } else {
     // no official list for this title: its prize money leaders over the last 12 months instead
@@ -808,19 +814,34 @@ async function home() {
   paint(rankEl);
 
   const feat = $('[data-feature]');
-  if (top) {
-    const st = docs[pick] && featureStanding(docs[pick]);
-    const body = st && scored(st) ? sectionHtml(st, 7, top.game)
+  const facts = t => `<div class="facts">${gameTag(t.game)}<span>${esc(isoDay(t.start))} to ${esc(isoDay(t.end))}</span>${+t.prize ? `<span><b>${money(+t.prize)}</b></span>` : ''}<span>${t.orgs?.length || 0} Indian teams</span></div>`;
+  if (tables.length > 1) {
+    feat.classList.add('tabbed');
+    feat.innerHTML = `<h2>Live standings</h2><div class="gtabs" role="tablist">${tables.map(({ t }, i) => `<button type="button" role="tab" data-tab="${i}" class="${i ? '' : 'on'}" title="${esc(t.full || t.name)}">${esc(evShort(t.name || t.full))}</button>`).join('')}</div>
+      <div class="gpanes">${tables.map(({ t, st }, i) => `<div class="gpane${i ? ' hide' : ''}">${facts(t)}<div class="f-body">${sectionHtml(st, 7, t.game)}</div><a class="more" href="${tHref(t.id)}">Full standings</a></div>`).join('')}</div>`;
+    // the tabs turn by themselves until the visitor picks one or points at the card
+    let held = false;
+    feat.addEventListener('pointerenter', () => { held = true; });
+    feat.addEventListener('pointerleave', () => { held = false; });
+    feat.addEventListener('focusin', () => { held = true; });
+    feat.addEventListener('click', e => { if (e.isTrusted && e.target.closest('[data-tab]')) clearInterval(turn); });
+    const turn = setInterval(() => {
+      if (held || document.hidden) return;
+      const tabs = $$('[data-tab]', feat), on = tabs.findIndex(b => b.classList.contains('on'));
+      tabs[(on + 1) % tabs.length]?.click();
+    }, 9000);
+  } else if (top) {
+    const st = tables[0]?.st;
+    const body = st ? sectionHtml(st, 7, top.game)
       : `<div class="f-teams">${(top.orgs || []).slice(0, 12).map(o => `<a href="${orgHref(o)}"${tint(o)}>${logo(o, '', 'm')}<span>${esc(ORGS[o]?.short || ORGS[o]?.name || o)}</span></a>`).join('')}</div>`;
-    feat.innerHTML = `<h2><a href="${tHref(top.id)}">${esc(top.name || top.full)}</a></h2>
-      <div class="facts">${gameTag(top.game)}<span>${esc(isoDay(top.start))} to ${esc(isoDay(top.end))}</span>${+top.prize ? `<span><b>${money(+top.prize)}</b></span>` : ''}<span>${top.orgs?.length || 0} Indian teams</span><span class="live-tag">Live</span></div>
-      <div class="f-body">${body}</div><a class="more" href="${tHref(top.id)}">${st && scored(st) ? 'Full standings' : 'Event page'}</a>`;
+    feat.innerHTML = `<h2><a href="${tHref(top.id)}">${esc(top.name || top.full)}</a></h2>${facts(top).replace('</div>', '<span class="live-tag">Live</span></div>')}
+      <div class="f-body">${body}</div><a class="more" href="${tHref(top.id)}">${st ? 'Full standings' : 'Event page'}</a>`;
   } else feat.innerHTML = `<h2>Events</h2>${empty('Nothing running right now.')}`;
   paint(feat);
   const fresh = recentMoves.filter(t => t.date >= week);
   fill('moves', (fresh.length >= 5 ? fresh : recentMoves).slice(0, 5).map(moveRow).join('') || empty('No transfers yet.'));
   // the featured event has its own card above, so this grid carries the others and what's next
-  const evs = [...live, ...nextUp].filter(t => t !== top && t !== spotEv);
+  const evs = [...live, ...nextUp].filter(t => !featured.includes(t) && t !== spotEv);
   pagedList($('[data-list="t-now"]'), evs.map(t => evRow(t)), 6, 'Nothing running.');
   // teams of the chosen title, in official order where there is one
   const order = g && RANKED.includes(g) ? rankIndia(rk, g).map(t => t.org).filter(Boolean) : RANKED.flatMap(x => rankIndia(rk, x).map(t => t.org)).filter(Boolean);
@@ -928,7 +949,7 @@ async function tournamentPage() {
     const prow = (p, i) => `<a class="rrow${p.country === 'in' ? ' in' : ''}" href="${pHref('valorant', p.name)}"><span class="rk ${i < 3 ? 'p' + (i + 1) : ''}">${i + 1}</span><span class="tm"><span>${esc(p.name)}<i>${esc(p.team_tag || '')}${p.country === 'in' ? ', India' : ''}</i></span></span><b>${p.r.toFixed(2)}</b><em>${esc(p.stats.acs)} ACS, ${esc(p.stats.kd)} K/D, ${p.n} maps</em></a>`;
     // a couple of fixtures don't fill a card beside the standings; they sit full width under them instead
     const few = (mine.length ? mine : tagEvents(Matches.cur(), ts).filter(m => m.tid && inEvent(m.tid, meta) && m.ffa)).filter(m => !over(m)).length < 4;
-    const third = ps.length ? `<section class="chart"><h2>Top players</h2><p class="note">VLR rating, ${esc(vev.name)}</p><div class="rlist" data-o-ps></div></section>`
+    const third = ps.length ? `<section class="chart"><h2>Top players</h2><p class="note">Rating, ${esc(vev.name)}</p><div class="rlist" data-o-ps></div></section>`
       : kills.length ? `<section class="chart"><h2>Most kills</h2><div class="rlist${left ? ' cols2' : ''}" data-o-kills></div></section>` : '';
     // two cards side by side, a third full width below; with no standings the third moves up beside the matches
     out.innerHTML = `<div class="itiles">${tiles.join('')}</div>
@@ -1063,7 +1084,7 @@ async function orgPage() {
     if (!rows.length) return '';
     return `<section class="chart"><h2>Standing</h2><div class="stand">${rows.map(x => `<a class="st-row" href="/rankings?g=${x.g}">
       <span class="st-g">${esc(GAMES[x.g])}</span><span class="st-r"><b>#${x.pos}</b><em>of ${x.of} in India</em></span>
-      <span class="st-s">${num(x.t.pts)} ${x.g === 'bgmi' ? 'pts' : x.g === 'valorant' ? 'VLR' : 'VRS'}<i>${esc(SRC[x.g])}</i></span></a>`).join('')}</div></section>`;
+      <span class="st-s">${num(x.t.pts)} ${x.g === 'bgmi' ? 'pts' : 'rating'}</span></a>`).join('')}</div></section>`;
   };
   const out = $('[data-o-body]');
   const live = topLevel(ts).filter(t => t.state !== 'completed' && t.orgs?.includes(slug));
@@ -1140,7 +1161,7 @@ async function playersPage() {
     ranked.hidden = !picks.length;
     ranked.innerHTML = picks.map(([x, p]) => {
       const team = p.org && ORGS[p.org] ? ORGS[p.org].name : p.team || 'No team';
-      return `<a class="pod" href="${pHref(x, p.name)}"${tint(p.org)}><span class="pod-g">${esc(SHORT[x])} #${p.rank}</span>${logo(p.org, team, 'l')}<span class="pod-n">${esc(p.name)}</span><b>${x === 'valorant' ? p.r.toFixed(2) : num(p.pts)}</b><span class="pod-x">${esc(bare(team))}</span></a>`;
+      return `<a class="pod"${plink(x, p)}${tint(p.org)}><span class="pod-g">${esc(SHORT[x])} #${p.rank}</span>${logo(p.org, team, 'l')}<span class="pod-n">${esc(p.name)}</span><b>${x === 'valorant' ? p.r.toFixed(2) : num(p.pts)}</b><span class="pod-x">${esc(bare(team))}</span></a>`;
     }).join('');
     paint(ranked);
   };
@@ -1152,7 +1173,7 @@ async function playersPage() {
       .sort((a, b) => b.date.localeCompare(a.date));
     const newRows = news.map(t => `<a class="rrow" href="${pHref(t.game, t.pl)}"${tint(t.to_org)}><span class="rk wide">${day(t.date)}</span><span class="tm">${logo(t.to_org, '')}<span>${esc(t.pl)}</span></span><b>${esc(SHORT[t.game] || t.game)}</b><em>${esc(nameOf(t.to_org))}${t.to_role ? ', ' + esc(t.to_role.toLowerCase()) : ''}</em></a>`);
     const vp = (rt?.players?.valorant || []).filter(x => x.maps >= 10), kp = rk?.bgmi?.players || [];
-    const lead = (list, key, fmt, game) => list.slice().sort((a, b) => b[key] - a[key]).slice(0, 10).map((x, i) => `<a class="rrow" href="${pHref(game, x.name)}"${tint(x.org)}><span class="rk ${i < 3 ? 'p' + (i + 1) : ''}">${i + 1}</span><span class="tm">${logo(x.org, x.team || '')}<span>${esc(x.name)}</span></span><b>${fmt(x[key])}</b><em>${esc(x.org && ORGS[x.org] ? nameOf(x.org) : x.team || 'No team')}</em></a>`);
+    const lead = (list, key, fmt, game) => list.slice().sort((a, b) => b[key] - a[key]).slice(0, 10).map((x, i) => `<a class="rrow"${plink(game, x)}${tint(x.org)}><span class="rk ${i < 3 ? 'p' + (i + 1) : ''}">${i + 1}</span><span class="tm">${logo(x.org, x.team || '')}<span>${esc(x.name)}</span></span><b>${fmt(x[key])}</b><em>${esc(x.org && ORGS[x.org] ? nameOf(x.org) : x.team || 'No team')}</em></a>`);
     const tabs = [
       (!g || g === 'bgmi') && kp.length && ['BGMI finishes', lead(kp, 'finishes', v => v, 'bgmi')],
       (!g || g === 'valorant') && vp.length && ['VAL ACS', lead(vp, 'acs', v => v, 'valorant')],
@@ -1184,29 +1205,66 @@ async function playersPage() {
 }
 
 async function playerPage() {
-  const [all, rt, rk] = await Promise.all([load('players'), get('/data/ratings.json'), get('/data/rankings.json')]);
-  const g = params.get('g'), id = (params.get('id') || '').toLowerCase();
-  const p = all.find(x => x.game === g && x.id.toLowerCase() === id) || all.find(x => x.id.toLowerCase() === id);
-  if (!p) { $('[data-p-head]').innerHTML = `<div class="wrap page-head"><h1>${esc(params.get('id') || 'Player')}</h1><p>Not on an Indian roster we follow.</p></div>`; return; }
+  const g0 = params.get('g'), id = (params.get('id') || '').toLowerCase();
+  const pf = (g, pid) => `/data/player/${g}~${pid.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}.json`;
+  const [all, rt, rk, career] = await Promise.all([load('players'), get('/data/ratings.json'), get('/data/rankings.json'), g0 ? get(pf(g0, id)) : null]);
+  const p = all.find(x => x.game === g0 && x.id.toLowerCase() === id) || all.find(x => x.id.toLowerCase() === id);
+  // an old link by Krafton's ranked name goes to the roster player it belongs to
+  const kn = !p && (rk?.bgmi?.players || []).find(x => x.id && x.name.toLowerCase() === id);
+  if (kn) { location.replace(pHref('bgmi', kn.id)); return; }
+  if (!p) { $('[data-p-head]').innerHTML = `<div class="wrap page-head"><h1>${esc(params.get('id') || 'Player')}</h1><p>Not on an Indian roster right now.</p></div>`; return; }
   document.title = p.id + ' · IGC HQ';
   const others = all.filter(x => x.id.toLowerCase() === p.id.toLowerCase() && x !== p);
+  const team = p.org && ORGS[p.org] ? `<a href="${orgHref(p.org)}">${esc(ORGS[p.org].name)}</a>` : p.team ? esc(p.team) : 'No team';
+  const since = p.joined ? new Date(p.joined).toLocaleDateString('en-IN', { month: 'short', year: 'numeric' }) : '';
   $('[data-p-head]').innerHTML = `<section class="slab"${tint(p.org)}><div class="slab-in">${logo(p.org, p.team, 'xl')}
-    <div class="min0"><h1>${esc(p.id)}</h1><div class="facts">${gameTag(p.game)}${others.map(x => gameTag(x.game)).join('')}<span>${p.team ? named(p.org, p.team) : 'Free agent'}</span>${p.role ? `<span>${esc(p.role)}</span>` : ''}${p.joined ? `<span>joined ${esc(p.joined.slice(0, 7))}</span>` : ''}</div></div></div></section>`;
+    <div class="min0"><h1>${esc(p.id)}</h1><div class="facts">${gameTag(p.game)}${others.map(x => gameTag(x.game)).join('')}<span>${team}</span>${p.role ? `<span>${esc(p.role)}</span>` : ''}${since ? `<span>On the team since ${esc(since)}</span>` : ''}</div></div></div></section>`;
   paint($('[data-p-head]'));
-  // official numbers only: Krafton's player points for BGMI, VLR's stats for Valorant
+
+  // the numbers that matter for this title first, then what the career adds up to
   const low = p.id.toLowerCase();
-  const games = [p.game, ...others.map(x => x.game)];
-  const cell = (b, label, href) => `<${href ? `a href="${href}"` : 'div'} class="pc"><b>${b}</b><span>${esc(label)}</span></${href ? 'a' : 'div'}>`;
-  const cards = games.map(g => {
-    const kp = g === 'bgmi' ? (rk?.bgmi?.players || []).find(x => x.name.toLowerCase() === low) : null;
-    const v = g === 'valorant' ? (rt?.players?.valorant || []).find(x => x.name.toLowerCase() === low) : null;
-    if (!kp && !v) return '';
-    return `<section class="chart"><h2>${esc(GAMES[g] || g)}</h2><div class="pcs">
-      ${kp ? cell('#' + kp.rank, 'Krafton player ranking', '/rankings?g=bgmi') + cell(num(kp.pts), 'global points') + cell(kp.finishes, 'finishes') : ''}
-      ${v ? cell(v.r.toFixed(2), `VLR rating, ${v.maps} maps`, '/rankings?g=valorant') + cell(v.acs, 'ACS') + cell(v.kd.toFixed(2), 'K/D') + cell(v.kast + '%', 'KAST') + cell(v.adr, 'ADR') : ''}
-    </div></section>`;
-  }).join('');
-  $('[data-p-body]').innerHTML = `${cards ? `<div class="charts">${cards}</div>` : ''}<section><h2 class="h2">Moves</h2><div class="moves">${p.moves.map(([date, from, fo, to, too, role]) => `<div class="mv"><span class="when">${isoDay(date)}</span><div class="min0"><div class="path">${from ? `<span class="side-tag">${logo(fo, from)}${named(fo, from)}</span>` : '<span class="dim">no team</span>'}<span class="arrow">to</span>${to ? `<span class="side-tag to">${logo(too, to)}${named(too, to)}</span>` : '<span class="dim">no team</span>'}${role ? `<span class="dim">${esc(role.toLowerCase())}</span>` : ''}</div></div><span></span></div>`).join('') || empty('No moves on record.')}</div></section>`;
+  const kp = p.game === 'bgmi' ? (rk?.bgmi?.players || []).find(x => (x.id || '').toLowerCase() === low || x.name.toLowerCase() === low) : null;
+  const v = p.game === 'valorant' ? (rt?.players?.valorant || []).find(x => x.name.toLowerCase() === low) : null;
+  const rows = (career?.rows || []).filter(r => !/showmatch|scrim/i.test(r[3]));
+  const year = new Date(Date.now() - 365 * 86400000).toISOString().slice(0, 10);
+  const place = r => parseInt(r[1]) || 99;
+  const lastYear = rows.filter(r => r[0] >= year);
+  const tile = (b, label, href) => `<${href ? `a href="${href}"` : 'div'} class="ptile"><b>${b}</b><span>${esc(label)}</span></${href ? 'a' : 'div'}>`;
+  const tiles = [
+    kp && tile('#' + kp.rank, 'Player ranking, India', '/rankings?g=bgmi&v=players'),
+    kp && tile(num(kp.pts), 'Ranking points'),
+    kp && tile(kp.finishes, 'Finishes'),
+    v && tile(v.r.toFixed(2), `Rating over ${v.maps} maps`, '/rankings?g=valorant&v=players'),
+    v && tile(v.acs, 'Average combat score'),
+    v && tile(v.kd.toFixed(2), 'Kills per death'),
+    v && tile(v.kast + '%', 'Rounds with impact'),
+    rows.length && tile(lastYear.length, 'Events in the last year'),
+    rows.length && tile(rows.filter(r => place(r) === 1).length, 'Titles won'),
+    rows.length && tile(rows.filter(r => place(r) <= 3).length, 'Top three finishes'),
+    rows.length && tile(money(Math.round(rows.reduce((a, r) => a + (+r[5] || 0), 0))), 'Team prize money'),
+  ].filter(Boolean).slice(0, 4);
+  const mates = p.org ? all.filter(x => x.org === p.org && x.game === p.game && x !== p).sort((a, b) => (a.role ? 1 : 0) - (b.role ? 1 : 0) || a.id.localeCompare(b.id)) : [];
+  const day = d => new Date(d).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
+  const resRow = r => `<div class="rrow"><span class="rk ${place(r) <= 3 ? 'p' + place(r) : ''}">${esc(r[1].replace(/\s.*/, ''))}</span><span class="tm"><span title="${esc(r[3])}">${esc(evShort(r[3]))}</span></span><b>${+r[5] ? money(Math.round(+r[5])) : ''}</b><em>${esc(day(r[0]))}</em></div>`;
+  // each teammate's own official number beside them, where there is one
+  const statOf = x => {
+    const l = x.id.toLowerCase();
+    const k = x.game === 'bgmi' && (rk?.bgmi?.players || []).find(y => (y.id || '').toLowerCase() === l);
+    const r = x.game === 'valorant' && (rt?.players?.valorant || []).find(y => y.name.toLowerCase() === l && y.maps >= 10);
+    return k ? `#${k.rank}, ${num(k.pts)} pts` : r ? `${r.r.toFixed(2)} rating` : '';
+  };
+  const mateRow = x => `<a class="rrow" href="${pHref(x.game, x.id)}"${tint(x.org)}><span class="rk">${logo(x.org, x.team)}</span><span class="tm"><span>${esc(x.id)}</span></span><b>${esc(statOf(x))}</b><em>${esc(x.role || 'Player')}</em></a>`;
+  const moveRow2 = ([date, from, fo, to, too, role]) => `<div class="mv"><span class="when">${isoDay(date)}</span><div class="min0"><div class="path">${from ? `<span class="side-tag">${logo(fo, from)}${named(fo, from)}</span>` : '<span class="dim">no team</span>'}<span class="arrow">to</span>${to ? `<span class="side-tag to">${logo(too, to)}${named(too, to)}</span>` : '<span class="dim">no team</span>'}${role ? `<span class="dim">${esc(role.toLowerCase())}</span>` : ''}</div></div><span></span></div>`;
+  const right = mates.length
+    ? `<section class="chart"><h2>Teammates</h2><p class="note">${esc(ORGS[p.org]?.name || p.team)}, ${esc(GAMES[p.game] || p.game)}</p><div class="rlist fill" data-mates></div></section>`
+    : `<section class="chart"><h2>Moves</h2><div class="moves fill" data-pmoves></div></section>`;
+  const left = rows.length ? `<section class="chart"><h2>Results</h2><p class="note">Newest first</p><div class="rlist fill" data-res></div></section>` : '';
+  $('[data-p-body]').innerHTML = `${tiles.length ? `<div class="ptiles n${tiles.length}">${tiles.join('')}</div>` : ''}
+    <div class="two-col level${left ? '' : ' solo'}">${left}${right}</div>
+    ${mates.length && p.moves.length ? `<section><h2 class="h2">Moves</h2><div class="moves" data-pmoves></div></section>` : ''}`;
+  if (left) pagedList($('[data-res]'), rows.map(resRow), 8);
+  if (mates.length) pagedList($('[data-mates]'), mates.map(mateRow), 8);
+  if ($('[data-pmoves]')) pagedList($('[data-pmoves]'), p.moves.map(moveRow2), 6, 'No moves on record.');
   paint($('[data-p-body]'));
 }
 
@@ -1288,22 +1346,53 @@ async function comparePage() {
   gone.checked = !!qp('gone');
   let act = [];
   const pool = () => { act = orgs.filter(o => gone.checked || o.active || picks.includes(o.slug)).sort((a, b) => a.name.localeCompare(b.name)); };
-  let picks = (params.get('o') || 'godlike,s8ul').split(',').filter(s => ORGS[s]).slice(0, 3);
+  let picks = (params.get('o') || 'revenant-xspark,apex').split(',').filter(s => ORGS[s]).slice(0, 3);
   pool();
   if (picks.length < 2) picks = act.filter(o => o.active).slice(0, 2).map(o => o.slug);
   gone.addEventListener('change', () => { setParam('gone', gone.checked ? '1' : ''); pool(); drawPick(); });
+  // each slot is a team picker: crest and name on the button, a searchable list of teams behind it
   const pickEl = $('[data-pick]');
+  const chev = '<svg class="tp-ch" viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>';
   const drawPick = () => {
-    pickEl.innerHTML = picks.map((p, i) => `<select data-slot="${i}" aria-label="Team ${i + 1}">${act.map(o => `<option value="${o.slug}"${o.slug === p ? ' selected' : ''}>${esc(o.name)}</option>`).join('')}</select>${picks.length > 2 ? `<button class="rm" type="button" data-rm="${i}">Remove</button>` : ''}`).join('')
-      + (picks.length < 3 ? '<button class="add" type="button" data-add>Add a third team</button>' : '');
+    pickEl.innerHTML = picks.map((p, i) => `${i ? '<span class="tpk-vs">vs</span>' : ''}<div class="tpk" data-slot="${i}"${tint(p)}>
+      <button type="button" class="tpk-btn" aria-haspopup="listbox" aria-expanded="false">${logo(p, ORGS[p].name)}<span class="tpk-n">${esc(ORGS[p].name)}</span>${chev}</button>
+      ${picks.length > 2 ? `<button class="tpk-rm" type="button" data-rm="${i}" aria-label="Remove ${esc(ORGS[p].name)}">×</button>` : ''}
+      <div class="tpk-menu" hidden><input class="search tpk-q" type="search" placeholder="Search a team" aria-label="Search a team"><div class="tpk-list" role="listbox"></div></div></div>`).join('')
+      + (picks.length < 3 ? '<button class="tpk-add" type="button" data-add>+ Add a team</button>' : '');
+    paint(pickEl);
   };
-  pickEl.addEventListener('change', e => { const s = e.target.closest('[data-slot]'); if (!s) return; picks[+s.dataset.slot] = s.value; setParam('o', picks.join(',')); draw(); });
+  const fillList = (box, q = '') => {
+    const g = game(), i = +box.dataset.slot, low = q.trim().toLowerCase();
+    const list = act.filter(o => !picks.includes(o.slug) || picks[i] === o.slug)
+      .filter(o => !low || o.name.toLowerCase().includes(low) || (o.short || '').toLowerCase().includes(low))
+      .sort((a, b) => (g ? b.games.includes(g) - a.games.includes(g) : 0) || b.games.length - a.games.length || a.name.localeCompare(b.name));
+    $('.tpk-list', box).innerHTML = list.map(o => `<button type="button" role="option" class="tpk-o" data-o="${o.slug}" aria-selected="${o.slug === picks[i]}">${logo(o.slug, o.name)}<span class="tpk-on">${esc(o.name)}</span><span class="tpk-x">${o.games.length} ${o.games.length === 1 ? 'title' : 'titles'}</span></button>`).join('') || '<p class="empty">No team by that name.</p>';
+    paint($('.tpk-list', box));
+  };
+  const close = () => $$('.tpk', pickEl).forEach(t => { $('.tpk-menu', t).hidden = true; t.classList.remove('open'); $('.tpk-btn', t).setAttribute('aria-expanded', 'false'); });
+  const openBox = box => { close(); box.classList.add('open'); $('.tpk-menu', box).hidden = false; $('.tpk-btn', box).setAttribute('aria-expanded', 'true'); $('.tpk-q', box).value = ''; fillList(box); $('.tpk-list', box).scrollTop = 0; $('.tpk-q', box).focus({ preventScroll: true }); };
   pickEl.addEventListener('click', e => {
-    if (e.target.closest('[data-add]')) picks.push(act.find(o => o.active && !picks.includes(o.slug)).slug);
+    const box = e.target.closest('.tpk');
+    if (e.target.closest('.tpk-btn')) { box.classList.contains('open') ? close() : openBox(box); return; }
+    const o = e.target.closest('.tpk-o');
+    if (o) { picks[+box.dataset.slot] = o.dataset.o; close(); setParam('o', picks.join(',')); drawPick(); draw(); return; }
+    if (e.target.closest('[data-add]')) picks.push(act.find(x => x.active && !picks.includes(x.slug)).slug);
     else if (e.target.closest('[data-rm]')) picks.splice(+e.target.closest('[data-rm]').dataset.rm, 1);
     else return;
     setParam('o', picks.join(',')); drawPick(); draw();
   });
+  pickEl.addEventListener('input', e => { const q = e.target.closest('.tpk-q'); if (q) fillList(q.closest('.tpk'), q.value); });
+  pickEl.addEventListener('keydown', e => {
+    const box = e.target.closest('.tpk');
+    if (!box) return;
+    if (e.key === 'Escape') { close(); $('.tpk-btn', box).focus(); return; }
+    if (e.key === 'Enter' && e.target.closest('.tpk-q')) { e.preventDefault(); $('.tpk-o', box)?.click(); return; }
+    if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return;
+    e.preventDefault();
+    const all = $$('.tpk-o', box), i = all.indexOf(document.activeElement);
+    all[Math.max(0, Math.min(all.length - 1, i + (e.key === 'ArrowDown' ? 1 : -1)))]?.focus();
+  });
+  document.addEventListener('click', e => { if (!pickEl.contains(e.target)) close(); });
   const draw = () => {
     const g = game(), months = +period(), since = monthsBack(months);
     const span = months === 24 ? 'two years' : months + ' months';
@@ -1327,8 +1416,7 @@ async function comparePage() {
     const prizeRows = Object.keys(GAMES).filter(x => !g || x === g)
       .filter(x => picks.some(s => sumMonths(stats?.prize?.[s]?.[x], since) > 0))
       .flatMap(x => picks.map((s, i) => ({ label: i ? '' : GAMES[x], value: Math.round(sumMonths(stats?.prize?.[s]?.[x], since)), note: nameOf(s), color: colorOf(s, i) })));
-    $('[data-compare]').innerHTML = `<div class="cmp-names">${picks.map((s, i) => `<a href="${orgHref(s)}" data-c="${colorOf(s, i)}">${logo(s, '', 'l')}<h3>${esc(ORGS[s].name)}</h3></a>`).join('')}</div>
-      <div class="table-wrap"><table class="t cmp"><thead><tr><th>Last ${span}${g ? ', ' + esc(GAMES[g]) : ''}</th>${picks.map(s => `<th>${esc(nameOf(s))}</th>`).join('')}</tr></thead><tbody>
+    $('[data-compare]').innerHTML = `<div class="table-wrap"><table class="t cmp"><thead><tr><th>Last ${span}${g ? ', ' + esc(GAMES[g]) : ''}</th>${picks.map(s => `<th><a class="cmp-th" href="${orgHref(s)}" title="${esc(ORGS[s].name)}">${logo(s, ORGS[s].name)}</a></th>`).join('')}</tr></thead><tbody>
       ${rows.map(([k, vals, more, u]) => { const best = Math.max(...vals); return `<tr><td>${k}</td>${vals.map(v => `<td class="${more && v === best && vals.filter(x => x === best).length === 1 ? 'best' : ''}">${fmt(v, u)}</td>`).join('')}</tr>`; }).join('')}
       <tr><td>Form</td>${recs.map(r => `<td>${formStrip(r.form)}</td>`).join('')}</tr></tbody></table></div>
       ${(() => {
@@ -1363,11 +1451,11 @@ async function rankingsPage() {
   // one card per official list with its own teams/players switch; wide cards put rows in two columns
   const card = (g, wide) => {
     const src = rk[g], ps = src.players || [], pv = view[g] === 'players' && ps.length;
-    const note = pv ? (g === 'bgmi' ? 'Global points' : 'VLR rating, 10+ maps') : g === 'bgmi' ? 'Global points' : g === 'valorant' ? `Indian teams, ${src.region}` : '';
+    const note = pv ? (g === 'bgmi' ? 'Global points' : 'Rating, 10+ maps') : g === 'bgmi' ? 'Global points' : g === 'valorant' ? `Indian teams, ${src.region}` : '';
     return `<section class="chart rank-card" data-card="${g}"><div class="rank-top"><div><h2>${esc(GAMES[g])} ${pv ? 'players' : 'teams'}</h2><p class="note">${esc(note)}</p></div>
       ${ps.length ? `<div class="seg" data-view><button type="button" data-v="teams" class="${pv ? '' : 'on'}">Teams</button><button type="button" data-v="players" class="${pv ? 'on' : ''}">Players</button></div>` : ''}</div>
       <div class="rlist${wide ? ' cols2' : ''}" data-rl></div>
-      <div class="rank-foot"><a class="src" href="${esc(src.url)}" target="_blank" rel="noopener">${esc(src.source)}</a><span class="dim">Updated ${ago(rk.updated)}</span></div></section>`;
+      <div class="rank-foot"><span></span><span class="dim">Updated ${ago(rk.updated)}</span></div></section>`;
   };
   const fillCard = (g, wide) => {
     const el = $(`[data-card="${g}"] [data-rl]`, out), ps = rk[g].players || [], pv = view[g] === 'players' && ps.length;
@@ -1392,14 +1480,14 @@ async function rankingsPage() {
       lists.forEach(x => fillCard(x, lists.length < 2));
     } else if (listed(g)) {
       const src = rk[g], ps = src.players || [], pv = view[g] === 'players' && ps.length;
-      const top = pv ? ps.slice(0, 3).map(p => ({ org: p.org, name: p.name, href: pHref(g, p.name), val: g === 'valorant' ? p.r.toFixed(2) : num(p.pts), x: p.org && ORGS[p.org] ? ORGS[p.org].name : p.team || 'No team' }))
+      const top = pv ? ps.slice(0, 3).map(p => ({ org: p.org, name: p.name, href: (plink(g, p).match(/href="([^"]+)/) || [])[1] || '', val: g === 'valorant' ? p.r.toFixed(2) : num(p.pts), x: p.org && ORGS[p.org] ? ORGS[p.org].name : p.team || 'No team' }))
         : rankIndia(rk, g).map(t => ({ org: t.org, name: teamName(t), href: t.org ? orgHref(t.org) : '', val: num(t.pts), x: g === 'bgmi' ? `${t.wwcd} WWCD` : g === 'valorant' ? `#${t.rank} in ${src.region}` : `#${t.rank} in Asia` }));
       out.innerHTML = `${podium(top)}${card(g, true)}${pair(results(g), GAMES[g])}`;
       fillCard(g, true);
     } else {
       // no publisher ranks this title, so it shows what its teams won instead
       const r = results(g), wins = Object.fromEntries(r.titles), pods = Object.fromEntries(r.pods);
-      const why = RANKED.includes(g) && rk?.[g] ? `No Indian team in ${rk[g].source}${rk[g].region ? ', ' + rk[g].region : ''}` : `No official ranking for ${GAMES[g]}`;
+      const why = RANKED.includes(g) && rk?.[g] ? `No Indian team in the official ${rk[g].region || ''} ranking`.replace('  ', ' ') : `No official ranking for ${GAMES[g]}`;
       const row = ([o, v], i) => `<a class="rrow" href="${orgHref(o)}"${tint(o)}><span class="rk ${i < 3 ? 'p' + (i + 1) : ''}">${i + 1}</span><span class="tm">${logo(o, '')}<span>${esc(ORGS[o].name)}</span></span><b>${money(Math.round(v))}</b><em>${wins[o] || 0} won, ${pods[o] || 0} podiums</em></a>`;
       out.innerHTML = `${podium(r.prize.map(([o, v]) => ({ org: o, name: ORGS[o].name, href: orgHref(o), val: money(Math.round(v)), x: `${wins[o] || 0} won, ${pods[o] || 0} podiums` })))}
         <section class="chart rank-card"><div class="rank-top"><div><h2>Prize money</h2><p class="note">${esc(why)}. Last 12 months, USD</p></div></div><div class="rlist cols2" data-rl></div></section>
@@ -1440,8 +1528,51 @@ async function before(teams, game, time, same) {
 }
 
 // any head-to-head match on file: score, maps if known, past meetings and both teams' form
+// per-map rows for a match that isn't on VLR: Liquipedia's match popup from our copy of the event, else PandaScore's game winners
+const nk = v => String(v || '').toLowerCase().replace(/esports|gaming|team/g, '').replace(/[^a-z0-9]/g, '');
+async function mapsOf(m) {
+  const [a, b] = m.teams;
+  const orgA = a.org || orgByName(a.name), orgB = b.org || orgByName(b.name);
+  const same = (p, t, org) => (org && p.org === org) || (nk(p.team) && nk(p.team) === nk(t.name)) || (nk(p.short) && nk(p.short) === nk(t.short || t.name));
+  let rows = null, flip = false;
+  if (m.tid) {
+    const ids = [m.tid, ...[...TIDS].filter(id => id.startsWith(m.tid + '-'))].slice(0, 5);
+    for (const doc of await Promise.all(ids.map(id => get('/data/t/' + id + '.json')))) {
+      for (const sec of doc?.sections || []) {
+        if (sec.kind !== 'bracket' || !sec.maps) continue;
+        sec.games.forEach((g, i) => {
+          if (!sec.maps[i]?.length) return;
+          const straight = same(g[0], a, orgA) && same(g[1], b, orgB), crossed = same(g[0], b, orgB) && same(g[1], a, orgA);
+          if (!straight && !crossed) return;
+          const near = !sec.times?.[i] || Math.abs(sec.times[i] - m.time) < 18 * 3600;
+          if (near && (!rows || sec.times?.[i])) { rows = sec.maps[i]; flip = crossed && !straight; }
+        });
+      }
+    }
+  }
+  const name = t => named(t.org || orgByName(t.name), t.short || t.name);
+  if (rows) {
+    const list = rows.map(r => flip ? { ...r, a: r.b, b: r.a, w: r.w < 0 ? -1 : 1 - r.w } : r);
+    return `<section class="chart maps-card"><h2>Maps</h2><div class="mp-list">${list.map((r, i) => `<div class="mp-row${r.w === 0 ? ' wl' : r.w === 1 ? ' wr' : ''}">
+      <span class="mp-i">${i + 1}</span><span class="mp-s">${esc(r.a || (r.w === 0 ? 'W' : r.w === 1 ? 'L' : ''))}</span>
+      <span class="mp-mid"><b>${esc(r.m || 'Map ' + (i + 1))}</b>${r.x || r.t ? `<span>${esc([r.x, r.t].filter(Boolean).join(', '))}</span>` : ''}</span>
+      <span class="mp-s">${esc(r.b || (r.w === 1 ? 'W' : r.w === 0 ? 'L' : ''))}</span></div>`).join('')}</div>
+      <div class="mp-key"><span>${name(a)}</span><span>${name(b)}</span></div></section>`;
+  }
+  if (m.games_won?.length) {
+    return `<section class="chart maps-card"><h2>Games</h2><div class="mp-list">${m.games_won.map((g, i) => {
+      const t = m.teams[g.w];
+      return `<div class="mp-row${g.w === 0 ? ' wl' : g.w === 1 ? ' wr' : ''}"><span class="mp-i">${i + 1}</span><span class="mp-s">${g.w === 0 ? 'W' : 'L'}</span>
+        <span class="mp-mid"><b>${t ? name(t) + ' won' : 'Game ' + (i + 1)}</b>${g.t ? `<span>${esc(g.t)}</span>` : ''}</span><span class="mp-s">${g.w === 1 ? 'W' : 'L'}</span></div>`;
+    }).join('')}</div><div class="mp-key"><span>${name(a)}</span><span>${name(b)}</span></div></section>`;
+  }
+  if ((m.maps || []).length) return `<section class="map-sum"><div class="maps-list">${m.maps.map(mp => `<div><b>${esc(mp.map)}</b><span>${esc(mp.score.join(' - '))}</span></div>`).join('')}</div></section>`;
+  return '';
+}
+
 async function plainMatch(k, headEl, bodyEl) {
-  const all = await Matches.get(true);
+  // tagged with our event copy, so the map rows can be found in it
+  const all = tagEvents(await Matches.get(true), await load('tournaments'));
   const m = all.find(x => !x.ffa && x.teams?.length === 2 && mKey(x) === k);
   if (!m) { headEl.innerHTML = `<div class="wrap page-head"><h1>Match</h1><p>This match isn't on file any more.</p></div>`; return; }
   if (m.vlr) { location.replace('/match?id=' + m.vlr); return; }
@@ -1459,7 +1590,7 @@ async function plainMatch(k, headEl, bodyEl) {
     ${side(b, true)}</div>
     <div class="ms-facts facts">${gameTag(m.game)}<span>${eventLink(m)}</span>${m.stage ? `<span>${esc(m.stage)}</span>` : ''}${m.format ? `<span>${esc(m.format)}</span>` : ''}${m.done || live ? `<span>${day(m.time)}, ${clock(m.time)} IST</span>` : ''}</div></section>`;
   paint(headEl);
-  const maps = (m.maps || []).length ? `<section class="map-sum"><div class="maps-list">${m.maps.map(mp => `<div><b>${esc(mp.map)}</b><span>${esc(mp.score.join(' - '))}</span></div>`).join('')}</div></section>` : '';
+  const maps = await mapsOf(m);
   bodyEl.innerHTML = maps + await before(m.teams, m.game, m.time, x => x === m);
   paint(bodyEl);
 }
@@ -1577,7 +1708,7 @@ async function matchPage() {
   };
   const pull = async () => {
     const m = await fetch('/api/valo/match/' + id + '?v=2').then(r => r.ok ? r.json() : null).catch(() => null);
-    if (!m || m.error) { if (!last) headEl.innerHTML = `<div class="wrap page-head"><h1>Match</h1><p>VLR isn't answering right now, try again in a bit.</p></div>`; return; }
+    if (!m || m.error) { if (!last) headEl.innerHTML = `<div class="wrap page-head"><h1>Match</h1><p>Match details aren't loading right now, try again in a bit.</p></div>`; return; }
     last = tidyVal(m);
     await draw(last);
   };
@@ -1592,6 +1723,17 @@ document.addEventListener('click', e => {
   if (l) l.style.viewTransitionName = 'org-logo';
 });
 addEventListener('pageshow', () => $$('.logo').forEach(l => { if (l.style.viewTransitionName) l.style.viewTransitionName = ''; }));
+// no context menu, view-source or dev tools shortcuts outside text fields, and a warning in the console
+// against pasting code there (people get talked into it)
+const typing = e => e.target.closest?.('input, textarea, [contenteditable="true"]');
+document.addEventListener('contextmenu', e => { if (!typing(e)) e.preventDefault(); });
+document.addEventListener('keydown', e => {
+  const k = (e.key || '').toLowerCase(), mod = e.ctrlKey || e.metaKey;
+  if (k === 'f12' || (mod && e.shiftKey && ['i', 'j', 'c', 'k'].includes(k)) || (mod && e.altKey && ['i', 'j', 'c'].includes(k)) || (mod && ['u', 's'].includes(k) && !typing(e))) e.preventDefault();
+});
+document.addEventListener('dragstart', e => { if (e.target.closest?.('img')) e.preventDefault(); });
+console.log('%cStop', 'color:#E8475B;font:700 42px sans-serif');
+console.log('%cThis is a browser tool for developers. If someone told you to paste something here, it is a scam and can take over your accounts.', 'font:16px sans-serif');
 const header = $('.top');
 if (header) addEventListener('scroll', () => header.classList.toggle('scrolled', scrollY > 8), { passive: true });
 

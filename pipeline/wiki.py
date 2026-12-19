@@ -227,6 +227,10 @@ def absorb(keep, other, order):
     for k in ("event_url", "maps", "stage", "format", "event"):
         if not keep.get(k) and other.get(k):
             keep[k] = other[k]
+    if not keep.get("games_won") and other.get("games_won"):
+        # each game's winner by side, turned to keep's order of the two teams
+        flip = {j: i for i, j in enumerate(order)}
+        keep["games_won"] = [dict(g, w=flip.get(g["w"], -1)) for g in other["games_won"]]
     # a feed that's further along (live, or finished) has the fresher score
     ahead = _stage(other) > _stage(keep) or (_stage(other) == 1 == _stage(keep) and _rank(other) > _rank(keep) == 1)
     if ahead:

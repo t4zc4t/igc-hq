@@ -95,7 +95,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .top-in { max-width: 1280px; margin: 0 auto; padding: 0 clamp(16px, 3vw, 32px); height: 64px; display: flex; align-items: center; gap: 28px; }
 .brand { display: flex; align-items: center; gap: 10px; font: 800 22px var(--head); flex: 0 0 auto; }
 .brand img { border-radius: 8px; }
-/* the red seal from the profile, 本部 is headquarters */
+/* the red seal by the brand name */
 .brand .seal { display: inline-block; padding: 2px 6px 3px; border-radius: 3px; background: var(--gold-lo); color: #F4EDE2; font: 700 11px var(--body); letter-spacing: .06em; transform: rotate(-4deg); box-shadow: 0 2px 0 rgba(0, 0, 0, .25); }
 nav { display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; flex: 1; }
 nav a { flex: 0 0 auto; position: relative; padding: 8px 12px; color: var(--soft); font-weight: 500; }
@@ -375,9 +375,6 @@ table.cmp .best { color: var(--gold); font-weight: 700; }
 
 footer { position: relative; margin-top: 24px; background: var(--deep); }
 footer::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 1px; background: linear-gradient(90deg, transparent, var(--gold-lo), transparent); }
-.foot-in { max-width: 1280px; margin: 0 auto; padding: 28px clamp(16px, 3vw, 32px); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; font-size: 14px; color: var(--dim); }
-.foot-in a { text-decoration: underline; text-underline-offset: 3px; }
-.foot-in a:hover { color: var(--gold); }
 
 /* helpers, our CSP blocks inline styles */
 .mt8 { margin-top: 8px; } .mt16 { margin-top: 16px; } .fit { width: fit-content; } .min0 { min-width: 0; }
@@ -858,3 +855,75 @@ a.spot-in:hover .spot-t span { color: var(--gold); }
 .tp-dot.all { width: 12px; height: 12px; border-radius: 2px; background: none; box-shadow: none; --d: var(--c, var(--gold));
   background-image: radial-gradient(circle, var(--d) 2.2px, transparent 2.6px); background-size: 6px 6px; }
 .tp-btn { min-width: 150px; padding: 8px 12px 8px 10px; }
+/* footer: the brand and what it covers, every page in reach, where the data comes from */
+footer { overflow: hidden; }
+footer::after { content: none; position: absolute; right: clamp(-40px, -2vw, 0px); bottom: -46px; font: 700 clamp(120px, 16vw, 210px) / 1 var(--head); color: color-mix(in srgb, var(--gold-lo) 9%, transparent); pointer-events: none; transform: rotate(-8deg); }
+.foot-in { position: relative; z-index: 1; max-width: 1280px; margin: 0 auto; padding: clamp(36px, 5vw, 56px) clamp(16px, 3vw, 32px) 28px; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 2fr); gap: 32px clamp(32px, 6vw, 80px); }
+.foot-brand { display: flex; flex-direction: column; gap: 14px; }
+.foot-brand .brand { font-size: 20px; }
+.foot-brand p { color: var(--soft); font-size: 14.5px; max-width: 34ch; line-height: 1.55; margin: 0; }
+.foot-nav { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.foot-nav div { display: flex; flex-direction: column; gap: 9px; }
+.foot-nav h4 { margin: 0 0 4px; font: 600 11.5px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--dim); }
+.foot-nav a { color: var(--soft); font-size: 14.5px; width: fit-content; transition: color .2s, transform .2s var(--ease); }
+.foot-nav a:hover { color: var(--gold); transform: translateX(2px); }
+.foot-base { position: relative; z-index: 1; max-width: 1280px; margin: 0 auto; padding: 18px clamp(16px, 3vw, 32px) 26px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 24px; font-size: 13px; color: var(--dim); border-top: 1px solid color-mix(in srgb, var(--line) 70%, transparent); }
+.foot-base p { margin: 0; display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.foot-base a { color: var(--soft); text-decoration: underline; text-underline-offset: 3px; }
+.foot-base a:hover { color: var(--gold); }
+.dot-sep { width: 3px; height: 3px; border-radius: 50%; background: var(--dim); }
+@media (max-width: 899px) { .foot-in { grid-template-columns: minmax(0, 1fr); } .foot-nav { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+/* compare: a team picker per slot, crest and name, a searchable list behind it */
+.pick { gap: 12px; }
+.tpk { position: relative; }
+.tpk-btn { display: flex; align-items: center; gap: 12px; min-width: 240px; padding: 8px 14px 8px 8px; background: var(--s1); color: var(--text); border: 1px solid var(--line-2); border-radius: 8px; box-shadow: inset 3px 0 0 var(--c, var(--gold-lo)); font: 600 15px var(--body); cursor: pointer; transition: border-color .2s, background .2s; }
+.tpk-btn:hover, .tpk.open .tpk-btn { background: var(--s2); border-color: color-mix(in srgb, var(--c, var(--gold-lo)) 60%, var(--line-2)); }
+.tpk-btn:focus-visible, .tpk-o:focus-visible, .tpk-add:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.tpk-btn .logo { width: 34px; height: 34px; }
+.tpk-n { flex: 1; text-align: left; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 200px; }
+.tpk.open .tp-ch { transform: rotate(180deg); }
+.tpk-rm { position: absolute; top: -8px; right: -8px; width: 22px; height: 22px; border-radius: 50%; border: 1px solid var(--line-2); background: var(--s2); color: var(--dim); font-size: 14px; line-height: 1; cursor: pointer; }
+.tpk-rm:hover { color: var(--text); border-color: var(--gold-lo); }
+.tpk-vs { font: 600 12px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--dim); }
+.tpk-add { height: 52px; padding: 0 18px; border: 1px dashed var(--gold-lo); border-radius: 8px; background: none; color: var(--gold); font: 600 14px var(--body); cursor: pointer; transition: background .2s; }
+.tpk-add:hover { background: color-mix(in srgb, var(--gold) 10%, transparent); }
+.tpk-menu { position: absolute; left: 0; top: calc(100% + 8px); width: min(360px, calc(100vw - 24px)); padding: 10px; background: var(--s1); border: 1px solid var(--line-2); border-radius: 10px; box-shadow: 0 24px 48px -18px #000; z-index: 35; animation: tp-in .22s var(--ease); }
+.tpk-q { width: 100%; min-width: 0; margin-bottom: 8px; }
+.tpk-list { max-height: 320px; overflow-y: auto; display: flex; flex-direction: column; gap: 2px; scrollbar-width: thin; }
+.tpk-o { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 10px; width: 100%; padding: 7px 8px; background: none; border: 0; border-radius: 7px; color: var(--text); text-align: left; cursor: pointer; transition: background .15s; }
+.tpk-o:hover { background: var(--s2); }
+.tpk-o[aria-selected="true"] { background: color-mix(in srgb, var(--gold-lo) 18%, var(--s2)); box-shadow: inset 3px 0 0 var(--gold-lo); }
+.tpk-o .logo { width: 28px; height: 28px; }
+.tpk-on { font: 600 14px var(--body); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tpk-x { font-size: 12px; color: var(--dim); white-space: nowrap; }
+@media (max-width: 760px) { .tpk, .tpk-btn { width: 100%; min-width: 0; } .tpk-vs { width: 100%; text-align: center; } }
+[data-feature].tabbed .gpanes { flex: 1; }
+[data-feature] .gpane { display: flex; flex-direction: column; gap: 12px; }
+[data-feature] .gpane .f-body { flex: 1; }
+[data-feature] .gtabs button { max-width: 180px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+/* map rows on a match page: number, both scores, the map and its mode in the middle, the winner's side lit */
+.maps-card { margin-bottom: 24px; }
+.mp-list { display: flex; flex-direction: column; margin-top: 12px; }
+.mp-row { display: grid; grid-template-columns: 28px 64px minmax(0, 1fr) 64px; align-items: center; gap: 12px; padding: 12px 8px; border-bottom: 1px solid color-mix(in srgb, var(--line) 60%, transparent); }
+.mp-i { font: 600 12px var(--mono); color: var(--dim); }
+.mp-s { font: 600 22px var(--mono); text-align: center; color: var(--dim); }
+.mp-row.wl .mp-s:nth-of-type(2), .mp-row.wr .mp-s:last-child { color: var(--gold); }
+.mp-mid { display: flex; flex-direction: column; align-items: center; gap: 2px; text-align: center; min-width: 0; }
+.mp-mid b { font: 600 15px var(--body); }
+.mp-mid span { font-size: 12.5px; color: var(--dim); }
+.mp-key { display: grid; grid-template-columns: 28px 64px minmax(0, 1fr) 64px; gap: 12px; padding: 10px 8px 0; font-size: 12.5px; color: var(--dim); }
+.mp-key span:first-child { grid-column: 2; text-align: center; }
+.mp-key span:last-child { grid-column: 4; text-align: center; }
+.mp-key span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cmp-th { display: inline-flex; justify-content: flex-end; } .cmp-th .logo { width: 30px; height: 30px; }
+/* player page: four big numbers, then results beside teammates */
+.ptiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-bottom: 24px; }
+.ptiles.n3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.ptiles.n2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.ptiles.n1 { grid-template-columns: minmax(0, 1fr); }
+.ptile { display: flex; flex-direction: column; gap: 6px; padding: 18px 20px; background: var(--s1); border: 1px solid var(--line-2); border-radius: 8px; box-shadow: inset 3px 0 0 var(--gold-lo); transition: border-color .2s, transform .25s var(--ease); }
+a.ptile:hover { border-color: var(--gold-lo); transform: translateY(-2px); }
+.ptile b { font: 600 clamp(24px, 3vw, 34px) / 1 var(--mono); }
+.ptile span { font-size: 13px; color: var(--dim); }
+.rrow .rk .logo { width: 24px; height: 24px; }
+@media (max-width: 760px) { .ptiles, .ptiles.n3 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

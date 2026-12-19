@@ -13863,15 +13863,6 @@
  },
  {
   "game": "cs2",
-  "id": "dare",
-  "joined": "2026-07-??",
-  "moves": [],
-  "org": "voca",
-  "role": "",
-  "team": "Team Voca"
- },
- {
-  "game": "cs2",
   "id": "Defaulter",
   "joined": "2025-02-15",
   "moves": [
@@ -13939,33 +13930,6 @@
   "org": "",
   "role": "",
   "team": ""
- },
- {
-  "game": "cs2",
-  "id": "junior",
-  "joined": "2026-03-17",
-  "moves": [
-   [
-    "2026-03-17",
-    "",
-    "",
-    "team voca",
-    "voca",
-    ""
-   ]
-  ],
-  "org": "voca",
-  "role": "",
-  "team": "Team Voca"
- },
- {
-  "game": "cs2",
-  "id": "MarKE",
-  "joined": "2026-07-??",
-  "moves": [],
-  "org": "voca",
-  "role": "",
-  "team": "Team Voca"
  },
  {
   "game": "cs2",
@@ -14108,42 +14072,6 @@
   "org": "",
   "role": "",
   "team": ""
- },
- {
-  "game": "cs2",
-  "id": "SEMPHIS",
-  "joined": "2025-10-19",
-  "moves": [
-   [
-    "2025-10-19",
-    "getting info",
-    "",
-    "team voca",
-    "voca",
-    "Coach"
-   ]
-  ],
-  "org": "voca",
-  "role": "Coach",
-  "team": "Team Voca"
- },
- {
-  "game": "cs2",
-  "id": "snav",
-  "joined": "2025-10-19",
-  "moves": [
-   [
-    "2025-10-19",
-    "getting info",
-    "",
-    "team voca",
-    "voca",
-    ""
-   ]
-  ],
-  "org": "voca",
-  "role": "",
-  "team": "Team Voca"
  },
  {
   "game": "fc",

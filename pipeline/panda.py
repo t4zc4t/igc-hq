@@ -80,11 +80,20 @@ def row(m, game, org_of):
         teams.append({"name": t["name"], "short": t.get("acronym") or t["name"], "org": org_of.get(t["id"], ""),
                       "score": str(score.get(t["id"], "")) if m["status"] != "not_started" else "",
                       "won": m.get("winner_id") == t["id"]})
+    # each game's winner and length; the free plan gives no map names
+    side = {t["id"]: i for i, t in enumerate(opps)}
+    games = []
+    for g in sorted(m.get("games") or [], key=lambda g: g.get("position") or 0):
+        if g.get("status") != "finished" or not g.get("winner"):
+            continue
+        n = g.get("length") or 0
+        games.append({"w": side.get(g["winner"].get("id"), -1), "t": "%d:%02d" % (n // 60, n % 60) if n else ""})
     league = (m.get("league") or {}).get("name", "")
     serie = (m.get("serie") or {}).get("full_name", "")
     return {"time": stamp(m.get("begin_at") or m["scheduled_at"]), "done": done, "game": game,
             "live": m["status"] == "running", "format": "Bo%d" % m["number_of_games"] if m.get("number_of_games") else "",
-            "event": (league + " " + serie).strip(), "event_url": "", "teams": teams, "source": "pandascore"}
+            "event": (league + " " + serie).strip(), "event_url": "", "teams": teams, "source": "pandascore",
+            **({"games_won": games} if games else {})}
 
 
 def matches(orgs, today):
@@ -95,7 +104,7 @@ def matches(orgs, today):
     out = []
     since = (today - dt.timedelta(days=30)).isoformat()
     for game, slug in GAMES.items():
-        ids = {v["id"]: v["org"] for k, v in cache.items() if k.startswith(game + ":") and v["id"]}
+        ids = {v["id"]: v["org"] for k, v in cache.items() if k.startswith(game + ":") and v["id"] and v.get("org")}
         if not ids:
             continue
         keys = sorted(ids)

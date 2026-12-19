@@ -7403,51 +7403,6 @@
  },
  {
   "active": true,
-  "games": [
-   "cs2"
-  ],
-  "logo": "/assets/logos/voca.png",
-  "logo_dark": "/assets/logos/voca-dark.png",
-  "name": "Team Voca",
-  "short": "",
-  "slug": "voca",
-  "teams": [
-   {
-    "created": "2025-10-19",
-    "disbanded": "",
-    "doc": true,
-    "game": "cs2",
-    "links": {
-     "twitter": "Team_Voca"
-    },
-    "name": "Team Voca",
-    "page": "Team Voca",
-    "roster": [
-     {
-      "flag": "us",
-      "name": "junior",
-      "role": "",
-      "since": "2026-03-17"
-     },
-     {
-      "flag": "us",
-      "name": "snav",
-      "role": "",
-      "since": "2025-10-19"
-     },
-     {
-      "flag": "ca",
-      "name": "SEMPHIS",
-      "role": "Coach",
-      "since": "2025-10-19"
-     }
-    ],
-    "url": "https://liquipedia.net/counterstrike/Team_Voca"
-   }
-  ]
- },
- {
-  "active": true,
   "color": "#A9842C",
   "games": [
    "freefire"

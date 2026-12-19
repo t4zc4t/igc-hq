@@ -3202,318 +3202,6 @@
  },
  {
   "done": true,
-  "event": "Eagle Masters Series #4",
-  "event_url": "https://liquipedia.net/counterstrike/Dust2.us/Eagle_Masters_Series/4#Round_3",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "BOSS",
-    "org": "",
-    "score": "0",
-    "short": "BOSS",
-    "won": false
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   }
-  ],
-  "time": 1761177600
- },
- {
-  "done": true,
-  "event": "ESEA S55 - NA Elite #1",
-  "event_url": "https://liquipedia.net/counterstrike/ESEA/Season_55/Elite/North_America/1#Group_A",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "Reign Above",
-    "org": "",
-    "score": "0",
-    "short": "RA",
-    "won": false
-   }
-  ],
-  "time": 1761346800
- },
- {
-  "done": true,
-  "event": "ECL Season 50: NA Cup #4",
-  "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_50/North_America/Cup_4#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "True Synergy Gaming",
-    "org": "",
-    "score": "0",
-    "short": "TSG",
-    "won": false
-   }
-  ],
-  "time": 1761355200
- },
- {
-  "done": true,
-  "event": "NA Revival Series #10",
-  "event_url": "https://liquipedia.net/counterstrike/NA_Revival_Series/10#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "BOSS",
-    "org": "",
-    "score": "0",
-    "short": "BOSS",
-    "won": false
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   }
-  ],
-  "time": 1761418800
- },
- {
-  "done": true,
-  "event": "NA Revival Series #10",
-  "event_url": "https://liquipedia.net/counterstrike/NA_Revival_Series/10#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "NRG",
-    "org": "",
-    "score": "2",
-    "short": "NRG",
-    "won": true
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "0",
-    "short": "Voca",
-    "won": false
-   }
-  ],
-  "time": 1761494400
- },
- {
-  "done": true,
-  "event": "ECL Season 50: NA Cup #4",
-  "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_50/North_America/Cup_4#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "Team Aether",
-    "org": "",
-    "score": "0",
-    "short": "Aether",
-    "won": false
-   }
-  ],
-  "time": 1761530400
- },
- {
-  "done": true,
-  "event": "Eagle Masters Series #4",
-  "event_url": "https://liquipedia.net/counterstrike/Dust2.us/Eagle_Masters_Series/4#Playoffs",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "regain",
-    "org": "",
-    "score": "0",
-    "short": "regain",
-    "won": false
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   }
-  ],
-  "time": 1761862200
- },
- {
-  "done": true,
-  "event": "ESEA S55 - NA Elite #1",
-  "event_url": "https://liquipedia.net/counterstrike/ESEA/Season_55/Elite/North_America/1#Playoffs",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "Squeegee",
-    "org": "",
-    "score": "0",
-    "short": "Squeegee",
-    "won": false
-   }
-  ],
-  "time": 1762030800
- },
- {
-  "done": true,
-  "event": "Eagle Masters Series #4",
-  "event_url": "https://liquipedia.net/counterstrike/Dust2.us/Eagle_Masters_Series/4#Playoffs",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "SportsBetExpert",
-    "org": "",
-    "score": "0",
-    "short": "SBE",
-    "won": false
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   }
-  ],
-  "time": 1762305300
- },
- {
-  "done": true,
-  "event": "Eagle Masters Series #4",
-  "event_url": "https://liquipedia.net/counterstrike/Dust2.us/Eagle_Masters_Series/4#Playoffs",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Marsborne",
-    "org": "",
-    "score": "2",
-    "short": "Marsborne",
-    "won": true
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "1",
-    "short": "Voca",
-    "won": false
-   }
-  ],
-  "time": 1762390800
- },
- {
-  "done": true,
-  "event": "ESEA S55 - NA Elite #1",
-  "event_url": "https://liquipedia.net/counterstrike/ESEA/Season_55/Elite/North_America/1#Playoffs",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "MAZRAEA",
-    "org": "",
-    "score": "0",
-    "short": "MAZRAEA",
-    "won": false
-   }
-  ],
-  "time": 1762560000
- },
- {
-  "done": true,
-  "event": "ESEA S55 - NA Elite #1",
-  "event_url": "https://liquipedia.net/counterstrike/ESEA/Season_55/Elite/North_America/1#Playoffs",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "SportsBetExpert",
-    "org": "",
-    "score": "0",
-    "short": "SBE",
-    "won": false
-   }
-  ],
-  "time": 1762732800
- },
- {
-  "done": true,
-  "event": "ECL Season 50: NA Cup #4",
-  "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_50/North_America/Cup_4#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "Marsborne",
-    "org": "",
-    "score": "0",
-    "short": "Marsborne",
-    "won": false
-   }
-  ],
-  "time": 1762826400
- },
- {
-  "done": true,
   "event": "Mythic Showdown S2",
   "event_url": "https://liquipedia.net/mobilelegends/Mythic_Showdown/Season_2/Swiss_Stage#Round_1",
   "format": "",
@@ -3607,126 +3295,6 @@
    }
   ],
   "time": 1763058600
- },
- {
-  "done": true,
-  "event": "ECL Season 50: NA Cup #4",
-  "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_50/North_America/Cup_4#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "SkinRave Esports",
-    "org": "",
-    "score": "2",
-    "short": "SkinRave",
-    "won": true
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "1",
-    "short": "Voca",
-    "won": false
-   }
-  ],
-  "time": 1763085600
- },
- {
-  "done": true,
-  "event": "ECL Season 50: NA Cup #4",
-  "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_50/North_America/Cup_4#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "0",
-    "short": "Voca",
-    "won": false
-   },
-   {
-    "name": "Marsborne",
-    "org": "",
-    "score": "2",
-    "short": "Marsborne",
-    "won": true
-   }
-  ],
-  "time": 1763172000
- },
- {
-  "done": true,
-  "event": "NA Revival Series #11",
-  "event_url": "https://liquipedia.net/counterstrike/NA_Revival_Series/11#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "Phoenix",
-    "org": "",
-    "score": "0",
-    "short": "Phoenix",
-    "won": false
-   }
-  ],
-  "time": 1763243400
- },
- {
-  "done": true,
-  "event": "NA Revival Series #11",
-  "event_url": "https://liquipedia.net/counterstrike/NA_Revival_Series/11#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "Marsborne",
-    "org": "",
-    "score": "0",
-    "short": "Marsborne",
-    "won": false
-   }
-  ],
-  "time": 1763320800
- },
- {
-  "done": true,
-  "event": "NA Revival Series #11",
-  "event_url": "https://liquipedia.net/counterstrike/NA_Revival_Series/11#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "SkinRave Esports",
-    "org": "",
-    "score": "2",
-    "short": "SkinRave",
-    "won": true
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "1",
-    "short": "Voca",
-    "won": false
-   }
-  ],
-  "time": 1763330400
  },
  {
   "done": true,
@@ -4426,30 +3994,6 @@
  },
  {
   "done": true,
-  "event": "Eagle Masters Series #5",
-  "event_url": "https://liquipedia.net/counterstrike/Dust2.us/Eagle_Masters_Series/5#Round_1",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "Straight2Killin",
-    "org": "",
-    "score": "0",
-    "short": "S2K",
-    "won": false
-   }
-  ],
-  "time": 1764638100
- },
- {
-  "done": true,
   "event": "Mythic Showdown S2",
   "event_url": "https://liquipedia.net/mobilelegends/Mythic_Showdown/Season_2/Group_Stage#Day_6",
   "format": "",
@@ -4666,30 +4210,6 @@
  },
  {
   "done": true,
-  "event": "Eagle Masters Series #5",
-  "event_url": "https://liquipedia.net/counterstrike/Dust2.us/Eagle_Masters_Series/5#Round_2",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "Akimbo Esports",
-    "org": "",
-    "score": "0",
-    "short": "Akimbo",
-    "won": false
-   }
-  ],
-  "time": 1764897000
- },
- {
-  "done": true,
   "event": "Mythic Showdown S2",
   "event_url": "https://liquipedia.net/mobilelegends/Mythic_Showdown/Season_2/Group_Stage#Day_9",
   "format": "",
@@ -4738,30 +4258,6 @@
  },
  {
   "done": true,
-  "event": "Eagle Masters Series #5",
-  "event_url": "https://liquipedia.net/counterstrike/Dust2.us/Eagle_Masters_Series/5#Round_3",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "InControl",
-    "org": "",
-    "score": "0",
-    "short": "InControl",
-    "won": false
-   }
-  ],
-  "time": 1765156200
- },
- {
-  "done": true,
   "event": "Ascend Breakpoint 2025",
   "event_url": "",
   "format": "",
@@ -4796,30 +4292,6 @@
   ],
   "time": 1765453500,
   "vlr": 595610
- },
- {
-  "done": true,
-  "event": "Eagle Masters Series #5",
-  "event_url": "https://liquipedia.net/counterstrike/Dust2.us/Eagle_Masters_Series/5#Playoffs",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Straight2Killin",
-    "org": "",
-    "score": "0",
-    "short": "S2K",
-    "won": false
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   }
-  ],
-  "time": 1765681200
  },
  {
   "done": true,
@@ -4943,30 +4415,6 @@
  },
  {
   "done": true,
-  "event": "Eagle Masters Series #5",
-  "event_url": "https://liquipedia.net/counterstrike/Dust2.us/Eagle_Masters_Series/5#Playoffs",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "SkinRave Esports",
-    "org": "",
-    "score": "0",
-    "short": "SkinRave",
-    "won": false
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   }
-  ],
-  "time": 1766106000
- },
- {
-  "done": true,
   "event": "Mythic Showdown S2",
   "event_url": "https://liquipedia.net/mobilelegends/Mythic_Showdown/Season_2/Playoffs#Playoffs",
   "format": "",
@@ -5012,30 +4460,6 @@
    }
   ],
   "time": 1766147400
- },
- {
-  "done": true,
-  "event": "Eagle Masters Series #5",
-  "event_url": "https://liquipedia.net/counterstrike/Dust2.us/Eagle_Masters_Series/5#Playoffs",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "BOSS",
-    "org": "",
-    "score": "0",
-    "short": "BOSS",
-    "won": false
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   }
-  ],
-  "time": 1766194200
  },
  {
   "done": true,
@@ -5178,174 +4602,6 @@
  },
  {
   "done": true,
-  "event": "FRAG Miami 2 2026",
-  "event_url": "https://liquipedia.net/counterstrike/FRAG/2026/Miami#Group_B",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "Outfit 49",
-    "org": "",
-    "score": "0",
-    "short": "Outfit 49",
-    "won": false
-   }
-  ],
-  "time": 1767452400
- },
- {
-  "done": true,
-  "event": "FRAG Miami 2 2026",
-  "event_url": "https://liquipedia.net/counterstrike/FRAG/2026/Miami#Group_B",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "M80",
-    "org": "",
-    "score": "2",
-    "short": "M80",
-    "won": true
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "1",
-    "short": "Voca",
-    "won": false
-   }
-  ],
-  "time": 1767460500
- },
- {
-  "done": true,
-  "event": "FRAG Miami 2 2026",
-  "event_url": "https://liquipedia.net/counterstrike/FRAG/2026/Miami#Group_B",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "Outfit 49",
-    "org": "",
-    "score": "0",
-    "short": "Outfit 49",
-    "won": false
-   }
-  ],
-  "time": 1767472200
- },
- {
-  "done": true,
-  "event": "FRAG Miami 2 2026",
-  "event_url": "https://liquipedia.net/counterstrike/FRAG/2026/Miami#Playoffs",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "NRG",
-    "org": "",
-    "score": "2",
-    "short": "NRG",
-    "won": true
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "1",
-    "short": "Voca",
-    "won": false
-   }
-  ],
-  "time": 1767539700
- },
- {
-  "done": true,
-  "event": "fl0m's Mythical LAN",
-  "event_url": "https://liquipedia.net/counterstrike/Fl0m%27s_Mythical_LAN#Group_A",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "SkinRave Esports",
-    "org": "",
-    "score": "1",
-    "short": "SkinRave",
-    "won": false
-   }
-  ],
-  "time": 1768009800
- },
- {
-  "done": true,
-  "event": "fl0m's Mythical LAN",
-  "event_url": "https://liquipedia.net/counterstrike/Fl0m%27s_Mythical_LAN#Group_A",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "NRG",
-    "org": "",
-    "score": "2",
-    "short": "NRG",
-    "won": true
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "0",
-    "short": "Voca",
-    "won": false
-   }
-  ],
-  "time": 1768068900
- },
- {
-  "done": true,
-  "event": "fl0m's Mythical LAN",
-  "event_url": "https://liquipedia.net/counterstrike/Fl0m%27s_Mythical_LAN#Group_A",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "SkinRave Esports",
-    "org": "",
-    "score": "1",
-    "short": "SkinRave",
-    "won": false
-   }
-  ],
-  "time": 1768088100
- },
- {
-  "done": true,
   "event": "ACL26 IN Grp.S",
   "event_url": "https://liquipedia.net/pokemon/UNITE_Asia_Champions_League/2026/India/Group_Stage#Day_4",
   "format": "",
@@ -5367,30 +4623,6 @@
    }
   ],
   "time": 1768127400
- },
- {
-  "done": true,
-  "event": "fl0m's Mythical LAN",
-  "event_url": "https://liquipedia.net/counterstrike/Fl0m%27s_Mythical_LAN#Playoffs",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "0",
-    "short": "Voca",
-    "won": false
-   },
-   {
-    "name": "M80",
-    "org": "",
-    "score": "2",
-    "short": "M80",
-    "won": true
-   }
-  ],
-  "time": 1768154400
  },
  {
   "done": true,
@@ -5490,102 +4722,6 @@
  },
  {
   "done": true,
-  "event": "Ace NA Masters Open Qual",
-  "event_url": "https://liquipedia.net/counterstrike/Liga_Ace_Esports/North_American_Masters/2026/Spring/Qualifier#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "13",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "AURA Esports",
-    "org": "",
-    "score": "3",
-    "short": "AURA",
-    "won": false
-   }
-  ],
-  "time": 1770167100
- },
- {
-  "done": true,
-  "event": "Ace NA Masters Open Qual",
-  "event_url": "https://liquipedia.net/counterstrike/Liga_Ace_Esports/North_American_Masters/2026/Spring/Qualifier#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "Team Aether",
-    "org": "",
-    "score": "0",
-    "short": "Aether",
-    "won": false
-   }
-  ],
-  "time": 1770246000
- },
- {
-  "done": true,
-  "event": "Ace North American Masters",
-  "event_url": "https://liquipedia.net/counterstrike/Liga_Ace_Esports/North_American_Masters/2026/Spring#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "Marsborne",
-    "org": "",
-    "score": "1",
-    "short": "Marsborne",
-    "won": false
-   }
-  ],
-  "time": 1770408000
- },
- {
-  "done": true,
-  "event": "Ace North American Masters",
-  "event_url": "https://liquipedia.net/counterstrike/Liga_Ace_Esports/North_American_Masters/2026/Spring#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "NRG",
-    "org": "",
-    "score": "2",
-    "short": "NRG",
-    "won": true
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "1",
-    "short": "Voca",
-    "won": false
-   }
-  ],
-  "time": 1770483600
- },
- {
-  "done": true,
   "event": "UNITE Winter - India",
   "event_url": "https://liquipedia.net/pokemon/Pokemon_UNITE_Winter_Tournament/2026/India#Results",
   "format": "",
@@ -5658,54 +4794,6 @@
  },
  {
   "done": true,
-  "event": "IEM Atlanta 2026: AME Qual",
-  "event_url": "https://liquipedia.net/counterstrike/Intel_Extreme_Masters/2026/Atlanta/Qualifier/Americas#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Wildcard",
-    "org": "",
-    "score": "2",
-    "short": "Wildcard",
-    "won": true
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "1",
-    "short": "Voca",
-    "won": false
-   }
-  ],
-  "time": 1770750000
- },
- {
-  "done": true,
-  "event": "IEM Atlanta 2026: AME Qual",
-  "event_url": "https://liquipedia.net/counterstrike/Intel_Extreme_Masters/2026/Atlanta/Qualifier/Americas#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "ex-SkinRave Esports",
-    "org": "",
-    "score": "0",
-    "short": "ex-SkinRave",
-    "won": false
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   }
-  ],
-  "time": 1770765000
- },
- {
-  "done": true,
   "event": "RxG Cup",
   "event_url": "https://liquipedia.net/mobilelegends/Rai_Star_x_Gyan_Gaming_Cup#Group_A",
   "format": "",
@@ -5727,78 +4815,6 @@
    }
   ],
   "time": 1770814800
- },
- {
-  "done": true,
-  "event": "IEM Atlanta 2026: AME Qual",
-  "event_url": "https://liquipedia.net/counterstrike/Intel_Extreme_Masters/2026/Atlanta/Qualifier/Americas#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "SportsBetExpert",
-    "org": "",
-    "score": "0",
-    "short": "SBE",
-    "won": false
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   }
-  ],
-  "time": 1770836400
- },
- {
-  "done": true,
-  "event": "IEM Atlanta 2026: AME Qual",
-  "event_url": "https://liquipedia.net/counterstrike/Intel_Extreme_Masters/2026/Atlanta/Qualifier/Americas#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "BOSS",
-    "org": "",
-    "score": "0",
-    "short": "BOSS",
-    "won": false
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   }
-  ],
-  "time": 1770847200
- },
- {
-  "done": true,
-  "event": "IEM Atlanta 2026: AME Qual",
-  "event_url": "https://liquipedia.net/counterstrike/Intel_Extreme_Masters/2026/Atlanta/Qualifier/Americas#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Wildcard",
-    "org": "",
-    "score": "2",
-    "short": "Wildcard",
-    "won": true
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "1",
-    "short": "Voca",
-    "won": false
-   }
-  ],
-  "time": 1770861300
  },
  {
   "done": true,
@@ -5986,30 +5002,6 @@
  },
  {
   "done": true,
-  "event": "ECL Season 51: NA Cup #1",
-  "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_51/North_America/Cup_1#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "Zomblers",
-    "org": "",
-    "score": "1",
-    "short": "Zomblers",
-    "won": false
-   }
-  ],
-  "time": 1771380000
- },
- {
-  "done": true,
   "event": "RxG Cup",
   "event_url": "https://liquipedia.net/mobilelegends/Rai_Star_x_Gyan_Gaming_Cup#Grand_Final",
   "format": "",
@@ -6031,150 +5023,6 @@
    }
   ],
   "time": 1771428900
- },
- {
-  "done": true,
-  "event": "ECL Season 51: NA Cup #1",
-  "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_51/North_America/Cup_1#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "Mythic",
-    "org": "",
-    "score": "0",
-    "short": "Mythic",
-    "won": false
-   }
-  ],
-  "time": 1771466400
- },
- {
-  "done": true,
-  "event": "ECL Season 51: NA Cup #1",
-  "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_51/North_America/Cup_1#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "Marsborne",
-    "org": "",
-    "score": "1",
-    "short": "Marsborne",
-    "won": false
-   }
-  ],
-  "time": 1771639200
- },
- {
-  "done": true,
-  "event": "ECL Season 51: NA Cup #1",
-  "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_51/North_America/Cup_1#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "M80",
-    "org": "",
-    "score": "2",
-    "short": "M80",
-    "won": true
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "0",
-    "short": "Voca",
-    "won": false
-   }
-  ],
-  "time": 1771812000
- },
- {
-  "done": true,
-  "event": "ECL Season 51: NA Cup #1",
-  "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_51/North_America/Cup_1#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "Marsborne",
-    "org": "",
-    "score": "0",
-    "short": "Marsborne",
-    "won": false
-   }
-  ],
-  "time": 1771898400
- },
- {
-  "done": true,
-  "event": "ECL Season 51: NA Cup #1",
-  "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_51/North_America/Cup_1#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "M80",
-    "org": "",
-    "score": "2",
-    "short": "M80",
-    "won": true
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "1",
-    "short": "Voca",
-    "won": false
-   }
-  ],
-  "time": 1771984800
- },
- {
-  "done": true,
-  "event": "PGL Bucharest 2026: NA Qual",
-  "event_url": "https://liquipedia.net/counterstrike/PGL/2026/Bucharest/North_America#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "Fisher College",
-    "org": "",
-    "score": "0",
-    "short": "Fisher",
-    "won": false
-   }
-  ],
-  "time": 1772161200
  },
  {
   "done": true,
@@ -6250,54 +5098,6 @@
  },
  {
   "done": true,
-  "event": "PGL Bucharest 2026: NA Qual",
-  "event_url": "https://liquipedia.net/counterstrike/PGL/2026/Bucharest/North_America#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "Life's A Game",
-    "org": "",
-    "score": "0",
-    "short": "LAG",
-    "won": false
-   }
-  ],
-  "time": 1772247600
- },
- {
-  "done": true,
-  "event": "PGL Bucharest 2026: NA Qual",
-  "event_url": "https://liquipedia.net/counterstrike/PGL/2026/Bucharest/North_America#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "Wildcard",
-    "org": "",
-    "score": "0",
-    "short": "Wildcard",
-    "won": false
-   }
-  ],
-  "time": 1772334000
- },
- {
-  "done": true,
   "event": "BSC 26: RTBC SEA",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2026/Road_to_Brawl_Cup_SESA/Regional_League/Southeast_Asia#Regional_Finals",
   "format": "",
@@ -6343,30 +5143,6 @@
    }
   ],
   "time": 1772362800
- },
- {
-  "done": true,
-  "event": "PGL Bucharest 2026: NA Qual",
-  "event_url": "https://liquipedia.net/counterstrike/PGL/2026/Bucharest/North_America#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "3",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "Wildcard",
-    "org": "",
-    "score": "2",
-    "short": "Wildcard",
-    "won": false
-   }
-  ],
-  "time": 1772406000
  },
  {
   "done": true,
@@ -7401,30 +6177,6 @@
  },
  {
   "done": true,
-  "event": "Parken Championship #2",
-  "event_url": "https://liquipedia.net/counterstrike/Parken_Challenger_Championship/2#Group_B",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "8",
-    "short": "Voca",
-    "won": false
-   },
-   {
-    "name": "AM Gaming",
-    "org": "",
-    "score": "13",
-    "short": "AM",
-    "won": true
-   }
-  ],
-  "time": 1772973000
- },
- {
-  "done": true,
   "event": "BSC 26: RTBC Dec.",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Championship/2026/Road_to_Brawl_Cup_SESA/Decider_Playoffs#Day_2",
   "format": "",
@@ -7470,102 +6222,6 @@
    }
   ],
   "time": 1772980200
- },
- {
-  "done": true,
-  "event": "Parken Championship #2",
-  "event_url": "https://liquipedia.net/counterstrike/Parken_Challenger_Championship/2#Group_B",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "13",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "KOLESIE",
-    "org": "",
-    "score": "9",
-    "short": "KOLESIE",
-    "won": false
-   }
-  ],
-  "time": 1772983800
- },
- {
-  "done": true,
-  "event": "Parken Championship #2",
-  "event_url": "https://liquipedia.net/counterstrike/Parken_Challenger_Championship/2#Group_B",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "FOKUS",
-    "org": "",
-    "score": "11",
-    "short": "FOKUS",
-    "won": false
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "13",
-    "short": "Voca",
-    "won": true
-   }
-  ],
-  "time": 1772994600
- },
- {
-  "done": true,
-  "event": "Parken Championship #2",
-  "event_url": "https://liquipedia.net/counterstrike/Parken_Challenger_Championship/2#Group_B",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Avanti Esport",
-    "org": "",
-    "score": "2",
-    "short": "Avanti",
-    "won": false
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "13",
-    "short": "Voca",
-    "won": true
-   }
-  ],
-  "time": 1773000000
- },
- {
-  "done": true,
-  "event": "Parken Championship #2",
-  "event_url": "https://liquipedia.net/counterstrike/Parken_Challenger_Championship/2#Group_B",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Betclic Apogee Esports",
-    "org": "",
-    "score": "6",
-    "short": "Apogee",
-    "won": false
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "13",
-    "short": "Voca",
-    "won": true
-   }
-  ],
-  "time": 1773003600
  },
  {
   "done": true,
@@ -7847,30 +6503,6 @@
  },
  {
   "done": true,
-  "event": "Parken Championship #2",
-  "event_url": "https://liquipedia.net/counterstrike/Parken_Challenger_Championship/2#Playoffs",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "0",
-    "short": "Voca",
-    "won": false
-   },
-   {
-    "name": "Johnny Speeds",
-    "org": "",
-    "score": "2",
-    "short": "JS",
-    "won": true
-   }
-  ],
-  "time": 1773046800
- },
- {
-  "done": true,
   "event": "VCL 26: SA Split 1",
   "event_url": "",
   "format": "",
@@ -8149,30 +6781,6 @@
  },
  {
   "done": true,
-  "event": "Parken Championship #2",
-  "event_url": "https://liquipedia.net/counterstrike/Parken_Challenger_Championship/2#Playoffs",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "FOKUS",
-    "org": "",
-    "score": "1",
-    "short": "FOKUS",
-    "won": false
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   }
-  ],
-  "time": 1773061200
- },
- {
-  "done": true,
   "event": "VCL 26: SA Split 1",
   "event_url": "",
   "format": "",
@@ -8353,54 +6961,6 @@
   ],
   "time": 1773066600,
   "vlr": 636676
- },
- {
-  "done": true,
-  "event": "Parken Championship #2",
-  "event_url": "https://liquipedia.net/counterstrike/Parken_Challenger_Championship/2#Playoffs",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "MASONIC",
-    "org": "",
-    "score": "1",
-    "short": "MASON",
-    "won": false
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   }
-  ],
-  "time": 1773075000
- },
- {
-  "done": true,
-  "event": "Parken Championship #2",
-  "event_url": "https://liquipedia.net/counterstrike/Parken_Challenger_Championship/2#Playoffs",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "1",
-    "short": "Voca",
-    "won": false
-   },
-   {
-    "name": "AM Gaming",
-    "org": "",
-    "score": "2",
-    "short": "AM",
-    "won": true
-   }
-  ],
-  "time": 1773087300
  },
  {
   "done": true,
@@ -8665,102 +7225,6 @@
   ],
   "time": 1773153000,
   "vlr": 637628
- },
- {
-  "done": true,
-  "event": "Roman Imperium Cup VI",
-  "event_url": "https://liquipedia.net/counterstrike/Roman_Imperium_Cup/6#Group_B",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "W",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "Iedopieca",
-    "org": "",
-    "score": "FF",
-    "short": "Iedopieca",
-    "won": false
-   }
-  ],
-  "time": 1773342900
- },
- {
-  "done": true,
-  "event": "Roman Imperium Cup VI",
-  "event_url": "https://liquipedia.net/counterstrike/Roman_Imperium_Cup/6#Group_B",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "13",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "SAW",
-    "org": "",
-    "score": "6",
-    "short": "SAW",
-    "won": false
-   }
-  ],
-  "time": 1773346500
- },
- {
-  "done": true,
-  "event": "Roman Imperium Cup VI",
-  "event_url": "https://liquipedia.net/counterstrike/Roman_Imperium_Cup/6#Group_B",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "EYEBALLERS",
-    "org": "",
-    "score": "13",
-    "short": "EYE",
-    "won": true
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "10",
-    "short": "Voca",
-    "won": false
-   }
-  ],
-  "time": 1773351000
- },
- {
-  "done": true,
-  "event": "Roman Imperium Cup VI",
-  "event_url": "https://liquipedia.net/counterstrike/Roman_Imperium_Cup/6#Group_B",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Ninjas in Pyjamas",
-    "org": "",
-    "score": "13",
-    "short": "NIP",
-    "won": true
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "5",
-    "short": "Voca",
-    "won": false
-   }
-  ],
-  "time": 1773355200
  },
  {
   "done": true,
@@ -9358,30 +7822,6 @@
  },
  {
   "done": true,
-  "event": "NSTLGA Washington Open",
-  "event_url": "https://liquipedia.net/counterstrike/Generation_NSTLGA/Washington_Open#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "West Coast Grinders",
-    "org": "",
-    "score": "0",
-    "short": "WCG",
-    "won": false
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   }
-  ],
-  "time": 1774141200
- },
- {
-  "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_7_&_8",
   "format": "",
@@ -9474,30 +7914,6 @@
   ],
   "time": 1774186200,
   "vlr": 642888
- },
- {
-  "done": true,
-  "event": "NSTLGA Washington Open",
-  "event_url": "https://liquipedia.net/counterstrike/Generation_NSTLGA/Washington_Open#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Imperial Esports",
-    "org": "",
-    "score": "0",
-    "short": "Imperial",
-    "won": false
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   }
-  ],
-  "time": 1774224000
  },
  {
   "done": true,
@@ -9732,78 +8148,6 @@
  },
  {
   "done": true,
-  "event": "FRAG York 2026",
-  "event_url": "https://liquipedia.net/counterstrike/FRAG/2026/Syracuse/1#Group_A",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "Oatzu's Hips",
-    "org": "",
-    "score": "0",
-    "short": "OH",
-    "won": false
-   }
-  ],
-  "time": 1774706400
- },
- {
-  "done": true,
-  "event": "FRAG York 2026",
-  "event_url": "https://liquipedia.net/counterstrike/FRAG/2026/Syracuse/1#Group_A",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "Memeories",
-    "org": "",
-    "score": "0",
-    "short": "Memeories",
-    "won": false
-   }
-  ],
-  "time": 1774717800
- },
- {
-  "done": true,
-  "event": "FRAG York 2026",
-  "event_url": "https://liquipedia.net/counterstrike/FRAG/2026/Syracuse/1#Playoffs",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "F5 Esports",
-    "org": "",
-    "score": "0",
-    "short": "F5",
-    "won": false
-   }
-  ],
-  "time": 1774742400
- },
- {
-  "done": true,
   "event": "VCL SA: Split 1",
   "event_url": "https://liquipedia.net/valorant/VCL/2026/South_Asia/Split_1#Day_11_&_12",
   "format": "",
@@ -9869,30 +8213,6 @@
   ],
   "time": 1774791000,
   "vlr": 642898
- },
- {
-  "done": true,
-  "event": "FRAG York 2026",
-  "event_url": "https://liquipedia.net/counterstrike/FRAG/2026/Syracuse/1#Playoffs",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "BOSS",
-    "org": "",
-    "score": "0",
-    "short": "BOSS",
-    "won": false
-   }
-  ],
-  "time": 1774795500
  },
  {
   "done": true,
@@ -10013,30 +8333,6 @@
    }
   ],
   "time": 1774807200
- },
- {
-  "done": true,
-  "event": "FRAG York 2026",
-  "event_url": "https://liquipedia.net/counterstrike/FRAG/2026/Syracuse/1#Playoffs",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "3",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "Fisher College",
-    "org": "",
-    "score": "1",
-    "short": "Fisher",
-    "won": false
-   }
-  ],
-  "time": 1774826400
  },
  {
   "done": true,
@@ -10365,30 +8661,6 @@
  },
  {
   "done": true,
-  "event": "PGL Bucharest 2026",
-  "event_url": "https://liquipedia.net/counterstrike/PGL/2026/Bucharest#Round_1",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "NRG",
-    "org": "",
-    "score": "2",
-    "short": "NRG",
-    "won": true
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "0",
-    "short": "Voca",
-    "won": false
-   }
-  ],
-  "time": 1775297400
- },
- {
-  "done": true,
   "event": "ALGS: APAC South PL Split 1 2026",
   "event_url": "https://liquipedia.net/apexlegends/Apex_Legends_Global_Series/2026/Split_1/Pro_League/APAC_South/Regular_Season",
   "ffa": true,
@@ -10415,30 +8687,6 @@
   "stage": "Round 1: A vs C",
   "teams": [],
   "time": 1775361600
- },
- {
-  "done": true,
-  "event": "PGL Bucharest 2026",
-  "event_url": "https://liquipedia.net/counterstrike/PGL/2026/Bucharest#Round_2",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "3DMAX",
-    "org": "",
-    "score": "2",
-    "short": "3DMAX",
-    "won": true
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "1",
-    "short": "Voca",
-    "won": false
-   }
-  ],
-  "time": 1775372400
  },
  {
   "done": true,
@@ -10535,30 +8783,6 @@
    }
   ],
   "time": 1775406000
- },
- {
-  "done": true,
-  "event": "PGL Bucharest 2026",
-  "event_url": "https://liquipedia.net/counterstrike/PGL/2026/Bucharest#Round_3",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "BC.Game Esports",
-    "org": "",
-    "score": "2",
-    "short": "BC.Game",
-    "won": true
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "1",
-    "short": "Voca",
-    "won": false
-   }
-  ],
-  "time": 1775487000
  },
  {
   "done": true,
@@ -11009,78 +9233,6 @@
    }
   ],
   "time": 1776014100
- },
- {
-  "done": true,
-  "event": "CCT NA Series #4",
-  "event_url": "https://liquipedia.net/counterstrike/CCT/Season_3/North_America/Series_4#Playoffs",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "Akimbo Esports",
-    "org": "",
-    "score": "0",
-    "short": "Akimbo",
-    "won": false
-   }
-  ],
-  "time": 1776040200
- },
- {
-  "done": true,
-  "event": "CCT NA Series #4",
-  "event_url": "https://liquipedia.net/counterstrike/CCT/Season_3/North_America/Series_4#Playoffs",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "regain",
-    "org": "",
-    "score": "0",
-    "short": "regain",
-    "won": false
-   }
-  ],
-  "time": 1776126600
- },
- {
-  "done": true,
-  "event": "CCT NA Series #4",
-  "event_url": "https://liquipedia.net/counterstrike/CCT/Season_3/North_America/Series_4#Playoffs",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "1",
-    "short": "Voca",
-    "won": false
-   },
-   {
-    "name": "Marsborne",
-    "org": "",
-    "score": "2",
-    "short": "Marsborne",
-    "won": true
-   }
-  ],
-  "time": 1776209400
  },
  {
   "done": true,
@@ -11814,78 +9966,6 @@
  },
  {
   "done": true,
-  "event": "FRAG 20",
-  "event_url": "https://liquipedia.net/counterstrike/FRAG/20#Group_D",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "Marsborne",
-    "org": "",
-    "score": "1",
-    "short": "Marsborne",
-    "won": false
-   }
-  ],
-  "time": 1777141200
- },
- {
-  "done": true,
-  "event": "FRAG 20",
-  "event_url": "https://liquipedia.net/counterstrike/FRAG/20#Group_D",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "0",
-    "short": "Voca",
-    "won": false
-   },
-   {
-    "name": "Wildcard",
-    "org": "",
-    "score": "2",
-    "short": "Wildcard",
-    "won": true
-   }
-  ],
-  "time": 1777150200
- },
- {
-  "done": true,
-  "event": "FRAG 20",
-  "event_url": "https://liquipedia.net/counterstrike/FRAG/20#Group_D",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "1",
-    "short": "Voca",
-    "won": false
-   },
-   {
-    "name": "Marsborne",
-    "org": "",
-    "score": "2",
-    "short": "Marsborne",
-    "won": true
-   }
-  ],
-  "time": 1777158600
- },
- {
-  "done": true,
   "event": "MLMS Season 1",
   "event_url": "https://liquipedia.net/mobilelegends/ML_Masters_Series/Season_1/League_Stage#LS:_Day_7",
   "format": "",
@@ -11982,30 +10062,6 @@
  },
  {
   "done": true,
-  "event": "ECL Season 51: NA Cup #4",
-  "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_51/North_America/Cup_4#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "Surge",
-    "org": "",
-    "score": "0",
-    "short": "Surge",
-    "won": false
-   }
-  ],
-  "time": 1777251600
- },
- {
-  "done": true,
   "event": "VCT GC: SA S1",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
   "format": "",
@@ -12094,30 +10150,6 @@
  },
  {
   "done": true,
-  "event": "ECL Season 51: NA Cup #4",
-  "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_51/North_America/Cup_4#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "W",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "Chicken Coop Esports",
-    "org": "",
-    "score": "FF",
-    "short": "CCoop",
-    "won": false
-   }
-  ],
-  "time": 1777338000
- },
- {
-  "done": true,
   "event": "VCT GC: SA S1",
   "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
   "format": "",
@@ -12166,102 +10198,6 @@
   ],
   "time": 1777372200,
   "vlr": 660676
- },
- {
-  "done": true,
-  "event": "ECL Season 51: NA Cup #4",
-  "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_51/North_America/Cup_4#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "Zomblers",
-    "org": "",
-    "score": "0",
-    "short": "Zomblers",
-    "won": false
-   }
-  ],
-  "time": 1777510800
- },
- {
-  "done": true,
-  "event": "ECL Season 51: NA Cup #4",
-  "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_51/North_America/Cup_4#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "0",
-    "short": "Voca",
-    "won": false
-   },
-   {
-    "name": "Wildcard",
-    "org": "",
-    "score": "2",
-    "short": "Wildcard",
-    "won": true
-   }
-  ],
-  "time": 1777683600
- },
- {
-  "done": true,
-  "event": "ECL Season 51: NA Cup #4",
-  "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_51/North_America/Cup_4#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "Zomblers",
-    "org": "",
-    "score": "0",
-    "short": "Zomblers",
-    "won": false
-   }
-  ],
-  "time": 1777770000
- },
- {
-  "done": true,
-  "event": "ECL Season 51: NA Cup #4",
-  "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_51/North_America/Cup_4#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Wildcard",
-    "org": "",
-    "score": "0",
-    "short": "Wildcard",
-    "won": false
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   }
-  ],
-  "time": 1777856400
  },
  {
   "done": true,
@@ -14621,54 +12557,6 @@
   ],
   "time": 1779888600,
   "vlr": 681307
- },
- {
-  "done": true,
-  "event": "ECL Season 51: North America",
-  "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_51/North_America#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Chicken Coop Esports",
-    "org": "",
-    "score": "0",
-    "short": "CCoop",
-    "won": false
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   }
-  ],
-  "time": 1779930000
- },
- {
-  "done": true,
-  "event": "ECL Season 51: North America",
-  "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_51/North_America#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "M80",
-    "org": "",
-    "score": "3",
-    "short": "M80",
-    "won": true
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "1",
-    "short": "Voca",
-    "won": false
-   }
-  ],
-  "time": 1780016400
  },
  {
   "done": true,
@@ -18232,30 +16120,6 @@
  },
  {
   "done": true,
-  "event": "BLAST Open Prto '26 NA Qual",
-  "event_url": "https://liquipedia.net/counterstrike/BLAST/Open/2026/Porto/North_America#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "NuTorious",
-    "org": "",
-    "score": "0",
-    "short": "NuT",
-    "won": false
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   }
-  ],
-  "time": 1783636200
- },
- {
-  "done": true,
   "event": "CDM Summer 2026 Stage 1",
   "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Summer/Stage_1#Day_10",
   "format": "",
@@ -18640,30 +16504,6 @@
  },
  {
   "done": true,
-  "event": "BLAST Open Prto '26 NA Qual",
-  "event_url": "https://liquipedia.net/counterstrike/BLAST/Open/2026/Porto/North_America#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "regain",
-    "org": "",
-    "score": "0",
-    "short": "regain",
-    "won": false
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   }
-  ],
-  "time": 1783733400
- },
- {
-  "done": true,
   "event": "CDM Summer 2026 Stage 1",
   "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Summer/Stage_1#Day_11",
   "format": "",
@@ -18957,30 +16797,6 @@
  },
  {
   "done": true,
-  "event": "BLAST Open Prto '26 NA Qual",
-  "event_url": "https://liquipedia.net/counterstrike/BLAST/Open/2026/Porto/North_America#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "M80",
-    "org": "",
-    "score": "2",
-    "short": "M80",
-    "won": true
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "0",
-    "short": "Voca",
-    "won": false
-   }
-  ],
-  "time": 1783812600
- },
- {
-  "done": true,
   "event": "BS Chal SEA S3 MF",
   "event_url": "https://liquipedia.net/brawlstars/Brawl_Stars_Challengers/Southeast_Asia/Season_3/Monthly_Finals#Results",
   "format": "",
@@ -19268,54 +17084,6 @@
    }
   ],
   "time": 1784206620
- },
- {
-  "done": true,
-  "event": "ENC 2026: United States",
-  "event_url": "https://liquipedia.net/counterstrike/Esports_Nations_Cup/2026/North_America/United_States#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "SportsBetExpert",
-    "org": "",
-    "score": "FF",
-    "short": "SBE",
-    "won": false
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "W",
-    "short": "Voca",
-    "won": true
-   }
-  ],
-  "time": 1784224800
- },
- {
-  "done": true,
-  "event": "ENC 2026: United States",
-  "event_url": "https://liquipedia.net/counterstrike/Esports_Nations_Cup/2026/North_America/United_States#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Without a Roof",
-    "org": "",
-    "score": "1",
-    "short": "WaR",
-    "won": false
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   }
-  ],
-  "time": 1784234100
  },
  {
   "done": true,
@@ -20303,30 +18071,6 @@
  },
  {
   "done": true,
-  "event": "StarSeries Fall '26 NA Qual",
-  "event_url": "https://liquipedia.net/counterstrike/StarLadder/StarSeries/2026/Fall/North_America#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "regain",
-    "org": "",
-    "score": "0",
-    "short": "regain",
-    "won": false
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   }
-  ],
-  "time": 1785287400
- },
- {
-  "done": true,
   "event": "CDM 2026 Summer Stage 2",
   "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Summer/Stage_2#Day_9",
   "format": "",
@@ -20377,30 +18121,6 @@
   "stage": "Group B",
   "teams": [],
   "time": 1785429600
- },
- {
-  "done": true,
-  "event": "StarSeries Fall '26 NA Qual",
-  "event_url": "https://liquipedia.net/counterstrike/StarLadder/StarSeries/2026/Fall/North_America#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "SportsBetExpert",
-    "org": "",
-    "score": "1",
-    "short": "SBE",
-    "won": false
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   }
-  ],
-  "time": 1785448800
  },
  {
   "done": true,
@@ -20486,30 +18206,6 @@
  },
  {
   "done": true,
-  "event": "StarSeries Fall '26 NA Qual",
-  "event_url": "https://liquipedia.net/counterstrike/StarLadder/StarSeries/2026/Fall/North_America#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "NRG",
-    "org": "",
-    "score": "1",
-    "short": "NRG",
-    "won": false
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   }
-  ],
-  "time": 1785621600
- },
- {
-  "done": true,
   "event": "CDM 2026 Summer Bracket Decider",
   "event_url": "https://liquipedia.net/callofduty/Call_of_Duty_Mobile_Major/2026/Summer/Bracket_Decider#Stage_2_Bracket_Decider",
   "format": "",
@@ -20531,30 +18227,6 @@
    }
   ],
   "time": 1785658080
- },
- {
-  "done": true,
-  "event": "StarSeries Fall '26 NA Qual",
-  "event_url": "https://liquipedia.net/counterstrike/StarLadder/StarSeries/2026/Fall/North_America#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "0",
-    "short": "Voca",
-    "won": false
-   },
-   {
-    "name": "NRG",
-    "org": "",
-    "score": "2",
-    "short": "NRG",
-    "won": true
-   }
-  ],
-  "time": 1785717600
  },
  {
   "done": true,
@@ -21653,54 +19325,6 @@
  },
  {
   "done": true,
-  "event": "ECL Season 52: NA Cup #1",
-  "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_52/North_America/Cup_1#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "New Legends",
-    "org": "",
-    "score": "0",
-    "short": "New Legends",
-    "won": false
-   }
-  ],
-  "time": 1787706000
- },
- {
-  "done": true,
-  "event": "ECL Season 52: NA Cup #1",
-  "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_52/North_America/Cup_1#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "FarmVille",
-    "org": "",
-    "score": "0",
-    "short": "FarmVille",
-    "won": false
-   }
-  ],
-  "time": 1787792400
- },
- {
-  "done": true,
   "event": "ALGS: APAC South PL Split 2 2026",
   "event_url": "https://liquipedia.net/apexlegends/Apex_Legends_Global_Series/2026/Split_2/Pro_League/APAC_South/Regular_Season",
   "ffa": true,
@@ -21730,30 +19354,6 @@
  },
  {
   "done": true,
-  "event": "ECL Season 52: NA Cup #1",
-  "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_52/North_America/Cup_1#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "Overtake Sector",
-    "org": "",
-    "score": "1",
-    "short": "Overtake",
-    "won": false
-   }
-  ],
-  "time": 1787965200
- },
- {
-  "done": true,
   "event": "ALGS: APAC South PL Split 2 2026",
   "event_url": "https://liquipedia.net/apexlegends/Apex_Legends_Global_Series/2026/Split_2/Pro_League/APAC_South/Regular_Season",
   "ffa": true,
@@ -21780,54 +19380,6 @@
   "stage": "Round 2: B vs C",
   "teams": [],
   "time": 1788062400
- },
- {
-  "done": true,
-  "event": "ECL Season 52: NA Cup #1",
-  "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_52/North_America/Cup_1#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "Marsborne",
-    "org": "",
-    "score": "0",
-    "short": "Marsborne",
-    "won": false
-   }
-  ],
-  "time": 1788138000
- },
- {
-  "done": true,
-  "event": "ECL Season 52: NA Cup #1",
-  "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_52/North_America/Cup_1#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "Marsborne",
-    "org": "",
-    "score": "1",
-    "short": "Marsborne",
-    "won": false
-   }
-  ],
-  "time": 1788310800
  },
  {
   "done": true,
@@ -22499,54 +20051,6 @@
  },
  {
   "done": true,
-  "event": "PGL Masters 2026: NA Qual",
-  "event_url": "https://liquipedia.net/counterstrike/PGL/2026/Masters/North_America#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "Villainous",
-    "org": "",
-    "score": "0",
-    "short": "Villainous",
-    "won": false
-   }
-  ],
-  "time": 1788995400
- },
- {
-  "done": true,
-  "event": "PGL Masters 2026: NA Qual",
-  "event_url": "https://liquipedia.net/counterstrike/PGL/2026/Masters/North_America#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "0",
-    "short": "Voca",
-    "won": false
-   },
-   {
-    "name": "NRG",
-    "org": "",
-    "score": "2",
-    "short": "NRG",
-    "won": true
-   }
-  ],
-  "time": 1789092000
- },
- {
-  "done": true,
   "event": "Battlegrounds Regionals Scrims Cup 3",
   "event_url": "https://liquipedia.net/apexlegends/Battlegrounds/Regional_Scrims_Cup/3",
   "ffa": true,
@@ -22576,54 +20080,6 @@
  },
  {
   "done": true,
-  "event": "PGL Masters 2026: NA Qual",
-  "event_url": "https://liquipedia.net/counterstrike/PGL/2026/Masters/North_America#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "antivalue",
-    "org": "",
-    "score": "0",
-    "short": "antivalue",
-    "won": false
-   }
-  ],
-  "time": 1789168200
- },
- {
-  "done": true,
-  "event": "PGL Masters 2026: NA Qual",
-  "event_url": "https://liquipedia.net/counterstrike/PGL/2026/Masters/North_America#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "Without a Roof",
-    "org": "",
-    "score": "0",
-    "short": "WaR",
-    "won": false
-   }
-  ],
-  "time": 1789178400
- },
- {
-  "done": true,
   "event": "ALGS: APAC South PL Split 2 2026",
   "event_url": "https://liquipedia.net/apexlegends/Apex_Legends_Global_Series/2026/Split_2/Pro_League/APAC_South/Final",
   "ffa": true,
@@ -22650,30 +20106,6 @@
   "stage": "Grand Final",
   "teams": [],
   "time": 1789185600
- },
- {
-  "done": true,
-  "event": "PGL Masters 2026: NA Qual",
-  "event_url": "https://liquipedia.net/counterstrike/PGL/2026/Masters/North_America#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Liquid",
-    "org": "",
-    "score": "2",
-    "short": "Liquid",
-    "won": true
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "1",
-    "short": "Voca",
-    "won": false
-   }
-  ],
-  "time": 1789239600
  },
  {
   "done": true,
@@ -22881,54 +20313,6 @@
  },
  {
   "done": true,
-  "event": "iBUYPOWER Masters FML 2026",
-  "event_url": "https://liquipedia.net/counterstrike/IBUYPOWER/Masters/2026/Fl0m%27s_Mythical_LAN#Group_B",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "DENDELE CS",
-    "org": "",
-    "score": "2",
-    "short": "DENDELE",
-    "won": true
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "0",
-    "short": "Voca",
-    "won": false
-   }
-  ],
-  "time": 1790366400
- },
- {
-  "done": true,
-  "event": "iBUYPOWER Masters FML 2026",
-  "event_url": "https://liquipedia.net/counterstrike/IBUYPOWER/Masters/2026/Fl0m%27s_Mythical_LAN#Group_B",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "BESTIA",
-    "org": "",
-    "score": "0",
-    "short": "BESTIA",
-    "won": false
-   }
-  ],
-  "time": 1790385300
- },
- {
-  "done": true,
   "event": "BMSD 2026",
   "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Qualifiers",
   "ffa": true,
@@ -22984,30 +20368,6 @@
   "stage": "B vs C",
   "teams": [],
   "time": 1790410500
- },
- {
-  "done": true,
-  "event": "iBUYPOWER Masters FML 2026",
-  "event_url": "https://liquipedia.net/counterstrike/IBUYPOWER/Masters/2026/Fl0m%27s_Mythical_LAN#Group_B",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "M80",
-    "org": "",
-    "score": "2",
-    "short": "M80",
-    "won": true
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "0",
-    "short": "Voca",
-    "won": false
-   }
-  ],
-  "time": 1790442000
  },
  {
   "done": true,
@@ -23182,150 +20542,6 @@
   "stage": "Upper Bracket",
   "teams": [],
   "time": 1790929800
- },
- {
-  "done": true,
-  "event": "Journey Autumn 2026",
-  "event_url": "https://liquipedia.net/counterstrike/Journey/2026/Autumn#Group_D",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "BASEMENT BOYS",
-    "org": "",
-    "score": "14",
-    "short": "BOYS",
-    "won": false
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "16",
-    "short": "Voca",
-    "won": true
-   }
-  ],
-  "time": 1790942400
- },
- {
-  "done": true,
-  "event": "Journey Autumn 2026",
-  "event_url": "https://liquipedia.net/counterstrike/Journey/2026/Autumn#Group_D",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "13",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "Glitch Agency",
-    "org": "",
-    "score": "1",
-    "short": "Glitch",
-    "won": false
-   }
-  ],
-  "time": 1790946600
- },
- {
-  "done": true,
-  "event": "Journey Autumn 2026",
-  "event_url": "https://liquipedia.net/counterstrike/Journey/2026/Autumn#Group_D",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "BC.Game Esports",
-    "org": "",
-    "score": "13",
-    "short": "BC.Game",
-    "won": true
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "6",
-    "short": "Voca",
-    "won": false
-   }
-  ],
-  "time": 1790951400
- },
- {
-  "done": true,
-  "event": "Journey Autumn 2026",
-  "event_url": "https://liquipedia.net/counterstrike/Journey/2026/Autumn#Group_D",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Sashi Esport",
-    "org": "",
-    "score": "9",
-    "short": "Sashi",
-    "won": false
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "13",
-    "short": "Voca",
-    "won": true
-   }
-  ],
-  "time": 1790955000
- },
- {
-  "done": true,
-  "event": "Journey Autumn 2026",
-  "event_url": "https://liquipedia.net/counterstrike/Journey/2026/Autumn#Group_D",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "13",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "Prestige Esport",
-    "org": "",
-    "score": "3",
-    "short": "Prestige",
-    "won": false
-   }
-  ],
-  "time": 1790959200
- },
- {
-  "done": true,
-  "event": "Journey Autumn 2026",
-  "event_url": "https://liquipedia.net/counterstrike/Journey/2026/Autumn#Playoffs",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "0",
-    "short": "Voca",
-    "won": false
-   },
-   {
-    "name": "100 Thieves",
-    "org": "",
-    "score": "2",
-    "short": "100T",
-    "won": true
-   }
-  ],
-  "time": 1790965800
  },
  {
   "done": true,
@@ -23677,30 +20893,6 @@
  },
  {
   "done": true,
-  "event": "Elisa BreakOut Series #2",
-  "event_url": "https://liquipedia.net/counterstrike/Elisa/BreakOut_Series/2#Group_B",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "4",
-    "short": "Voca",
-    "won": false
-   },
-   {
-    "name": "Phantom Esports",
-    "org": "",
-    "score": "13",
-    "short": "Phantom",
-    "won": true
-   }
-  ],
-  "time": 1792137600
- },
- {
-  "done": true,
   "event": "BMSD 2026",
   "event_url": "https://liquipedia.net/pubgmobile/Battlegrounds_Mobile_India_Showdown/2026/Grand_Finals",
   "ffa": true,
@@ -23727,54 +20919,6 @@
   "stage": "Grand Finals",
   "teams": [],
   "time": 1792138500
- },
- {
-  "done": true,
-  "event": "Elisa BreakOut Series #2",
-  "event_url": "https://liquipedia.net/counterstrike/Elisa/BreakOut_Series/2#Group_B",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "8",
-    "short": "Voca",
-    "won": false
-   },
-   {
-    "name": "HAVU",
-    "org": "",
-    "score": "13",
-    "short": "HAVU",
-    "won": true
-   }
-  ],
-  "time": 1792148400
- },
- {
-  "done": true,
-  "event": "Elisa BreakOut Series #2",
-  "event_url": "https://liquipedia.net/counterstrike/Elisa/BreakOut_Series/2#Group_B",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "13",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "ROUNDS",
-    "org": "",
-    "score": "9",
-    "short": "ROUNDS",
-    "won": false
-   }
-  ],
-  "time": 1792160100
  },
  {
   "done": true,
@@ -23833,78 +20977,6 @@
   "stage": "Grand Finals",
   "teams": [],
   "time": 1792311600
- },
- {
-  "done": true,
-  "event": "CCT NA 2026 Cup #1",
-  "event_url": "https://liquipedia.net/counterstrike/CCT/2026/North_America/Cup_1#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "Villainous",
-    "org": "",
-    "score": "0",
-    "short": "Villainous",
-    "won": false
-   }
-  ],
-  "time": 1792873800
- },
- {
-  "done": true,
-  "event": "CCT NA 2026 Cup #1",
-  "event_url": "https://liquipedia.net/counterstrike/CCT/2026/North_America/Cup_1#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "Chicken Coop Esports",
-    "org": "",
-    "score": "0",
-    "short": "CCoop",
-    "won": false
-   }
-  ],
-  "time": 1792960200
- },
- {
-  "done": true,
-  "event": "CCT NA 2026 Cup #1",
-  "event_url": "https://liquipedia.net/counterstrike/CCT/2026/North_America/Cup_1#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "Life's A Game",
-    "org": "",
-    "score": "0",
-    "short": "LAG",
-    "won": false
-   }
-  ],
-  "time": 1792970100
  },
  {
   "done": true,
@@ -24788,30 +21860,6 @@
  },
  {
   "done": true,
-  "event": "Austin LAN 2026",
-  "event_url": "https://liquipedia.net/counterstrike/Austin_LAN/2026#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "NuTorious",
-    "org": "",
-    "score": "0",
-    "short": "NuT",
-    "won": false
-   }
-  ],
-  "time": 1794707100
- },
- {
-  "done": true,
   "event": "FFWS Global Finals 2026: Knockout P1 W2",
   "event_url": "https://liquipedia.net/freefire/Free_Fire_World_Series/2026/Knockout_Stage/Phase_1/Week_2",
   "ffa": true,
@@ -24867,54 +21915,6 @@
   "stage": "Day 3 Session 2: AxD",
   "teams": [],
   "time": 1794744900
- },
- {
-  "done": true,
-  "event": "Austin LAN 2026",
-  "event_url": "https://liquipedia.net/counterstrike/Austin_LAN/2026#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "Iowa Stormboar",
-    "org": "",
-    "score": "0",
-    "short": "Stormboar",
-    "won": false
-   }
-  ],
-  "time": 1794759300
- },
- {
-  "done": true,
-  "event": "Austin LAN 2026",
-  "event_url": "https://liquipedia.net/counterstrike/Austin_LAN/2026#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "3",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "Life's A Game",
-    "org": "",
-    "score": "0",
-    "short": "LAG",
-    "won": false
-   }
-  ],
-  "time": 1794784500
  },
  {
   "done": true,
@@ -25707,43 +22707,6 @@
   ],
   "time": 1794994200,
   "vlr": 791889
- },
- {
-  "done": true,
-  "event": "VCT 2027: Pacific Kickoff - South Asia Qualifier",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Sunset",
-    "score": [
-     11,
-     13
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Open Qualifier: Round 1",
-  "teams": [
-   {
-    "name": "Golden Dawn",
-    "org": "",
-    "score": "0",
-    "short": "GOLD",
-    "won": false
-   },
-   {
-    "name": "AvocadosAtLaw",
-    "org": "",
-    "score": "1",
-    "short": "AVOC",
-    "won": true
-   }
-  ],
-  "time": 1794994200,
-  "vlr": 791886
  },
  {
   "done": true,
@@ -26954,43 +23917,6 @@
   ],
   "time": 1795012200,
   "vlr": 791954
- },
- {
-  "done": true,
-  "event": "VCT 2027: Pacific Kickoff - South Asia Qualifier",
-  "event_url": "",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
-    "map": "Haven",
-    "score": [
-     13,
-     6
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "Open Qualifier: Round 3 (1-1)",
-  "teams": [
-   {
-    "name": "AvocadosAtLaw",
-    "org": "",
-    "score": "1",
-    "short": "AVOC",
-    "won": true
-   },
-   {
-    "name": "FNSes Kittens",
-    "org": "",
-    "score": "0",
-    "short": "FNSE",
-    "won": false
-   }
-  ],
-  "time": 1795012200,
-  "vlr": 791951
  },
  {
   "done": true,
@@ -29424,30 +26350,6 @@
  },
  {
   "done": true,
-  "event": "ECL Season 52: NA Cup #4",
-  "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_52/North_America/Cup_4#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "Wanted Goons",
-    "org": "",
-    "score": "0",
-    "short": "WG",
-    "won": false
-   }
-  ],
-  "time": 1796349600
- },
- {
-  "done": true,
   "event": "Zero Hour V1",
   "event_url": "https://liquipedia.net/freefire/Liquid_Esports_Official/Zero_Hour/Volume_1",
   "ffa": true,
@@ -29551,30 +26453,6 @@
    }
   ],
   "time": 1796420400
- },
- {
-  "done": true,
-  "event": "ECL Season 52: NA Cup #4",
-  "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_52/North_America/Cup_4#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "DETONATE",
-    "org": "",
-    "score": "0",
-    "short": "DTN",
-    "won": false
-   }
-  ],
-  "time": 1796436000
  },
  {
   "done": true,
@@ -29750,30 +26628,6 @@
  },
  {
   "done": true,
-  "event": "ECL Season 52: NA Cup #4",
-  "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_52/North_America/Cup_4#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "Overtake Sector",
-    "org": "",
-    "score": "1",
-    "short": "Overtake",
-    "won": false
-   }
-  ],
-  "time": 1796608800
- },
- {
-  "done": true,
   "event": "Triple R Asian League: Group",
   "event_url": "https://liquipedia.net/freefire/Mr_Triple_R/Asian_League:_7M_Edition/2026/Group_Stage",
   "ffa": true,
@@ -29861,30 +26715,6 @@
  },
  {
   "done": true,
-  "event": "ECL Season 52: NA Cup #4",
-  "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_52/North_America/Cup_4#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "1",
-    "short": "Voca",
-    "won": false
-   },
-   {
-    "name": "Life's A Game",
-    "org": "",
-    "score": "2",
-    "short": "LAG",
-    "won": true
-   }
-  ],
-  "time": 1796781600
- },
- {
-  "done": true,
   "event": "Triple R Asian League: Group",
   "event_url": "https://liquipedia.net/freefire/Mr_Triple_R/Asian_League:_7M_Edition/2026/Group_Stage",
   "ffa": true,
@@ -29911,30 +26741,6 @@
   "stage": "Day 4: B vs D",
   "teams": [],
   "time": 1796830200
- },
- {
-  "done": true,
-  "event": "ECL Season 52: NA Cup #4",
-  "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_52/North_America/Cup_4#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "Marsborne",
-    "org": "",
-    "score": "0",
-    "short": "Marsborne",
-    "won": false
-   }
-  ],
-  "time": 1796868000
  },
  {
   "done": true,
@@ -30041,30 +26847,6 @@
   "stage": "Day 5: A vs D",
   "teams": [],
   "time": 1796916600
- },
- {
-  "done": true,
-  "event": "ECL Season 52: NA Cup #4",
-  "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_52/North_America/Cup_4#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Life's A Game",
-    "org": "",
-    "score": "1",
-    "short": "LAG",
-    "won": false
-   },
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   }
-  ],
-  "time": 1796954400
  },
  {
   "done": true,
@@ -30445,30 +27227,6 @@
  },
  {
   "done": true,
-  "event": "ECL Season 52: North America",
-  "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_52/North_America#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "2",
-    "short": "Voca",
-    "won": true
-   },
-   {
-    "name": "Chicken Coop Esports",
-    "org": "",
-    "score": "0",
-    "short": "CCoop",
-    "won": false
-   }
-  ],
-  "time": 1797472800
- },
- {
-  "done": true,
   "event": "VCT Pacific: Kickoff LCQ",
   "event_url": "https://liquipedia.net/valorant/VCT/2027/Pacific/Kickoff/Last_Chance_Qualifier#Results",
   "format": "Bo3",
@@ -30765,30 +27523,6 @@
   ],
   "time": 1797624000,
   "vlr": 799044
- },
- {
-  "done": false,
-  "event": "ECL Season 52: North America",
-  "event_url": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_52/North_America#Results",
-  "format": "",
-  "game": "cs2",
-  "teams": [
-   {
-    "name": "Team Voca",
-    "org": "voca",
-    "score": "",
-    "short": "Voca",
-    "won": false
-   },
-   {
-    "name": "Life's A Game",
-    "org": "",
-    "score": "",
-    "short": "LAG",
-    "won": false
-   }
-  ],
-  "time": 1797645600
  },
  {
   "done": false,

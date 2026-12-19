@@ -77,6 +77,37 @@ def kie(kind, limit=50, cap=400):
     return rows[:cap]
 
 
+def roster_ids(game):
+    """Players we follow in a title, by org: Krafton prints sponsor tags in front of names (iQOOSoulLeGIT)."""
+    try:
+        with open(os.path.join(DATA, "players.json"), encoding="utf-8") as f:
+            players = json.load(f)
+    except (OSError, ValueError):
+        return {}
+    out = {}
+    for x in players:
+        if x.get("game") == game:
+            out.setdefault(x.get("org") or "", []).append(x["id"])
+    return out
+
+
+def _core(v):
+    """Letters and digits only, no trailing number, no doubled letters (MAFIAA, JONATHAN16)."""
+    v = re.sub(r"[^a-z0-9]", "", v.lower())
+    v = re.sub(r"\d+$", "", v) or v
+    return re.sub(r"(.)\1+", r"\1", v)
+
+
+def our_id(name, org, rosters):
+    """The roster id inside a ranked name, longest first, on the same org, else on any team."""
+    low = _core(name)
+    for pool in (rosters.get(org or "", []), [i for ids in rosters.values() for i in ids]):
+        hits = [i for i in pool if len(_core(i)) >= 3 and (low.endswith(_core(i)) or (pool is not None and _core(i) in low and len(_core(i)) >= 5))]
+        if hits:
+            return max(hits, key=lambda i: len(_core(i)))
+    return ""
+
+
 def bgmi(orgs):
     idx = org_index(orgs, "bgmi")
     teams = [{"rank": r["rank"], "name": r["teamName"].strip(), "tag": r.get("teamShortName") or "",
@@ -85,10 +116,13 @@ def bgmi(orgs):
               "pts": r.get("totalDecayPoints") or r.get("currentGlobalPoints") or 0,
               "wwcd": r.get("wwcd") or 0, "years": r.get("yearlyGlobalPoints") or {},
               "active": (r.get("status") or "").lower() == "active"} for r in kie("teams")]
+    rosters = roster_ids("bgmi")
     players = [{"rank": r["rank"], "name": r["playerName"].strip(), "team": (r.get("teamName") or "").strip(),
                 "org": org_of(idx, r.get("teamName"), r.get("teamShortName")),
                 "pts": r.get("totalDecayPoints") or r.get("currentGlobalPoints") or 0,
                 "finishes": r.get("totalFinishes") or 0} for r in kie("players", cap=300)]
+    for x in players:
+        x["id"] = our_id(x["name"], x["org"], rosters)
     return {"source": "Krafton India Esports", "url": "https://kraftonindiaesports.com/rankings/allTeams",
             "teams": teams, "players": players}
 
