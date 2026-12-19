@@ -1,7 +1,7 @@
 {
  "apex": {
   "brackets": {},
-  "checked": 1797643853,
+  "checked": 1797644227,
   "read": 1797643336
  },
  "bgmi": {
@@ -22,17 +22,17 @@
     "pmgc26grfn"
    ]
   },
-  "checked": 1797643805,
+  "checked": 1797644208,
   "read": 1797624763
  },
  "brawl": {
   "brackets": {},
-  "checked": 1797643846,
+  "checked": 1797644221,
   "read": 1797642523
  },
  "codm": {
   "brackets": {},
-  "checked": 1797643807,
+  "checked": 1797644212,
   "read": 1797641709
  },
  "cs2": {
@@ -41,17 +41,17 @@
     "rdqHpafJsQ"
    ]
   },
-  "checked": 1797643844,
+  "checked": 1797644219,
   "read": 1797640195
  },
  "fc": {
   "brackets": {},
-  "checked": 1797643855,
+  "checked": 1797644229,
   "read": 1797643395
  },
  "fgc": {
   "brackets": {},
-  "checked": 1797643857,
+  "checked": 1797644231,
   "read": 1797643456
  },
  "freefire": {
@@ -70,7 +70,7 @@
     "rrral26svs"
    ]
   },
-  "checked": 1797643289,
+  "checked": 1797644214,
   "read": 1797643844
  },
  "mlbb": {
@@ -83,26 +83,33 @@
     "MLMSPL2026"
    ]
   },
-  "checked": 1797643849,
+  "checked": 1797644223,
   "read": 1797639417
  },
  "rl": {
   "brackets": {},
-  "checked": 1797643851,
+  "checked": 1797644225,
   "read": 1797642930
  },
  "unite": {
   "brackets": {},
-  "checked": 1797643844,
+  "checked": 1797644216,
   "read": 1797642115
  },
  "valorant": {
   "brackets": {
+   "Predator League/2027/Asia Pacific": [
+    "PreD2027GA",
+    "PreD2027GB",
+    "PreD2027GC",
+    "PreD2027GD",
+    "PreD2027PO"
+   ],
    "VCT/2027/Pacific/Kickoff/Last Chance Qualifier": [
     "KickO27LCQ"
    ]
   },
-  "checked": 1797643805,
+  "checked": 1797644208,
   "read": 1797635648
  }
 }
