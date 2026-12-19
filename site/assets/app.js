@@ -1,5 +1,5 @@
 // every page reads the same json files and draws from them
-import { hbar, stacked, diverging, PALETTE, wire, size, pager } from './charts.js?v=83a028e0';
+import { hbar, stacked, diverging, PALETTE, wire, size, pager } from './charts.js?v=3aa01409';
 
 const $ = (sel, root = document) => root.querySelector(sel);
 const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
@@ -71,6 +71,22 @@ function logo(slug, name = '', size = '') {
   return `<span class="logo ${size}"${tint(slug)}>${esc(initials(o?.name || name, o?.short))}</span>`;
 }
 const bare = n => String(n ?? '').replace(/\s*\([^)]*\bteam\)$/i, '');
+// one short tag per team everywhere: the org's own tag, else the tag the match feeds use most for it
+let TAGS = {};
+const learnTags = list => {
+  const n = {};
+  for (const m of list) for (const t of m.teams || []) {
+    const s = String(t.short || '').trim();
+    if (t.org && s && s.length <= 6 && s !== t.name) ((n[t.org] ??= {})[s] = (n[t.org][s] || 0) + 1);
+  }
+  TAGS = Object.fromEntries(Object.entries(n).map(([o, c]) => [o, Object.entries(c).sort((a, b) => b[1] - a[1])[0][0]]));
+};
+const tagOf = t => {
+  if (t.org && ORGS[t.org]) return ORGS[t.org].short || TAGS[t.org] || t.short || bare(ORGS[t.org].name);
+  if (t.short && t.short.length <= 6) return t.short;
+  const w = String(t.name || '').split(/\s+/).filter(x => !FILLER.has(x.toLowerCase()));
+  return bare(w.join(' ') || t.name);
+};
 const named = (slug, name) => slug && ORGS[slug] ? `<a href="${orgHref(slug)}">${esc(bare(name || ORGS[slug].name))}</a>` : esc(bare(name));
 const eventLink = m => {
   if (m.tid) return `<a href="${tHref(m.tid)}">${esc(m.event)}</a>`;
@@ -197,6 +213,7 @@ const Matches = (() => {
     const s2 = stamp(next);
     const changed = s2 !== sig;
     list = next; sig = s2;
+    learnTags(next);
     if (changed && tell) subs.forEach(fn => fn(list));
     return list;
   }
@@ -283,7 +300,7 @@ const until = ts => {
   const d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600), mi = Math.floor(s % 3600 / 60);
   return 'in ' + (d ? `${d}d ${h}h` : h ? `${h}h ${mi}m` : `${Math.max(1, mi)}m`);
 };
-every(30000, () => $$('[data-at]').forEach(el => { el.textContent = until(+el.dataset.at); }));
+every(30000, () => $$('.cd[data-at], .spot-k [data-at]').forEach(el => { el.textContent = until(+el.dataset.at); }));
 // a grid shows only whole rows, so a wide screen never ends on a half-empty line
 function fitRows(el) {
   if (!el) return;
@@ -320,7 +337,7 @@ function boardRow(m, i, inside = false) {
   const team = (t, right) => {
     // battle royale groups come through as a bare letter
     if (!t.org && /^[A-Z]$/.test(t.name || '')) return `<span class="side${right ? ' r' : ''}"><span class="grp">Group ${esc(t.name)}</span></span>`;
-    const bits = [logo(t.org, t.name), `<span class="${m.done ? (t.won ? 'won' : 'lost') : ''}">${named(t.org, t.short || t.name)}</span>`];
+    const bits = [logo(t.org, t.name), `<span class="${m.done ? (t.won ? 'won' : 'lost') : ''}" title="${esc(bare(t.org && ORGS[t.org] ? ORGS[t.org].name : t.name))}">${named(t.org, tagOf(t))}</span>`];
     return `<span class="side${right ? ' r' : ''}">${(right ? bits : bits.reverse()).join('')}</span>`;
   };
   const inner = m.done || live ? `<span class="sc">${esc(a.score || 0)}<i>:</i>${esc(b.score || 0)}</span>` : '<span class="vs">vs</span>';
@@ -357,12 +374,12 @@ function mountBoard(el, html) {
 // a long match list pages through in place, a fixed number of rows per page, so the card never grows
 function pagedBoard(el, list, { per = 14, byDay = true, inside = false, empty: none = 'Nothing here.' } = {}) {
   const pages = Math.max(1, Math.ceil(list.length / per));
-  let at = Math.min(+(el.dataset.at || 0), pages - 1);
+  let at = Math.min(+(el.dataset.pg || 0), pages - 1);
   const draw = () => {
     const rows = list.slice(at * per, (at + 1) * per);
     const bar = pages > 1 ? `<div class="pager" data-bpg><button type="button" data-bstep="-1" aria-label="Previous"${at ? '' : ' disabled'}><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg></button><span class="pg-at">${at * per + 1}–${Math.min(list.length, (at + 1) * per)}</span><span class="pg-of">of ${list.length}</span><button type="button" data-bstep="1" aria-label="Next"${at < pages - 1 ? '' : ' disabled'}><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></button></div>` : '';
     mountBoard(el, (rows.length ? board(rows, { byDay, inside }) : `<p class="empty">${esc(none)}</p>`) + bar);
-    el.dataset.at = at;
+    el.dataset.pg = at;
   };
   el.classList.add('paged');
   if (!el._paged) {
@@ -382,11 +399,11 @@ function pagedBoard(el, list, { per = 14, byDay = true, inside = false, empty: n
 function pagedList(el, rows, per = 8, none = 'Nothing here.') {
   if (!el) return;
   const pages = Math.max(1, Math.ceil(rows.length / per));
-  let at = Math.min(+(el.dataset.at || 0), pages - 1);
+  let at = Math.min(+(el.dataset.pg || 0), pages - 1);
   const draw = () => {
     const bar = pages > 1 ? `<div class="pager" data-bpg><button type="button" data-bstep="-1" aria-label="Previous"${at ? '' : ' disabled'}><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg></button><span class="pg-at">${at * per + 1}–${Math.min(rows.length, (at + 1) * per)}</span><span class="pg-of">of ${rows.length}</span><button type="button" data-bstep="1" aria-label="Next"${at < pages - 1 ? '' : ' disabled'}><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></button></div>` : '';
     el.innerHTML = (rows.length ? rows.slice(at * per, (at + 1) * per).join('') : empty(none)) + bar;
-    el.dataset.at = at;
+    el.dataset.pg = at;
   };
   el.classList.add('paged');
   if (!el._paged) {
@@ -751,7 +768,8 @@ async function home() {
       return { ffa: true, tid: t?.id, event: t?.name || e.name, game: 'valorant', stage: e.teams.map(n => ORGS[orgByName(n)]?.short || n).join(', '), games: 0, done: false, time: e.start };
     });
     // results from the last day and a half, more of them when little is coming up so the card stays full
-    const past = matches.filter(over), ahead = next.length + running.length + soon.length;
+    // never older than a week, so the card doesn't open on results from weeks ago
+    const past = matches.filter(over).filter(m => m.time > now() - 7 * 86400), ahead = next.length + running.length + soon.length;
     const keep = Math.max(Math.min(4, past.filter(m => m.time > now() - 36 * 3600).length), 7 - ahead);
     const recent = keep > 0 ? past.slice(-keep) : [];
     return { matches, rows: [...recent, ...next, ...running, ...soon].sort((a, b) => a.time - b.time) };
@@ -857,7 +875,7 @@ async function matchesPage() {
   const draw = () => {
     const g = game(), list = all.filter(m => !g || m.game === g);
     const next = list.filter(m => !over(m)), done = list.filter(over).reverse();
-    const at = q => { const el = $(`[data-list="${q}"]`); if (el._key !== g) { el._key = g; el.dataset.at = 0; el.style.minHeight = ''; } return el; };
+    const at = q => { const el = $(`[data-list="${q}"]`); if (el._key !== g) { el._key = g; el.dataset.pg = 0; el.style.minHeight = ''; } return el; };
     $('[data-next]').classList.toggle('gone', !next.length);
     pagedBoard(at('matches'), next, { per: 10, empty: 'Nothing coming up.' });
     pagedBoard(at('results'), done, { per: next.length ? 10 : 14, empty: 'No results yet.' });
@@ -877,7 +895,7 @@ async function tournamentsPage() {
     const run = by('ongoing').sort((a, b) => (b.orgs?.length || 0) - (a.orgs?.length || 0));
     const up = by('upcoming').sort((a, b) => (a.start || '').localeCompare(b.start || ''));
     const done = by('completed').sort((a, b) => (b.end || '').localeCompare(a.end || ''));
-    const at = q => { const el = $(`[data-list="${q}"]`); if (el._key !== g) { el.dataset.at = 0; el.style.minHeight = ''; el._key = g; } return el; };
+    const at = q => { const el = $(`[data-list="${q}"]`); if (el._key !== g) { el.dataset.pg = 0; el.style.minHeight = ''; el._key = g; } return el; };
     $('[data-run]').classList.toggle('gone', !run.length);
     pagedList(at('tournaments'), run.map(t => evRow(t)), 4);
     const pair = $('[data-pair]');
@@ -943,7 +961,7 @@ async function tournamentPage() {
     const row = (r, i) => `<${r.org ? `a href="${orgHref(r.org)}"` : 'div'} class="rrow"${tint(r.org)}><span class="rk ${i < 3 ? 'p' + (i + 1) : ''}">${i + 1}</span><span class="tm">${logo(r.org, r.name)}<span>${esc(bare(r.org && ORGS[r.org] ? ORGS[r.org].name : r.name))}</span></span><b>${esc(String(r.v))}</b><em>${esc(r.x)}</em></${r.org ? 'a' : 'div'}>`;
     const left = lead.length ? `<section class="chart"><h2>${esc(feat.title || 'Standings')}</h2><div class="rlist" data-o-lead></div></section>` : '';
     const lobbies = !mine.length && tagEvents(Matches.cur(), ts).some(m => m.tid && inEvent(m.tid, meta) && m.ffa && !over(m));
-    const right = `<section class="chart"><h2>${mine.some(m => !over(m)) || lobbies ? 'Next up' : 'Latest results'}</h2><div class="board" data-o-next></div></section>`;
+    const right = `<section class="chart"><h2>${mine.some(m => !over(m)) || lobbies ? 'Matches' : 'Latest results'}</h2><div class="board" data-o-next></div></section>`;
     const kills = brs.length ? brs[brs.length - 1].rows.map(r => ({ org: r.org, name: r.team, v: r.games.reduce((a, g) => a + (parseInt(g[1]) || 0), 0) })).sort((a, b) => b.v - a.v) : [];
     const ps = (board?.players || []).map(p => ({ ...p, n: +p.stats.maps, r: +p.stats.rating })).filter(p => p.n).sort((a, b) => b.r - a.r);
     const prow = (p, i) => `<a class="rrow${p.country === 'in' ? ' in' : ''}" href="${pHref('valorant', p.name)}"><span class="rk ${i < 3 ? 'p' + (i + 1) : ''}">${i + 1}</span><span class="tm"><span>${esc(p.name)}<i>${esc(p.team_tag || '')}${p.country === 'in' ? ', India' : ''}</i></span></span><b>${p.r.toFixed(2)}</b><em>${esc(p.stats.acs)} ACS, ${esc(p.stats.kd)} K/D, ${p.n} maps</em></a>`;
@@ -958,7 +976,8 @@ async function tournamentPage() {
     // battle royale events play in lobbies, so those stand in for head-to-head matches
     const games2 = mine.length ? mine : tagEvents(Matches.cur(), ts).filter(m => m.tid && inEvent(m.tid, meta) && m.ffa);
     const next = games2.filter(m => !over(m)).sort((a, b) => a.time - b.time), last = games2.filter(m => over(m)).sort((a, b) => b.time - a.time);
-    pagedBoard($('[data-o-next]', out), next.length ? next : last, { per: 5, inside: true, empty: 'No matches listed.' });
+    // what's next first, then the latest results, so the card is never left half empty
+    pagedBoard($('[data-o-next]', out), [...next, ...last], { per: few && left && third ? 5 : 7, inside: true, empty: 'No matches listed.' });
     if (ps.length) pagedList($('[data-o-ps]', out), ps.map(prow), 8);
     else if (kills.length) pagedList($('[data-o-kills]', out), kills.map((r, i) => row({ ...r, x: '' }, i)), few ? 8 : 10);
   };
@@ -1029,7 +1048,7 @@ async function orgsPage() {
       (!q || o.name.toLowerCase().includes(q) || o.short?.toLowerCase() === q || o.teams.some(t => t.name.toLowerCase().includes(q) || (t.joint || '').toLowerCase() === q)));
     if (pair._g !== g) { pair._g = g; cards(g); }
     const el = $('[data-list="orgs-all"]'), key = [g, q, gone.checked].join('|');
-    if (el._key !== key) { el.dataset.at = 0; el.style.minHeight = ''; el._key = key; }
+    if (el._key !== key) { el.dataset.pg = 0; el.style.minHeight = ''; el._key = key; }
     pagedList(el, list.map(crest), 30, 'No team matches that search.');
   };
   const game = gameChips(used(all), draw);
@@ -1071,8 +1090,11 @@ async function orgPage() {
   paint($('[data-o-head]'));
   countUp($$('.num b', $('[data-o-head]')));
   if (o.color) $('[data-tabs]').style.setProperty('--c', o.color);
+  // the header's title choice narrows the page when this org plays that title
+  const g = o.games.includes(prefG()) ? prefG() : '';
+  const inG = x => !g || x.game === g;
   let mine = [];
-  const mineOf = () => { mine = [...matches.filter(m => !m.ffa && sideOf(m, slug) >= 0), ...brFor(matches, ts, slug)].sort((a, b) => a.time - b.time); };
+  const mineOf = () => { mine = [...matches.filter(m => !m.ffa && sideOf(m, slug) >= 0), ...brFor(matches, ts, slug)].filter(inG).sort((a, b) => a.time - b.time); };
   mineOf();
   // where this org stands on the official lists, one line per ranked title
   const vstat = new Map((rt?.players?.valorant || []).map(p => [p.name.toLowerCase(), p]));
@@ -1087,7 +1109,8 @@ async function orgPage() {
       <span class="st-s">${num(x.t.pts)} ${x.g === 'bgmi' ? 'pts' : 'rating'}</span></a>`).join('')}</div></section>`;
   };
   const out = $('[data-o-body]');
-  const live = topLevel(ts).filter(t => t.state !== 'completed' && t.orgs?.includes(slug));
+  const live = topLevel(ts).filter(t => t.state !== 'completed' && t.orgs?.includes(slug) && inG(t));
+  const myResults = results.filter(inG);
   out.addEventListener('change', e => {
     if (!e.target.matches('[data-old]')) return;
     setParam('old', e.target.checked ? '1' : '');
@@ -1095,20 +1118,25 @@ async function orgPage() {
   });
   const render = tab => {
     if (tab === 'overview') {
-      const per = o.games.map(g => ({ g, r: record(matches, slug, g) })).filter(x => x.r.n);
+      const per = o.games.filter(x => !g || x === g).map(g => ({ g, r: record(matches, slug, g) })).filter(x => x.r.n);
       const form = `<section class="chart"><h2>Form</h2>${formStrip(rec.form)}
           ${per.length ? `<div class="mt16">${hbar(per.map(x => ({ label: GAMES[x.g], value: Math.round(x.r.rate * 100), note: `${x.r.w}-${x.r.l}`, color: o.color || 'var(--gold)' })), v => v + '%', 100)}</div>` : ''}</section>`;
       const stand = standing();
       // with live events: form and standing on the left, the events on the right; without, form and standing side by side
       const top = live.length
-        ? `<div class="two-col"><div class="side-col">${form}${stand}</div><section class="side-col"><h2 class="h2">Playing now</h2><div class="events fill">${live.map(t => evRow(t, true, slug)).join('')}</div></section></div>`
+        ? `<div class="two-col level"><div class="side-col">${form}${stand}</div><section class="chart"><h2>Playing now</h2><div class="events fill" data-o-live></div></section></div>`
         : stand ? `<div class="two-col level">${form}${stand}</div>` : form;
+      // matches and best finishes side by side, each paging in place, so the page stays the same size as the rest
       out.innerHTML = `${top}
-      <section><h2 class="h2">Matches</h2><div class="board" data-o-games></div></section>
-      <section><h2 class="h2">Best finishes</h2>${resultsTable(results.filter(r => r.date >= yr + '-01').sort((a, b) => (parseInt(a.place) || 99) - (parseInt(b.place) || 99)).slice(0, 8))}</section>`;
-      // next ones first, then the latest results; the list pages in place so both columns stay level
+      <div class="two-col level"><section class="chart"><h2>Matches</h2><div class="board" data-o-games></div></section>
+      <section class="chart"><h2>Best finishes</h2><p class="note">Last 12 months</p><div class="rlist fill" data-o-fins></div></section></div>`;
+      if (live.length) pagedList($('[data-o-live]'), live.map(t => evRow(t, true, slug)), stand ? 3 : 2);
+      // next ones first, then the latest results
       const games = [...mine.filter(m => !m.ffa && !over(m) && !m.done), ...mine.filter(m => !m.ffa && m.done).reverse()];
-      pagedBoard($('[data-o-games]'), games, { per: 8, byDay: true, empty: 'No matches yet.' });
+      pagedBoard($('[data-o-games]'), games, { per: 6, byDay: true, empty: 'No matches yet.' });
+      const best = myResults.filter(r => r.date >= yr + '-01').sort((a, b) => (parseInt(a.place) || 99) - (parseInt(b.place) || 99) || (b.date || '').localeCompare(a.date || ''));
+      const finRow = r => { const n = parseInt(r.place); return `<div class="rrow"><span class="rk ${n <= 3 ? 'p' + n : ''}">${esc(String(r.place || '').replace(/\s.*/, ''))}</span><span class="tm"><span title="${esc(r.event)}">${esc(evShort(r.event))}<i>${esc(GAMES[r.game] || r.game)}${r.tier ? ', ' + esc(r.tier) : ''}</i></span></span><b>${esc(r.prize === '-' ? '' : (r.prize || '').replace(/(\d)\.\d+$/, '$1'))}</b><em>${esc(isoDay(r.date))}</em></div>`; };
+      pagedList($('[data-o-fins]'), best.map(finRow), 8, 'No finishes in the last 12 months.');
     } else if (tab === 'rosters') {
       const old = o.active ? o.teams.filter(t => t.disbanded).length : 0;
       out.innerHTML = `${old ? `<label class="check"><input type="checkbox" data-old${qp('old') ? ' checked' : ''}> Show disbanded squads (${old})</label>` : ''}<div class="squads">${o.teams.map((t, i) => {
@@ -1126,7 +1154,7 @@ async function orgPage() {
       out.innerHTML = `<div class="board"></div>`;
       mountBoard($('.board', out), board([...mine.filter(m => !over(m)), ...mine.filter(m => over(m)).reverse()], { byDay: true }));
     } else if (tab === 'results') {
-      out.innerHTML = resultsTable(results);
+      out.innerHTML = resultsTable(myResults);
     } else {
       out.innerHTML = `<div class="moves">${moves.filter(t => t.from_org === slug || t.to_org === slug).map(moveRow).join('') || empty('No moves.')}</div>`;
     }
@@ -1196,7 +1224,7 @@ async function playersPage() {
     tops(g);
     cards(g);
     const el = $('[data-list="players"]'), key = g + '|' + q;
-    if (el._key !== key) { el.dataset.at = 0; el.style.minHeight = ''; el._key = key; }
+    if (el._key !== key) { el.dataset.pg = 0; el.style.minHeight = ''; el._key = key; }
     pagedList(el, list.map(p => `<a class="pl" href="${pHref(p.game, p.id)}">${logo(p.org, p.team, 'm')}<span class="min0"><b>${esc(p.id)}</b><span>${p.team ? esc(p.team) : 'Free agent'}, ${esc(GAMES[p.game] || p.game)}</span></span></a>`), 30, 'No player matches that search.');
   };
   const game = gameChips(used(all), draw);
@@ -1208,10 +1236,17 @@ async function playerPage() {
   const g0 = params.get('g'), id = (params.get('id') || '').toLowerCase();
   const pf = (g, pid) => `/data/player/${g}~${pid.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}.json`;
   const [all, rt, rk, career] = await Promise.all([load('players'), get('/data/ratings.json'), get('/data/rankings.json'), g0 ? get(pf(g0, id)) : null]);
-  const p = all.find(x => x.game === g0 && x.id.toLowerCase() === id) || all.find(x => x.id.toLowerCase() === id);
+  let p = all.find(x => x.game === g0 && x.id.toLowerCase() === id) || all.find(x => x.id.toLowerCase() === id);
   // an old link by Krafton's ranked name goes to the roster player it belongs to
   const kn = !p && (rk?.bgmi?.players || []).find(x => x.id && x.name.toLowerCase() === id);
   if (kn) { location.replace(pHref('bgmi', kn.id)); return; }
+  // a ranked player whose team's roster isn't on file still gets a full page from the ranking itself
+  if (!p) {
+    const rv = [...(rk?.valorant?.players || []), ...(rt?.players?.valorant || [])].find(x => x.name.toLowerCase() === id);
+    const rb = (rk?.bgmi?.players || []).find(x => x.name.toLowerCase() === id || (x.id || '').toLowerCase() === id);
+    const r = (g0 !== 'bgmi' && rv) || rb || rv;
+    if (r) p = { id: r === rb ? (r.id || r.name) : r.name, game: r === rb ? 'bgmi' : 'valorant', org: ORGS[r.org] ? r.org : '', team: r.team || ORGS[r.org]?.name || '', role: '', joined: '', moves: [] };
+  }
   if (!p) { $('[data-p-head]').innerHTML = `<div class="wrap page-head"><h1>${esc(params.get('id') || 'Player')}</h1><p>Not on an Indian roster right now.</p></div>`; return; }
   document.title = p.id + ' · IGC HQ';
   const others = all.filter(x => x.id.toLowerCase() === p.id.toLowerCase() && x !== p);
@@ -1224,7 +1259,7 @@ async function playerPage() {
   // the numbers that matter for this title first, then what the career adds up to
   const low = p.id.toLowerCase();
   const kp = p.game === 'bgmi' ? (rk?.bgmi?.players || []).find(x => (x.id || '').toLowerCase() === low || x.name.toLowerCase() === low) : null;
-  const v = p.game === 'valorant' ? (rt?.players?.valorant || []).find(x => x.name.toLowerCase() === low) : null;
+  const v = p.game === 'valorant' ? [...(rk?.valorant?.players || []), ...(rt?.players?.valorant || [])].find(x => x.name.toLowerCase() === low) : null;
   const rows = (career?.rows || []).filter(r => !/showmatch|scrim/i.test(r[3]));
   const year = new Date(Date.now() - 365 * 86400000).toISOString().slice(0, 10);
   const place = r => parseInt(r[1]) || 99;
@@ -1234,6 +1269,7 @@ async function playerPage() {
     kp && tile('#' + kp.rank, 'Player ranking, India', '/rankings?g=bgmi&v=players'),
     kp && tile(num(kp.pts), 'Ranking points'),
     kp && tile(kp.finishes, 'Finishes'),
+    v && v.rank && tile('#' + v.rank, 'Player ranking, India', '/rankings?g=valorant&v=players'),
     v && tile(v.r.toFixed(2), `Rating over ${v.maps} maps`, '/rankings?g=valorant&v=players'),
     v && tile(v.acs, 'Average combat score'),
     v && tile(v.kd.toFixed(2), 'Kills per death'),
@@ -1243,14 +1279,18 @@ async function playerPage() {
     rows.length && tile(rows.filter(r => place(r) <= 3).length, 'Top three finishes'),
     rows.length && tile(money(Math.round(rows.reduce((a, r) => a + (+r[5] || 0), 0))), 'Team prize money'),
   ].filter(Boolean).slice(0, 4);
-  const mates = p.org ? all.filter(x => x.org === p.org && x.game === p.game && x !== p).sort((a, b) => (a.role ? 1 : 0) - (b.role ? 1 : 0) || a.id.localeCompare(b.id)) : [];
+  const ranked = p.game === 'valorant' ? (rk?.valorant?.players || []) : p.game === 'bgmi' ? (rk?.bgmi?.players || []) : [];
+  const onFile = p.org ? all.filter(x => x.org === p.org && x.game === p.game && x.id.toLowerCase() !== p.id.toLowerCase()) : [];
+  const extra = p.org ? ranked.filter(x => x.org === p.org).map(x => ({ id: p.game === 'bgmi' ? (x.id || x.name) : x.name, game: p.game, org: p.org, team: p.team, role: '' }))
+    .filter(x => x.id.toLowerCase() !== p.id.toLowerCase() && !onFile.some(y => y.id.toLowerCase() === x.id.toLowerCase())) : [];
+  const mates = [...onFile, ...extra].sort((a, b) => (a.role ? 1 : 0) - (b.role ? 1 : 0) || a.id.localeCompare(b.id));
   const day = d => new Date(d).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
   const resRow = r => `<div class="rrow"><span class="rk ${place(r) <= 3 ? 'p' + place(r) : ''}">${esc(r[1].replace(/\s.*/, ''))}</span><span class="tm"><span title="${esc(r[3])}">${esc(evShort(r[3]))}</span></span><b>${+r[5] ? money(Math.round(+r[5])) : ''}</b><em>${esc(day(r[0]))}</em></div>`;
   // each teammate's own official number beside them, where there is one
   const statOf = x => {
     const l = x.id.toLowerCase();
     const k = x.game === 'bgmi' && (rk?.bgmi?.players || []).find(y => (y.id || '').toLowerCase() === l);
-    const r = x.game === 'valorant' && (rt?.players?.valorant || []).find(y => y.name.toLowerCase() === l && y.maps >= 10);
+    const r = x.game === 'valorant' && [...(rk?.valorant?.players || []), ...(rt?.players?.valorant || [])].find(y => y.name.toLowerCase() === l && y.maps >= 10);
     return k ? `#${k.rank}, ${num(k.pts)} pts` : r ? `${r.r.toFixed(2)} rating` : '';
   };
   const mateRow = x => `<a class="rrow" href="${pHref(x.game, x.id)}"${tint(x.org)}><span class="rk">${logo(x.org, x.team)}</span><span class="tm"><span>${esc(x.id)}</span></span><b>${esc(statOf(x))}</b><em>${esc(x.role || 'Player')}</em></a>`;
@@ -1258,11 +1298,15 @@ async function playerPage() {
   const right = mates.length
     ? `<section class="chart"><h2>Teammates</h2><p class="note">${esc(ORGS[p.org]?.name || p.team)}, ${esc(GAMES[p.game] || p.game)}</p><div class="rlist fill" data-mates></div></section>`
     : `<section class="chart"><h2>Moves</h2><div class="moves fill" data-pmoves></div></section>`;
-  const left = rows.length ? `<section class="chart"><h2>Results</h2><p class="note">Newest first</p><div class="rlist fill" data-res></div></section>` : '';
+  // no results on file: the team's matches in this title fill the other side instead
+  const teamGames = !rows.length && p.org ? (await Matches.get()).filter(m => !m.ffa && m.game === p.game && sideOf(m, p.org) >= 0) : [];
+  const left = rows.length ? `<section class="chart"><h2>Results</h2><p class="note">Newest first</p><div class="rlist fill" data-res></div></section>`
+    : teamGames.length ? `<section class="chart"><h2>Matches</h2><div class="board" data-pm></div></section>` : '';
   $('[data-p-body]').innerHTML = `${tiles.length ? `<div class="ptiles n${tiles.length}">${tiles.join('')}</div>` : ''}
     <div class="two-col level${left ? '' : ' solo'}">${left}${right}</div>
     ${mates.length && p.moves.length ? `<section><h2 class="h2">Moves</h2><div class="moves" data-pmoves></div></section>` : ''}`;
-  if (left) pagedList($('[data-res]'), rows.map(resRow), 8);
+  if (rows.length) pagedList($('[data-res]'), rows.map(resRow), 8);
+  else if (teamGames.length) pagedBoard($('[data-pm]'), [...teamGames.filter(m => !over(m)), ...teamGames.filter(over).reverse()], { per: 6, byDay: true });
   if (mates.length) pagedList($('[data-mates]'), mates.map(mateRow), 8);
   if ($('[data-pmoves]')) pagedList($('[data-pmoves]'), p.moves.map(moveRow2), 6, 'No moves on record.');
   paint($('[data-p-body]'));
@@ -1273,7 +1317,7 @@ async function transfersPage() {
   const draw = () => {
     const g = game();
     const el = $('[data-list="transfers"]');
-    if (el._key !== g) { el.dataset.at = 0; el.style.minHeight = ''; el._key = g; }
+    if (el._key !== g) { el.dataset.pg = 0; el.style.minHeight = ''; el._key = g; }
     pagedList(el, all.filter(t => !g || t.game === g).map(moveRow), 15, 'No transfers here yet.');
   };
   const game = gameChips(used(all), draw);
@@ -1294,12 +1338,12 @@ async function statsPage() {
       if (!g || id === g) for (const [mo, [a, b]] of Object.entries(months)) if (mo >= since) { w += a; l += b; }
     return { w, l, n: w + l, rate: w + l ? w / (w + l) : 0 };
   };
-  const minSel = $('[data-min]'), gone = $('[data-gone]');
+  const gone = $('[data-gone]');
   gone.checked = !!qp('gone');
   const counts = s => ORGS[s] && (gone.checked || ORGS[s].active);
   const chart = (title, note, inner, wide) => `<section class="chart${wide ? ' wide' : ''}"><h2>${esc(title)}</h2>${note ? `<p class="note">${esc(note)}</p>` : ''}${inner}</section>`;
   const draw = () => {
-    const g = game(), months = +period(), since = monthsBack(months), min = +minSel.value, tier = +tierOf();
+    const g = game(), months = +period(), since = monthsBack(months), min = +minOf(), tier = +tierOf();
     const ids = Object.keys(GAMES).filter(id => !g || id === g);
     const ms = (stats?.months || []).filter(m => m >= since);
     const series = ids.map(id => ({ label: GAMES[id], color: PALETTE[Object.keys(GAMES).indexOf(id) % PALETTE.length], values: ms.map(m => stats.moves_by_month?.[m]?.[id] || 0) })).filter(s => s.values.some(Boolean));
@@ -1333,8 +1377,7 @@ async function statsPage() {
   const game = gameChips(Object.keys(GAMES), draw);
   const period = seg('p', draw);
   const tierOf = seg('tier', draw);
-  minSel.value = params.get('min') || '5';
-  minSel.addEventListener('change', () => { setParam('min', minSel.value); smooth(draw)(); });
+  const minOf = seg('min', draw);
   gone.addEventListener('change', () => { setParam('gone', gone.checked ? '1' : ''); smooth(draw)(); });
   $('[data-charts]').addEventListener('click', e => { const b = e.target.closest('[data-go]'); if (b) setG(b.dataset.go); });
   draw();

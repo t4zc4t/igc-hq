@@ -92,7 +92,7 @@ SHELL = """<!doctype html>
     </nav>
   </div>
   <div class="foot-base">
-    <p>An independent fan project, not linked to any team, publisher or Liquipedia.</p>
+    <p>An independent fan project, not linked to any team or publisher.</p>
     <p>Liquipedia data and logos under <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener" target="_blank">CC BY-SA 3.0</a></p>
   </div>
 </footer>
@@ -155,7 +155,7 @@ PAGES = {
               + wrap('    <div class="bar filters">\n' + GAMES
                      + '      <div class="seg" data-seg="p"><button data-p="3">3 months</button><button data-p="6">6 months</button><button data-p="12" class="on">12 months</button><button data-p="24">2 years</button></div>\n'
                      + '      <div class="seg" data-seg="tier" aria-label="Tier"><button data-tier="5" class="on">All tiers</button><button data-tier="1">S-tier</button><button data-tier="2">A and up</button><button data-tier="3">B and up</button><button data-tier="4">C and up</button></div>\n'
-                     + '      <label class="pick-min">Min. matches <select data-min><option>3</option><option selected>5</option><option>10</option><option>20</option></select></label>\n' + '      <label class="check"><input type="checkbox" data-gone> Include disbanded orgs</label>\n' + '    </div>\n'
+                     + '      <div class="seg" data-seg="min" aria-label="Minimum matches"><span class="seg-l">Min. matches</span><button data-min="3">3</button><button data-min="5" class="on">5</button><button data-min="10">10</button><button data-min="20">20</button></div>\n' + '      <label class="check"><input type="checkbox" data-gone> Include disbanded orgs</label>\n' + '    </div>\n'
                      + '    <div class="charts" data-charts></div>\n')),
     "compare": ("Compare", head("Compare", "Up to three teams")
                 + wrap('    <div class="bar filters">\n      <div class="pick" data-pick></div>\n' + '      <label class="check"><input type="checkbox" data-gone> Include disbanded orgs</label>\n' + '    </div>\n'

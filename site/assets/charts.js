@@ -11,16 +11,16 @@ const itemsOf = box => [...box.querySelectorAll(ITEMS)];
 
 // long lists page through in place: the card keeps its size, the rows slide over
 export const pager = (total, per = SHOWN) => total > per
-  ? `<div class="pager" data-pager data-per="${per}" data-at="0"><button type="button" data-step="-1" aria-label="Previous" disabled><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg></button><span class="pg-at">1–${per}</span><span class="pg-of">of ${total}</span><button type="button" data-step="1" aria-label="Next"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></button></div>`
+  ? `<div class="pager" data-pager data-per="${per}" data-pg="0"><button type="button" data-step="-1" aria-label="Previous" disabled><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg></button><span class="pg-at">1–${per}</span><span class="pg-of">of ${total}</span><button type="button" data-step="1" aria-label="Next"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></button></div>`
   : '';
 function turn(pg, step) {
   const box = pg.previousElementSibling, items = itemsOf(box), per = +pg.dataset.per;
   const pages = Math.ceil(items.length / per);
-  const at = Math.min(pages - 1, Math.max(0, +pg.dataset.at + step));
-  if (at === +pg.dataset.at) return;
+  const at = Math.min(pages - 1, Math.max(0, +pg.dataset.pg + step));
+  if (at === +pg.dataset.pg) return;
   // the first page sets the height, so a short last page never shrinks the card
   if (!box.dataset.fixed) { box.style.minHeight = box.offsetHeight + 'px'; box.dataset.fixed = 1; }
-  pg.dataset.at = at;
+  pg.dataset.pg = at;
   let k = 0;
   items.forEach((x, i) => {
     const show = i >= at * per && i < (at + 1) * per;

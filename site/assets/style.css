@@ -187,9 +187,14 @@ nav a[aria-current="page"]::after { transform: none; }
 .search, select { color: var(--text); background: var(--s1); border: 1px solid var(--line); border-radius: 2px; height: 42px; padding: 0 14px; transition: border-color .2s; }
 .search:focus, select:focus { border-color: var(--gold-lo); }
 .search { min-width: 280px; }
-.pick-min { display: flex; align-items: center; gap: 8px; color: var(--dim); font-size: 14px; }
 .check { color: var(--dim); font-size: 14px; display: flex; gap: 8px; align-items: center; }
-.check input { accent-color: var(--gold); }
+.check { cursor: pointer; user-select: none; }
+.check input { appearance: none; -webkit-appearance: none; margin: 0; flex: none; width: 34px; height: 18px; border-radius: 9px; background: var(--s2); border: 1px solid var(--line); position: relative; cursor: pointer; transition: background .2s, border-color .2s; }
+.check input::after { content: ''; position: absolute; top: 2px; left: 2px; width: 12px; height: 12px; border-radius: 50%; background: var(--dim); transition: transform .2s, background .2s; }
+.check input:checked { background: var(--gold-lo); border-color: var(--gold-lo); }
+.check input:checked::after { transform: translateX(16px); background: var(--on-gold); }
+.check:hover { color: var(--text); }
+.seg .seg-l { align-self: center; padding: 0 10px 0 4px; color: var(--dim); font-size: 13px; }
 .tabs { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; border-bottom: 1px solid var(--line); }
 .tabs button { flex: 0 0 auto; position: relative; padding: 14px 18px; border: 0; background: none; cursor: pointer; color: var(--dim); font: 800 20px var(--head); transition: color .2s; }
 .tabs button::after { content: ""; position: absolute; left: 14px; right: 14px; bottom: -1px; height: 4px; background: var(--c, var(--gold)); clip-path: var(--slant); transform: scaleX(0); transition: transform .3s var(--ease); }
