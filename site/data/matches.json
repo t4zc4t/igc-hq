@@ -9348,7 +9348,7 @@
   "teams": [
    {
     "name": "xCrew",
-    "org": "",
+    "org": "xcrew",
     "score": "0",
     "short": "XRE",
     "won": false
@@ -9651,7 +9651,7 @@
   "teams": [
    {
     "name": "xCrew",
-    "org": "",
+    "org": "xcrew",
     "score": "0",
     "short": "XRE",
     "won": false
@@ -9811,7 +9811,7 @@
   "teams": [
    {
     "name": "xCrew",
-    "org": "",
+    "org": "xcrew",
     "score": "0",
     "short": "XRE",
     "won": false
@@ -10169,7 +10169,7 @@
    },
    {
     "name": "xCrew",
-    "org": "",
+    "org": "xcrew",
     "score": "0",
     "short": "XRE",
     "won": false
@@ -10278,7 +10278,7 @@
   "teams": [
    {
     "name": "xCrew",
-    "org": "",
+    "org": "xcrew",
     "score": "2",
     "short": "XRE",
     "won": true
@@ -12061,50 +12061,6 @@
   "live": false,
   "maps": [
    {
-    "map": "Breeze",
-    "score": [
-     13,
-     9
-    ]
-   },
-   {
-    "map": "Haven",
-    "score": [
-     13,
-     3
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "LBF",
-  "teams": [
-   {
-    "name": "Team Luna",
-    "org": "luna",
-    "score": "2",
-    "short": "LUNA",
-    "won": true
-   },
-   {
-    "name": "ZEXAR ROSE",
-    "org": "zexar-rose",
-    "score": "0",
-    "short": "ZEXAR ROSE",
-    "won": false
-   }
-  ],
-  "time": 1777285800,
-  "vlr": 660684
- },
- {
-  "done": true,
-  "event": "VCT GC: SA S1",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
     "map": "Haven",
     "score": [
      10,
@@ -12139,6 +12095,50 @@
   ],
   "time": 1777285800,
   "vlr": 660675
+ },
+ {
+  "done": true,
+  "event": "VCT GC: SA S1",
+  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Breeze",
+    "score": [
+     13,
+     9
+    ]
+   },
+   {
+    "map": "Haven",
+    "score": [
+     13,
+     3
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "LBF",
+  "teams": [
+   {
+    "name": "Team Luna",
+    "org": "luna",
+    "score": "2",
+    "short": "LUNA",
+    "won": true
+   },
+   {
+    "name": "ZEXAR ROSE",
+    "org": "zexar-rose",
+    "score": "0",
+    "short": "ZEXAR ROSE",
+    "won": false
+   }
+  ],
+  "time": 1777285800,
+  "vlr": 660684
  },
  {
   "done": true,
@@ -21720,27 +21720,27 @@
   "ffa": true,
   "format": "",
   "game": "freefire",
-  "games": 6,
+  "games": 5,
   "places": [
    {
-    "name": "LOUD",
-    "org": "",
-    "short": "LOUD"
+    "name": "Resurrection Esports",
+    "org": "resurrection",
+    "short": "RES"
    },
    {
-    "name": "RRQ Kazu",
+    "name": "P Esports",
     "org": "",
-    "short": "RRQ"
+    "short": "PE"
    },
    {
-    "name": "Blue Cheese",
+    "name": "LYON",
     "org": "",
-    "short": "BC"
+    "short": "LYON"
    }
   ],
   "stage": "Day 3 Session 2: BxC",
   "teams": [],
-  "time": 1794140100
+  "time": 1794141900
  },
  {
   "done": true,
@@ -28334,7 +28334,7 @@
   "ffa": true,
   "format": "",
   "game": "freefire",
-  "games": 3,
+  "games": 4,
   "places": [
    {
     "name": "TG Tycoons",
@@ -28366,6 +28366,10 @@
    {
     "t": "38:28",
     "w": 1
+   },
+   {
+    "t": "36:50",
+    "w": 0
    }
   ],
   "live": true,
@@ -28375,7 +28379,7 @@
    {
     "name": "Sharper Esports",
     "org": "",
-    "score": "0",
+    "score": "1",
     "short": "Sharper Esports",
     "won": false
    },
