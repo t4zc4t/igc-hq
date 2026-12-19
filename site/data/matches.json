@@ -12061,50 +12061,6 @@
   "live": false,
   "maps": [
    {
-    "map": "Breeze",
-    "score": [
-     13,
-     9
-    ]
-   },
-   {
-    "map": "Haven",
-    "score": [
-     13,
-     3
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "LBF",
-  "teams": [
-   {
-    "name": "Team Luna",
-    "org": "luna",
-    "score": "2",
-    "short": "LUNA",
-    "won": true
-   },
-   {
-    "name": "ZEXAR ROSE",
-    "org": "zexar-rose",
-    "score": "0",
-    "short": "ZEXAR ROSE",
-    "won": false
-   }
-  ],
-  "time": 1777285800,
-  "vlr": 660684
- },
- {
-  "done": true,
-  "event": "VCT GC: SA S1",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
     "map": "Haven",
     "score": [
      10,
@@ -12139,6 +12095,50 @@
   ],
   "time": 1777285800,
   "vlr": 660675
+ },
+ {
+  "done": true,
+  "event": "VCT GC: SA S1",
+  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Breeze",
+    "score": [
+     13,
+     9
+    ]
+   },
+   {
+    "map": "Haven",
+    "score": [
+     13,
+     3
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "LBF",
+  "teams": [
+   {
+    "name": "Team Luna",
+    "org": "luna",
+    "score": "2",
+    "short": "LUNA",
+    "won": true
+   },
+   {
+    "name": "ZEXAR ROSE",
+    "org": "zexar-rose",
+    "score": "0",
+    "short": "ZEXAR ROSE",
+    "won": false
+   }
+  ],
+  "time": 1777285800,
+  "vlr": 660684
  },
  {
   "done": true,
@@ -21715,35 +21715,6 @@
  },
  {
   "done": true,
-  "event": "FFWS Global Finals 2026: Knockout P1 W1",
-  "event_url": "https://liquipedia.net/freefire/Free_Fire_World_Series/2026/Knockout_Stage/Phase_1/Week_1",
-  "ffa": true,
-  "format": "",
-  "game": "freefire",
-  "games": 5,
-  "places": [
-   {
-    "name": "Resurrection Esports",
-    "org": "resurrection",
-    "short": "RES"
-   },
-   {
-    "name": "P Esports",
-    "org": "",
-    "short": "PE"
-   },
-   {
-    "name": "LYON",
-    "org": "",
-    "short": "LYON"
-   }
-  ],
-  "stage": "Day 3 Session 2: BxC",
-  "teams": [],
-  "time": 1794141900
- },
- {
-  "done": true,
   "event": "Predator League India",
   "event_url": "https://liquipedia.net/valorant/Predator_League/2027/India/Open_Qualifier#Open_Qualifier",
   "format": "",
@@ -22397,85 +22368,27 @@
   "ffa": true,
   "format": "",
   "game": "freefire",
-  "games": 6,
+  "games": 5,
   "places": [
    {
-    "name": "P Esports",
+    "name": "Buriram United Esports",
     "org": "",
-    "short": "PE"
+    "short": "BRU"
    },
-   {
-    "name": "LOS",
-    "org": "",
-    "short": "LOS"
-   },
-   {
-    "name": "Team Flash",
-    "org": "",
-    "short": "FL"
-   }
-  ],
-  "stage": "Day 1 Session 1: CxD",
-  "teams": [],
-  "time": 1794554100
- },
- {
-  "done": true,
-  "event": "FFWS Global Finals 2026: Knockout P1 W2",
-  "event_url": "https://liquipedia.net/freefire/Free_Fire_World_Series/2026/Knockout_Stage/Phase_1/Week_2",
-  "ffa": true,
-  "format": "",
-  "game": "freefire",
-  "games": 6,
-  "places": [
-   {
-    "name": "LOUD",
-    "org": "",
-    "short": "LOUD"
-   },
-   {
-    "name": "ParadoX Gaming",
-    "org": "",
-    "short": "PDX"
-   },
-   {
-    "name": "RRQ Kazu",
-    "org": "",
-    "short": "RRQ"
-   }
-  ],
-  "stage": "Day 2 Session 1: BxD",
-  "teams": [],
-  "time": 1794640500
- },
- {
-  "done": true,
-  "event": "FFWS Global Finals 2026: Knockout P1 W2",
-  "event_url": "https://liquipedia.net/freefire/Free_Fire_World_Series/2026/Knockout_Stage/Phase_1/Week_2",
-  "ffa": true,
-  "format": "",
-  "game": "freefire",
-  "games": 6,
-  "places": [
    {
     "name": "ONIC Olympus",
     "org": "",
     "short": "ONIC"
    },
    {
-    "name": "Fluxo W7M",
+    "name": "Pirate Esports",
     "org": "",
-    "short": "FX"
-   },
-   {
-    "name": "Bigetron by Vitality",
-    "org": "",
-    "short": "BTR"
+    "short": "PRT"
    }
   ],
   "stage": "Day 2 Session 2: AxC",
   "teams": [],
-  "time": 1794658500
+  "time": 1794660300
  },
  {
   "done": true,
@@ -27711,6 +27624,35 @@
  },
  {
   "done": true,
+  "event": "GPA 2026 Pro",
+  "event_url": "https://liquipedia.net/freefire/Google_Play_Arena/2026/Pro_Phase",
+  "ffa": true,
+  "format": "",
+  "game": "freefire",
+  "games": 6,
+  "places": [
+   {
+    "name": "Mahi Clutchers",
+    "org": "",
+    "short": "MAHI"
+   },
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "short": "S8UL"
+   },
+   {
+    "name": "Orangutan x Elite",
+    "org": "orangutan",
+    "short": "OG"
+   }
+  ],
+  "stage": "Grand Finals",
+  "teams": [],
+  "time": 1797075000
+ },
+ {
+  "done": true,
   "event": "PMGC 2026",
   "event_url": "https://liquipedia.net/pubgmobile/PUBG_Mobile_Global_Championship/2026/Grand_Finals",
   "ffa": true,
@@ -27824,6 +27766,35 @@
   "stage": "Grand Finals",
   "teams": [],
   "time": 1797155160
+ },
+ {
+  "done": true,
+  "event": "GPA 2026 Pro",
+  "event_url": "https://liquipedia.net/freefire/Google_Play_Arena/2026/Pro_Phase",
+  "ffa": true,
+  "format": "",
+  "game": "freefire",
+  "games": 6,
+  "places": [
+   {
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
+    "short": "RNTX"
+   },
+   {
+    "name": "Orangutan x Elite",
+    "org": "orangutan",
+    "short": "OG"
+   },
+   {
+    "name": "Clutza Esports",
+    "org": "clutza",
+    "short": "CTZ"
+   }
+  ],
+  "stage": "Grand Finals",
+  "teams": [],
+  "time": 1797161400
  },
  {
   "done": true,
@@ -28455,6 +28426,35 @@
    }
   ],
   "time": 1797674400
+ },
+ {
+  "done": true,
+  "event": "GPA 2026 Pro",
+  "event_url": "https://liquipedia.net/freefire/Google_Play_Arena/2026/Pro_Phase",
+  "ffa": true,
+  "format": "",
+  "game": "freefire",
+  "games": 6,
+  "places": [
+   {
+    "name": "S8UL Esports",
+    "org": "s8ul",
+    "short": "S8UL"
+   },
+   {
+    "name": "Desi Gamers Esports",
+    "org": "desi-gamers",
+    "short": "DG"
+   },
+   {
+    "name": "Clutza Esports",
+    "org": "clutza",
+    "short": "CTZ"
+   }
+  ],
+  "stage": "Grand Finals",
+  "teams": [],
+  "time": 1797679800
  },
  {
   "done": false,
