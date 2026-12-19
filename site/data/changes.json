@@ -1,7 +1,7 @@
 {
  "apex": {
   "brackets": {},
-  "checked": 1797691231,
+  "checked": 1797691607,
   "read": 1797687003
  },
  "bgmi": {
@@ -22,17 +22,17 @@
     "pmgc26grfn"
    ]
   },
-  "checked": 1797691180,
+  "checked": 1797691588,
   "read": 1797690346
  },
  "brawl": {
   "brackets": {},
-  "checked": 1797691224,
+  "checked": 1797691601,
   "read": 1797686123
  },
  "codm": {
   "brackets": {},
-  "checked": 1797691183,
+  "checked": 1797691590,
   "read": 1797685137
  },
  "cs2": {
@@ -41,21 +41,22 @@
     "rdqHpafJsQ"
    ]
   },
-  "checked": 1797691222,
+  "checked": 1797691599,
   "read": 1797671784
  },
  "fc": {
   "brackets": {},
-  "checked": 1797691233,
+  "checked": 1797691609,
   "read": 1797687063
  },
  "fgc": {
   "brackets": {},
-  "checked": 1797691235,
+  "checked": 1797691611,
   "read": 1797687123
  },
  "freefire": {
   "brackets": {
+   "Google Play Arena/2026": [],
    "Google Play Arena/2026/Amateur": [
     "gpa2026afs"
    ],
@@ -73,7 +74,7 @@
     "rrral26svs"
    ]
   },
-  "checked": 1797691185,
+  "checked": 1797691592,
   "read": 1797691222
  },
  "mlbb": {
@@ -86,17 +87,17 @@
     "MLMSPL2026"
    ]
   },
-  "checked": 1797691226,
+  "checked": 1797691603,
   "read": 1797683536
  },
  "rl": {
   "brackets": {},
-  "checked": 1797691229,
+  "checked": 1797691605,
   "read": 1797686549
  },
  "unite": {
   "brackets": {},
-  "checked": 1797691222,
+  "checked": 1797691596,
   "read": 1797685660
  },
  "valorant": {
@@ -112,7 +113,7 @@
     "KickO27LCQ"
    ]
   },
-  "checked": 1797691181,
+  "checked": 1797691588,
   "read": 1797682615
  }
 }
