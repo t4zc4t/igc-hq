@@ -12061,50 +12061,6 @@
   "live": false,
   "maps": [
    {
-    "map": "Haven",
-    "score": [
-     10,
-     13
-    ]
-   },
-   {
-    "map": "Bind",
-    "score": [
-     12,
-     14
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "UBF",
-  "teams": [
-   {
-    "name": "Team Luna",
-    "org": "luna",
-    "score": "0",
-    "short": "LUNA",
-    "won": false
-   },
-   {
-    "name": "SIGN Stellar",
-    "org": "",
-    "score": "2",
-    "short": "SGN",
-    "won": true
-   }
-  ],
-  "time": 1777285800,
-  "vlr": 660675
- },
- {
-  "done": true,
-  "event": "VCT GC: SA S1",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
     "map": "Breeze",
     "score": [
      13,
@@ -12139,6 +12095,50 @@
   ],
   "time": 1777285800,
   "vlr": 660684
+ },
+ {
+  "done": true,
+  "event": "VCT GC: SA S1",
+  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Haven",
+    "score": [
+     10,
+     13
+    ]
+   },
+   {
+    "map": "Bind",
+    "score": [
+     12,
+     14
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "UBF",
+  "teams": [
+   {
+    "name": "Team Luna",
+    "org": "luna",
+    "score": "0",
+    "short": "LUNA",
+    "won": false
+   },
+   {
+    "name": "SIGN Stellar",
+    "org": "",
+    "score": "2",
+    "short": "SGN",
+    "won": true
+   }
+  ],
+  "time": 1777285800,
+  "vlr": 660675
  },
  {
   "done": true,
@@ -28433,7 +28433,7 @@
   "vlr": 801738
  },
  {
-  "done": false,
+  "done": true,
   "event": "MLMS Season 2",
   "event_url": "https://liquipedia.net/mobilelegends/ML_Masters_Series/Season_2/Playoffs#Playoffs",
   "format": "",
@@ -28449,9 +28449,9 @@
    {
     "name": "Revenant XSpark",
     "org": "revenant-xspark",
-    "score": "2",
+    "score": "3",
     "short": "RNTX",
-    "won": false
+    "won": true
    }
   ],
   "time": 1797674400
@@ -28484,10 +28484,10 @@
     "won": false
    },
    {
-    "name": "TBD",
-    "org": "",
+    "name": "Revenant XSpark",
+    "org": "revenant-xspark",
     "score": "",
-    "short": "TBD",
+    "short": "RNTX",
     "won": false
    }
   ],
