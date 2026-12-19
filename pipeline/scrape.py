@@ -112,6 +112,19 @@ def br_tables(soup):
     return out
 
 
+def tree_path(match, box):
+    """Where a bracket game sits: the branch taken at each round from the final down ("0.1.0").
+    The final is "0"; the games feeding it are "0.0" and "0.1", and so on. Match lists have no tree."""
+    steps = []
+    el = match
+    while el is not None and el is not box:
+        if "brkts-round-body" in (el.get("class") or []):
+            sibs = [x for x in el.parent.find_all(recursive=False) if "brkts-round-body" in (x.get("class") or [])]
+            steps.append(str(sibs.index(el)) if el in sibs else "0")
+        el = el.parent
+    return ".".join(reversed(steps))
+
+
 def brackets(soup):
     """Bracket and match list games: two sides, scores, who won."""
     out = []
@@ -119,7 +132,16 @@ def brackets(soup):
         if box.find_parent(class_=re.compile(r"^brkts-(bracket|matchlist)$")):
             continue
         rounds = [text(h).split(" ")[0] for h in box.find_all(class_="brkts-round-header")]
-        games = []
+        # column names, short form ("UB Quarterfinals") where the page gives one
+        heads = []
+        head_row = box.find(class_="brkts-round-header")
+        if head_row:
+            for col in head_row.find_all(recursive=False):
+                forms = [text(x) for x in col.find_all(recursive=False)] or [text(col)]
+                forms = [f for f in forms if f]
+                if forms:
+                    heads.append(forms[1] if len(forms) > 1 else forms[0])
+        games, paths = [], []
         for m in box.find_all(class_=re.compile(r"^brkts-(match|matchlist-match)$")):
             sides = m.find_all(class_=re.compile(r"brkts-opponent-entry|brkts-matchlist-opponent"), recursive=False) \
                 or m.find_all(class_=re.compile(r"brkts-opponent-entry|brkts-matchlist-opponent"))
@@ -141,8 +163,12 @@ def brackets(soup):
                 if a.isdigit() and b.isdigit() and a != b:
                     pair[int(b) > int(a)]["won"] = True
             games.append(pair)
+            paths.append(tree_path(m, box))
         if games:
-            out.append({"kind": "bracket", "title": heading(box), "rounds": rounds, "games": games, "pos": pos(box)})
+            part = {"kind": "bracket", "title": heading(box), "rounds": rounds, "games": games, "pos": pos(box)}
+            if any(paths):
+                part["paths"], part["heads"] = paths, heads
+            out.append(part)
     return out
 
 

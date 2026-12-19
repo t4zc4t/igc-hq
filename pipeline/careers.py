@@ -94,17 +94,15 @@ def everyone():
 
 
 def refresh(budget, want=None):
-    """Fetch up to `budget` pages: players never read first (the ones already known abroad
-    at the front), then the oldest."""
+    """Fetch up to `budget` pages: players never read first, then the oldest."""
     data = load()
     now = time.time()
     if not want:
         want = everyone()
         data = {k: v for k, v in data.items() if k in want}  # players we no longer follow drop out
-    known = {c["game"] + "~" + c["id"]: c.get("abroad", 0) for c in read(os.path.join(DATA, "intl.json"), {}).get("carriers", [])}
     order = {t["id"]: i for i, t in enumerate(TITLES)}
     todo = sorted((k for k in want if now - data.get(k, {}).get("at", 0) > KEEP),
-                  key=lambda k: (data.get(k, {}).get("at", 0), -known.get(k, 0), order[k.split("~", 1)[0]], k))
+                  key=lambda k: (data.get(k, {}).get("at", 0), order[k.split("~", 1)[0]], k))
     done = 0
     for k in todo[:budget]:
         game, pid = k.split("~", 1)

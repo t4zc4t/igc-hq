@@ -13,7 +13,7 @@ NAME = "IGC HQ"
 DESC = "Indian esports in one place: live matches, tournament standings, teams, players and transfers across BGMI, Valorant, CODM and more."
 
 NAV = [("/matches", "Matches"), ("/tournaments", "Tournaments"), ("/orgs", "Teams"), ("/players", "Players"),
-       ("/transfers", "Transfers"), ("/stats", "Stats"), ("/international", "International"), ("/compare", "Compare")]
+       ("/transfers", "Transfers"), ("/rankings", "Rankings"), ("/stats", "Stats"), ("/compare", "Compare")]
 
 def _ver():
     """Short stamp of the css and js, so a new page never pairs with an old cached stylesheet."""
@@ -54,7 +54,7 @@ SHELL = """<!doctype html>
 <script src="/assets/theme.js"></script>
 <link rel="modulepreload" href="/assets/app.js?v={ver}">
 <link rel="preload" href="/data/titles.json" as="fetch" crossorigin>
-<link rel="preload" href="/data/orgs.json" as="fetch" crossorigin>{preload}
+<link rel="preload" href="/data/org-index.json" as="fetch" crossorigin>{preload}
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{name}">
@@ -71,6 +71,7 @@ SHELL = """<!doctype html>
     <nav aria-label="Main">
 {nav}
     </nav>
+    <div class="tp" data-tp><button type="button" class="tp-btn" aria-haspopup="listbox" aria-expanded="false" aria-label="Title"><span class="tp-dot all"></span><span class="tp-n">All titles</span><svg class="tp-ch" viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></button><div class="tp-menu" role="listbox" aria-label="Title" hidden></div></div>
   </div>
   <div class="loadbar" aria-hidden="true" hidden></div>
 </header>
@@ -96,7 +97,7 @@ def head(title, sub=""):
     return '  <div class="wrap page-head"><h1>{}</h1>{}</div>\n'.format(title, '<p>{}</p>'.format(sub) if sub else "")
 
 
-GAMES = '    <div class="chips" data-games role="group" aria-label="Game"></div>\n'
+GAMES = ''  # the header picker is the one title filter
 
 
 def wrap(inner):
@@ -105,52 +106,54 @@ def wrap(inner):
 
 PAGES = {
     "index": ("Indian esports in one place",
-              '  <section class="board-wrap"><div class="wrap"><div class="board" data-board aria-label="Live and next matches"></div></div></section>\n'
-              + wrap('    <div class="split">\n      <section data-feature class="feature-slot"></section>\n'
-                     '      <section><h2 class="h2">Transfers</h2><div class="moves" data-list="moves"></div><a class="more" href="/transfers">All transfers</a></section>\n    </div>\n'
-                     '    <section><h2 class="h2">Events</h2><div class="events" data-list="t-now"></div></section>\n'
-                     '    <section><h2 class="h2">Teams</h2><div class="crests" data-list="orgs"></div><a class="more" href="/orgs">All teams</a></section>\n')),
+              '  <section class="hh"><div class="wrap hh-in"><div class="spot" data-spot></div><div class="hh-tiles" data-tiles></div></div></section>\n'
+              + wrap('    <div class="two-col level">\n      <section class="chart"><h2>Live and next</h2><div class="board" data-board aria-label="Live and next matches"></div></section>\n'
+                     '      <section class="chart tabbed" data-hrank></section>\n    </div>\n'
+                     '    <div class="two-col level">\n      <section class="chart" data-feature></section>\n'
+                     '      <section class="chart"><h2>Transfers</h2><div class="moves fill" data-list="moves"></div></section>\n    </div>\n'
+                     '    <section><h2 class="h2">Events</h2><div class="events grid2" data-list="t-now"></div></section>\n'
+                     '    <section><h2 class="h2">Teams</h2><div class="crests" data-list="orgs"></div></section>\n')),
     "matches": ("Matches", head("Matches", "Times in IST")
-                + wrap('    <div class="bar">\n' + GAMES
-                       + '      <div class="seg" data-seg="v"><button data-v="next" class="on">Coming up</button><button data-v="done">Results</button></div>\n    </div>\n'
-                       + '    <div class="board tall" data-list="matches"></div>\n')),
+                + wrap('    <section data-next><h2 class="h2">Coming up</h2><div class="board tall" data-list="matches"></div></section>\n'
+                       + '    <section><h2 class="h2">Results</h2><div class="board tall" data-list="results"></div></section>\n')),
     "tournaments": ("Tournaments", head("Tournaments")
-                    + wrap('    <div class="bar">\n' + GAMES
-                           + '      <div class="seg" data-seg="s"><button data-s="ongoing" class="on">Running</button><button data-s="upcoming">Coming up</button><button data-s="completed">Finished</button></div>\n    </div>\n'
-                           + '    <div class="events big" data-list="tournaments"></div>\n'
+                    + wrap('    <section data-run><h2 class="h2">Running</h2><div class="events big" data-list="tournaments"></div></section>\n'
+                           + '    <div class="two-col level" data-pair>\n'
+                           + '      <section class="chart"><h2>Coming up</h2><div class="events inside" data-list="t-up"></div></section>\n'
+                           + '      <section class="chart"><h2>Finished</h2><div class="events inside" data-list="t-done"></div></section>\n    </div>\n'
                            + '    <section><h2 class="h2">More events</h2><div class="events quiet" data-list="events"></div></section>\n')),
     "tournament": ("Tournament", '  <div data-t-head></div>\n' + wrap('    <div class="tabs" data-tabs></div>\n    <div data-t-body></div>\n')),
     "orgs": ("Teams", head("Teams")
-             + wrap('    <div class="bar">\n' + GAMES
+             + wrap('    <div class="two-col level" data-ocards></div>\n'
+                    + '    <section><div class="sec-head"><h2 class="h2">All teams</h2>\n'
                     + '      <input class="search" type="search" placeholder="Search a team or tag" aria-label="Search teams" data-search>\n'
-                    + '      <label class="check"><input type="checkbox" data-gone> Disbanded too</label>\n    </div>\n'
-                    + '    <div class="crests big" data-list="orgs-all"></div>\n')),
+                    + '      <label class="check"><input type="checkbox" data-gone> Disbanded too</label></div>\n'
+                    + '    <div class="crests big" data-list="orgs-all"></div></section>\n')),
     "org": ("Team", '  <div data-o-head></div>\n' + wrap('    <div class="tabs" data-tabs></div>\n    <div data-o-body></div>\n')),
     "players": ("Players", head("Players")
-                + wrap('    <div class="bar">\n' + GAMES
-                       + '      <input class="search" type="search" placeholder="Search a player" aria-label="Search players" data-search>\n    </div>\n'
-                       + '    <div class="roll" data-list="players"></div>\n')),
+                + wrap('    <div class="podium five" data-ranked></div>\n'
+                       + '    <div class="two-col level" data-pcards></div>\n'
+                       + '    <section><div class="sec-head"><h2 class="h2">All players</h2>\n'
+                       + '      <input class="search" type="search" placeholder="Search a player" aria-label="Search players" data-search></div>\n'
+                       + '    <div class="roll" data-list="players"></div></section>\n')),
     "player": ("Player", '  <div data-p-head></div>\n' + wrap('    <div data-p-body></div>\n')),
     "match": ("Match", '  <div data-m-head></div>\n' + wrap('    <div data-m-body></div>\n')),
     "transfers": ("Transfers", head("Transfers", "Last two months")
-                  + wrap('    <div class="bar">\n' + GAMES + '    </div>\n    <div class="moves" data-list="transfers"></div>\n')),
+                  + wrap('    <div class="moves" data-list="transfers"></div>\n')),
     "stats": ("Stats", head("Stats")
               + wrap('    <div class="bar filters">\n' + GAMES
                      + '      <div class="seg" data-seg="p"><button data-p="3">3 months</button><button data-p="6">6 months</button><button data-p="12" class="on">12 months</button><button data-p="24">2 years</button></div>\n'
-                     + '      <label class="pick-min">Tier <select data-tier><option value="5">All tiers</option><option value="1">S-tier</option><option value="2">S and A</option><option value="3">S to B</option><option value="4">S to C</option></select></label>\n'
+                     + '      <div class="seg" data-seg="tier" aria-label="Tier"><button data-tier="5" class="on">All tiers</button><button data-tier="1">S-tier</button><button data-tier="2">A and up</button><button data-tier="3">B and up</button><button data-tier="4">C and up</button></div>\n'
                      + '      <label class="pick-min">Min. matches <select data-min><option>3</option><option selected>5</option><option>10</option><option>20</option></select></label>\n' + '      <label class="check"><input type="checkbox" data-gone> Include disbanded orgs</label>\n' + '    </div>\n'
                      + '    <div class="charts" data-charts></div>\n')),
     "compare": ("Compare", head("Compare", "Up to three teams")
                 + wrap('    <div class="bar filters">\n      <div class="pick" data-pick></div>\n' + '      <label class="check"><input type="checkbox" data-gone> Include disbanded orgs</label>\n' + '    </div>\n'
                        + '    <div class="bar filters">\n' + GAMES
                        + '      <div class="seg" data-seg="p"><button data-p="3">3 months</button><button data-p="6">6 months</button><button data-p="12" class="on">12 months</button><button data-p="24">2 years</button></div>\n'
-                       + '      <label class="pick-min">Tier <select data-tier><option value="5">All tiers</option><option value="1">S-tier</option><option value="2">S and A</option><option value="3">S to B</option><option value="4">S to C</option></select></label>\n    </div>\n'
+                       + '      <div class="seg" data-seg="tier" aria-label="Tier"><button data-tier="5" class="on">All tiers</button><button data-tier="1">S-tier</button><button data-tier="2">A and up</button><button data-tier="3">B and up</button><button data-tier="4">C and up</button></div>\n    </div>\n'
                        + '    <div data-compare></div>\n')),
-    "international": ("India at international events", head("International", "India away from home")
-                      + wrap('    <div class="bar filters">\n' + GAMES
-                             + '      <div class="seg" data-seg="s"><button data-s="all" class="on">All</button><button data-s="world">Global</button><button data-s="asia">Regional</button></div>\n'
-                             + '      <div class="seg" data-seg="y"><button data-y="1">1 year</button><button data-y="2" class="on">2 years</button><button data-y="10">All time</button></div>\n    </div>\n'
-                             + '    <div data-intl></div>\n')),
+    "rankings": ("Rankings", head("Rankings", "Official rankings only")
+                 + wrap('    <div data-rank></div>\n')),
     "bot": ("Crawler", head("IGCHQ crawler")
             + wrap('    <p>IGC HQ reads public Liquipedia and VLR.gg pages for Indian esports coverage: match lists through the day, plus a nightly read of results, events, teams and players. Requests are spaced out and follow each site\'s rules.</p>\n')),
     "404": ("Not found", head("Page not found")
@@ -165,8 +168,8 @@ def nav_for(path):
 
 def write(path, page, title, body, url, desc=DESC, ld=None, attrs="", image=""):
     ld = ld or {"@context": "https://schema.org", "@type": "WebSite", "name": NAME, "url": BASE + "/", "description": DESC}
-    need = {"stats": ["stats.json", "ratings.json"], "international": ["intl.json", "ratings.json"], "compare": ["stats.json", "matches.json", "ratings.json"], "tournaments": ["tournaments.json", "events.json"],
-            "transfers": ["transfers.json"], "players": ["players.json"]}.get(page, [])
+    need = {"stats": ["stats.json", "ratings.json"], "rankings": ["rankings.json"], "compare": ["stats.json", "matches.json", "ratings.json"], "tournaments": ["tournaments.json", "events.json"], "index": ["matches-recent.json", "rankings.json"],
+            "transfers": ["transfers.json"], "players": ["players.json", "rankings.json"]}.get(page, [])
     preload = "".join('\n<link rel="preload" href="/data/{}" as="fetch" crossorigin>'.format(f) for f in need)
     out = SHELL.format(title=e(title), desc=e(desc), url=url, name=NAME, page=page, attrs=attrs, preload=preload, ver=VER,
                        nav=nav_for(url.replace(BASE, "")), body=body.rstrip("\n"),
@@ -263,13 +266,53 @@ def event_pages(titles):
     return out
 
 
+def vlr_events():
+    """A short list of the VLR events we export, so an event page can find its own leaderboard."""
+    import glob
+    rows = []
+    for f in sorted(glob.glob(os.path.join(DATA, "vlr", "event-*.json"))):
+        d = load(os.path.relpath(f, DATA), {})
+        if d.get("id") and d.get("name"):
+            rows.append({"id": d["id"], "name": d["name"]})
+    if rows:
+        with open(os.path.join(DATA, "vlr", "events.json"), "w", encoding="utf-8", newline="\n") as f:
+            json.dump(rows, f, ensure_ascii=False, separators=(",", ":"))
+
+
+def slices():
+    """Small files per page, so a page reads what it shows and not the whole data set."""
+    import time
+    orgs = load("orgs.json", [])
+    if orgs:
+        lite = [{**o, "teams": [{k: t[k] for k in ("game", "name", "page", "doc", "disbanded", "created") if k in t} for t in o["teams"]]} for o in orgs]
+        with open(os.path.join(DATA, "org-index.json"), "w", encoding="utf-8", newline="\n") as f:
+            json.dump(lite, f, ensure_ascii=False, separators=(",", ":"))
+        moves, placed = load("transfers.json", []), load("results.json", [])
+        prize = (load("stats.json", {}) or {}).get("prize", {})
+        shutil.rmtree(os.path.join(DATA, "org"), ignore_errors=True)
+        os.makedirs(os.path.join(DATA, "org"))
+        for o in orgs:
+            s = o["slug"]
+            doc = {"org": o, "moves": [m for m in moves if s in (m.get("from_org"), m.get("to_org"))],
+                   "results": [r for r in placed if r.get("org") == s], "prize": prize.get(s, {})}
+            with open(os.path.join(DATA, "org", s + ".json"), "w", encoding="utf-8", newline="\n") as f:
+                json.dump(doc, f, ensure_ascii=False, separators=(",", ":"))
+    # the live feed covers the last three days and what's ahead; this covers the weeks before
+    cut = time.time() - 35 * 86400
+    recent = [m for m in load("matches.json", []) if m.get("time", 0) >= cut]
+    with open(os.path.join(DATA, "matches-recent.json"), "w", encoding="utf-8", newline="\n") as f:
+        json.dump(recent, f, ensure_ascii=False, separators=(",", ":"))
+
+
 def build():
+    vlr_events()
+    slices()
     titles = {t["id"]: t["name"] for t in load("titles.json", [])}
     for page, (title, body) in PAGES.items():
         path = "/" if page == "index" else "/" + page
         full = NAME + " · Indian esports in one place" if page == "index" else title + " · " + NAME
         write(os.path.join(SITE, page + ".html"), page, full, body, BASE + path)
-    for old in ("events", "schedule"):
+    for old in ("events", "schedule", "international"):
         p = os.path.join(SITE, old + ".html")
         if os.path.exists(p):
             os.remove(p)
@@ -278,7 +321,7 @@ def build():
     urls = [BASE + ("/" if p == "index" else "/" + p) for p in PAGES if p not in ("404", "bot", "org", "tournament", "player", "match")]
     urls += team_pages(titles) + event_pages(titles)
     with open(os.path.join(SITE, "_redirects"), "w", encoding="utf-8", newline="\n") as f:
-        f.write("/events /tournaments 301\n/schedule /matches 301\n")
+        f.write("/events /tournaments 301\n/schedule /matches 301\n/international /rankings 302\n")
         # orgs folded into another org keep working links
         for old, new in sorted(load("moved.json", {}).items()):
             f.write("/team/{}/ /team/{}/ 301\n".format(old, new))

@@ -34,10 +34,10 @@ jobs:
         run: pip install pillow==13.0.0 beautifulsoup4==4.15.0
       - name: Read player results
         run: python pipeline/careers.py "${{ inputs.pages || '60' }}"
-      - name: Rebuild ratings
+      - name: Rebuild finishes
         run: python pipeline/ratings.py
       - name: Commit if anything changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          pipeline/push.sh "Player careers" site/data/careers.json site/data/ratings.json site/data/intl.json site/data/vlr-maps.json
+          pipeline/push.sh "Player careers" site/data/careers.json site/data/ratings.json site/data/vlr-maps.json

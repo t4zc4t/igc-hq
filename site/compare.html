@@ -10,11 +10,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=045d0155">
+<link rel="stylesheet" href="/assets/style.css?v=1a0313ad">
 <script src="/assets/theme.js"></script>
-<link rel="modulepreload" href="/assets/app.js?v=045d0155">
+<link rel="modulepreload" href="/assets/app.js?v=1a0313ad">
 <link rel="preload" href="/data/titles.json" as="fetch" crossorigin>
-<link rel="preload" href="/data/orgs.json" as="fetch" crossorigin>
+<link rel="preload" href="/data/org-index.json" as="fetch" crossorigin>
 <link rel="preload" href="/data/stats.json" as="fetch" crossorigin>
 <link rel="preload" href="/data/matches.json" as="fetch" crossorigin>
 <link rel="preload" href="/data/ratings.json" as="fetch" crossorigin>
@@ -37,10 +37,11 @@
       <a href="/orgs">Teams</a>
       <a href="/players">Players</a>
       <a href="/transfers">Transfers</a>
+      <a href="/rankings">Rankings</a>
       <a href="/stats">Stats</a>
-      <a href="/international">International</a>
       <a href="/compare" aria-current="page">Compare</a>
     </nav>
+    <div class="tp" data-tp><button type="button" class="tp-btn" aria-haspopup="listbox" aria-expanded="false" aria-label="Title"><span class="tp-dot all"></span><span class="tp-n">All titles</span><svg class="tp-ch" viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></button><div class="tp-menu" role="listbox" aria-label="Title" hidden></div></div>
   </div>
   <div class="loadbar" aria-hidden="true" hidden></div>
 </header>
@@ -52,9 +53,8 @@
       <label class="check"><input type="checkbox" data-gone> Include disbanded orgs</label>
     </div>
     <div class="bar filters">
-    <div class="chips" data-games role="group" aria-label="Game"></div>
       <div class="seg" data-seg="p"><button data-p="3">3 months</button><button data-p="6">6 months</button><button data-p="12" class="on">12 months</button><button data-p="24">2 years</button></div>
-      <label class="pick-min">Tier <select data-tier><option value="5">All tiers</option><option value="1">S-tier</option><option value="2">S and A</option><option value="3">S to B</option><option value="4">S to C</option></select></label>
+      <div class="seg" data-seg="tier" aria-label="Tier"><button data-tier="5" class="on">All tiers</button><button data-tier="1">S-tier</button><button data-tier="2">A and up</button><button data-tier="3">B and up</button><button data-tier="4">C and up</button></div>
     </div>
     <div data-compare></div>
   </div>
@@ -66,6 +66,6 @@
     <p>Data and logos from <a href="https://liquipedia.net" rel="noopener" target="_blank">Liquipedia</a>, shared under <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener" target="_blank">CC BY-SA 3.0</a>.</p>
   </div>
 </footer>
-<script type="module" src="/assets/app.js?v=045d0155"></script>
+<script type="module" src="/assets/app.js?v=1a0313ad"></script>
 </body>
 </html>
