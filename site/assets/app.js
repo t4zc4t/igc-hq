@@ -851,9 +851,16 @@ async function home() {
   } else if (top) {
     const st = tables[0]?.st;
     const body = st ? sectionHtml(st, 7, top.game)
-      : `<div class="f-teams">${(top.orgs || []).slice(0, 12).map(o => `<a href="${orgHref(o)}"${tint(o)}>${logo(o, '', 'm')}<span>${esc(ORGS[o]?.short || ORGS[o]?.name || o)}</span></a>`).join('')}</div>`;
+      : `<div class="f-teams">${(top.orgs || []).slice(0, 12).map(o => `<a href="${orgHref(o)}"${tint(o)} title="${esc(ORGS[o]?.name || o)}">${logo(o, '', 'm')}<span>${esc(ORGS[o]?.short || TAGS[o] || ORGS[o]?.name || o)}</span></a>`).join('')}</div><div class="board f-games" data-fgames></div>`;
     feat.innerHTML = `<h2><a href="${tHref(top.id)}">${esc(top.name || top.full)}</a></h2>${facts(top).replace('</div>', '<span class="live-tag">Live</span></div>')}
       <div class="f-body">${body}</div><a class="more" href="${tHref(top.id)}">${st ? 'Full standings' : 'Event page'}</a>`;
+    // no table yet: the event's own matches fill the card under its teams
+    const fg = $('[data-fgames]', feat);
+    if (fg) {
+      const eg = tagEvents(Matches.cur(), ts).filter(m => m.tid && inEvent(m.tid, top) && !m.ffa);
+      if (eg.length) pagedBoard(fg, [...eg.filter(m => !over(m)), ...eg.filter(over).reverse()], { per: 4, inside: true });
+      else fg.remove();
+    }
   } else feat.innerHTML = `<h2>Events</h2>${empty('Nothing running right now.')}`;
   paint(feat);
   const fresh = recentMoves.filter(t => t.date >= week);
@@ -861,10 +868,15 @@ async function home() {
   // the featured event has its own card above, so this grid carries the others and what's next
   const evs = [...live, ...nextUp].filter(t => !featured.includes(t) && t !== spotEv);
   pagedList($('[data-list="t-now"]'), evs.map(t => evRow(t)), 3, 'Nothing running.');
+  // nothing else running: the events card drops out and the teams take the whole row
+  const evCard = $('[data-list="t-now"]').closest('.chart'), orgEl = $('[data-list="orgs"]');
+  evCard.classList.toggle('gone', !evs.length);
+  evCard.closest('.two-col').classList.toggle('solo', !evs.length);
+  orgEl.classList.toggle('half', !!evs.length);
   // teams of the chosen title, in official order where there is one
   const order = g && RANKED.includes(g) ? rankIndia(rk, g).map(t => t.org).filter(Boolean) : RANKED.flatMap(x => rankIndia(rk, x).map(t => t.org)).filter(Boolean);
   const rankOf = s => { const i = order.indexOf(s); return i < 0 ? 999 : i; };
-  fill('orgs', orgs.filter(o => o.active && (!g || o.games.includes(g))).sort((a, b) => rankOf(a.slug) - rankOf(b.slug)).slice(0, 9).map(crest).join(''));
+  fill('orgs', orgs.filter(o => o.active && (!g || o.games.includes(g))).sort((a, b) => rankOf(a.slug) - rankOf(b.slug)).slice(0, evs.length ? 9 : 12).map(crest).join(''));
   fitRows($('[data-list="orgs"]'));
 }
 
@@ -978,6 +990,12 @@ async function tournamentPage() {
     const next = games2.filter(m => !over(m)).sort((a, b) => a.time - b.time), last = games2.filter(m => over(m)).sort((a, b) => b.time - a.time);
     // what's next first, then the latest results, so the card is never left half empty
     pagedBoard($('[data-o-next]', out), [...next, ...last], { per: few && left && third ? 5 : 7, inside: true, empty: 'No matches listed.' });
+    // a short event leaves room in the card: its teams fill it, Indian teams first
+    const roomFor = Math.max(0, 6 - next.length - last.length);
+    if (roomFor >= 2 && (t.teams || []).length) {
+      const crew = (t.teams || []).slice().sort((a, b) => !!b.org - !!a.org).slice(0, roomFor + 2);
+      $('[data-o-next]', out).closest('.chart').insertAdjacentHTML('beforeend', `<h3 class="sub-h">Teams</h3><div class="rlist">${crew.map(c => `<${c.org ? `a href="${orgHref(c.org)}"` : 'div'} class="rrow"${tint(c.org)}><span class="rk">${logo(c.org, c.team)}</span><span class="tm"><span>${esc(bare(c.org && ORGS[c.org] ? ORGS[c.org].name : c.team))}<i>${esc(c.label || '')}</i></span></span><b></b><em>${c.roster?.length ? c.roster.length + ' players' : ''}</em></${c.org ? 'a' : 'div'}>`).join('')}</div>`);
+    }
     if (ps.length) pagedList($('[data-o-ps]', out), ps.map(prow), 8);
     else if (kills.length) pagedList($('[data-o-kills]', out), kills.map((r, i) => row({ ...r, x: '' }, i)), few ? 8 : 10);
   };
@@ -1299,9 +1317,14 @@ async function playerPage() {
     ? `<section class="chart"><h2>Teammates</h2><p class="note">${esc(ORGS[p.org]?.name || p.team)}, ${esc(GAMES[p.game] || p.game)}</p><div class="rlist fill" data-mates></div></section>`
     : `<section class="chart"><h2>Moves</h2><div class="moves fill" data-pmoves></div></section>`;
   // no results on file: the team's matches in this title fill the other side instead
-  const teamGames = !rows.length && p.org ? (await Matches.get()).filter(m => !m.ffa && m.game === p.game && sideOf(m, p.org) >= 0) : [];
+  const teamGames = !rows.length && p.org ? (await Matches.get(true)).filter(m => !m.ffa && m.game === p.game && sideOf(m, p.org) >= 0) : [];
+  // with neither, a ranked player's numbers stand against the rest of India's ranked players
+  const pool = p.game === 'valorant' ? (rk?.valorant?.players || []) : [];
+  const vsIndia = v && pool.length ? [['Rating', 'r', x => x.toFixed(2)], ['Combat score', 'acs', x => x], ['Kills per death', 'kd', x => x.toFixed(2)], ['Rounds with impact', 'kast', x => x + '%'], ['Damage per round', 'adr', x => x], ['Maps', 'maps', x => x]]
+    .filter(([, k]) => v[k] != null).map(([l, k, f]) => { const pos = pool.filter(x => +x[k] > +v[k]).length + 1; return `<div class="rrow"><span class="rk ${pos <= 3 ? 'p' + pos : ''}">${pos}</span><span class="tm"><span>${esc(l)}<i>of ${pool.length} ranked in India</i></span></span><b>${esc(String(f(+v[k])))}</b><em></em></div>`; }) : [];
   const left = rows.length ? `<section class="chart"><h2>Results</h2><p class="note">Newest first</p><div class="rlist fill" data-res></div></section>`
-    : teamGames.length ? `<section class="chart"><h2>Matches</h2><div class="board" data-pm></div></section>` : '';
+    : teamGames.length ? `<section class="chart"><h2>Matches</h2><div class="board" data-pm></div></section>`
+    : vsIndia.length ? `<section class="chart"><h2>Against India's best</h2><div class="rlist fill">${vsIndia.join('')}</div></section>` : '';
   $('[data-p-body]').innerHTML = `${tiles.length ? `<div class="ptiles n${tiles.length}">${tiles.join('')}</div>` : ''}
     <div class="two-col level${left ? '' : ' solo'}">${left}${right}</div>
     ${mates.length && p.moves.length ? `<section><h2 class="h2">Moves</h2><div class="moves" data-pmoves></div></section>` : ''}`;

@@ -933,3 +933,6 @@ a.ptile:hover { border-color: var(--gold-lo); transform: translateY(-2px); }
 .ptile span { font-size: 13px; color: var(--dim); }
 .rrow .rk .logo { width: 24px; height: 24px; }
 @media (max-width: 760px) { .ptiles, .ptiles.n3 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+.sub-h { margin: 18px 0 6px; font-size: 15px; color: var(--dim); font-weight: 600; letter-spacing: .02em; }
+.f-games { margin-top: 14px; }
