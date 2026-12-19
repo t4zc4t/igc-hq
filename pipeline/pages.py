@@ -122,8 +122,8 @@ PAGES = {
                      '      <section class="chart tabbed" data-hrank></section>\n    </div>\n'
                      '    <div class="two-col level">\n      <section class="chart" data-feature></section>\n'
                      '      <section class="chart"><h2>Transfers</h2><div class="moves fill" data-list="moves"></div></section>\n    </div>\n'
-                     '    <section><h2 class="h2">Events</h2><div class="events grid2" data-list="t-now"></div></section>\n'
-                     '    <section><h2 class="h2">Teams</h2><div class="crests" data-list="orgs"></div></section>\n')),
+                     '    <div class="two-col level">\n      <section class="chart"><h2>Events</h2><div class="events fill" data-list="t-now"></div></section>\n'
+                     '      <section class="chart"><h2>Teams</h2><div class="crests half" data-list="orgs"></div></section>\n    </div>\n')),
     "matches": ("Matches", head("Matches", "Times in IST")
                 + wrap('    <section data-next><h2 class="h2">Coming up</h2><div class="board tall" data-list="matches"></div></section>\n'
                        + '    <section><h2 class="h2">Results</h2><div class="board tall" data-list="results"></div></section>\n')),

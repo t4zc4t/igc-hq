@@ -264,6 +264,7 @@ nav a[aria-current="page"]::after { transform: none; }
 /* org tiles */
 .crests { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
 .crests.big { grid-template-columns: repeat(auto-fill, minmax(168px, 1fr)); }
+.crests.half { grid-template-columns: repeat(3, 1fr); }
 .crest { display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 22px 12px 18px; text-align: center; overflow: hidden; }
 .crest::after { content: ""; position: absolute; left: 12px; bottom: 0; width: 34px; height: 3px; background: var(--c, var(--gold)); clip-path: var(--slant); transition: width .3s var(--ease); }
 .crest:hover { transform: translateY(-3px); }

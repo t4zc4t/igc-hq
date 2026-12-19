@@ -807,7 +807,7 @@ async function home() {
     const d = rowsOf(all);
     $('[data-spot]').innerHTML = spot(d);
     $('[data-tiles]').innerHTML = tiles(d);
-    pagedBoard($('[data-board]'), d.rows, { per: 7, byDay: true, empty: 'Nothing on right now.' });
+    pagedBoard($('[data-board]'), d.rows, { per: 6, byDay: true, empty: 'Nothing on right now.' });
     // too little on the board: the rankings card takes the row on its own
     const thin = d.rows.length < 4, row = $('[data-board]').closest('.two-col');
     row.classList.toggle('solo', thin);
@@ -822,7 +822,7 @@ async function home() {
   const lists = RANKED.filter(x => (!g || x === g) && rankIndia(rk, x).some(t => t.org));
   if (lists.length) {
     rankEl.innerHTML = `<h2>Rankings</h2><div class="gtabs" role="tablist">${lists.map((x, i) => `<button type="button" role="tab" data-tab="${i}" class="${i ? '' : 'on'}" >${esc(SHORT[x] || GAMES[x])}</button>`).join('')}</div>
-      <div class="gpanes">${lists.map((x, i) => `<div class="gpane${i ? ' hide' : ''}"><div class="rlist fill">${rankIndia(rk, x).slice(0, 14).map((t, j) => rankTeam(x, t, j)).join('')}</div><a class="more" href="/rankings?g=${x}">Full ranking</a></div>`).join('')}</div>`;
+      <div class="gpanes">${lists.map((x, i) => `<div class="gpane${i ? ' hide' : ''}"><div class="rlist fill">${rankIndia(rk, x).slice(0, 12).map((t, j) => rankTeam(x, t, j)).join('')}</div><a class="more" href="/rankings?g=${x}">Full ranking</a></div>`).join('')}</div>`;
   } else {
     // no official list for this title: its prize money leaders over the last 12 months instead
     const fins = finsOf((await get('/data/ratings.json'))?.fin, { g, since: monthsBack(12) }).filter(f => ORGS[f[0]]);
@@ -860,11 +860,11 @@ async function home() {
   fill('moves', (fresh.length >= 5 ? fresh : recentMoves).slice(0, 5).map(moveRow).join('') || empty('No transfers yet.'));
   // the featured event has its own card above, so this grid carries the others and what's next
   const evs = [...live, ...nextUp].filter(t => !featured.includes(t) && t !== spotEv);
-  pagedList($('[data-list="t-now"]'), evs.map(t => evRow(t)), 6, 'Nothing running.');
+  pagedList($('[data-list="t-now"]'), evs.map(t => evRow(t)), 3, 'Nothing running.');
   // teams of the chosen title, in official order where there is one
   const order = g && RANKED.includes(g) ? rankIndia(rk, g).map(t => t.org).filter(Boolean) : RANKED.flatMap(x => rankIndia(rk, x).map(t => t.org)).filter(Boolean);
   const rankOf = s => { const i = order.indexOf(s); return i < 0 ? 999 : i; };
-  fill('orgs', orgs.filter(o => o.active && (!g || o.games.includes(g))).sort((a, b) => rankOf(a.slug) - rankOf(b.slug)).slice(0, 12).map(crest).join(''));
+  fill('orgs', orgs.filter(o => o.active && (!g || o.games.includes(g))).sort((a, b) => rankOf(a.slug) - rankOf(b.slug)).slice(0, 9).map(crest).join(''));
   fitRows($('[data-list="orgs"]'));
 }
 
@@ -1130,7 +1130,7 @@ async function orgPage() {
       out.innerHTML = `${top}
       <div class="two-col level"><section class="chart"><h2>Matches</h2><div class="board" data-o-games></div></section>
       <section class="chart"><h2>Best finishes</h2><p class="note">Last 12 months</p><div class="rlist fill" data-o-fins></div></section></div>`;
-      if (live.length) pagedList($('[data-o-live]'), live.map(t => evRow(t, true, slug)), stand ? 3 : 2);
+      if (live.length) pagedList($('[data-o-live]'), live.map(t => evRow(t, true, slug)), 2);
       // next ones first, then the latest results
       const games = [...mine.filter(m => !m.ffa && !over(m) && !m.done), ...mine.filter(m => !m.ffa && m.done).reverse()];
       pagedBoard($('[data-o-games]'), games, { per: 6, byDay: true, empty: 'No matches yet.' });
@@ -1341,7 +1341,6 @@ async function statsPage() {
   const gone = $('[data-gone]');
   gone.checked = !!qp('gone');
   const counts = s => ORGS[s] && (gone.checked || ORGS[s].active);
-  const chart = (title, note, inner, wide) => `<section class="chart${wide ? ' wide' : ''}"><h2>${esc(title)}</h2>${note ? `<p class="note">${esc(note)}</p>` : ''}${inner}</section>`;
   const draw = () => {
     const g = game(), months = +period(), since = monthsBack(months), min = +minOf(), tier = +tierOf();
     const ids = Object.keys(GAMES).filter(id => !g || id === g);
@@ -1367,10 +1366,18 @@ async function statsPage() {
       ['Most moves', 'Out / in', flow.length && diverging(flow.map(([s, f]) => ({ label: nameOf(s), a: f.out, b: f.in })), 'Out', 'In')],
       ['Matches played', '', per.length && hbar(per, v => v)],
     ];
-    const shown = all.filter(c => c[2]), missing = all.filter(c => !c[2]).map(c => c[0].toLowerCase());
+    const missing = all.filter(c => !c[2]).map(c => c[0].toLowerCase());
     const scope = `${g ? GAMES[g] + ', ' : ''}${tier < 5 ? tierNote + ', ' : ''}last ${months === 24 ? 'two years' : months + ' months'}`;
+    // related charts share one card with a tab each, so the page stays the size of the others
+    const by = Object.fromEntries(all.map(c => [c[0], c]));
+    const groups = [['Results', [['Titles', 'Titles won'], ['Podiums', 'Podiums'], ['Prize money', 'Prize money']]],
+      ['Form', [['Win rate', 'Win rate'], ['Matches played', 'Matches played']]],
+      ['Transfers', [['By month', 'Transfers'], ['Most moves', 'Most moves']]]]
+      .map(([h, tabs]) => [h, tabs.filter(([, k]) => by[k][2])]).filter(([, tabs]) => tabs.length);
+    const card = ([h, tabs], wide) => `<section class="chart tabbed${wide ? ' wide' : ''}"><h2>${esc(h)}</h2>${tabs.length > 1 ? `<div class="gtabs" role="tablist">${tabs.map(([n], i) => `<button type="button" role="tab" data-tab="${i}" class="${i ? '' : 'on'}">${esc(n)}</button>`).join('')}</div>` : ''}
+      <div class="gpanes">${tabs.map(([, k], i) => `<div class="gpane${i ? ' hide' : ''}">${by[k][1] ? `<p class="note">${esc(by[k][1])}</p>` : ''}${by[k][2]}</div>`).join('')}</div></section>`;
     $('[data-charts]').innerHTML = (missing.length ? `<p class="note none wide">No ${missing.join(', ').replace(/, ([^,]*)$/, ' or $1')} for ${esc(scope)}.</p>` : '')
-      + shown.map(([t, n, inner], i) => chart(t, n, inner, i === shown.length - 1 && shown.length % 2 === 1)).join('')
+      + groups.map((x, i) => card(x, i === groups.length - 1 && groups.length % 2 === 1)).join('')
       || empty('Nothing for this pick.');
     paint($('[data-charts]'));
   };
