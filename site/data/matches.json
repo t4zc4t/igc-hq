@@ -21720,35 +21720,6 @@
   "ffa": true,
   "format": "",
   "game": "freefire",
-  "games": 3,
-  "places": [
-   {
-    "name": "LOS",
-    "org": "",
-    "short": "LOS"
-   },
-   {
-    "name": "GunDynasty",
-    "org": "",
-    "short": "GD"
-   },
-   {
-    "name": "Team Flash",
-    "org": "",
-    "short": "FL"
-   }
-  ],
-  "stage": "Day 3 Session 1: AxD",
-  "teams": [],
-  "time": 1794127800
- },
- {
-  "done": true,
-  "event": "FFWS Global Finals 2026: Knockout P1 W1",
-  "event_url": "https://liquipedia.net/freefire/Free_Fire_World_Series/2026/Knockout_Stage/Phase_1/Week_1",
-  "ffa": true,
-  "format": "",
-  "game": "freefire",
   "games": 6,
   "places": [
    {
@@ -28355,6 +28326,35 @@
    }
   ],
   "time": 1797665400
+ },
+ {
+  "done": true,
+  "event": "GPA 2026 Amateur",
+  "event_url": "https://liquipedia.net/freefire/Google_Play_Arena/2026/Amateur",
+  "ffa": true,
+  "format": "",
+  "game": "freefire",
+  "games": 3,
+  "places": [
+   {
+    "name": "TG Tycoons",
+    "org": "tg-tycoons",
+    "short": "TGT"
+   },
+   {
+    "name": "Mahi Clutchers",
+    "org": "",
+    "short": "MAHI"
+   },
+   {
+    "name": "The Clouds",
+    "org": "",
+    "short": "CLD"
+   }
+  ],
+  "stage": "Grand Final",
+  "teams": [],
+  "time": 1797665700
  },
  {
   "done": false,
