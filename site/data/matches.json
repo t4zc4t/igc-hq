@@ -4241,7 +4241,7 @@
   "teams": [
    {
     "name": "True Rippers Esports",
-    "org": "true-rippers",
+    "org": "",
     "score": "1",
     "short": "TR",
     "won": false
@@ -7233,7 +7233,7 @@
     "won": false
    }
   ],
-  "time": 1772958600,
+  "time": 1772955000,
   "vlr": 636601
  },
  {
@@ -7277,7 +7277,7 @@
     "won": false
    }
   ],
-  "time": 1772958600,
+  "time": 1772955000,
   "vlr": 636603
  },
  {
@@ -9156,7 +9156,7 @@
   "teams": [
    {
     "name": "xCrew",
-    "org": "xcrew",
+    "org": "",
     "score": "0",
     "short": "XRE",
     "won": false
@@ -9459,7 +9459,7 @@
   "teams": [
    {
     "name": "xCrew",
-    "org": "xcrew",
+    "org": "",
     "score": "0",
     "short": "XRE",
     "won": false
@@ -9595,7 +9595,7 @@
   "teams": [
    {
     "name": "xCrew",
-    "org": "xcrew",
+    "org": "",
     "score": "0",
     "short": "XRE",
     "won": false
@@ -10073,7 +10073,7 @@
    },
    {
     "name": "xCrew",
-    "org": "xcrew",
+    "org": "",
     "score": "0",
     "short": "XRE",
     "won": false
@@ -10206,7 +10206,7 @@
   "teams": [
    {
     "name": "xCrew",
-    "org": "xcrew",
+    "org": "",
     "score": "2",
     "short": "XRE",
     "won": true
@@ -12013,50 +12013,6 @@
   "live": false,
   "maps": [
    {
-    "map": "Haven",
-    "score": [
-     10,
-     13
-    ]
-   },
-   {
-    "map": "Bind",
-    "score": [
-     12,
-     14
-    ]
-   }
-  ],
-  "source": "vlr",
-  "stage": "UBF",
-  "teams": [
-   {
-    "name": "Team Luna",
-    "org": "luna",
-    "score": "0",
-    "short": "LUNA",
-    "won": false
-   },
-   {
-    "name": "SIGN Stellar",
-    "org": "",
-    "score": "2",
-    "short": "SGN",
-    "won": true
-   }
-  ],
-  "time": 1777285800,
-  "vlr": 660675
- },
- {
-  "done": true,
-  "event": "VCT GC: SA S1",
-  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
-  "format": "",
-  "game": "valorant",
-  "live": false,
-  "maps": [
-   {
     "map": "Breeze",
     "score": [
      13,
@@ -12091,6 +12047,50 @@
   ],
   "time": 1777285800,
   "vlr": 660684
+ },
+ {
+  "done": true,
+  "event": "VCT GC: SA S1",
+  "event_url": "https://liquipedia.net/valorant/VCT/2026/Game_Changers/South_Asia/Split_1#Knockouts",
+  "format": "",
+  "game": "valorant",
+  "live": false,
+  "maps": [
+   {
+    "map": "Haven",
+    "score": [
+     10,
+     13
+    ]
+   },
+   {
+    "map": "Bind",
+    "score": [
+     12,
+     14
+    ]
+   }
+  ],
+  "source": "vlr",
+  "stage": "UBF",
+  "teams": [
+   {
+    "name": "Team Luna",
+    "org": "luna",
+    "score": "0",
+    "short": "LUNA",
+    "won": false
+   },
+   {
+    "name": "SIGN Stellar",
+    "org": "",
+    "score": "2",
+    "short": "SGN",
+    "won": true
+   }
+  ],
+  "time": 1777285800,
+  "vlr": 660675
  },
  {
   "done": true,
@@ -25379,7 +25379,7 @@
    },
    {
     "name": "xCrew",
-    "org": "xcrew",
+    "org": "",
     "score": "0",
     "short": "XRE",
     "won": false
