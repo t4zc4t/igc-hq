@@ -28396,19 +28396,6 @@
  },
  {
   "done": false,
-  "event": "GPA 2026",
-  "event_url": "https://liquipedia.net/freefire/Google_Play_Arena/2026/Pro_Phase",
-  "ffa": true,
-  "format": "",
-  "game": "freefire",
-  "games": 6,
-  "places": [],
-  "stage": "Grand Finals",
-  "teams": [],
-  "time": 1797679800
- },
- {
-  "done": false,
   "event": "MLMS Season 2",
   "event_url": "https://liquipedia.net/mobilelegends/ML_Masters_Series/Season_2/Playoffs#Playoffs",
   "format": "",
@@ -28429,6 +28416,19 @@
     "won": false
    }
   ],
+  "time": 1797674400
+ },
+ {
+  "done": false,
+  "event": "GPA 2026",
+  "event_url": "https://liquipedia.net/freefire/Google_Play_Arena/2026/Pro_Phase",
+  "ffa": true,
+  "format": "",
+  "game": "freefire",
+  "games": 6,
+  "places": [],
+  "stage": "Grand Finals",
+  "teams": [],
   "time": 1797679800
  },
  {
